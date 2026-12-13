@@ -1,0 +1,88 @@
+[
+  {
+    "started_at": "2026-12-13T14:54:03.696Z",
+    "edition": "morning",
+    "wire_items": 789,
+    "published": [],
+    "updated": [],
+    "held": [],
+    "errors": [
+      {
+        "story": "uae-new-year-2027-holiday",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9FZGdY8Tea5Yp8z4v, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "dubai-budget-2027-2029-dh403bn",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9FdEyJf456AsTDJSL, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "saudi-drone-attacks-flight-cancellations",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9FdzEYqaXw9io3tiD, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "uae-donations-law-amended",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9G6Wtv3SoXdmYtWnw, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "hormuz-tankers-hit-naval-mines",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9G8VtuKgBaaZSYpT2, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "israel-eisenkot-oct7-inquiry-netanyahu-protests",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9G9Vjo1uLEsoAxy2z, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "serbia-explosives-factory-blast-toll-13",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9Gd1wUtsTqAwNXVDi, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "trump-g20-miami-summit-putin-video",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9GeWCvnvaCFSxshdn, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "abu-dhabi-police-recover-19m-euro-fraud",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9GfFW6PEGJ7GuHJMp, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "israel-lapid-rules-out-palestinian-state",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9H92DFf9nLW8thjYT, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "kingdom-holding-riyad-bank-stake-pif",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9H9mLR3pLJyBXbnvx, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "uae-india-remittances-cheaper-fintech",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9HTNXyRa7mVbmD9Wy, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "fab-dh15bn-rights-issue-approved",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9HeXhhsxLPLPFws56, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "bybit-abu-dhabi-office",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9HfH5tRjMeskuWzf8, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "abu-dhabi-november-property-sales-3-4bn",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9Hx98eMEn7etS5Nez, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "dubai-rental-disputes-ai-translation",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9J9YmBX2A4stMdJFk, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "shah-rukh-khan-king-dubai-distributors",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9JBHEDEj8Srv6V8Ey, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "dubai-bling-season-4-january",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9JTQ7FEPVzyXeSy88, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "uae-cricket-beat-italy-world-cup-qualifier",
+        "error": "400 tools.1.web_search_20260318: Country code AE is not supported. (request_id: req_011Chyv9Jg3boAMiqRpaJbki, path: /v1/messages, type: invalid_request_error)"
+      }
+    ]
+  }
+]
