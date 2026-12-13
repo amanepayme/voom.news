@@ -74,5 +74,5 @@ export const obj = (properties: Record<string, object>, description?: string) =>
   type: "object", properties, required: Object.keys(properties), additionalProperties: false, ...(description ? { description } : {}),
 });
 
-export const webSearch = (max: number): Anthropic.Beta.BetaToolUnion => ({ type: "web_search_20260318", name: "web_search", max_uses: max, user_location: { type: "approximate", country: "AE", city: "Dubai", timezone: "Asia/Dubai" } });
+export const webSearch = (max: number): Anthropic.Beta.BetaToolUnion => ({ type: "web_search_20260318", name: "web_search", max_uses: max });
 export const webFetch = (max: number): Anthropic.Beta.BetaToolUnion => ({ type: "web_fetch_20260318", name: "web_fetch", max_uses: max });
