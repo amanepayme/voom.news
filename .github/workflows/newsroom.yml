@@ -49,14 +49,21 @@ jobs:
 
       - name: Run the newsroom (wire, assign, research, write, fact-check, translate)
         id: newsroom
-        if: github.event_name != 'push' && github.actor != 'github-actions[bot]'
+        # A push only runs the newsroom when its commit message contains [edition:morning] or [edition:update].
+        if: github.actor != 'github-actions[bot]' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[edition:'))
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PUSH_MORNING: ${{ contains(github.event.head_commit.message, '[edition:morning]') }}
+          PUSH_UPDATE: ${{ contains(github.event.head_commit.message, '[edition:update]') }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             npm run newsroom -- --edition=${{ inputs.edition }}
+          elif [ "$PUSH_MORNING" = "true" ]; then
+            npm run newsroom -- --edition=morning
+          elif [ "$PUSH_UPDATE" = "true" ]; then
+            npm run newsroom -- --edition=update
           else
             npm run newsroom
           fi
