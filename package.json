@@ -12,7 +12,8 @@
     "demo": "CONTENT_DIR=fixtures OUT_DIR=dist-demo tsx src/build/build.ts",
     "preview": "tsx src/build/serve.ts",
     "typecheck": "tsc --noEmit",
-    "growth": "tsx src/agents/growth.ts"
+    "growth": "tsx src/agents/growth.ts",
+    "photos": "tsx src/photos.ts"
   },
   "engines": {
     "node": ">=20"

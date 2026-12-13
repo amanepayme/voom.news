@@ -10,7 +10,7 @@ import { buildFactSheet } from "./agents/research.js";
 import { writeArticle } from "./agents/writer.js";
 import { factCheck } from "./agents/factcheck.js";
 import { translateToArabic } from "./agents/translator.js";
-import { findPhoto } from "./agents/photo.js";
+import { backfillPhotos, findPhoto, flushPhotoLog } from "./agents/photo.js";
 import { writeBrief } from "./agents/brief.js";
 import { feeds, newsroom } from "./lib/config.js";
 import { pullWire } from "./lib/feeds.js";
@@ -87,7 +87,7 @@ async function main() {
           }
         : {
             id: hash(a.story_key + now),
-            slug, image,
+            slug, image, image_queries: draft.image_queries, photo_tries: passes ? 1 : 0,
             story_key: a.story_key, category: draft.category || a.category, countries: draft.countries,
             published_at: now, updated_at: now, updates: [],
             sources: dedupeSources(draft.sources), en: check.corrected, ar,
@@ -126,6 +126,9 @@ async function main() {
 
   // Forget seen items after 7 days.
   const cutoff = Date.now() - 7 * 86400_000;
+  flushPhotoLog();
+  // Stories that ran without a picture get a second try with fresh search terms.
+  await backfillPhotos(8).catch((e) => log("Photo backfill failed:", e.message));
   writeState("seen", Object.fromEntries(Object.entries(seen).filter(([, t]) => Date.parse(t) > cutoff)));
   const runs = readState<RunReport[]>("runs", []);
   writeState("runs", [report, ...runs].slice(0, 120));

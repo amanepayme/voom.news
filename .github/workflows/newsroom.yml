@@ -69,6 +69,16 @@ jobs:
             npm run newsroom
           fi
 
+      - name: Retry photos for recent stories without one
+        # Runs when a push's commit message contains [photos].
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[photos]')
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID || vars.ANTHROPIC_WORKSPACE_ID }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: npm run photos
+
       - name: Save new content
         run: |
           git config user.name "voom-newsroom[bot]"

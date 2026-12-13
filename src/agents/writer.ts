@@ -34,7 +34,7 @@ export async function writeArticle(factSheet: string, angle: string, category: s
         whatsapp: str("One-line headline plus one line of why it matters. No link."),
       }),
       update_note: str("If this is an update: one sentence on what changed. Otherwise empty."),
-      image_queries: arr(str(), "3 short English photo-library search queries for a picture to run with the story, most specific first, then broader. Search for the PLACE, BUILDING, ORGANISATION or OBJECT, e.g. 'Dubai Metro train', 'Abu Dhabi Corniche skyline', 'UAE dirham banknotes'. Never the event itself, and no private individuals."),
+      image_queries: arr(str(), "3 English photo-library search queries for a picture to run with the story. 1 to 3 words each, because libraries match words literally. First the most specific real PLACE, BUILDING, ORGANISATION or OBJECT in the story ('Burj Khalifa', 'Strait of Hormuz', 'Emirates A380'), then a broader place ('Dubai skyline', 'Riyadh'), then a generic object ('oil tanker', 'cricket stadium'). Never the event itself, and no private individuals."),
     }),
     prompt: `Suggested category: ${category}
 Angle: ${angle}

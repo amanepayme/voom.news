@@ -43,11 +43,13 @@ export interface ArticleImage {
   license: string; // e.g. "CC BY-SA 4.0", "Pexels License"
   license_url: string;
   source_url: string; // the photo's page at the provider
-  provider: "wikimedia" | "pexels" | "own";
+  provider: "wikimedia" | "openverse" | "pexels" | "own";
 }
 
 export interface Article {
   image?: ArticleImage;
+  image_queries?: string[]; // what the Photo Desk searched for
+  photo_tries?: number; // backfill attempts so far
   id: string;
   slug: string;
   story_key: string;

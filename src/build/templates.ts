@@ -116,7 +116,7 @@ export function newsletterBox(lang: Lang): string {
 export function credit(a: Article, lang: Lang): string {
   const i = a.image!;
   const lic = i.license_url ? `<a href="${esc(i.license_url)}" rel="nofollow noopener license">${esc(i.license)}</a>` : esc(i.license);
-  return `${lang === "ar" ? "الصورة" : "Photo"}: <a href="${esc(i.source_url)}" rel="nofollow noopener">${esc(i.credit)}</a>${i.provider === "wikimedia" ? ` (${lic})` : ""}`;
+  return `${lang === "ar" ? "الصورة" : "Photo"}: <a href="${esc(i.source_url)}" rel="nofollow noopener">${esc(i.credit)}</a>${i.provider === "wikimedia" || i.provider === "openverse" ? ` (${lic})` : ""}`;
 }
 
 export function card(a: Article, lang: Lang): string {

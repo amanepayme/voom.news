@@ -28,3 +28,10 @@ A realistic AI image on a news story can make readers think it shows the real ev
 
 ## Storage
 Each story's photos take about 150 KB. GitHub Pages sites should stay under 1 GB, which is roughly 6 months at 30 stories a day. Before then, move `content/images` to image hosting (Cloudflare R2 or similar).
+
+## Retries and the photo log
+
+- Libraries searched, in order: Wikimedia Commons, Openverse (openly licensed photos from Flickr and others), and Pexels when `PEXELS_API_KEY` is set.
+- Each edition gives recent stories that still have no picture one more try with fresh search terms (two tries per story at most).
+- `npm run photos` runs that retry on its own. A push whose commit message contains `[photos]` runs it on GitHub.
+- Every attempt is written to `content/state/photo-log.json`: what was searched, how many candidates each library returned, download errors, and what the Photo Editor decided.
