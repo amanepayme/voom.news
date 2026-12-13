@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-13",
+  "created_at": "2026-12-13T15:10:48.917Z",
+  "en": {
+    "title": "Voom Morning Brief: Sunday 13 December",
+    "intro": "Gulf security dominates the morning, with Iran's Guards reporting tanker mine strikes in the Strait of Hormuz and UAE airlines cancelling Saudi flights amid Houthi attacks. At home, Dubai has approved its largest-ever budget and the UAE has confirmed a New Year's Day holiday.",
+    "items": [
+      {
+        "slug": "iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz",
+        "line": "Iran's Revolutionary Guards say three tankers hit mines in the Strait of Hormuz, two of them north of Ghannam Island off Musandam."
+      },
+      {
+        "slug": "flydubai-and-air-arabia-cancel-saudi-flights-amid-houthi-attacks",
+        "line": "flydubai and Air Arabia scrapped Riyadh, Abha and Medina flights on Sunday, while Etihad has halted Riyadh and Dammam services until 31 December."
+      },
+      {
+        "slug": "dubai-approves-largest-ever-budget-with-dh403-5bn-spending-for-2027-2029",
+        "line": "Dubai has approved Dh403.5bn in spending for 2027 to 2029, with over half of next year's budget going to economy, infrastructure and transport."
+      },
+      {
+        "slug": "uae-confirms-january-1-2027-holiday-for-government-and-private-sector",
+        "line": "Friday, January 1 will be a paid day off for federal government and private sector staff, creating a three-day weekend for many."
+      },
+      {
+        "slug": "trump-hosts-g20-leaders-in-miami-as-putin-set-to-join-by-video",
+        "line": "The G20 summit opens Monday at Trump's Doral resort in Miami, with Putin joining by video and a Trump-Xi dinner set for Tuesday."
+      },
+      {
+        "slug": "israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures",
+        "line": "Prime Minister Gadi Eisenkot's cabinet votes Monday on a state commission into the October 7 failures, an inquiry Netanyahu long opposed."
+      },
+      {
+        "slug": "abu-dhabi-police-freeze-19-7m-stolen-from-paris-firm-within-three-hours",
+        "line": "Abu Dhabi Police froze €19.7m stolen from a Paris company within three hours of a bank alert, and the money is being returned."
+      },
+      {
+        "slug": "uae-tightens-donation-law-with-new-rules-on-overseas-fundraising",
+        "line": "An amended UAE donations law requires licensed organisations to join a unified electronic register and file annual impact reports."
+      },
+      {
+        "slug": "abu-dhabi-property-sales-hit-dh12-5bn-in-november-homes-up-51",
+        "line": "Abu Dhabi recorded Dh12.5bn in property sales across 2,827 deals in November, with residential deals worth Dh11.22bn, Arabian Business reported."
+      },
+      {
+        "slug": "vriitya-aravind-s-unbeaten-87-leads-uae-past-italy-in-world-cup-play-off",
+        "line": "Vriitya Aravind's unbeaten 87 gave the UAE a six-wicket win over Italy in Nepal, lifting them to third in the play-off."
+      }
+    ]
+  },
+  "ar": {
+    "title": "موجز فوom الصباحي: الأحد 13 ديسمبر",
+    "intro": "يتصدر الأمن الإقليمي مشهد الصباح، إذ أعلن الحرس الثوري الإيراني اصطدام ناقلات بألغام في مضيق هرمز، فيما ألغت شركات طيران إماراتية رحلات إلى السعودية وسط هجمات الحوثيين. ومحلياً، اعتمدت دبي أكبر ميزانية في تاريخها وأكدت الإمارات عطلة رأس السنة الميلادية.",
+    "items": [
+      {
+        "slug": "iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz",
+        "line": "قال الحرس الثوري الإيراني إن ثلاث ناقلات اصطدمت بألغام في مضيق هرمز، اثنتان منها شمال جزيرة غنم قبالة مسندم."
+      },
+      {
+        "slug": "flydubai-and-air-arabia-cancel-saudi-flights-amid-houthi-attacks",
+        "line": "ألغت فلاي دبي والعربية للطيران رحلات الرياض وأبها والمدينة الأحد، فيما علّقت الاتحاد رحلات الرياض والدمام حتى 31 ديسمبر."
+      },
+      {
+        "slug": "dubai-approves-largest-ever-budget-with-dh403-5bn-spending-for-2027-2029",
+        "line": "اعتمدت دبي إنفاقاً بقيمة 403.5 مليار درهم للأعوام 2027 إلى 2029، يذهب أكثر من نصف ميزانية العام المقبل للاقتصاد والبنية التحتية والنقل."
+      },
+      {
+        "slug": "uae-confirms-january-1-2027-holiday-for-government-and-private-sector",
+        "line": "يوم الجمعة الأول من يناير عطلة رسمية لموظفي الحكومة الاتحادية والقطاع الخاص، ما يمنح كثيرين عطلة من ثلاثة أيام."
+      },
+      {
+        "slug": "trump-hosts-g20-leaders-in-miami-as-putin-set-to-join-by-video",
+        "line": "تنطلق قمة مجموعة العشرين الاثنين في منتجع دورال التابع لترامب بميامي، بمشاركة بوتين عبر الفيديو وعشاء بين ترامب وشي الثلاثاء."
+      },
+      {
+        "slug": "israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures",
+        "line": "تصوّت حكومة رئيس الوزراء غادي آيزنكوت الاثنين على لجنة تحقيق رسمية في إخفاقات 7 أكتوبر، وهي لجنة عارضها نتنياهو طويلاً."
+      },
+      {
+        "slug": "abu-dhabi-police-freeze-19-7m-stolen-from-paris-firm-within-three-hours",
+        "line": "جمّدت شرطة أبوظبي 19.7 مليون يورو مسروقة من شركة في باريس خلال ثلاث ساعات من بلاغ مصرفي، وتجري إعادتها."
+      },
+      {
+        "slug": "uae-tightens-donation-law-with-new-rules-on-overseas-fundraising",
+        "line": "يلزم تعديل قانون التبرعات في الإمارات الجهات المرخصة بالانضمام إلى سجل إلكتروني موحد وتقديم تقارير سنوية عن الأثر."
+      },
+      {
+        "slug": "abu-dhabi-property-sales-hit-dh12-5bn-in-november-homes-up-51",
+        "line": "سجلت أبوظبي مبيعات عقارية بقيمة 12.5 مليار درهم عبر 2,827 صفقة في نوفمبر، منها 11.22 مليار درهم سكنية، بحسب أرابيان بزنس."
+      },
+      {
+        "slug": "vriitya-aravind-s-unbeaten-87-leads-uae-past-italy-in-world-cup-play-off",
+        "line": "قاد فريتيا أرافيند بـ87 نقطة دون أن يُقصى منتخب الإمارات للفوز على إيطاليا بست ويكيت في نيبال، ليصعد إلى المركز الثالث."
+      }
+    ]
+  }
+}

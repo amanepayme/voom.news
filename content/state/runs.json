@@ -1,5 +1,37 @@
 [
   {
+    "started_at": "2026-12-13T14:55:08.536Z",
+    "edition": "morning",
+    "wire_items": 790,
+    "published": [
+      "uae-confirms-january-1-2027-holiday-for-government-and-private-sector",
+      "uae-tightens-donation-law-with-new-rules-on-overseas-fundraising",
+      "dubai-approves-largest-ever-budget-with-dh403-5bn-spending-for-2027-2029",
+      "iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz",
+      "flydubai-and-air-arabia-cancel-saudi-flights-amid-houthi-attacks",
+      "netanyahu-vows-struggle-against-new-government-after-tel-aviv-violence",
+      "serbia-blast-death-toll-rises-to-13-as-three-days-of-mourning-begin",
+      "israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures",
+      "trump-hosts-g20-leaders-in-miami-as-putin-set-to-join-by-video",
+      "abu-dhabi-police-freeze-19-7m-stolen-from-paris-firm-within-three-hours",
+      "sending-money-from-uae-to-india-could-get-cheaper-fintech-ceo-says",
+      "dubai-property-deals-hit-dh9-9bn-in-a-week-led-by-dh59-9m-apartment",
+      "abu-dhabi-property-sales-hit-dh12-5bn-in-november-homes-up-51",
+      "kingdom-holding-signs-non-binding-mou-for-17-riyad-bank-stake-from-pif",
+      "vriitya-aravind-s-unbeaten-87-leads-uae-past-italy-in-world-cup-play-off",
+      "shah-rukh-khan-meets-overseas-distributors-in-dubai-ahead-of-king",
+      "hatta-winter-festival-how-to-get-there-from-dubai-by-bus-for-dh25"
+    ],
+    "updated": [],
+    "held": [
+      {
+        "story": "fab-aed15bn-rights-issue",
+        "reason": "fact-check score 7: Sourcing risk: the core news (the 7 December vote, regulator names and both December quotes) rests on one aggregator, GazeWire, which says it relied on WAM. WAM and the ADX filing were not read. Verify the vote details and quotes against WAM or FAB's filing before publishing.; Official titles not confirmed: Sheikh Tahnoon Bin Zayed Al Nahyan and Sheikh Mohamed bin Saif Al Nahyan appear only with their FAB board roles. Voom style requires full official titles on first mention, and the fact sheet says these must be confirmed from an official source. Add them before publishing.; Dek said Mubadala is 'committed' to its full share. The sources only say it 'intends' to take up its full pro-rata entitlement. Corrected.; Dek called FAB 'the UAE's largest bank' without the qualifier. The source says largest by assets. Corrected.; 'Including retail shareholders in the UAE' is not in the fact sheet. Removed.; 'The raise underpins FAB's targets' is an inference the sources do not state. Rephrased as targets set alongside the raise.; The previous ROTE guidance (above 16 per cent) comes from Gulf News only but was attributed to both Gulf News and Khaleej Times. Attribution fixed.; The Sheikh Tahnoon quote had no source attribution. Attributed to Gulf News.; 'No date for their ruling has been published' asserts more than the sources show. Changed to say the available reports give no date.; The adviser roles had no attribution. Attributed to GazeWire.; 'Voting figures and attendance were not given in the material available' was internal newsroom phrasing. Reworded.; The sentence on non-participating shareholders being diluted repeated the source wording (more than 8 words). Rewritten.; The meta description was empty. Written at 143 characters with the main keyword.; The keywords list was empty. Added 7 keywords."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-13T14:54:03.696Z",
     "edition": "morning",
     "wire_items": 789,
