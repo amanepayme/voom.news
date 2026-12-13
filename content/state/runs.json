@@ -1,5 +1,34 @@
 [
   {
+    "started_at": "2026-12-13T19:08:48.224Z",
+    "edition": "update",
+    "wire_items": 391,
+    "published": [
+      "uae-and-seven-nations-condemn-latest-israeli-airstrike-in-gaza",
+      "abu-dhabi-and-sharjah-to-dip-to-16-c-as-geminids-peak-over-uae-skies",
+      "paid-parking-comes-to-jvt-villa-areas-in-dubai-from-december-15",
+      "guggenheim-abu-dhabi-opens-on-saadiyat-with-28-galleries",
+      "uae-sends-water-aid-to-tuvalu-and-el-nino-relief-to-latin-america",
+      "crypto-exchange-bybit-opens-abu-dhabi-office-adding-to-dubai-base",
+      "liwa-international-festival-opens-at-tal-moreeb-runs-until-2-january",
+      "uae-joins-oecd-forum-on-tax-administration-as-associate-member",
+      "sarwa-s-40m-round-drives-47-2m-regional-startup-haul-in-12-days"
+    ],
+    "updated": [
+      "iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz",
+      "trump-hosts-g20-leaders-in-miami-as-putin-set-to-join-by-video",
+      "serbia-blast-death-toll-rises-to-13-as-three-days-of-mourning-begin",
+      "netanyahu-vows-struggle-against-new-government-after-tel-aviv-violence"
+    ],
+    "held": [
+      {
+        "story": "dubai-court-orders-property-seller-refund",
+        "reason": "fact-check score 6: The fact sheet recommends not publishing yet: the only source was not read and only the headline is confirmed. Even corrected, this story is too thin to publish without the Gulf Today text.; Key point 3 and the second 'Why it matters' paragraph add buyer advice about checking the Dubai Land Department register. This is not in the fact sheet, which explicitly says not to add a checklist. Removed.; 'The parties have not been named' is unsupported. We do not know whether Gulf Today named them. Replaced with 'Voom is not identifying the parties'.; The dek says details 'have not yet been made public'. This is unsupported, as they may be in the unread Gulf Today article. Reworded to say Voom has not been able to confirm them.; The '18:02 GST' time is a Google News timestamp, not a confirmed publication time. Now attributed to Google News metadata.; The October 2026 background case comes from an unread search snippet. The fact sheet says it should not be printed as indicating the legal basis here, and including it invites readers to infer unjust enrichment. Removed.; The 'Why it matters' claims that the dispute carried on after the property changed hands and 'underlines the value of clear paperwork' are inferences not supported by the sources. Toned down.; The meta description was rewritten to 153 characters, and the 'Dubai Land Department register' keyword was removed with the advice it supported."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-13T14:55:08.536Z",
     "edition": "morning",
     "wire_items": 790,

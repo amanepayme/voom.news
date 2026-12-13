@@ -11,86 +11,120 @@
     "IR"
   ],
   "published_at": "2026-12-13T15:03:35.008Z",
-  "updated_at": "2026-12-13T15:03:35.008Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-13T19:12:37.292Z",
+  "updates": [
+    {
+      "at": "2026-12-13T19:12:37.292Z",
+      "note": "Xi Jinping's arrival in Florida is now confirmed, and Saudi Defence Minister Prince Khalid bin Salman is in Miami to urge Trump on Iran after the Saudi Crown Prince cancelled his trip."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/xi-arrives-in-miami-for-g20-meeting-chinese-state-media-3016340"
+    },
+    {
+      "name": "Axios",
+      "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    },
+    {
+      "name": "Al-Quds (English)",
+      "url": "https://alquds.com/en/posts/286295-saudi-defense-minister-meets-trump-in-miami-to-discuss-de-escalation-with-iran"
+    },
+    {
+      "name": "Il Sole 24 Ore",
+      "url": "https://en.ilsole24ore.com/art/middle-east-latest-news-israel-netanyahu-incites-the-public-against-eisenkot-lebanon-new-clashes-between-the-army-and-hezbollah-AJF9qpkC"
+    },
+    {
+      "name": "Semafor",
+      "url": "https://www.semafor.com/article/12/09/2026/white-house-adviser-teases-g20-energy-deals"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/10/16/us-in-denuclearisation-talks-with-russia-and-china-trump"
+    },
+    {
+      "name": "Arms Control Today",
+      "url": "https://www.armscontrol.org/act/2026-11/news/nuclear-weapon-states-consult-trump-talks-denuclearization"
+    }
+  ],
   "en": {
-    "headline": "Trump hosts G20 leaders in Miami as Putin set to join by video",
-    "dek": "The two-day summit at Trump's Doral resort opens on Monday, with a Trump-Xi dinner planned for Tuesday and Ukraine and South Africa left out.",
+    "headline": "Xi arrives in Florida as Saudi defence minister set to urge Trump on Iran",
+    "dek": "Prince Khalid bin Salman is due to deliver a message from the Saudi Crown Prince, who cancelled his G20 trip, a senior Saudi official told Axios.",
     "key_points": [
-      "US President Donald Trump hosts the G20 Leaders' Summit at Trump National Doral Miami on 14 and 15 December.",
-      "The Kremlin says Vladimir Putin will join by video, while Foreign Minister Sergey Lavrov attends in person.",
-      "Sheikh Khaled bin Mohamed bin Zayed, Crown Prince of Abu Dhabi, leads the UAE delegation on behalf of the UAE President."
+      "Chinese President Xi Jinping arrived in Florida on Sunday for the G20 summit, according to Chinese state broadcaster CCTV.",
+      "Saudi Defence Minister Prince Khalid bin Salman is expected to urge Trump in Miami on Sunday to ease tensions with Iran, Axios reported.",
+      "Saudi Crown Prince Mohammed bin Salman cancelled his summit trip because of escalating fighting with the Houthis in Yemen, Axios reported."
     ],
     "what_happened": [
-      "US President Donald Trump travels to Miami, Florida, on Monday to host the G20 Leaders' Summit, which runs on Monday and Tuesday, 14 and 15 December, at the Trump National Doral Miami resort, according to The National. The paper said a dinner at Trump's Mar-a-Lago follows the summit. The Guardian reported that preparatory negotiations began on Friday, with leaders or senior officials from about 35 countries arriving ahead of Monday.",
-      "The Kremlin confirmed on Sunday that Russian President Vladimir Putin will take part by video link, according to UNN, citing dpa. Trump had told reporters on Saturday that Putin would join \"via Zoom\". Kremlin spokesman Dmitry Peskov said technical details had not yet been agreed, and Foreign Minister Sergey Lavrov will represent Russia in Miami after Putin declined to attend in person.",
-      "Chinese President Xi Jinping, Turkish President Recep Tayyip Erdogan and French President Emmanuel Macron are among those attending, The National reported, and Saudi Arabia, Qatar and the UAE are among the invited states. According to WAM, His Highness Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi, will lead the UAE delegation on behalf of His Highness Sheikh Mohamed bin Zayed Al Nahyan, President of the UAE. Khaleej Times said it is the UAE's seventh G20 appearance and its fifth consecutive year.",
-      "Several parties were left out. Ukrainian President Volodymyr Zelenskyy was not invited, with Trump saying: \"Russia's a member of the G20, Zelenskyy's not.\" The administration also excluded G20 member South Africa, and did not invite the UN Secretary-General or the heads of the IMF and World Bank, The National reported; Israel is not attending."
+      "Chinese President Xi Jinping arrived in Florida on Sunday ahead of the G20 summit in Miami, Chinese state broadcaster CCTV said, according to AFP. Xi is expected to hold talks with US President Donald Trump on the sidelines of the summit. Chinese official media said Foreign Minister Wang Yi and Vice Premier He Lifeng are travelling with him.",
+      "A senior Saudi official told Axios that Trump was expected to meet Saudi Defence Minister Prince Khalid bin Salman in Miami on Sunday, and Al-Quds also reported the meeting as set for Sunday. No source has yet confirmed that the meeting took place or reported its outcome. The White House did not immediately respond to Axios's request for comment.",
+      "According to the Saudi official, Prince Khalid, the brother and a close confidant of Crown Prince Mohammed bin Salman, will urge Trump to ease tensions with Iran and deliver a message from the Crown Prince. The Crown Prince had been expected at the summit on Monday but cancelled because of escalating fighting with the Houthis in Yemen, Axios reported. The official said Prince Khalid would discuss regional developments \"as part of the Kingdom's intensified efforts with its regional and international partners to deescalate tensions and safeguard regional security and stability\".",
+      "Prince Khalid is also expected to meet US Secretary of State Marco Rubio to discuss the Saudi-US strategic partnership \"and opportunities to deepen defense and military cooperation\", the official said. Separately, Axios cited a Wall Street Journal report that diplomatic notes formalising a pending US-Saudi nuclear deal could be exchanged as soon as Monday. A US official said in a briefing on Saturday that Saudi Arabia must first join the Abraham Accords and normalise relations with Israel."
     ],
     "why_it_matters": [
-      "The White House said Trump will hold a bilateral dinner with Xi on Tuesday, which The National said will be the leaders' fourth meeting this year; deputy press secretary Anna Kelly said no announcements are expected from it. The US-China trade truce expires on 10 January, and Trump said on Thursday that Washington would extend it, according to The National. The paper reported continuing tensions over US limits on advanced chip exports to China, and said Trump wants to keep access to China's rare earths.",
-      "For the Gulf, a former US official told The National that Secretary of State Marco Rubio could use the summit to try to get Gulf states and other Arab leaders to share the burden of the conflict with Iran, which the paper describes as unresolved; the official added that Israel's absence is likely to make this harder. The summit also follows Republicans' heavy defeat in November's midterm elections, The National and The Guardian reported, with Democrats preparing to take control of both chambers of Congress in January. In headlines, Reuters called Trump \"weakened\" and Politico said many leaders turned down his invitation to Doral."
+      "According to Axios, Trump has repeatedly said in recent weeks that he will settle on his next moves in the Iran war after the new year, and one option he has weighed is resuming strikes on Iran's nuclear programme and other strategic sites. Axios and Il Sole 24 Ore reported that Saudi Arabia and other Gulf states, including Qatar, fear Iran could target their oil and gas facilities if major fighting resumes. Axios also reported that Saudi Arabia and the UAE are encouraging Trump to maintain economic pressure on Tehran so that it returns to negotiations. On the nuclear deal, the Saudis say they are ready to normalise ties with Israel if Israel agrees to an irreversible, time-bound path to a Palestinian state, Axios reported.",
+      "Other issues are also on the summit's agenda. New York Times headlines describe Trump and China as at odds over nuclear arms control. In October Trump said the US was in talks with Russia and China on nuclear disarmament, Al Jazeera reported, while China's Foreign Ministry said it was \"neither fair, reasonable nor realistic\" to ask China to join trilateral talks at this stage, according to Arms Control Today. China has about 620 warheads, according to SIPRI, against more than 4,000 each for the US and Russia, Al Jazeera reported. On energy, Jarrod Agen, executive director of the White House National Energy Dominance Council, said on 9 December, \"I think you'll see a bunch of deals on energy and other issues coming out of the G20\", Semafor reported; he added that liquefied natural gas deals could help lower costs for Americans."
     ],
     "whats_next": [
-      "The summit opens on Monday 14 December, with the Trump-Xi dinner on Tuesday. The Kremlin has not said when or in which session Putin will appear, and no source has confirmed whether a joint leaders' declaration is planned. Watch for any formal word on extending the US-China trade truce before its 10 January expiry, and for any bilateral meetings involving the UAE delegation."
+      "On Monday, watch for whether the US-Saudi nuclear deal notes are exchanged, as the Wall Street Journal reported could happen, and for a White House or Saudi Press Agency readout of the expected Trump-Khalid bin Salman meeting. Also watch for which energy deals, if any, are announced at the summit, and with which countries. It is not yet known whether nuclear arms control will be formally raised at the Trump-Xi dinner planned for Tuesday."
     ],
-    "meta_description": "Trump hosts the G20 summit in Miami on 14-15 December as the Kremlin says Putin will join by video and Abu Dhabi's Crown Prince leads the UAE delegation.",
+    "meta_description": "Xi Jinping arrives in Florida for the G20 summit in Miami as Saudi Defence Minister Prince Khalid bin Salman prepares to urge Donald Trump on Iran.",
     "keywords": [
       "G20 summit Miami",
-      "G20 summit 2026",
-      "Trump G20 Doral",
-      "Putin G20 video link",
-      "UAE G20 delegation",
-      "Sheikh Khaled G20",
-      "Trump Xi meeting",
-      "US China trade truce"
+      "Xi Jinping G20",
+      "Khalid bin Salman Trump",
+      "Saudi Arabia Iran de-escalation",
+      "US Saudi nuclear deal",
+      "Trump Xi G20",
+      "G20 energy deals",
+      "Mohammed bin Salman G20"
     ]
   },
   "ar": {
-    "headline": "ترامب يستضيف قادة مجموعة العشرين في ميامي وبوتين يشارك عبر الفيديو",
-    "dek": "تنطلق القمة التي تستمر يومين في منتجع دورال المملوك لترامب يوم الاثنين، مع عشاء مرتقب بين ترامب وشي يوم الثلاثاء، وغياب أوكرانيا وجنوب أفريقيا.",
+    "headline": "شي يصل إلى فلوريدا ووزير الدفاع السعودي يحث ترامب على التهدئة مع إيران",
+    "dek": "من المقرر أن ينقل الأمير خالد بن سلمان رسالة من ولي العهد السعودي الذي ألغى مشاركته في قمة مجموعة العشرين، وفق ما أفاد مسؤول سعودي رفيع موقع أكسيوس.",
     "key_points": [
-      "يستضيف الرئيس الأمريكي دونالد ترامب قمة قادة مجموعة العشرين في منتجع ترامب ناشيونال دورال ميامي يومي 14 و15 ديسمبر.",
-      "أعلن الكرملين أن فلاديمير بوتين سيشارك عبر الفيديو، فيما يحضر وزير الخارجية سيرغي لافروف شخصياً.",
-      "يترأس سمو الشيخ خالد بن محمد بن زايد، ولي عهد أبوظبي، وفد الدولة نيابة عن صاحب السمو رئيس الدولة."
+      "وصل الرئيس الصيني شي جين بينغ إلى فلوريدا يوم الأحد للمشاركة في قمة مجموعة العشرين، بحسب التلفزيون الصيني الرسمي CCTV.",
+      "يُتوقع أن يحث وزير الدفاع السعودي الأمير خالد بن سلمان الرئيس ترامب في ميامي يوم الأحد على تخفيف التوتر مع إيران، وفق أكسيوس.",
+      "ألغى ولي العهد السعودي الأمير محمد بن سلمان مشاركته في القمة بسبب تصاعد القتال مع الحوثيين في اليمن، بحسب أكسيوس."
     ],
     "what_happened": [
-      "يتوجه الرئيس الأمريكي دونالد ترامب يوم الاثنين إلى ميامي في ولاية فلوريدا لاستضافة قمة قادة مجموعة العشرين، التي تُعقد يومي الاثنين والثلاثاء 14 و15 ديسمبر في منتجع ترامب ناشيونال دورال ميامي، بحسب صحيفة ذا ناشونال. وأوضحت الصحيفة أن مأدبة عشاء في مقر ترامب في مارالاغو ستعقب القمة. وذكرت صحيفة الغارديان أن المفاوضات التحضيرية انطلقت يوم الجمعة، مع وصول قادة أو كبار مسؤولين من نحو 35 دولة قبل يوم الاثنين.",
-      "وأكد الكرملين يوم الأحد أن الرئيس الروسي فلاديمير بوتين سيشارك عبر الاتصال المرئي، وفق ما نقلته وكالة UNN عن وكالة الأنباء الألمانية (dpa). وكان ترامب قد صرّح للصحفيين يوم السبت بأن بوتين سينضم \"عبر زووم\". وقال المتحدث باسم الكرملين دميتري بيسكوف إن التفاصيل الفنية لم يُتفق عليها بعد، على أن يمثل وزير الخارجية سيرغي لافروف روسيا في ميامي بعد اعتذار بوتين عن الحضور شخصياً.",
-      "ومن بين الحاضرين الرئيس الصيني شي جين بينغ والرئيس التركي رجب طيب أردوغان والرئيس الفرنسي إيمانويل ماكرون، بحسب ذا ناشونال، فيما تشمل الدول المدعوة السعودية وقطر والإمارات. ووفقاً لوكالة أنباء الإمارات (وام)، يترأس سمو الشيخ خالد بن محمد بن زايد آل نهيان، ولي عهد أبوظبي، وفد الدولة نيابة عن صاحب السمو الشيخ محمد بن زايد آل نهيان، رئيس الدولة. وأفادت صحيفة خليج تايمز بأن هذه المشاركة السابعة للإمارات في المجموعة، والخامسة على التوالي.",
-      "وغابت أطراف عدة عن القمة، إذ لم تُوجَّه الدعوة إلى الرئيس الأوكراني فولوديمير زيلينسكي، وقال ترامب في ذلك: \"روسيا عضو في مجموعة العشرين، وزيلينسكي ليس كذلك\". كما استبعدت الإدارة الأمريكية جنوب أفريقيا العضو في المجموعة، ولم تدعُ الأمين العام للأمم المتحدة ولا رئيسي صندوق النقد الدولي والبنك الدولي، بحسب ذا ناشونال، في حين لا تشارك إسرائيل."
+      "وصل الرئيس الصيني شي جين بينغ إلى ولاية فلوريدا يوم الأحد قبيل انعقاد قمة مجموعة العشرين في ميامي، بحسب ما نقلته وكالة فرانس برس عن التلفزيون الصيني الرسمي CCTV. ومن المتوقع أن يجري شي محادثات مع الرئيس الأمريكي دونالد ترامب على هامش القمة، فيما ذكرت وسائل الإعلام الصينية الرسمية أن وزير الخارجية وانغ يي ونائب رئيس مجلس الدولة خه لي فنغ يرافقانه في الزيارة.",
+      "وأفاد مسؤول سعودي رفيع موقع أكسيوس بأنه من المتوقع أن يلتقي ترامب صاحب السمو الملكي الأمير خالد بن سلمان، وزير الدفاع السعودي، في ميامي يوم الأحد، كما ذكرت صحيفة القدس أن اللقاء مقرر في اليوم نفسه. ولم يؤكد أي مصدر حتى الآن انعقاد اللقاء أو يكشف عن نتائجه، فيما لم يرد البيت الأبيض على الفور على طلب أكسيوس للتعليق.",
+      "وبحسب المسؤول السعودي، فإن الأمير خالد، شقيق صاحب السمو الملكي الأمير محمد بن سلمان ولي العهد وأحد المقربين منه، سيحث ترامب على تخفيف التوتر مع إيران وسينقل إليه رسالة من ولي العهد. وكان من المنتظر أن يحضر ولي العهد القمة يوم الاثنين، إلا أنه ألغى مشاركته بسبب تصاعد القتال مع الحوثيين في اليمن، بحسب أكسيوس. وأوضح المسؤول أن الأمير خالد سيبحث التطورات الإقليمية \"في إطار الجهود المكثفة للمملكة مع شركائها الإقليميين والدوليين لخفض التصعيد وصون أمن المنطقة واستقرارها\".",
+      "وأضاف المسؤول أنه من المتوقع أيضاً أن يلتقي الأمير خالد وزير الخارجية الأمريكي ماركو روبيو لبحث الشراكة الاستراتيجية السعودية الأمريكية \"وفرص تعميق التعاون الدفاعي والعسكري\". وفي سياق منفصل، نقل أكسيوس عن صحيفة وول ستريت جورنال أن المذكرات الدبلوماسية الخاصة بإضفاء الطابع الرسمي على اتفاق نووي مرتقب بين الولايات المتحدة والسعودية قد يجري تبادلها في وقت مبكر يوم الاثنين. غير أن مسؤولاً أمريكياً قال في إحاطة يوم السبت إن على السعودية أولاً الانضمام إلى اتفاقات أبراهام وتطبيع العلاقات مع إسرائيل."
     ],
     "why_it_matters": [
-      "أعلن البيت الأبيض أن ترامب سيعقد عشاءً ثنائياً مع شي يوم الثلاثاء، وهو رابع لقاء بين الزعيمين هذا العام بحسب ذا ناشونال، فيما قالت نائبة السكرتيرة الصحفية آنا كيلي إنه لا يُتوقع صدور إعلانات عنه. وتنتهي الهدنة التجارية بين الولايات المتحدة والصين في 10 يناير، وقال ترامب يوم الخميس إن واشنطن ستمددها، وفق الصحيفة، التي أشارت إلى استمرار التوترات بشأن القيود الأمريكية على تصدير الرقائق المتقدمة إلى الصين، وإلى رغبة ترامب في الحفاظ على الوصول إلى المعادن النادرة الصينية.",
-      "وعلى الصعيد الخليجي، قال مسؤول أمريكي سابق لصحيفة ذا ناشونال إن وزير الخارجية ماركو روبيو قد يستغل القمة لحث دول الخليج وقادة عرب آخرين على تقاسم أعباء النزاع مع إيران، الذي تصفه الصحيفة بأنه لم يُحسم بعد، مضيفاً أن غياب إسرائيل قد يجعل ذلك أصعب. وتأتي القمة كذلك بعد خسارة الجمهوريين الكبيرة في انتخابات التجديد النصفي في نوفمبر، بحسب ذا ناشونال والغارديان، مع استعداد الديمقراطيين لتولي السيطرة على مجلسي الكونغرس في يناير. ووصفت رويترز في عناوينها ترامب بأنه \"ضعيف\"، فيما ذكرت بوليتيكو أن كثيراً من القادة رفضوا دعوته إلى دورال."
+      "بحسب أكسيوس، كرر ترامب في الأسابيع الأخيرة أنه سيحسم خطواته المقبلة في الحرب مع إيران بعد رأس السنة الجديدة، ومن بين الخيارات التي درسها استئناف الضربات على البرنامج النووي الإيراني ومواقع استراتيجية أخرى. وذكر أكسيوس وصحيفة إيل سولي 24 أوري أن السعودية ودولاً خليجية أخرى، بينها قطر، تخشى أن تستهدف إيران منشآتها النفطية والغازية إذا تجدد القتال على نطاق واسع. كما أفاد أكسيوس بأن السعودية والإمارات تشجعان ترامب على مواصلة الضغط الاقتصادي على طهران لدفعها إلى العودة إلى المفاوضات. وفيما يتعلق بالاتفاق النووي، يقول السعوديون إنهم مستعدون لتطبيع العلاقات مع إسرائيل إذا وافقت على مسار لا رجعة فيه ومحدد زمنياً نحو إقامة دولة فلسطينية، بحسب أكسيوس.",
+      "وتتضمن أجندة القمة ملفات أخرى أيضاً، إذ تصف عناوين صحيفة نيويورك تايمز ترامب والصين بأنهما على خلاف بشأن الحد من الأسلحة النووية. وفي أكتوبر، قال ترامب إن الولايات المتحدة تجري محادثات مع روسيا والصين بشأن نزع السلاح النووي، بحسب الجزيرة، في حين قالت وزارة الخارجية الصينية إن مطالبة الصين بالانضمام إلى محادثات ثلاثية في هذه المرحلة \"ليست عادلة ولا معقولة ولا واقعية\"، وفق مجلة Arms Control Today. وتمتلك الصين نحو 620 رأساً نووياً بحسب معهد ستوكهولم الدولي لأبحاث السلام (سيبري)، مقابل أكثر من 4,000 رأس لكل من الولايات المتحدة وروسيا، بحسب الجزيرة. وعلى صعيد الطاقة، قال جارود أيجن، المدير التنفيذي لمجلس الهيمنة الوطنية على الطاقة في البيت الأبيض، في 9 ديسمبر: \"أعتقد أنكم سترون مجموعة من الصفقات في مجال الطاقة وقضايا أخرى تنبثق عن مجموعة العشرين\"، بحسب موقع سيمافور، مضيفاً أن صفقات الغاز الطبيعي المسال قد تسهم في خفض التكاليف على الأمريكيين."
     ],
     "whats_next": [
-      "تنطلق القمة يوم الاثنين 14 ديسمبر، ويُعقد عشاء ترامب وشي يوم الثلاثاء. ولم يحدد الكرملين موعد ظهور بوتين أو الجلسة التي سيشارك فيها، كما لم يؤكد أي مصدر ما إذا كان من المقرر صدور إعلان مشترك للقادة. وتتجه الأنظار إلى أي إعلان رسمي بشأن تمديد الهدنة التجارية الأمريكية الصينية قبل انتهائها في 10 يناير، وإلى أي لقاءات ثنائية يعقدها وفد الإمارات."
+      "يترقب المراقبون يوم الاثنين ما إذا كان سيجري تبادل مذكرات الاتفاق النووي الأمريكي السعودي كما أفادت وول ستريت جورنال، إلى جانب صدور بيان من البيت الأبيض أو وكالة الأنباء السعودية بشأن اللقاء المتوقع بين ترامب والأمير خالد بن سلمان. كما تتجه الأنظار إلى صفقات الطاقة التي قد تُعلن في القمة، إن وُجدت، والدول المعنية بها. ولم يتضح بعد ما إذا كان ملف الحد من الأسلحة النووية سيُطرح رسمياً خلال العشاء المقرر بين ترامب وشي يوم الثلاثاء."
     ],
-    "meta_description": "قمة مجموعة العشرين في ميامي يومي 14 و15 ديسمبر برئاسة ترامب، وبوتين يشارك عبر الفيديو، وخالد بن محمد بن زايد يترأس وفد الإمارات في القمة الدولية.",
+    "meta_description": "وصول الرئيس الصيني شي جين بينغ إلى فلوريدا لحضور قمة مجموعة العشرين في ميامي، ووزير الدفاع السعودي خالد بن سلمان يستعد لحث ترامب على التهدئة مع إيران.",
     "keywords": [
       "قمة مجموعة العشرين ميامي",
-      "قمة العشرين 2026",
-      "ترامب مجموعة العشرين",
-      "بوتين قمة العشرين فيديو",
-      "الإمارات في مجموعة العشرين",
-      "خالد بن محمد بن زايد قمة العشرين",
-      "لقاء ترامب وشي",
-      "الهدنة التجارية بين أمريكا والصين"
+      "خالد بن سلمان ترامب",
+      "شي جين بينغ قمة العشرين",
+      "السعودية إيران التهدئة",
+      "الاتفاق النووي السعودي الأمريكي",
+      "محمد بن سلمان قمة العشرين",
+      "ترامب وشي جين بينغ",
+      "صفقات الطاقة مجموعة العشرين"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "Xi Jinping has arrived in Florida for the G20, while Saudi Defence Minister Prince Khalid bin Salman is set to urge Trump to ease tensions with Iran. The Saudi Crown Prince cancelled his trip. #G20 #Iran",
+    "telegram": "🌐 Xi Jinping arrives in Florida for the G20 summit in Miami.\nSaudi Defence Minister Prince Khalid bin Salman is set to urge Trump to de-escalate with Iran.\nCrown Prince Mohammed bin Salman cancelled his trip over fighting with the Houthis.",
+    "facebook": "Chinese President Xi Jinping has arrived in Florida for the G20 summit, which opens in Miami on Monday. Saudi Defence Minister Prince Khalid bin Salman is expected to meet Donald Trump to urge an easing of tensions with Iran, carrying a message from the Crown Prince, who cancelled his own trip.",
+    "instagram": "G20 Miami: Xi lands, Saudi Arabia pushes on Iran.\nXi Jinping arrived in Florida on Sunday, CCTV said.\nSaudi Defence Minister Prince Khalid bin Salman is set to urge Trump to ease Iran tensions.\nThe Saudi Crown Prince cancelled his trip over fighting with the Houthis.\nFull story: link in bio\n#G20 #Miami #SaudiArabia #Iran #China",
+    "linkedin": "Saudi Defence Minister Prince Khalid bin Salman is expected to meet President Trump in Miami to press for de-escalation with Iran, as Gulf states worry about risks to their oil and gas facilities if major combat resumes. Axios reports that Saudi Arabia and the UAE favour keeping economic pressure on Tehran to bring it back to negotiations. A pending US-Saudi civil nuclear deal could be formalised as soon as Monday, though Washington says normalisation with Israel must come first. Meanwhile, the White House is pitching energy deals, including LNG, at the summit.",
+    "whatsapp": "Xi arrives in Miami as Saudi defence minister set to urge Trump on Iran. Gulf states fear attacks on oil and gas sites if the Iran war reignites."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Dek says Iran is 'on the agenda'. The fact sheet lists the agenda as unknown, and the administration said the talks would focus on the economy. Iran comes up only in analysts' comments, so the phrase was removed.; Meta description was empty. A 153-character description with the main keyword 'G20 summit' has been added.; Keywords list was empty. Eight UAE-relevant search terms have been added.; Key point 3 used a shortened, non-standard title ('Abu Dhabi Crown Prince Sheikh Khaled bin Mohamed bin Zayed'). It is rewritten with a correct title and now mentions that he acts on behalf of the UAE President.; Key point 3 said the UAE delegation was 'alongside invited Saudi Arabia and Qatar'. This implied joint attendance, and the fact sheet does not say which Saudi or Qatari officials are going. It was rephrased, and the Saudi and Qatari invitations are kept in the body.; Why it matters credited 'their fourth meeting this year' to the White House. That fact comes from The National, so the attribution was corrected.; Why it matters said 'differences remain over... US access to Chinese rare earths'. The source says only that Trump wants to keep access to rare earths. The wording was fixed and attributed to The National.; Why it matters said Israel's absence 'may make this harder'. The source says it is 'likely' to, so the wording was corrected.; The midterm defeat was not attributed. It is now credited to The National and The Guardian, with the supported fact that Democrats take control of Congress in January.; The Reuters and Politico claims come only from headlines in an aggregator that was not fetched. They are now clearly labelled as headlines.; Mar-a-Lago dinner sentence had no explicit attribution. It is now attributed to The National."
+    "notes": "Unsupported facts: the summit dates ('Monday and Tuesday, 14 and 15 December') and the venue ('Trump National Doral Miami resort') are not in the fact sheet. Removed.; Key point 2 is 25 words, so not under the limit, and has no attribution. Shortened and attributed to Axios.; Headline and meta description say Xi arrived 'in Miami'. CCTV via AFP says 'Florida'. Changed to Florida, keeping Miami as the summit location.; Dek states as fact that Prince Khalid 'carries a message' and adds framing ('compete for attention') that no source supports. Attributed to the Saudi official and reworded.; China's Foreign Ministry quote was altered: 'not \"fair, reasonable nor realistic\"' versus the original 'neither fair, reasonable nor realistic'. Restored and attributed to Arms Control Today.; Trump's October disarmament remarks had no attribution. Attributed to Al Jazeera.; 'Jarrod Agen told Semafor' is not supported; the fact sheet says only that he said it, as reported by Semafor. Added his title and the 9 December date.; Agen's LNG remark was merged into his 'bunch of deals' quote ('including liquefied natural gas deals'), which implies more than the source says. Separated.; What's next states 'The summit opens on Monday 14 December' as an unsourced scheduling fact. Reworded around the known Monday and Tuesday items.; Several sentences closely track source wording (Trump's next steps after the new year; Gulf concern about oil and gas facilities; economic pressure to push Iran back to negotiations). Rephrased to reduce the risk of copying more than eight consecutive words."
   },
   "breaking": false,
   "status": "published",

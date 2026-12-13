@@ -10,9 +10,38 @@
     "US"
   ],
   "published_at": "2026-12-13T15:00:26.492Z",
-  "updated_at": "2026-12-13T15:00:26.492Z",
-  "updates": [],
+  "updated_at": "2026-12-13T19:12:33.700Z",
+  "updates": [
+    {
+      "at": "2026-12-13T19:12:33.700Z",
+      "note": "Iran's Guards raised the count of mined tankers on Sunday from three to five, naming Qeshm Island as a new location, and a Houthi drone was downed near Riyadh."
+    }
+  ],
   "sources": [
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+    },
+    {
+      "name": "Reuters via US News",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
+    },
+    {
+      "name": "Reuters via gCaptain",
+      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+    },
+    {
+      "name": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40453419/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
+    },
+    {
+      "name": "The New Arab",
+      "url": "https://www.newarab.com/news/saudi-coalition-downs-houthi-drone-near-riyadh"
+    },
+    {
+      "name": "3news",
+      "url": "https://3news.com/news/world/iran-five-tankers-mines-hormuz-fire"
+    },
     {
       "name": "Arab News",
       "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
@@ -20,103 +49,83 @@
     {
       "name": "Shafaq News",
       "url": "https://shafaq.com/en/Middle-East/IRGC-Three-oil-tankers-hit-naval-mines-in-Strait-of-Hormuz"
-    },
-    {
-      "name": "Iran International",
-      "url": "https://iranintl.com/en/liveblog/202612126297"
-    },
-    {
-      "name": "gCaptain (Reuters)",
-      "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
-    },
-    {
-      "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026"
-    },
-    {
-      "name": "MLQ.ai",
-      "url": "https://mlq.ai/news/bessent-says-us-blockade-has-cut-off-irans-oil-exports-to-china/"
-    },
-    {
-      "name": "Kurdistan24",
-      "url": "https://www.kurdistan24.net/en/story/959623/us-treasury-secretary-says-blockade-has-cut-off-irans-oil-exports-to-china"
     }
   ],
   "en": {
-    "headline": "Iran's Guards say three tankers hit mines in Strait of Hormuz",
-    "dek": "The Revolutionary Guards' navy said the ships were on routes Iran deems unauthorised despite a US air escort, with two struck north of Ghannam Island off Musandam.",
+    "headline": "Iran's Guards now say five tankers hit mines in Strait of Hormuz",
+    "dek": "A second Revolutionary Guards navy statement on Sunday raised the count from three, while Al Jazeera and The New Arab reported a Houthi drone aimed at Riyadh was downed.",
     "key_points": [
-      "Iran's Revolutionary Guards say three tankers have hit naval mines and caught fire in the Strait of Hormuz since Saturday night.",
-      "The Guards said the ships were under US military air escort and using routes Iran considers unauthorised.",
-      "No independent confirmation has been reported, and the ships' names, crews and damage were not given in available reports."
+      "Iran's Revolutionary Guards navy said on Sunday that five tankers struck naval mines and caught fire in the Strait of Hormuz.",
+      "Reuters said it could not verify the claim, and the Guards gave no ship names or casualty figures.",
+      "Al Jazeera and The New Arab reported that the Saudi-led coalition backing Yemen's government downed a Houthi drone aimed at Riyadh."
     ],
     "what_happened": [
-      "The navy of Iran's Revolutionary Guards said on Sunday 13 December that three tankers had struck naval mines and caught fire in the Strait of Hormuz since Saturday night, according to Arab News. Shafaq News and Iran International also reported that the vessels suffered explosions after hitting the mines.",
-      "According to the Guards, one tanker was hit in the eastern part of the strait and the other two north of Ghannam Island, off Oman's Musandam Peninsula, Arab News reported. The Guards said the ships were travelling on routes Iran regards as \"unauthorized\" and were struck despite being escorted by US military aircraft. Shafaq News said the Guards blamed the incidents on \"US military escorts\".",
-      "In the reports available, the claim has not been independently confirmed by the US military, Oman, the ship owners or maritime security agencies. The tankers' names, flags, cargo and destinations, and whether any crew were hurt, were not given in the reports available.",
-      "Shafaq News said the Guards' navy reported similar incidents involving five other oil tankers in the past week, three on 7 December and two on 11 December. In a separate incident reported by Reuters on 4 December, the Guards said three oil tankers had hit mines north of Oman's Khasab port and off Musandam. Iran and the US have given conflicting accounts of such damage before: the Guards said the Panama-flagged tanker El Gaia hit sea mines, while the US military said an Iranian missile struck it, according to Arab News."
+      "The navy of Iran's Islamic Revolutionary Guard Corps (IRGC) said in two statements on Sunday 13 December that five tankers had struck naval mines and caught fire in the Strait of Hormuz, according to Reuters. The second statement, issued later on Sunday, raised the Guards' earlier count from three to five, 3news reported. Accounts of the timing differ: Reuters said the incidents had taken place since the early hours of Sunday, while Al Jazeera said they began on Saturday night.",
+      "Al Jazeera reported at 15:50 GMT (19:50 GST) that the Guards said two more \"rogue oil tankers\" had exploded and caught fire. \"Both were engulfed in flames and explosions after colliding with naval mines,\" the second statement said, as carried by Reuters. According to The New Arab, one of the two was \"in the northern area of Qeshm Island\" and the other in the eastern part of the strait. 3news reported that the first statement had placed one tanker in the eastern strait and two north of Ghanam Island, off Oman's Musandam Peninsula.",
+      "Reuters said the incidents happened despite US military aircraft escorting some of the vessels. The Guards also claimed the US military had lost another MQ-9 drone overnight, and warned that vessels ignoring their maritime instructions would face action. Reuters said it could not verify the Guards' account, which named no ships and gave no casualty figures. A CNBC headline still cited three tankers, and a NewsNation headline described them as US tankers, a detail no other source reported.",
+      "In their live coverage on Sunday, Al Jazeera and The New Arab reported that the Saudi-led coalition backing Yemen's internationally recognised government had downed a Houthi drone aimed at Riyadh. The New Arab said the drone was targeting the Riyadh region, while a Yemen Online headline said it was intercepted over Riyadh. In Yemen, the government said a Houthi drone attack in Aden, its temporary capital, killed five people, and Houthi-affiliated media said an air strike on a cement factory in Hodeidah killed at least two, according to Al Jazeera."
     ],
     "why_it_matters": [
-      "The latest incidents were reported in waters off Oman's Musandam Peninsula, close to the UAE. Iran International also reported that Iran has extended strikes on shipping beyond the strait to waters off the UAE's Fujairah, though that report rests on a single source and gave no details. Investing.com has reported that the Iran war is deepening the energy crisis, but the reports reviewed gave no figures on any effect on oil prices, insurance costs or traffic through the strait.",
-      "The claim comes amid wider pressure on Iran's oil trade. US Treasury Secretary Scott Bessent wrote on X on Saturday that \"the successful blockade has effectively cut off Iran's oil exports to China, once its biggest customer\". Esmail Kowsari, a member of Iran's parliamentary national security committee, said on Sunday that tensions over maritime traffic \"could have consequences beyond Iran's borders\", according to Khaleej Times."
+      "The Guards' claims concern tankers in the Strait of Hormuz, in waters from Qeshm Island to Oman's Musandam Peninsula. The sources reviewed gave no information on any effect on oil prices, shipping insurance, traffic through the strait or flights. They also carried no response from the UAE, Oman, US Central Command (CENTCOM), UKMTO or the ship operators.",
+      "A headline in Bangladesh's New Age said Dhaka had condemned a Houthi attack in Saudi Arabia that killed two Bangladeshis. No date, place or details were available, and it is not clear whether that attack is linked to Sunday's reported drone interception."
     ],
     "whats_next": [
-      "Watch for any statement from US Central Command, Oman or the ship operators confirming or disputing the Guards' account, and for details on the vessels, their crews and the cause of the damage. Any official guidance for shipping in the strait or near Fujairah, and any responses from Gulf governments, will show how far the disruption extends."
+      "Watch for any statement from US Central Command, Oman, UKMTO or the ship operators that confirms or disputes the Guards' account, including the tankers' names, flags, owners and crew status. Also watch for whether the US confirms losing an MQ-9 drone, for official details of the Riyadh interception and the Bangladeshi deaths, and for any guidance from UAE authorities for residents or shipping."
     ],
-    "meta_description": "Iran's Revolutionary Guards say three tankers hit naval mines and caught fire in the Strait of Hormuz. The claim has not been independently confirmed.",
+    "meta_description": "Iran's Revolutionary Guards said on Sunday that five tankers hit naval mines and caught fire in the Strait of Hormuz. Reuters could not verify the claim.",
     "keywords": [
       "Strait of Hormuz tankers mines",
-      "Iran Revolutionary Guards tankers",
+      "Iran five tankers Hormuz",
       "Hormuz shipping news",
-      "Musandam tankers mines",
-      "Fujairah shipping",
-      "Gulf oil tankers Iran",
-      "Iran US blockade oil"
+      "Houthi drone Riyadh",
+      "Qeshm Island tanker",
+      "Musandam tankers",
+      "Gulf oil tankers Iran"
     ]
   },
   "ar": {
-    "headline": "الحرس الثوري: ثلاث ناقلات اصطدمت بألغام في مضيق هرمز",
-    "dek": "قالت بحرية الحرس الثوري الإيراني إن السفن كانت تسلك مسارات تعدها إيران غير مصرح بها رغم مرافقة جوية أمريكية، وإن اثنتين منها أُصيبتا شمال جزيرة غنم قبالة مسندم.",
+    "headline": "الحرس الثوري الإيراني: 5 ناقلات اصطدمت بألغام في مضيق هرمز",
+    "dek": "رفع بيان ثانٍ لبحرية الحرس الثوري يوم الأحد العدد من ثلاث ناقلات إلى خمس، فيما أفادت الجزيرة والعربي الجديد بإسقاط مسيّرة حوثية كانت متجهة نحو الرياض.",
     "key_points": [
-      "يقول الحرس الثوري الإيراني إن ثلاث ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز منذ ليل السبت.",
-      "وذكر الحرس أن السفن كانت ترافقها طائرات عسكرية أمريكية وتسلك مسارات تعدها إيران غير مصرح بها.",
-      "لم يرد أي تأكيد مستقل، ولم تتضمن التقارير المتاحة أسماء السفن أو معلومات عن أطقمها أو حجم الأضرار."
+      "قالت بحرية الحرس الثوري الإيراني يوم الأحد إن خمس ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز.",
+      "ذكرت رويترز أنها لم تتمكن من التحقق من الرواية، ولم يكشف الحرس عن أسماء السفن أو أعداد الضحايا.",
+      "أفادت الجزيرة والعربي الجديد بأن التحالف بقيادة السعودية الداعم للحكومة اليمنية أسقط مسيّرة حوثية كانت تستهدف الرياض."
     ],
     "what_happened": [
-      "أعلنت بحرية الحرس الثوري الإيراني يوم الأحد 13 ديسمبر أن ثلاث ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز منذ ليل السبت، بحسب صحيفة عرب نيوز. كما أفادت شفق نيوز وإيران إنترناشيونال بأن السفن تعرضت لانفجارات إثر اصطدامها بالألغام.",
-      "ووفقاً للحرس الثوري، أُصيبت إحدى الناقلات في الجزء الشرقي من المضيق، فيما أُصيبت الأخريان شمال جزيرة غنم قبالة شبه جزيرة مسندم العُمانية، بحسب عرب نيوز. وقال الحرس إن السفن كانت تبحر في مسارات تعدها إيران \"غير مصرح بها\"، وإنها أُصيبت رغم مرافقة طائرات عسكرية أمريكية لها. وذكرت شفق نيوز أن الحرس حمّل \"المرافقة العسكرية الأمريكية\" مسؤولية الحوادث.",
-      "ولم تؤكد التقارير المتاحة صحة هذه الرواية من مصدر مستقل، سواء من الجيش الأمريكي أو سلطنة عُمان أو مالكي السفن أو وكالات الأمن البحري. كما لم تتضمن التقارير أسماء الناقلات أو أعلامها أو حمولاتها أو وجهاتها، ولا ما إذا كان أي من أفراد أطقمها قد أُصيب.",
-      "وأفادت شفق نيوز بأن بحرية الحرس أعلنت عن حوادث مماثلة طالت خمس ناقلات نفط أخرى خلال الأسبوع الماضي، ثلاث منها في 7 ديسمبر واثنتان في 11 ديسمبر. وفي حادثة منفصلة أوردتها رويترز في 4 ديسمبر، قال الحرس إن ثلاث ناقلات نفط اصطدمت بألغام شمال ميناء خصب العُماني وقبالة مسندم. وسبق أن قدّمت إيران والولايات المتحدة روايتين متعارضتين لأضرار مماثلة، إذ قال الحرس إن الناقلة \"إل غايا\" التي ترفع علم بنما اصطدمت بألغام بحرية، بينما قال الجيش الأمريكي إن صاروخاً إيرانياً أصابها، بحسب عرب نيوز."
+      "أعلنت بحرية الحرس الثوري الإيراني في بيانين صدرا يوم الأحد 13 ديسمبر أن خمس ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز، بحسب رويترز. وأفاد موقع 3news بأن البيان الثاني، الذي صدر في وقت لاحق من اليوم نفسه، رفع العدد الذي أعلنه الحرس في وقت سابق من ثلاث ناقلات إلى خمس. وتتباين الروايات بشأن التوقيت، إذ قالت رويترز إن الحوادث وقعت منذ الساعات الأولى من صباح الأحد، بينما ذكرت الجزيرة أنها بدأت مساء السبت.",
+      "وأوردت الجزيرة عند الساعة 15:50 بتوقيت غرينتش (19:50 بتوقيت الإمارات) أن الحرس أعلن انفجار ناقلتي نفط \"مارقتين\" إضافيتين واشتعال النيران فيهما. وجاء في البيان الثاني، وفق ما نقلته رويترز: \"اشتعلت النيران والانفجارات في كلتيهما بعد اصطدامهما بألغام بحرية\". وبحسب العربي الجديد، كانت إحدى الناقلتين \"في المنطقة الشمالية من جزيرة قشم\" والأخرى في الجزء الشرقي من المضيق، فيما ذكر موقع 3news أن البيان الأول حدد موقع ناقلة في شرق المضيق واثنتين شمال جزيرة غنم قبالة شبه جزيرة مسندم العُمانية.",
+      "وقالت رويترز إن الحوادث وقعت رغم مرافقة طائرات عسكرية أمريكية لبعض السفن. وادعى الحرس أيضاً أن الجيش الأمريكي فقد طائرة مسيّرة أخرى من طراز MQ-9 خلال الليل، محذراً من أن السفن التي تتجاهل تعليماته البحرية ستواجه إجراءات. وأكدت رويترز أنها لم تتمكن من التحقق من رواية الحرس التي لم تسمِّ أي سفينة ولم تذكر أعداد الضحايا، في حين أشار عنوان لشبكة CNBC إلى ثلاث ناقلات فقط، ووصف عنوان لشبكة NewsNation الناقلات بأنها أمريكية، وهو تفصيل لم يرد في أي مصدر آخر.",
+      "وفي تغطيتهما المباشرة يوم الأحد، أفادت الجزيرة والعربي الجديد بأن التحالف بقيادة السعودية الداعم للحكومة اليمنية المعترف بها دولياً أسقط مسيّرة حوثية كانت متجهة نحو الرياض. وذكر العربي الجديد أن المسيّرة كانت تستهدف منطقة الرياض، بينما أشار عنوان لموقع يمن أونلاين إلى اعتراضها فوق الرياض. وفي اليمن، قالت الحكومة إن هجوماً بمسيّرة حوثية على عدن، العاصمة المؤقتة، أسفر عن مقتل خمسة أشخاص، فيما ذكرت وسائل إعلام تابعة للحوثيين أن غارة جوية على مصنع إسمنت في الحديدة قتلت شخصين على الأقل، بحسب الجزيرة."
     ],
     "why_it_matters": [
-      "وقعت الحوادث الأخيرة، وفق ما أُعلن، في مياه قبالة شبه جزيرة مسندم العُمانية القريبة من دولة الإمارات. وأفادت إيران إنترناشيونال أيضاً بأن إيران وسّعت هجماتها على الملاحة إلى ما بعد المضيق لتشمل المياه قبالة الفجيرة، غير أن هذا التقرير يستند إلى مصدر واحد ولم يقدم تفاصيل. وذكر موقع إنفستنغ دوت كوم أن الحرب مع إيران تعمّق أزمة الطاقة، إلا أن التقارير التي جرت مراجعتها لم تتضمن أرقاماً حول أي أثر على أسعار النفط أو تكاليف التأمين أو حركة العبور في المضيق.",
-      "وتأتي هذه الرواية وسط ضغوط أوسع على تجارة النفط الإيرانية، إذ كتب وزير الخزانة الأمريكي سكوت بيسنت على منصة إكس يوم السبت أن \"الحصار الناجح قطع فعلياً صادرات النفط الإيرانية إلى الصين، التي كانت أكبر زبائنها\". من جهته، قال إسماعيل كوثري، عضو لجنة الأمن القومي في البرلمان الإيراني، يوم الأحد إن التوترات المتعلقة بحركة الملاحة البحرية \"قد تكون لها تداعيات تتجاوز حدود إيران\"، بحسب صحيفة خليج تايمز."
+      "تتعلق ادعاءات الحرس الثوري بناقلات في مضيق هرمز، في المياه الممتدة من جزيرة قشم إلى شبه جزيرة مسندم العُمانية. ولم تتضمن المصادر التي جرت مراجعتها أي معلومات عن تأثير ذلك على أسعار النفط أو تأمين الشحن أو حركة الملاحة في المضيق أو الرحلات الجوية، كما لم تتضمن أي رد من الإمارات أو سلطنة عُمان أو القيادة المركزية الأمريكية (سنتكوم) أو هيئة عمليات التجارة البحرية البريطانية (UKMTO) أو مشغلي السفن.",
+      "وأفاد عنوان في صحيفة New Age البنغلاديشية بأن دكا أدانت هجوماً حوثياً في السعودية أودى بحياة اثنين من مواطنيها، من دون توافر تاريخ أو مكان أو تفاصيل، وليس واضحاً ما إذا كان لهذا الهجوم صلة باعتراض المسيّرة الذي أُعلن عنه يوم الأحد."
     ],
     "whats_next": [
-      "يُرتقب صدور أي بيان من القيادة المركزية الأمريكية أو سلطنة عُمان أو مشغلي السفن يؤكد رواية الحرس الثوري أو ينفيها، إلى جانب تفاصيل عن السفن وأطقمها وسبب الأضرار. كما ستكشف أي إرشادات رسمية للملاحة في المضيق أو قرب الفجيرة، وأي ردود من حكومات الخليج، مدى اتساع نطاق الاضطراب."
+      "يُترقب صدور أي بيان من القيادة المركزية الأمريكية أو سلطنة عُمان أو هيئة UKMTO أو مشغلي السفن يؤكد رواية الحرس الثوري أو ينفيها، بما في ذلك أسماء الناقلات وأعلامها ومالكيها ووضع أطقمها. كما يُنتظر معرفة ما إذا كانت الولايات المتحدة ستؤكد فقدان مسيّرة MQ-9، وصدور تفاصيل رسمية عن اعتراض المسيّرة فوق الرياض ووفاة المواطنين البنغلاديشيين، وأي إرشادات من السلطات الإماراتية للمقيمين أو لقطاع الشحن."
     ],
-    "meta_description": "الحرس الثوري الإيراني يعلن اصطدام ثلاث ناقلات نفط بألغام بحرية واشتعالها في مضيق هرمز قرب مسندم، دون تأكيد مستقل حتى الآن لهذه الرواية من أي جهة أخرى.",
+    "meta_description": "الحرس الثوري الإيراني يعلن اصطدام 5 ناقلات بألغام بحرية واشتعالها في مضيق هرمز يوم الأحد، ورويترز تؤكد أنها لم تتمكن من التحقق من الرواية حتى الآن.",
     "keywords": [
       "مضيق هرمز ناقلات ألغام",
       "الحرس الثوري ناقلات النفط",
       "أخبار مضيق هرمز اليوم",
-      "ألغام مسندم",
-      "الملاحة في الفجيرة",
-      "ناقلات النفط إيران",
-      "الحصار الأمريكي على النفط الإيراني"
+      "مسيرة حوثية الرياض",
+      "جزيرة قشم ناقلة",
+      "مسندم ناقلات",
+      "ناقلات النفط الخليج إيران"
     ]
   },
   "social": {
-    "x": "Iran's Revolutionary Guards say three tankers hit naval mines and caught fire in the Strait of Hormuz since Saturday night, two of them off Oman's Musandam. No independent confirmation yet. #StraitOfHormuz #Iran",
-    "telegram": "⚠️ Iran's Revolutionary Guards say three tankers hit naval mines in the Strait of Hormuz.\nTwo were reportedly hit north of Ghannam Island off Musandam.\nThe claim has not been independently confirmed.",
-    "facebook": "Iran's Revolutionary Guards say three tankers struck naval mines and caught fire in the Strait of Hormuz since Saturday night. The Guards said the ships were on routes Iran calls unauthorised, despite US air escorts. Ship names, crew status and independent confirmation have not yet been reported.",
-    "instagram": "Iran says three more tankers hit mines in the Strait of Hormuz.\nThe Revolutionary Guards say the ships caught fire since Saturday night.\nTwo were reportedly hit off Oman's Musandam Peninsula.\nThe claim has not been independently confirmed.\nFull story: link in bio\n#StraitOfHormuz #Iran #Shipping #Oman #GulfNews",
-    "linkedin": "Iran's Revolutionary Guards say three tankers hit naval mines in the Strait of Hormuz since Saturday night, on routes Iran describes as unauthorised. The claim, not yet independently confirmed, follows similar Guards reports earlier this month. For shipping, energy and trade businesses in the Gulf, the key questions are official confirmation, guidance for vessels and any effect on insurance and freight. Meanwhile, the US says its blockade has cut off Iran's oil exports to China.",
-    "whatsapp": "Iran's Guards say three tankers hit mines in the Strait of Hormuz.\nThe strait is a key route for Gulf oil and shipping; the claim is not yet confirmed."
+    "x": "Iran's Revolutionary Guards now say five tankers hit naval mines and caught fire in the Strait of Hormuz on Sunday, up from three. Reuters could not verify the claim. A Houthi drone was also downed near Riyadh. #Hormuz #Iran",
+    "telegram": "⚓ Iran's Guards now say five tankers hit mines and caught fire in the Strait of Hormuz on Sunday.\nNo ship names or casualties given; Reuters could not verify.\nSaudi-led coalition says it downed a Houthi drone aimed at Riyadh.",
+    "facebook": "Iran's Revolutionary Guards navy now says five tankers struck naval mines and caught fire in the Strait of Hormuz on Sunday, raising its earlier count of three. Reuters said it could not verify the claim. Separately, the Saudi-led coalition said it downed a Houthi drone aimed at Riyadh.",
+    "instagram": "Iran's Guards raise Hormuz tanker count to five.\nTwo more tankers reported on fire after hitting mines on Sunday.\nOne was north of Qeshm Island, the other in the eastern strait.\nA Houthi drone aimed at Riyadh was downed, reports say.\nFull story: link in bio\n#StraitOfHormuz #Iran #Shipping #Riyadh #GulfNews",
+    "linkedin": "Iran's Revolutionary Guards navy says five tankers struck naval mines and caught fire in the Strait of Hormuz on Sunday, up from three in its first statement. Reuters said it could not verify the account, and no ship names, owners or casualty figures were given. The Guards also warned that vessels ignoring Iranian maritime instructions would face action. Shipping operators and energy markets will be watching for confirmation from the US, Oman and maritime security agencies.",
+    "whatsapp": "Iran's Guards now say five tankers hit mines in Hormuz on Sunday. Why it matters: the strait is a key Gulf oil route close to the UAE."
   },
   "factcheck": {
     "score": 8,
-    "notes": "What happened, paragraph 4 had four sentences; the Voom format allows 2 to 3. It has been restructured into three sentences.; What happened, paragraph 3 said the ships' details 'have not been made public'. The fact sheet only shows they were not in the reports retrieved, so this was softened to 'were not given in the reports available'.; Why it matters opened with an unsourced background claim ('a key route for Gulf oil and shipping') and an unsourced inference about added risk to tankers serving Gulf ports. It was replaced with sourced material and the attributed Investing.com framing.; Kowsari was described only as an 'Iranian lawmaker'. The fact sheet gives his role, so he is now 'a member of Iran's parliamentary national security committee'.; The meta description placed all three tankers 'off Musandam', but the Guards said one was hit in the eastern part of the strait. It was rewritten (150 characters).; Key point 1 used 'hit' with 'since Saturday night', which is ungrammatical. It now reads 'have hit'.; The dek's structure implied all the ships caught fire 'on routes ... including two north of Ghannam Island'. It was reworded to give the second-most-important fact (unauthorised routes and US air escort) cleanly, at 27 words.; The keyword 'Musandam tanker attack' framed the incident as an attack, which goes beyond the Guards' mine claim. It was changed to 'Musandam tankers mines'.; Caveat for publication: every mine fact comes from search excerpts, not full articles, per the fact sheet. The 13 December details should be checked against the full Arab News, Shafaq News and Iran International articles before publishing."
+    "notes": "Dek and key point 3 said the Saudi-led coalition 'said' it downed the drone. The fact sheet only has Al Jazeera and The New Arab reporting it, not a coalition statement, so the claim is now attributed to those outlets.; The dek used 'near Riyadh', which is one of four conflicting descriptions. It now uses 'aimed at Riyadh', and the variants are attributed in the body, including Yemen Online's 'intercepted over Riyadh', which was previously missing.; 'Also on Sunday' gave the Riyadh drone a date the fact sheet does not state. The body now attributes the report to Sunday's live coverage instead.; Key point 1 and the meta description said the tankers struck mines 'on Sunday'. Timing is disputed (Reuters says early Sunday, Al Jazeera says Saturday night), so they now say the Guards 'said on Sunday'.; 'North of Iran's Qeshm Island' changed the source's location ('in the northern area of Qeshm Island'), and 'Iran's' is not in the fact sheet. Replaced with the attributed wording.; The three-to-five count change and the first statement's locations come from 3news, not Reuters, so they are now attributed to 3news.; 'Ignoring Iran's maritime instructions' was changed to 'its' (the Guards') instructions, as in the fact sheet.; Why it matters had unsourced background and analysis: Hormuz as a 'key route for Gulf oil', 'close to the UAE', 'brings the regional conflict closer to Saudi Arabia's capital' and 'home to large expatriate communities'. All removed or rewritten using sourced facts only.; 'Maritime security agency' describing UKMTO is not in the fact sheet and was removed.; What's next speculated that Saudi authorities 'may' release details and Gulf governments 'could' issue guidance. Reframed as items to watch for.; Sourcing caveat: every fact is snippet- or headline-level, and the Bangladesh deaths and the Qeshm location rest on a headline and a single outlet. Reuters, The National and Gulf News should be opened directly before publication."
   },
   "breaking": true,
   "status": "published",

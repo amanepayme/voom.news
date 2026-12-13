@@ -1,5 +1,178 @@
 [
   {
+    "at": "2026-12-13T19:23:24.532Z",
+    "slug": "israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures",
+    "queries": [
+      "Israeli Prime Minister's Office",
+      "Israel flag",
+      "conference room"
+    ],
+    "found": {
+      "wikimedia": 13,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Prime Minister's Office, Tel Aviv. VI.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-13T19:23:16.646Z",
+    "slug": "uae-and-seven-nations-condemn-latest-israeli-airstrike-in-gaza",
+    "queries": [
+      "Gaza City",
+      "Gaza Strip",
+      "foreign ministers meeting"
+    ],
+    "found": {
+      "wikimedia": 18
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Damage in Gaza Strip during the October 2023 - 29.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-13T19:23:06.468Z",
+    "slug": "paid-parking-comes-to-jvt-villa-areas-in-dubai-from-december-15",
+    "queries": [
+      "Jumeirah Village Triangle",
+      "Dubai villas",
+      "parking meter"
+    ],
+    "found": {
+      "wikimedia": 8,
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"The Villa - Dubai - United Arab Emirates - panoramio (1).jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-13T19:22:59.043Z",
+    "slug": "sarwa-s-40m-round-drives-47-2m-regional-startup-haul-in-12-days",
+    "queries": [
+      "Dubai skyline",
+      "Riyadh",
+      "trading app"
+    ],
+    "found": {
+      "wikimedia": 22
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-13T19:21:25.528Z",
+    "slug": "uae-joins-oecd-forum-on-tax-administration-as-associate-member",
+    "queries": [
+      "OECD",
+      "Abu Dhabi skyline",
+      "tax documents"
+    ],
+    "found": {
+      "wikimedia": 20,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Secretary Blinken Signs a Guest Book at the Ministerial Council Meeting of the Organization for Economic Cooperation and Development (51554771163).png\" (Public domain)"
+  },
+  {
+    "at": "2026-12-13T19:20:45.296Z",
+    "slug": "liwa-international-festival-opens-at-tal-moreeb-runs-until-2-january",
+    "queries": [
+      "Tal Moreeb",
+      "Liwa desert",
+      "sand dunes"
+    ],
+    "found": {
+      "wikimedia": 18
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Liwa Sports Club Car Sand Race in Liwa International Festival 2022.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-13T19:20:25.106Z",
+    "slug": "crypto-exchange-bybit-opens-abu-dhabi-office-adding-to-dubai-base",
+    "queries": [
+      "Bybit",
+      "Abu Dhabi skyline",
+      "cryptocurrency trading"
+    ],
+    "found": {
+      "wikimedia": 19,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"Trading Cryptocurrency on Mobile Web\" (CC0)"
+  },
+  {
+    "at": "2026-12-13T19:19:20.942Z",
+    "slug": "uae-sends-water-aid-to-tuvalu-and-el-nino-relief-to-latin-america",
+    "queries": [
+      "Tuvalu",
+      "Pacific island",
+      "water tank"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Tuvalu Land Reclamation Program 2025.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-13T19:17:50.628Z",
+    "slug": "guggenheim-abu-dhabi-opens-on-saadiyat-with-28-galleries",
+    "queries": [
+      "Guggenheim Abu Dhabi",
+      "Saadiyat Island",
+      "art museum"
+    ],
+    "found": {
+      "wikimedia": 17
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Saadiyat Island Model Pict 1.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-13T19:17:32.672Z",
+    "slug": "paid-parking-comes-to-jvt-villa-areas-in-dubai-from-december-15",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-13T19:15:38.500Z",
+    "slug": "abu-dhabi-and-sharjah-to-dip-to-16-c-as-geminids-peak-over-uae-skies",
+    "queries": [
+      "Abu Dhabi Corniche",
+      "Sharjah",
+      "night sky"
+    ],
+    "found": {
+      "wikimedia": 19,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Sharjah city skyline in 2015.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-13T19:12:50.016Z",
+    "slug": "uae-and-seven-nations-condemn-latest-israeli-airstrike-in-gaza",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-13T16:06:41.836Z",
     "slug": "uae-confirms-january-1-2027-holiday-for-government-and-private-sector",
     "queries": [

@@ -7,83 +7,110 @@
     "RS"
   ],
   "published_at": "2026-12-13T15:02:40.368Z",
-  "updated_at": "2026-12-13T15:02:40.368Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-13T19:14:52.485Z",
+  "updates": [
+    {
+      "at": "2026-12-13T19:14:52.485Z",
+      "note": "The death toll rises from 13 to 14, and Serbia has raised security at military and defence sites after a National Security Council meeting."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ThePrint (Reuters)",
+      "url": "https://theprint.in/world/serbia-tightens-security-as-death-toll-from-blasts-rises-to-14/3125675/"
+    },
+    {
+      "name": "AAP (Reuters)",
+      "url": "https://aapnews.aap.com.au/news/serbia-tightens-security-as-blasts-death-toll-hits-14"
+    },
+    {
+      "name": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says"
+    },
+    {
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291"
+    },
+    {
+      "name": "CBC News",
+      "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608"
+    }
+  ],
   "en": {
-    "headline": "Serbia blast death toll rises to 13 as three days of mourning begin",
-    "dek": "Rescuers found two more bodies in homes beside the Prva Iskra explosives plant in Barič, near Belgrade, where more than 1,700 people were reported injured.",
+    "headline": "Serbia raises security at defence sites as blast death toll rises to 14",
+    "dek": "Acting president Aleksandar Čupić ordered tighter security at military facilities and arms plants after the Barič explosions, which have injured more than 1,700 people near Belgrade.",
     "key_points": [
-      "The death toll from Saturday's explosions at an explosives factory in Barič, near Belgrade, has risen from 11 to 13.",
-      "Serbia began three days of national mourning on Sunday, with more than 1,700 people reported injured and about 6,000 residents evacuated.",
-      "The cause is not yet known, and Serbia's acting defence minister said sabotage had not been ruled out."
+      "The death toll from Saturday's explosions at an explosives factory in Barič, near Belgrade, has risen to 14, Reuters, AP and NBC News reported.",
+      "Acting president Aleksandar Čupić raised security at military facilities and defence industry plants after a National Security Council meeting on Sunday.",
+      "Authorities have not ruled out sabotage, CBC reported, and no cause has been established; AP noted earlier incidents at European defence sites."
     ],
     "what_happened": [
-      "Rescuers in Serbia recovered two more bodies on Sunday 13 December, raising the death toll from the explosions at the Prva Iskra-Namenska Proizvodnja factory in Barič to 13, according to AFP. Dragan Mikovic, head of the fire and rescue units department, said in a video statement that the two victims had been inside homes close to the factory.",
-      "The blasts began shortly after 3am local time on Saturday 12 December, Euronews reported, in a facility used for drying explosives, according to Luka Causic, head of the Interior Ministry's emergency department. The Guardian reported that the explosions levelled the factory and the centre of Barič and registered as a 2.8-magnitude earthquake. Reuters put the suburb about 20km south-west of Belgrade, while Al Jazeera and Gulf News put it about 30km south-west.",
-      "Injury figures differ between outlets: AFP reported 1,727 injured and also nearly 1,800, Al Jazeera said at least 1,772, and The Guardian said more than 1,700. Zlatibor Lončar, Serbia's outgoing health minister, said about 240 people remained in hospital, according to The Guardian. Vladimir Arsenijevic, a doctor at Belgrade's Emergency Centre, said 300 patients were admitted in the first wave, and told state broadcaster RTS he had not dealt with so many patients in 30 years.",
-      "Acting Prime Minister Đuro Macut declared three days of national mourning, which began on Sunday, Al Jazeera reported. The factory ruins were still smouldering on Sunday, The Guardian said, and the rescue operation was continuing."
+      "Serbia's death toll from the explosions at an explosives factory in Barič rose to 14 on Sunday 13 December, with more than 1,700 people injured, Reuters, AP and NBC News reported. Reuters, citing the emergencies authority, said three more bodies were found on Sunday on top of an earlier toll of 11, while AP quoted Interior Ministry official Dragan Mikovic as saying two more were recovered in houses closer to the factory. CBC News still gave the toll as 13 and said it could rise as rescuers reached homes nearer the plant.",
+      "The first blast struck at about 3:40am local time on Saturday, according to AP and NBC, and Reuters said it was heard across Belgrade. Reuters said hundreds of homes were severely damaged for miles around and that the search of houses and nearby factories was continuing. Reuters put Barič about 20km south-west of Belgrade, while Al Jazeera and Gulf News earlier put it about 30km away.",
+      "Serbia's National Security Council met on Sunday with senior government, army, security and intelligence officials, after which Čupić, who is acting president and parliament speaker, said security had been raised at military facilities and defence industry plants, NBC and AP reported. \"There is concern regarding the safety of other defence industry facilities and the power system,\" he said, according to Reuters, adding: \"I ordered that security levels be raised.\" AP said he reported being assured by security agencies and ministries that the situation was stable.",
+      "A resident quoted by AP said he and his wife saw flames through the window after the first blast, and an AP headline said some residents returning to the town found only the walls of their homes standing. Outgoing Prime Minister Đuro Macut described Saturday's hospital scenes as \"a war surgery situation\" in a government statement reported by NBC, which also carried a photo of residents in Novi Sad collecting humanitarian aid for Barič. German Chancellor Friedrich Merz called the blast \"devastating news\", and Russian Foreign Ministry spokeswoman Maria Zakharova expressed \"fraternal solidarity\" with Serbia, according to NBC."
     ],
     "why_it_matters": [
-      "Causic said almost no house in the area had escaped damage, and about 6,000 residents were evacuated, according to Euronews and AFP. Belgrade city manager Miroslav Cuckovic said the fire spread to another factory in Barič and to a lorry parking area. The Guardian described streets full of debris with windows blown out, and one resident told AFP that windows and ceilings had fallen on him.",
-      "The plant, founded in 1938, produces high explosives and defence materials for military and civilian use, according to Reuters, and is run by a state-owned defence and chemical company, Al Jazeera reported. Al Jazeera also reported that it supplies defence manufacturers across Europe, and ABC News Australia said the disaster could affect ammunition exports on the continent, though no figures have been given."
+      "Serbia's weapons and ammunition factories sell to buyers around the world, AP reported, and Russia, a traditional ally, has criticised Belgrade after Serbian-made ammunition was used by Ukraine. Serbia denies sending weapons directly to Ukraine, Reuters said. CBC reported that Serbia formally suspended ammunition and military equipment exports in June 2025, though those exports are believed to have resumed.",
+      "Reuters cited analysts as saying the blasts knocked out one of Europe's few remaining TNT production facilities, adding pressure on regional supply chains already strained by rising military demand. Security agencies have warned in recent months of threats to European defence firms supplying Ukraine, Reuters reported, and AP said the Barič blast follows fires and other incidents at European defence sites. No official has publicly linked Barič to those incidents."
     ],
     "whats_next": [
-      "The cause has not been determined, according to Euronews and ABC News Australia. Acting defence minister Bratislav Gašić said sabotage had not been ruled out, but ABC News Australia reported that he pointed to no evidence the blasts were deliberate, and Al Jazeera reported that authorities have established no foreign link. The public has been urged not to speculate, The Guardian said. Watch for findings from investigators, any further change in the death toll and word on when evacuated residents can return home."
+      "Authorities have not ruled out sabotage and an investigation is under way, CBC reported, but no cause has been established and no timeline for findings has been given. Watch for the outcome of the inquiry, any further rise in the death toll as rescuers search homes near the plant, updated hospital figures and word on when evacuated residents can return to Barič."
     ],
-    "meta_description": "Serbia explosion death toll rises to 13 after blast at Prva Iskra explosives factory in Barič near Belgrade; more than 1,700 injured and mourning begins.",
+    "meta_description": "Serbia blast death toll rises to 14 as acting president Aleksandar Čupić raises security at military sites and defence plants after the Barič explosions.",
     "keywords": [
       "Serbia explosion",
       "Serbia blast death toll",
       "Barič explosion",
-      "Prva Iskra factory blast",
       "Belgrade explosives factory",
-      "Serbia national mourning"
+      "Serbia defence security",
+      "Serbia sabotage investigation",
+      "Europe TNT supply"
     ]
   },
   "ar": {
-    "headline": "ارتفاع حصيلة قتلى انفجار صربيا إلى 13 مع بدء حداد وطني لثلاثة أيام",
-    "dek": "عثر المنقذون على جثتين إضافيتين داخل منازل مجاورة لمصنع \"برفا إيسكرا\" للمتفجرات في باريتش قرب بلغراد، حيث أفيد بإصابة أكثر من 1,700 شخص.",
+    "headline": "صربيا تشدد الأمن في المواقع الدفاعية مع ارتفاع ضحايا انفجار باريتش إلى 14",
+    "dek": "أمر الرئيس بالإنابة ألكسندر تشوبيتش بتشديد الأمن في المنشآت العسكرية ومصانع الأسلحة عقب انفجارات باريتش التي أصابت أكثر من 1700 شخص قرب بلغراد.",
     "key_points": [
-      "ارتفعت حصيلة قتلى انفجارات السبت في مصنع للمتفجرات ببلدة باريتش قرب بلغراد من 11 إلى 13 قتيلاً.",
-      "بدأت صربيا الأحد حداداً وطنياً لثلاثة أيام، مع الإبلاغ عن أكثر من 1,700 مصاب وإجلاء نحو 6,000 من السكان.",
-      "لم يُعرف سبب الانفجارات بعد، وقال وزير الدفاع بالوكالة إن فرضية التخريب لم تُستبعد."
+      "ارتفع عدد قتلى انفجارات السبت في مصنع للمتفجرات ببلدة باريتش قرب بلغراد إلى 14، وفق رويترز وأسوشيتد برس وإن بي سي نيوز.",
+      "رفع الرئيس بالإنابة ألكسندر تشوبيتش مستوى الأمن في المنشآت العسكرية ومصانع الصناعات الدفاعية بعد اجتماع لمجلس الأمن القومي يوم الأحد.",
+      "لم تستبعد السلطات فرضية التخريب بحسب سي بي سي، ولم يُحدَّد السبب بعد، فيما أشارت أسوشيتد برس إلى حوادث سابقة في مواقع دفاعية أوروبية."
     ],
     "what_happened": [
-      "انتشلت فرق الإنقاذ في صربيا جثتين إضافيتين يوم الأحد 13 ديسمبر، لترتفع حصيلة قتلى الانفجارات في مصنع \"برفا إيسكرا-نامينسكا برويزفودنيا\" ببلدة باريتش إلى 13 قتيلاً، بحسب وكالة فرانس برس. وأوضح دراغان ميكوفيتش، رئيس إدارة وحدات الإطفاء والإنقاذ، في تصريح مصوّر أن الضحيتين كانتا داخل منازل قريبة من المصنع.",
-      "ووفقاً لـ\"يورونيوز\"، اندلعت الانفجارات بُعيد الساعة 3 فجراً بالتوقيت المحلي يوم السبت 12 ديسمبر، في منشأة مخصصة لتجفيف المتفجرات، بحسب لوكا تشاوشيتش، رئيس إدارة الطوارئ في وزارة الداخلية. وذكرت صحيفة \"الغارديان\" أن الانفجارات سوّت المصنع ووسط باريتش بالأرض، وسُجّلت كهزة أرضية بقوة 2.8 درجة. وقدّرت وكالة رويترز موقع الضاحية بنحو 20 كيلومتراً جنوب غرب بلغراد، في حين قالت قناة الجزيرة وصحيفة \"غلف نيوز\" إنها تبعد نحو 30 كيلومتراً جنوب غرب العاصمة.",
-      "وتباينت أعداد المصابين بين وسائل الإعلام؛ إذ أوردت فرانس برس رقم 1,727 مصاباً وكذلك ما يقارب 1,800، وقالت الجزيرة إنهم 1,772 على الأقل، فيما ذكرت \"الغارديان\" أنهم أكثر من 1,700. ونقلت \"الغارديان\" عن زلاتيبور لونتشار، وزير الصحة الصربي المنتهية ولايته، أن نحو 240 شخصاً ما زالوا في المستشفيات. وقال فلاديمير أرسينييفيتش، الطبيب في مركز الطوارئ ببلغراد، إن 300 مريض أُدخلوا في الموجة الأولى، مضيفاً لهيئة البث الرسمية RTS أنه لم يتعامل مع هذا العدد من المرضى خلال 30 عاماً.",
-      "وأعلن رئيس الوزراء بالوكالة جورو ماتسوت حداداً وطنياً لثلاثة أيام بدأ يوم الأحد، بحسب الجزيرة. وذكرت \"الغارديان\" أن أنقاض المصنع كانت لا تزال تتصاعد منها الأدخنة يوم الأحد، فيما تواصلت عمليات الإنقاذ."
+      "ارتفعت حصيلة قتلى الانفجارات في مصنع للمتفجرات ببلدة باريتش الصربية إلى 14 يوم الأحد 13 ديسمبر، إضافة إلى أكثر من 1700 مصاب، بحسب ما أفادت رويترز وأسوشيتد برس وإن بي سي نيوز. ونقلت رويترز عن هيئة الطوارئ أن ثلاث جثث أخرى انتُشلت الأحد لتضاف إلى حصيلة سابقة بلغت 11، فيما نقلت أسوشيتد برس عن المسؤول في وزارة الداخلية دراغان ميكوفيتش قوله إن جثتين أخريين انتُشلتا من منازل أقرب إلى المصنع. أما سي بي سي نيوز فما زالت تذكر أن الحصيلة 13، مرجّحة ارتفاعها مع وصول فرق الإنقاذ إلى المنازل القريبة من المصنع.",
+      "ووقع الانفجار الأول نحو الساعة 3:40 فجر السبت بالتوقيت المحلي، وفق أسوشيتد برس وإن بي سي، وذكرت رويترز أن دويّه سُمع في أنحاء بلغراد. وأضافت رويترز أن مئات المنازل لحقت بها أضرار بالغة على امتداد أميال، وأن عمليات تفتيش المنازل والمصانع المجاورة متواصلة. وحددت رويترز موقع باريتش على بعد نحو 20 كيلومتراً جنوب غربي بلغراد، في حين ذكرت الجزيرة وغلف نيوز في وقت سابق أنها تبعد نحو 30 كيلومتراً.",
+      "وعقد مجلس الأمن القومي الصربي اجتماعاً يوم الأحد بحضور كبار مسؤولي الحكومة والجيش والأجهزة الأمنية والاستخباراتية، أعلن بعده تشوبيتش، الذي يشغل منصبي الرئيس بالإنابة ورئيس البرلمان، رفع مستوى الأمن في المنشآت العسكرية ومصانع الصناعات الدفاعية، وفق إن بي سي وأسوشيتد برس. وقال بحسب رويترز: \"هناك قلق بشأن سلامة منشآت الصناعات الدفاعية الأخرى ومنظومة الطاقة\"، مضيفاً: \"أمرتُ برفع مستويات الأمن\". وذكرت أسوشيتد برس أنه أكد تلقيه تطمينات من الأجهزة الأمنية والوزارات بأن الوضع مستقر.",
+      "ونقلت أسوشيتد برس عن أحد السكان قوله إنه رأى مع زوجته ألسنة اللهب من النافذة بعد الانفجار الأول، وأشار عنوان لأسوشيتد برس إلى أن بعض السكان العائدين إلى البلدة لم يجدوا من منازلهم سوى جدرانها. ووصف رئيس الوزراء المنتهية ولايته جورو ماتسوت مشاهد المستشفيات يوم السبت بأنها \"حالة جراحة حرب\"، في بيان حكومي أوردته إن بي سي، التي نشرت أيضاً صورة لسكان في نوفي ساد يجمعون مساعدات إنسانية لباريتش. ووصف المستشار الألماني فريدريش ميرتس الانفجار بأنه \"نبأ مدمّر\"، فيما أعربت المتحدثة باسم الخارجية الروسية ماريا زاخاروفا عن \"تضامن أخوي\" مع صربيا، بحسب إن بي سي."
     ],
     "why_it_matters": [
-      "قال تشاوشيتش إن أي منزل في المنطقة لم يسلم تقريباً من الأضرار، وجرى إجلاء نحو 6,000 من السكان، وفقاً لـ\"يورونيوز\" وفرانس برس. وأفاد مدير مدينة بلغراد ميروسلاف تسوتسكوفيتش بأن الحريق امتد إلى مصنع آخر في باريتش وإلى موقف للشاحنات. ووصفت \"الغارديان\" شوارع مليئة بالحطام ونوافذ محطمة، فيما قال أحد السكان لفرانس برس إن النوافذ والأسقف سقطت عليه.",
-      "ويُنتج المصنع، الذي تأسس عام 1938، متفجرات شديدة الانفجار ومواد دفاعية للاستخدامين العسكري والمدني، بحسب رويترز، وتديره شركة حكومية للصناعات الدفاعية والكيميائية، وفق الجزيرة. وذكرت الجزيرة أيضاً أن المصنع يورّد منتجاته لمصنّعي الأسلحة في أنحاء أوروبا، فيما أشارت هيئة الإذاعة الأسترالية \"إيه بي سي نيوز\" إلى أن الكارثة قد تؤثر على صادرات الذخيرة في القارة، من دون تقديم أي أرقام."
+      "تبيع مصانع الأسلحة والذخائر الصربية منتجاتها لمشترين حول العالم، بحسب أسوشيتد برس، وقد انتقدت روسيا، الحليف التقليدي لبلغراد، صربيا بعد استخدام أوكرانيا ذخائر صربية الصنع. وذكرت رويترز أن صربيا تنفي إرسال أسلحة مباشرة إلى أوكرانيا. وأفادت سي بي سي بأن صربيا علّقت رسمياً صادرات الذخائر والمعدات العسكرية في يونيو 2025، وإن كان يُعتقد أن هذه الصادرات استؤنفت.",
+      "ونقلت رويترز عن محللين أن الانفجارات أخرجت من الخدمة إحدى منشآت إنتاج مادة تي إن تي القليلة المتبقية في أوروبا، ما يزيد الضغط على سلاسل الإمداد الإقليمية التي تعاني أصلاً من تنامي الطلب العسكري. وأشارت رويترز إلى أن الأجهزة الأمنية حذّرت في الأشهر الأخيرة من تهديدات تستهدف شركات دفاعية أوروبية تزوّد أوكرانيا، فيما ذكرت أسوشيتد برس أن انفجار باريتش يأتي بعد حرائق وحوادث أخرى في مواقع دفاعية أوروبية. ولم يربط أي مسؤول علناً بين باريتش وتلك الحوادث."
     ],
     "whats_next": [
-      "لم يُحدَّد سبب الانفجارات حتى الآن، بحسب \"يورونيوز\" و\"إيه بي سي نيوز\" الأسترالية. وقال وزير الدفاع بالوكالة براتيسلاف غاشيتش إن فرضية التخريب لم تُستبعد، غير أن \"إيه بي سي نيوز\" أفادت بأنه لم يقدّم أي دليل على أن الانفجارات كانت متعمدة، كما ذكرت الجزيرة أن السلطات لم تثبت وجود أي صلة خارجية. ودُعي الجمهور إلى عدم التكهن، وفق \"الغارديان\". ويُترقب صدور نتائج التحقيقات، وأي تغيير إضافي في حصيلة القتلى، وموعد عودة السكان الذين جرى إجلاؤهم إلى منازلهم."
+      "لم تستبعد السلطات فرضية التخريب، والتحقيق جارٍ بحسب سي بي سي، لكن لم يُحدَّد سبب الانفجار ولم يُعلن أي جدول زمني لنتائج التحقيق. وتتجه الأنظار إلى نتائج التحقيق، واحتمال ارتفاع حصيلة القتلى مع تفتيش فرق الإنقاذ المنازل القريبة من المصنع، وتحديث أعداد المصابين في المستشفيات، وموعد عودة السكان الذين أُجلوا إلى باريتش."
     ],
-    "meta_description": "ارتفاع حصيلة قتلى انفجار صربيا إلى 13 إثر انفجارات مصنع برفا إيسكرا للمتفجرات في باريتش قرب بلغراد، وإصابة أكثر من 1,700 شخص وبدء حداد وطني لثلاثة أيام.",
+    "meta_description": "ارتفاع حصيلة قتلى انفجار مصنع المتفجرات في صربيا إلى 14، والرئيس بالإنابة ألكسندر تشوبيتش يشدد الأمن في المواقع العسكرية ومصانع الدفاع بعد انفجارات باريتش.",
     "keywords": [
       "انفجار صربيا",
       "حصيلة قتلى انفجار صربيا",
-      "انفجار مصنع متفجرات بلغراد",
       "انفجار باريتش",
-      "مصنع برفا إيسكرا",
-      "حداد وطني في صربيا",
-      "انفجار مصنع ذخيرة صربيا"
+      "انفجار مصنع متفجرات بلغراد",
+      "صربيا تشديد الأمن العسكري",
+      "تحقيق تخريب صربيا",
+      "إمدادات تي إن تي أوروبا"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "Death toll from the Barič explosives factory blasts near Belgrade rises to 14, with more than 1,700 injured. Serbia's acting president orders tighter security at military and defence sites. #Serbia #Belgrade",
+    "telegram": "🇷🇸 Serbia blast death toll rises to 14, more than 1,700 injured.\nSecurity raised at military facilities, defence plants and the power system.\nCause unknown; sabotage not ruled out.",
+    "facebook": "The death toll from Saturday's explosions at an explosives plant in Barič, near Belgrade, has risen to 14, with more than 1,700 people injured. Serbia's acting president has ordered tighter security at military facilities and defence industry plants while the cause is investigated.",
+    "instagram": "Serbia tightens security after deadly factory blasts.\nDeath toll rises to 14, more than 1,700 injured.\nSecurity raised at military and defence sites.\nSabotage not ruled out as investigation continues.\nFull story: link in bio\n#Serbia #Belgrade #Barič #Europe #WorldNews",
+    "linkedin": "Serbia has raised security at military facilities, defence industry plants and its power system after explosions at the Prva Iskra plant in Barič killed 14 people. Analysts cited by Reuters say the blasts knocked out one of Europe's few remaining TNT production facilities, straining regional supply chains already under pressure from rising military demand. Authorities have not ruled out sabotage, and the cause remains under investigation.",
+    "whatsapp": "Serbia blast death toll rises to 14 as security is raised at defence sites.\nThe blasts hit one of Europe's few TNT plants and the cause is still unknown."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Meta description was empty; the Voom format requires 140 to 155 characters including the main keyword.; Keywords list was empty; the format requires 5 to 8 search keywords.; What happened, para 1: 'in houses in the immediate vicinity of the factory' copies 9 consecutive words from Mikovic's quote without quotation marks. Rephrased.; What happened, para 3: 'AFP reported 1,727 injured and later nearly 1,800' implies an order of reports. The fact sheet does not establish which came first, so 'later' was removed.; What happened, para 3: the 300 first-wave admissions figure was attributed to Arsenijevic's RTS interview. The fact sheet only ties the 30-years remark to RTS. Split the attribution and rephrased the quote paraphrase.; Why it matters: 'residents described collapsed ceilings and blown-out windows' was wrongly attributed. Only one resident (Jovo Stankovic, to AFP) described windows and ceilings coming down. Blown-out windows come from The Guardian's description of the streets. Re-attributed.; Why it matters: background on the plant (founded 1938, state-owned operator, products) was unattributed. Added Reuters and Al Jazeera.; What's next: 'Officials have not determined the cause' was unattributed. Attributed to Euronews and ABC News Australia. Attributed the urging not to speculate to The Guardian, and the absence of an established foreign link to Al Jazeera.; Key point 3: 'an acting defence minister' was vague. Changed to 'Serbia's acting defence minister'. Titles of caretaker ministers vary by source (acting/outgoing/caretaker) and should be checked before publication.; Note: many facts rest on search extracts or brief summaries (Guardian, Al Jazeera, Euronews, ABC) rather than fully read pages. They are acceptable with attribution, but the toll and injury figures should be rechecked at publication."
+    "score": 8,
+    "notes": "'Prva Iskra' (plant name) does not appear in the fact sheet; removed from What happened and from keywords.; Key point 2 said security was raised at 'the power system'. In the sources, Čupić voiced concern about the power system, but the reported security increase covered only military facilities and defence industry plants. Fixed.; Key point 1 was 25 words, over the under-25-word limit. Shortened.; Key point 3 gave the 'not ruled out sabotage' claim without attribution. It is now attributed to CBC.; Only Reuters reported that the blast was heard across Belgrade; AP and NBC gave only the 3:40am time. Attribution corrected.; Two separate Reuters quotes from Čupić were merged into one continuous quotation. They are now split.; The Novi Sad aid detail comes from an NBC photo caption, but it was attached to the Macut sentence as if it were part of the same report. It is now attributed separately.; The 'walls of their homes' detail comes only from an unread AP headline. Attribution now makes this clear.; The phrase 'a network of weapons and ammunition factories that export worldwide' closely tracked the source wording (more than 8 consecutive words). Rephrased.; The UAE condolence item was correctly left out: it rests only on an unread Yemen Online headline, with no WAM text. It must not be added until verified with WAM."
   },
   "breaking": false,
   "status": "published",

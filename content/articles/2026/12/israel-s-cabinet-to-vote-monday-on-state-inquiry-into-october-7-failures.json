@@ -90,9 +90,23 @@
   "breaking": false,
   "status": "published",
   "image_queries": [
-    "Knesset Jerusalem",
-    "Jerusalem",
-    "government meeting table"
+    "Israeli Prime Minister's Office",
+    "Israel flag",
+    "conference room"
   ],
-  "photo_tries": 1
+  "photo_tries": 2,
+  "image": {
+    "file": "/images/2026/12/israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures.jpg",
+    "thumb": "/images/2026/12/israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Facade of a two-storey building with green shutters, a balcony bearing the Israeli state emblem and a wooden door",
+    "alt_ar": "واجهة مبنى من طابقين بنوافذ خضراء وشرفة تحمل شعار دولة إسرائيل وباب خشبي",
+    "caption": "File photo: The historic Prime Minister's Office building in the Kirya, Tel Aviv.",
+    "caption_ar": "صورة أرشيفية: مبنى مكتب رئيس الوزراء التاريخي في الكرياه بتل أبيب.",
+    "credit": "IDF Spokesperson's Unit photographer / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Prime_Minister%27s_Office,_Tel_Aviv._VI.jpg",
+    "provider": "wikimedia"
+  }
 }
