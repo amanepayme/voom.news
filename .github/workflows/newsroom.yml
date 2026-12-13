@@ -1,0 +1,104 @@
+name: Newsroom
+
+on:
+  schedule:
+    # Times are UTC. Dubai is UTC+4. Runs start ~20 min early so stories are live on the hour
+    # (GitHub may start scheduled runs a few minutes late).
+    - cron: "40 0 * * *"   # 04:40 Dubai -> Morning edition + Morning Brief, live ~05:00
+    - cron: "40 6 * * *"   # 10:40 Dubai -> update edition
+    - cron: "40 12 * * *"  # 16:40 Dubai -> update edition
+    - cron: "40 18 * * *"  # 22:40 Dubai -> update edition
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "morning or update (for breaking news, run 'update' by hand)"
+        default: update
+        type: choice
+        options: [update, morning]
+  push:
+    branches: [main]
+    paths: ["config/**", "src/**", "public/**", "content/**", "package*.json"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: newsroom
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+
+      - name: Run the newsroom (wire, assign, research, write, fact-check, translate)
+        id: newsroom
+        if: github.event_name != 'push' && github.actor != 'github-actions[bot]'
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            npm run newsroom -- --edition=${{ inputs.edition }}
+          else
+            npm run newsroom
+          fi
+
+      - name: Save new content
+        run: |
+          git config user.name "voom-newsroom[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content
+          if ! git diff --cached --quiet; then
+            git commit -m "Newsroom: $(date -u +%Y-%m-%dT%H:%MZ) edition [skip ci]"
+            for i in 1 2 3 4; do git pull --rebase && git push && break; sleep $((i*5)); done
+          fi
+
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Post to social channels
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          LINKEDIN_ORG_URN: ${{ secrets.LINKEDIN_ORG_URN }}
+        run: |
+          sleep 60   # let the CDN serve the new pages before platforms fetch link previews
+          npm run social
+          git add content/state
+          if ! git diff --cached --quiet; then
+            git commit -m "Social: posted $(date -u +%H:%MZ) [skip ci]"
+            for i in 1 2 3 4; do git pull --rebase && git push && break; sleep $((i*5)); done
+          fi
+
+      - name: Fail the run if the newsroom failed
+        if: steps.newsroom.outcome == 'failure'
+        run: |
+          echo "::error::The newsroom step failed. The site was rebuilt with existing content. See the 'Run the newsroom' log."
+          exit 1

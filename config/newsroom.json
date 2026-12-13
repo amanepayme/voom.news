@@ -1,0 +1,36 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": {
+    "wire": "low",
+    "scout": "medium",
+    "research": "medium",
+    "writer": "medium",
+    "factcheck": "high",
+    "translator": "low",
+    "brief": "low"
+  },
+  "editions": {
+    "morning": {
+      "lookbackHours": 24,
+      "maxNew": 18,
+      "maxUpdates": 4,
+      "brief": true
+    },
+    "update": {
+      "lookbackHours": 7,
+      "maxNew": 10,
+      "maxUpdates": 6,
+      "brief": false
+    }
+  },
+  "webSearchDiscovery": true,
+  "maxWebSearches": 6,
+  "maxWebFetches": 4,
+  "concurrency": 3,
+  "autoPublish": true,
+  "minFactcheckScore": 8,
+  "audience": "Two audiences. (1) People in the UAE and the Gulf: residents, expatriate communities (South Asian, Arab, Filipino, Western), businesses and investors. (2) Readers anywhere in the world who want the day's major world news, and who follow the UAE and Gulf from abroad.",
+  "flagshipMinPerEdition": 2,
+  "worldMinPerEdition": 4,
+  "uaeMinPerEdition": 4
+}

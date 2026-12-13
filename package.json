@@ -1,0 +1,31 @@
+{
+  "name": "voom-news",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voom News (voom.news): an AI-assisted newsroom for the UAE and GCC that publishes automatically",
+  "type": "module",
+  "scripts": {
+    "newsroom": "tsx src/pipeline.ts",
+    "newsroom:morning": "tsx src/pipeline.ts --edition=morning",
+    "build": "tsx src/build/build.ts",
+    "social": "tsx src/publish/social-post.ts",
+    "demo": "CONTENT_DIR=fixtures OUT_DIR=dist-demo tsx src/build/build.ts",
+    "preview": "tsx src/build/serve.ts",
+    "typecheck": "tsc --noEmit",
+    "growth": "tsx src/agents/growth.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "fast-xml-parser": "^5.0.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

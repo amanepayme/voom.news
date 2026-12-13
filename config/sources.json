@@ -1,0 +1,275 @@
+{
+  "_note": "RSS feeds the Wire Desk reads on every run. Feed URLs change: check 'feed health' in content/state/feed-health.json after each run and fix or remove feeds that fail. Google News search feeds are the most reliable fallback.",
+  "feeds": [
+    {
+      "name": "WAM (Emirates News Agency)",
+      "url": "https://www.wam.ae/en/rss/feed/g5zrqzj4me",
+      "region": "uae",
+      "weight": 10
+    },
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "region": "uae",
+      "weight": 9
+    },
+    {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/feeds/rss",
+      "region": "uae",
+      "weight": 9
+    },
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/api/v1/collections/top-section.rss",
+      "region": "uae",
+      "weight": 9
+    },
+    {
+      "name": "Emirates 24|7",
+      "url": "https://www.emirates247.com/rss",
+      "region": "uae",
+      "weight": 6
+    },
+    {
+      "name": "Arabian Business",
+      "url": "https://www.arabianbusiness.com/feed",
+      "region": "business",
+      "weight": 8
+    },
+    {
+      "name": "Zawya",
+      "url": "https://www.zawya.com/sitemaps/en/rss",
+      "region": "business",
+      "weight": 7
+    },
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/rss.xml",
+      "region": "gcc",
+      "weight": 8
+    },
+    {
+      "name": "Saudi Gazette",
+      "url": "https://saudigazette.com.sa/rss",
+      "region": "gcc",
+      "weight": 6
+    },
+    {
+      "name": "Gulf Times (Qatar)",
+      "url": "https://www.gulf-times.com/rss",
+      "region": "gcc",
+      "weight": 6
+    },
+    {
+      "name": "Times of Oman",
+      "url": "https://timesofoman.com/rss",
+      "region": "gcc",
+      "weight": 5
+    },
+    {
+      "name": "Kuwait Times",
+      "url": "https://kuwaittimes.com/feed/",
+      "region": "gcc",
+      "weight": 5
+    },
+    {
+      "name": "Gulf Daily News (Bahrain)",
+      "url": "https://www.gdnonline.com/rss",
+      "region": "gcc",
+      "weight": 5
+    },
+    {
+      "name": "Al Arabiya English",
+      "url": "https://english.alarabiya.net/feed/rss2/en.xml",
+      "region": "gcc",
+      "weight": 8
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "region": "world",
+      "weight": 7
+    },
+    {
+      "name": "BBC Middle East",
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "region": "world",
+      "weight": 8
+    },
+    {
+      "name": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "region": "world",
+      "weight": 6
+    },
+    {
+      "name": "Google News: UAE",
+      "url": "https://news.google.com/rss/search?q=UAE+OR+Dubai+OR+%22Abu+Dhabi%22+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "uae",
+      "weight": 8
+    },
+    {
+      "name": "Google News: GCC",
+      "url": "https://news.google.com/rss/search?q=Saudi+OR+Qatar+OR+Kuwait+OR+Bahrain+OR+Oman+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "gcc",
+      "weight": 7
+    },
+    {
+      "name": "Google News: UAE business",
+      "url": "https://news.google.com/rss/search?q=UAE+economy+OR+DFM+OR+ADX+OR+%22Dubai+property%22+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "business",
+      "weight": 7
+    },
+    {
+      "name": "Google News AR: الإمارات",
+      "url": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA+when:1d&hl=ar&gl=AE&ceid=AE:ar",
+      "region": "uae",
+      "weight": 7
+    },
+    {
+      "name": "Fintech News Middle East",
+      "url": "https://fintechnews.ae/feed/",
+      "region": "fintech",
+      "weight": 9
+    },
+    {
+      "name": "Google News: UAE fintech",
+      "url": "https://news.google.com/rss/search?q=fintech+OR+%22digital+bank%22+OR+payments+UAE+OR+Dubai+OR+Saudi+when:2d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "fintech",
+      "weight": 9
+    },
+    {
+      "name": "Google News: Gulf crypto and regulation",
+      "url": "https://news.google.com/rss/search?q=VARA+OR+ADGM+OR+DIFC+OR+%22Central+Bank+of+the+UAE%22+OR+SAMA+crypto+OR+fintech+OR+stablecoin+when:2d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "fintech",
+      "weight": 8
+    },
+    {
+      "name": "Google News AR: التقنية المالية",
+      "url": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9+when:2d&hl=ar&gl=AE&ceid=AE:ar",
+      "region": "fintech",
+      "weight": 7
+    },
+    {
+      "name": "The National: Arts & Culture",
+      "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/category/arts-culture/?outputType=xml",
+      "region": "entertainment",
+      "weight": 8
+    },
+    {
+      "name": "Google News: UAE entertainment",
+      "url": "https://news.google.com/rss/search?q=Dubai+OR+%22Abu+Dhabi%22+OR+Riyadh+concert+OR+film+OR+festival+OR+celebrity+OR+Bollywood+OR+Netflix+when:2d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "entertainment",
+      "weight": 9
+    },
+    {
+      "name": "Google News: Gulf events",
+      "url": "https://news.google.com/rss/search?q=%22Riyadh+Season%22+OR+%22Coca-Cola+Arena%22+OR+%22Etihad+Arena%22+OR+%22Dubai+Opera%22+OR+%22Red+Sea+Film%22+OR+MDLBEAST+when:3d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "entertainment",
+      "weight": 8
+    },
+    {
+      "name": "Google News AR: ترفيه",
+      "url": "https://news.google.com/rss/search?q=%D8%AD%D9%81%D9%84+OR+%D9%81%D9%8A%D9%84%D9%85+OR+%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86+%D8%AF%D8%A8%D9%8A+OR+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6+when:2d&hl=ar&gl=AE&ceid=AE:ar",
+      "region": "entertainment",
+      "weight": 7
+    },
+    {
+      "name": "Wamda",
+      "url": "https://www.wamda.com/feed",
+      "region": "fintech",
+      "weight": 8
+    },
+    {
+      "name": "Google News: Gulf startups",
+      "url": "https://news.google.com/rss/search?q=startup+raises+OR+launches+OR+expands+UAE+OR+Dubai+OR+%22Abu+Dhabi%22+OR+Saudi+OR+GCC+when:2d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "fintech",
+      "weight": 9
+    },
+    {
+      "name": "Google News: UAE tourism",
+      "url": "https://news.google.com/rss/search?q=Dubai+OR+%22Abu+Dhabi%22+OR+%22Ras+Al+Khaimah%22+tourism+OR+visitors+OR+attraction+OR+%22new+hotel%22+OR+%22things+to+do%22+when:2d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "entertainment",
+      "weight": 8
+    },
+    {
+      "name": "Google News: Dubai property",
+      "url": "https://news.google.com/rss/search?q=Dubai+OR+%22Abu+Dhabi%22+property+OR+%22real+estate%22+OR+villas+OR+apartments+OR+%22off-plan%22+when:2d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "property",
+      "weight": 9
+    },
+    {
+      "name": "Google News: DLD and developers",
+      "url": "https://news.google.com/rss/search?q=%22Dubai+Land+Department%22+OR+Emaar+OR+Aldar+OR+Damac+OR+Nakheel+OR+Sobha+OR+%22rental+index%22+when:2d&hl=en-AE&gl=AE&ceid=AE:en",
+      "region": "property",
+      "weight": 8
+    },
+    {
+      "name": "Google News AR: عقارات دبي",
+      "url": "https://news.google.com/rss/search?q=%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA+%D8%AF%D8%A8%D9%8A+when:2d&hl=ar&gl=AE&ceid=AE:ar",
+      "region": "property",
+      "weight": 7
+    },
+    {
+      "name": "Google News: World top stories",
+      "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+      "region": "world",
+      "weight": 9
+    },
+    {
+      "name": "Google News: Top stories",
+      "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+      "region": "world",
+      "weight": 8
+    },
+    {
+      "name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/rss",
+      "region": "world",
+      "weight": 8
+    },
+    {
+      "name": "NPR World",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "region": "world",
+      "weight": 7
+    },
+    {
+      "name": "DW World",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "region": "world",
+      "weight": 7
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/rss",
+      "region": "world",
+      "weight": 7
+    },
+    {
+      "name": "UN News",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "region": "world",
+      "weight": 6
+    },
+    {
+      "name": "BBC Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "region": "business",
+      "weight": 7
+    },
+    {
+      "name": "BBC Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "region": "tech",
+      "weight": 7
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "region": "sport",
+      "weight": 6
+    }
+  ]
+}

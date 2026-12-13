@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voom.news/sitemap.xml
+Sitemap: https://voom.news/sitemap-news.xml

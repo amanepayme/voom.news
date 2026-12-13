@@ -1,0 +1,91 @@
+{
+  "id": "sample-gulf-story",
+  "slug": "sample-gulf-story",
+  "story_key": "sample-gulf-story",
+  "category": "gcc",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-13T05:30:59.491Z",
+  "updated_at": "2026-12-13T05:30:59.491Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Example source",
+      "url": "https://example.com"
+    }
+  ],
+  "image": {
+    "file": "/images/2026/12/sample-gulf-story.jpg",
+    "thumb": "/images/2026/12/sample-gulf-story-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Sample placeholder picture",
+    "alt_ar": "صورة تجريبية",
+    "caption": "File photo: Sample caption describing what the picture shows.",
+    "caption_ar": "صورة أرشيفية: وصف تجريبي للصورة.",
+    "credit": "Photographer Name / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/",
+    "provider": "wikimedia"
+  },
+  "en": {
+    "headline": "SAMPLE: A Gulf story card headline for the layout",
+    "dek": "Demo text for a Gulf section card.",
+    "key_points": [
+      "Sample key point one for the demo layout.",
+      "Sample key point two shows how the 30-second box reads.",
+      "Sample key point three closes the summary."
+    ],
+    "what_happened": [
+      "This is placeholder text used to preview the Voom article layout. It is not a real news report.",
+      "A second paragraph shows spacing and typography for longer articles."
+    ],
+    "why_it_matters": [
+      "This section explains the impact on residents and businesses in the UAE and Gulf."
+    ],
+    "whats_next": [
+      "This section explains the next step or date to watch."
+    ],
+    "meta_description": "Sample article used to preview the Voom News layout. Not a real news report.",
+    "keywords": [
+      "sample"
+    ]
+  },
+  "ar": {
+    "headline": "مقال تجريبي لعرض تصميم فووم",
+    "dek": "هذا نص تجريبي لعرض التصميم باللغة العربية وليس خبراً حقيقياً.",
+    "key_points": [
+      "نقطة تجريبية أولى.",
+      "نقطة تجريبية ثانية.",
+      "نقطة تجريبية ثالثة."
+    ],
+    "what_happened": [
+      "نص تجريبي لعرض تصميم المقال."
+    ],
+    "why_it_matters": [
+      "نص تجريبي."
+    ],
+    "whats_next": [
+      "نص تجريبي."
+    ],
+    "meta_description": "Sample article used to preview the Voom News layout. Not a real news report.",
+    "keywords": [
+      "sample"
+    ]
+  },
+  "social": {
+    "x": "",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "whatsapp": ""
+  },
+  "factcheck": {
+    "score": 10,
+    "notes": ""
+  },
+  "breaking": false,
+  "status": "published"
+}

@@ -1,0 +1,117 @@
+{
+  "name": "Voom News",
+  "shortName": "Voom",
+  "nameAr": "فووم نيوز",
+  "tagline": "UAE and world news, fast and clear.",
+  "taglineAr": "أخبار الإمارات والعالم، بسرعة ووضوح.",
+  "url": "https://voom.news",
+  "timezone": "Asia/Dubai",
+  "languages": [
+    "en",
+    "ar"
+  ],
+  "publisher": {
+    "legalName": "Voom News",
+    "email": "newsroom@voom.news",
+    "advertisingEmail": "ads@voom.news",
+    "correctionsEmail": "corrections@voom.news",
+    "foundingDate": "2026-12-12",
+    "address": "Dubai, United Arab Emirates",
+    "mediaLicence": ""
+  },
+  "editorInChief": {
+    "name": "",
+    "bio": ""
+  },
+  "social": {
+    "x": "https://x.com/voomnews",
+    "instagram": "https://instagram.com/voom.news",
+    "facebook": "https://facebook.com/voomnews",
+    "linkedin": "https://linkedin.com/company/voomnews",
+    "tiktok": "https://tiktok.com/@voom.news",
+    "youtube": "https://youtube.com/@voomnews",
+    "telegram": "https://t.me/voomnews",
+    "whatsapp": ""
+  },
+  "monetization": {
+    "adsenseClientId": "",
+    "adSlots": {
+      "top": "",
+      "inArticle": "",
+      "sidebar": ""
+    },
+    "sponsorOfTheDay": null
+  },
+  "analytics": {
+    "ga4Id": "",
+    "plausibleDomain": ""
+  },
+  "newsletter": {
+    "formAction": "",
+    "emailFieldName": "email"
+  },
+  "categories": [
+    {
+      "slug": "uae",
+      "en": "UAE",
+      "ar": "الإمارات"
+    },
+    {
+      "slug": "gcc",
+      "en": "Gulf",
+      "ar": "الخليج"
+    },
+    {
+      "slug": "fintech",
+      "en": "Fintech & Startups",
+      "ar": "التقنية المالية والشركات الناشئة",
+      "featured": true,
+      "blurb": "The startups and fintechs launching, raising and expanding in the UAE and GCC.",
+      "blurbAr": "الشركات الناشئة وشركات التقنية المالية التي تنطلق وتتوسع في الإمارات والخليج.",
+      "editorial": "Voom's home for startups and fintech in the UAE and GCC. Priority: startups entering or launching in the UAE/GCC, funding rounds, new licences (VARA, ADGM, DIFC, central banks), expansions, accelerator cohorts, founders moving to the region, new payment, banking, crypto and remittance products. Introduce each company clearly: what it does, who founded it, who backs it, what it means for users and for other founders. Constructive tone that shows the region's momentum, but strictly factual: no hype, no investment advice, never repeat a company's marketing claims as fact (attribute them)."
+    },
+    {
+      "slug": "entertainment",
+      "en": "Entertainment & Tourism",
+      "ar": "ترفيه وسياحة",
+      "featured": true,
+      "blurb": "Concerts, festivals, attractions and things to do across the UAE and Gulf.",
+      "blurbAr": "حفلات ومهرجانات ووجهات وأنشطة في الإمارات والخليج.",
+      "editorial": "Voom's guide to why people visit and enjoy the UAE and Gulf. Priority: concerts, festivals, film and TV, new attractions, hotels, restaurants and beach clubs opening, seasonal events (Dubai Shopping Festival, Riyadh Season, Abu Dhabi F1, Ramadan and Eid programmes), visitor numbers, new flight routes and visa news for tourists, celebrities visiting. Always include what a visitor needs: dates, venue, ticket prices in Dh if known, how to get there. Warm, inviting tone that shows the destination at its best, but only facts from sources; no gossip about private lives."
+    },
+    {
+      "slug": "property",
+      "en": "Property",
+      "ar": "عقارات",
+      "featured": true,
+      "blurb": "Where and what to buy in Dubai and the UAE: launches, prices, areas and rules.",
+      "blurbAr": "أين وماذا تشتري في دبي والإمارات: المشاريع والأسعار والمناطق والقوانين.",
+      "editorial": "Voom's property section for buyers, residents and investors. Priority: new project launches and handovers, official price and transaction data (Dubai Land Department, DXB Interact, Abu Dhabi DARI), area guides, rental index changes, mortgage and fee rules, Golden Visa property rules, freehold zone changes, infrastructure that lifts an area (metro lines, roads, schools). Buyer-friendly, confident tone about the market's opportunities, grounded in official numbers. Hard rules: no promises or forecasts of returns, no 'guaranteed' yields, never present a developer's claims as fact (attribute them), always mention price, location, handover date and payment plan when known, and note that readers should check the developer and project on the DLD's official register. This is information, not investment advice."
+    },
+    {
+      "slug": "business",
+      "en": "Business",
+      "ar": "اقتصاد"
+    },
+    {
+      "slug": "world",
+      "en": "World",
+      "ar": "العالم"
+    },
+    {
+      "slug": "tech",
+      "en": "Tech",
+      "ar": "تقنية"
+    },
+    {
+      "slug": "sport",
+      "en": "Sport",
+      "ar": "رياضة"
+    },
+    {
+      "slug": "lifestyle",
+      "en": "Life",
+      "ar": "منوعات"
+    }
+  ]
+}

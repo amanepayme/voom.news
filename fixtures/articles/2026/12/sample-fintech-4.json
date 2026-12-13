@@ -1,0 +1,77 @@
+{
+  "id": "sample-fintech-4",
+  "slug": "sample-fintech-4",
+  "story_key": "sample-fintech-4",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-13T03:18:59.491Z",
+  "updated_at": "2026-12-13T03:18:59.491Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Example source",
+      "url": "https://example.com"
+    }
+  ],
+  "en": {
+    "headline": "SAMPLE: A fourth fintech headline without a photo",
+    "dek": "Demo.",
+    "key_points": [
+      "Sample key point one for the demo layout.",
+      "Sample key point two shows how the 30-second box reads.",
+      "Sample key point three closes the summary."
+    ],
+    "what_happened": [
+      "This is placeholder text used to preview the Voom article layout. It is not a real news report.",
+      "A second paragraph shows spacing and typography for longer articles."
+    ],
+    "why_it_matters": [
+      "This section explains the impact on residents and businesses in the UAE and Gulf."
+    ],
+    "whats_next": [
+      "This section explains the next step or date to watch."
+    ],
+    "meta_description": "Sample article used to preview the Voom News layout. Not a real news report.",
+    "keywords": [
+      "sample"
+    ]
+  },
+  "ar": {
+    "headline": "مقال تجريبي لعرض تصميم فووم",
+    "dek": "هذا نص تجريبي لعرض التصميم باللغة العربية وليس خبراً حقيقياً.",
+    "key_points": [
+      "نقطة تجريبية أولى.",
+      "نقطة تجريبية ثانية.",
+      "نقطة تجريبية ثالثة."
+    ],
+    "what_happened": [
+      "نص تجريبي لعرض تصميم المقال."
+    ],
+    "why_it_matters": [
+      "نص تجريبي."
+    ],
+    "whats_next": [
+      "نص تجريبي."
+    ],
+    "meta_description": "Sample article used to preview the Voom News layout. Not a real news report.",
+    "keywords": [
+      "sample"
+    ]
+  },
+  "social": {
+    "x": "",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "whatsapp": ""
+  },
+  "factcheck": {
+    "score": 10,
+    "notes": ""
+  },
+  "breaking": false,
+  "status": "published"
+}
