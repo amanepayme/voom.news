@@ -12,7 +12,12 @@ jobs:
   growth:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out the repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # actions/checkout cannot read SHA-256 repositories, so clone directly.
+          git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
