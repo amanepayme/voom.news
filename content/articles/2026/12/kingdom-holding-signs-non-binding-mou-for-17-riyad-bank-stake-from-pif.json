@@ -89,5 +89,25 @@
     "notes": "Headline copied The National's headline almost word for word ('signs initial pact to buy 17% of Riyad Bank from PIF', more than 8 consecutive words). Rewritten.; Meta description was empty; it must be 140 to 155 characters and include the main keyword.; Keywords list was empty; 5 to 8 keywords are required.; Key point 2 said Kingdom 'could become the largest shareholder' without naming the company. Clarified as Riyad Bank's largest shareholder.; What happened paragraph 2 put the whole paragraph under 'the filing as reported by Arab News', but 'privately negotiated transaction' comes from The National. Attribution fixed.; Why it matters paragraph 1 used The National's 16.87% figure but credited Arab News. Arab News gives 16.865%. Changed to 'about 16.9 per cent', attributed to The National, with the May 2022 purchase date added from the same source.; Why it matters paragraph 2 opened with an unattributed interpretation ('the deal points to a shift in Kingdom's portfolio towards Saudi assets'). Replaced with the attributed fact.; Why it matters paragraph 2 credited the plan to grow domestic holdings in 2026 to The National; the fact sheet sources it to Arab News. Attribution fixed.; What's next wording 'Kingdom said it reported no current material financial impact' was awkward. Reworded to match the fact sheet."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/kingdom-holding-signs-non-binding-mou-for-17-riyad-bank-stake-from-pif.jpg",
+    "thumb": "/images/2026/12/kingdom-holding-signs-non-binding-mou-for-17-riyad-bank-stake-from-pif-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Riyadh's northern skyline at sunset with Kingdom Centre tower and the King Abdullah Financial District towers",
+    "alt_ar": "أفق شمال الرياض عند الغروب مع برج المملكة وأبراج مركز الملك عبدالله المالي",
+    "caption": "File photo: Riyadh's northern skyline, including Kingdom Tower and the King Abdullah Financial District.",
+    "caption_ar": "صورة أرشيفية: أفق شمال الرياض، ومنه برج المملكة ومركز الملك عبدالله المالي.",
+    "credit": "B.alotaby / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Riyadh_North_Skyline_.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Kingdom Centre Riyadh",
+    "Riyadh skyline",
+    "Saudi riyal banknotes"
+  ],
+  "photo_tries": 1
 }

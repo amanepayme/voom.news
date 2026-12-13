@@ -113,5 +113,25 @@
     "notes": "Dek stated the routing and return as fact with no attribution. 'A UAE company's account' could also be read as a UAE-owned company. Rewritten to attribute to reports and keep the wording neutral.; What happened para 1 dated all four outlets to '12 and 13 December'. Only The National and Gulf Business are confirmed as 13 December. Arabian Business's date is not in the fact sheet, and the Khaleej Times date is only approximate. Narrowed to The National's confirmed 13 December date.; Why it matters para 1 opened with an unattributed generalisation ('shows how quickly suspicious transfers can be stopped when banks flag them early'). Reworded to a factual statement tied to this case.; Why it matters para 2: 'follows' could imply a link to Operation Confrontation Ghost that no source states. Changed to 'comes after'.; No defamation or legal risk found. The UAE recipient company is not named and not accused, and nothing goes beyond the fact sheet on arrests or liability. Headline is 72 characters and the meta description is 149 characters, both within limits."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/abu-dhabi-police-freeze-19-7m-stolen-from-paris-firm-within-three-hours.jpg",
+    "thumb": "/images/2026/12/abu-dhabi-police-freeze-19-7m-stolen-from-paris-firm-within-three-hours-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "An Abu Dhabi Police car with flashing lights parked outside a welcome sign for ADNEC at dusk",
+    "alt_ar": "سيارة تابعة لشرطة أبوظبي بأضواء وامضة متوقفة أمام لافتة ترحيب بمركز أدنيك عند الغسق",
+    "caption": "File photo: An Abu Dhabi Police vehicle.",
+    "caption_ar": "صورة أرشيفية: مركبة تابعة لشرطة أبوظبي.",
+    "credit": "Aravind Sivaraj / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:An_Abu_Dhabi_Police_vehicle.JPG",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Abu Dhabi Police",
+    "Abu Dhabi skyline",
+    "euro banknotes"
+  ],
+  "photo_tries": 1
 }

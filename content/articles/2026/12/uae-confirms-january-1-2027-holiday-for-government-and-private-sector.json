@@ -108,5 +108,25 @@
     "notes": "Headline said 'public and private sectors'. The sources cover federal government entities only, and emirate-level arrangements are listed as unknown. Changed to 'government and private sector' (70 characters).; Key point 3 said Saturday workers 'will have a shorter break'. The fact sheet says only that their break will be different and that Gulf News advises them to check their rest-day arrangements. 'Shorter' is an unsupported inference, so it was reworded.; Key point 2 attributed the return date to 'the announcement', but the official statement was not read directly. Changed to attribute it to news reports.; 'Official working hours at federal government entities resume on Monday, January 4' probably mirrors source wording of 8 or more consecutive words. Rephrased in the key points, What happened and What's next.; The 11.25pm Cirque du Soleil time had no time zone. Added GST, per house style for Gulf stories.; In Why it matters, the sentence on weekly rest-day pay was not clearly attributed. Added 'Gulf News said'.; What's next stated the federal return date without attribution. Attribution added.; The meta description repeated 'public' sector. It was rewritten to 147 characters with the main keyword kept.; The quote from the UAE Government Media Office comes from Arabian Business search-result text only, not a fetched article. It is kept because it is attributed, but it should be verified against WAM or the official statement before publication if possible."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/uae-confirms-january-1-2027-holiday-for-government-and-private-sector.jpg",
+    "thumb": "/images/2026/12/uae-confirms-january-1-2027-holiday-for-government-and-private-sector-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Fireworks light up the night sky beside the Burj Al Arab in Dubai during New Year celebrations",
+    "alt_ar": "ألعاب نارية تضيء سماء الليل بجانب برج العرب في دبي خلال احتفالات رأس السنة",
+    "caption": "File photo: New Year fireworks at the Burj Al Arab in Dubai in 2020.",
+    "caption_ar": "صورة أرشيفية: ألعاب نارية احتفالاً برأس السنة عند برج العرب في دبي عام 2020.",
+    "credit": "Bengin Ahmad / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Burj_Al_Arab_Fireworks_2020_New_Year_01.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Dubai New Year fireworks",
+    "Dubai skyline",
+    "calendar"
+  ],
+  "photo_tries": 1
 }

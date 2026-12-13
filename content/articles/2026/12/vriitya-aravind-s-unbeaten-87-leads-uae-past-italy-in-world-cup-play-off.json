@@ -89,5 +89,25 @@
     "notes": "Meta description and keywords were empty; both are required by the Voom format.; 'Keeps the UAE in a strong position' is an unsupported judgement and a forecast, with three matches still to play. Replaced with the factual standing (third, inside the top four).; The Manenti quote was paraphrased as 'left 20 to 30 runs out there by not batting their full overs', which merges two separate quotes into a causal claim he did not make. Rewritten to report both statements accurately.; 'Bowled out for 77 against the hosts' is an inference. The fact sheet names Nepal but never calls them hosts. Changed to 'against Nepal' and added the 142 target.; The eight fours come only from a search snippet (The Sports Encounter). They were jointly attributed to The National, so they are now attributed to The Sports Encounter alone.; Reader-facing wording referred to 'sources' ('No source has given a reason', 'in the sources available'). Rephrased as plain reporting.; The 87 not out from 148 balls was not explicitly attributed in the body. Attribution added.; Remaining fixtures are kept as days only (Tuesday, Friday, Sunday) because exact dates are unconfirmed. This is correct and left unchanged."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/vriitya-aravind-s-unbeaten-87-leads-uae-past-italy-in-world-cup-play-off.jpg",
+    "thumb": "/images/2026/12/vriitya-aravind-s-unbeaten-87-leads-uae-past-italy-in-world-cup-play-off-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Floodlit cricket ground with spectators in the stands at dusk at a stadium in Kathmandu",
+    "alt_ar": "ملعب كريكيت مضاء بالكشافات مع متفرجين في المدرجات عند الغسق في ملعب بكاتماندو",
+    "caption": "File photo: Tribhuvan University International Cricket Stadium in Kathmandu, Nepal.",
+    "caption_ar": "صورة أرشيفية: ملعب جامعة تريبhuvan الدولي للكريكيت في كاتماندو، نيبال.",
+    "credit": "Janak Bhatta / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_International_Cricket_Stadium_(10549).jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Kathmandu cricket stadium",
+    "Nepal Kathmandu",
+    "cricket bat"
+  ],
+  "photo_tries": 1
 }

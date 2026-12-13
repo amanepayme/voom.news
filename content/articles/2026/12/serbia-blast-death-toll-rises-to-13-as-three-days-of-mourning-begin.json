@@ -86,5 +86,25 @@
     "notes": "Meta description was empty; the Voom format requires 140 to 155 characters including the main keyword.; Keywords list was empty; the format requires 5 to 8 search keywords.; What happened, para 1: 'in houses in the immediate vicinity of the factory' copies 9 consecutive words from Mikovic's quote without quotation marks. Rephrased.; What happened, para 3: 'AFP reported 1,727 injured and later nearly 1,800' implies an order of reports. The fact sheet does not establish which came first, so 'later' was removed.; What happened, para 3: the 300 first-wave admissions figure was attributed to Arsenijevic's RTS interview. The fact sheet only ties the 30-years remark to RTS. Split the attribution and rephrased the quote paraphrase.; Why it matters: 'residents described collapsed ceilings and blown-out windows' was wrongly attributed. Only one resident (Jovo Stankovic, to AFP) described windows and ceilings coming down. Blown-out windows come from The Guardian's description of the streets. Re-attributed.; Why it matters: background on the plant (founded 1938, state-owned operator, products) was unattributed. Added Reuters and Al Jazeera.; What's next: 'Officials have not determined the cause' was unattributed. Attributed to Euronews and ABC News Australia. Attributed the urging not to speculate to The Guardian, and the absence of an established foreign link to Al Jazeera.; Key point 3: 'an acting defence minister' was vague. Changed to 'Serbia's acting defence minister'. Titles of caretaker ministers vary by source (acting/outgoing/caretaker) and should be checked before publication.; Note: many facts rest on search extracts or brief summaries (Guardian, Al Jazeera, Euronews, ABC) rather than fully read pages. They are acceptable with attribution, but the toll and injury figures should be rechecked at publication."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/serbia-blast-death-toll-rises-to-13-as-three-days-of-mourning-begin.jpg",
+    "thumb": "/images/2026/12/serbia-blast-death-toll-rises-to-13-as-three-days-of-mourning-begin-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "A street junction in Barič, Serbia, with a blue bus, parked cars, shops and power lines under a clear sky",
+    "alt_ar": "تقاطع شارع في باريتش بصربيا تظهر فيه حافلة زرقاء وسيارات متوقفة ومحلات وأسلاك كهرباء تحت سماء صافية",
+    "caption": "File photo: A street in Barič, near Belgrade, Serbia.",
+    "caption_ar": "صورة أرشيفية: شارع في باريتش قرب بلغراد، صربيا.",
+    "credit": "Dungodung / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bari%C4%8D,_Ulica,_01.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Barič Serbia",
+    "Belgrade",
+    "emergency rescue workers"
+  ],
+  "photo_tries": 1
 }

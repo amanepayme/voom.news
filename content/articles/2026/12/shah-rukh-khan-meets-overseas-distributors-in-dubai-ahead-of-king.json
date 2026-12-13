@@ -88,5 +88,25 @@
     "notes": "Meta description is empty; the format requires 140 to 155 characters including the main keyword.; Keywords list is empty; the format requires 5 to 8 UAE search keywords.; What happened paragraph 2 has four sentences; the format allows 2 to 3. Restructured.; Music by Sachin-Jigar is attributed to Pinkvilla by sentence structure, but the fact sheet sources it to Variety India [3]. Re-attributed.; 'Khan joked' adds interpretation not in the source; the fact sheet only says Khan said it. Changed to neutral wording and attributed to Gulf News.; Several absence claims are stated as fact: 'the producers have not announced it', 'not yet confirmed by the makers', 'have not yet been announced', 'UAE cinema chains have yet to publish showtimes'. The fact sheet only shows that no announcement appears in the sources reviewed, and nothing about cinema chains. Reworded to 'no official announcement has been reported' and 'not yet been reported'.; 'No official statement ... appears in the sources reviewed' exposes internal research wording. Rephrased as 'has been reported'.; The 18 December date for Avengers: Doomsday and Dune: Part Three conflicts with other outlets that say 'a week'. It is now attributed to Gulf News with the conflict noted. Gulf News is about three months old, so these dates may have shifted.; Added the attributed Hindustan Times estimate, via Filmbunch, of the $37m to $40m needed to recover the guarantee. This is a relevant investor angle supported by the fact sheet.; Distributor name (Phars Film vs Phars Films) is unresolved. The draft flags both names, which is acceptable, but the official name should be checked before publishing.; Sourcing caveat: the fact sheet is built from search snippets, not full articles. Three outlets are headline-only. Before publishing, check the full pages and whether the trailer was released on 14 December."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/shah-rukh-khan-meets-overseas-distributors-in-dubai-ahead-of-king.jpg",
+    "thumb": "/images/2026/12/shah-rukh-khan-meets-overseas-distributors-in-dubai-ahead-of-king-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Indoor waterfall with silver diver sculptures inside The Dubai Mall",
+    "alt_ar": "شلال داخلي مع منحوتات فضية لغطاسين داخل دبي مول",
+    "caption": "File photo: The waterfall feature inside The Dubai Mall, Dubai.",
+    "caption_ar": "صورة أرشيفية: الشلال داخل دبي مول في دبي.",
+    "credit": "Ank Kumar / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Water_Fountain_at_The_Dubai_Mall_(Ank_Kumar,_Infosys)_08.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Dubai Mall",
+    "Dubai skyline",
+    "cinema screen"
+  ],
+  "photo_tries": 1
 }

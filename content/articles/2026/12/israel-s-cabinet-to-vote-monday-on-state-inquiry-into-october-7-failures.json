@@ -88,5 +88,11 @@
     "notes": "Meta description and keywords were empty; the Voom format requires a 140 to 155 character meta description and 5 to 8 keywords.; Lapid quote misapplied: the article said Lapid 'called violent settlers \"a criminal and a terrorist\"'. He actually said anyone who attacks Palestinians, burns homes or desecrates mosques and churches is 'a criminal and a terrorist'. The singular quote was attached to a plural noun, which distorts the quote.; Key point 3 said Lapid 'pledged action on Gaza suffering'. The fact sheet only records him calling the suffering a human tragedy, so this overstates the source. The settler violence pledge ('We will put an end to this') is supported.; Why it matters, paragraph 1: the claim about bereaved and hostage families comes from The Times of Israel but was left unattributed, reading as if AFP said it.; Why it matters, paragraph 1: 'would mark a clear break from the Netanyahu era and could assign responsibility for military and political failures over many years' is editorial speculation that no source supports. Replaced with Eisenkot's attributed statement that he wants to find out who was responsible.; Why it matters, paragraph 2: 'Lapid's speech signals that the new government is changing tone abroad' is unattributed analysis. Replaced with Lapid's own attributed words from AFP.; What happened, paragraph 2: the coalition agreement 14-day requirement and the 10 December swearing-in were unattributed. Attributed them to The Times of Israel.; What's next: Netanyahu questioning the government's legitimacy was unattributed. Attributed it to AFP.; Checked and confirmed: the headline is 72 characters, the dek is 28 words, and all other figures, dates and quotes match the fact sheet. The unverified UAE contact with Eisenkot was correctly left out."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image_queries": [
+    "Knesset Jerusalem",
+    "Jerusalem",
+    "government meeting table"
+  ],
+  "photo_tries": 1
 }

@@ -100,5 +100,25 @@
     "notes": "Why it matters: 'busy off-plan launches and a deepening resale market, which can mean more choice but also firmer prices' is unsourced speculation about the market and prices. Removed.; Why it matters: the advice to verify developers on 'the official ADREC register' is not in the fact sheet, and the investment-advice disclaimer adds editorial guidance with no source. Both removed.; Why it matters: 'extend a strong year' is an evaluative framing. Replaced with a factual comparison of the H1 figures.; What happened: 'Ready homes changing hands' assumes resale means ready property. The source says only 'resale homes', and resales can include off-plan units. Changed to 'resale home sales'.; What's next: the claim that the available reports do not include property-type breakdowns is wrong. The fact sheet says the Arabian Business article lists sales by property type, though the figures are not in our summary. Rewritten.; What's next: 'no release date has been announced' is stated as fact, but the fact sheet only says the date is unknown. Changed to 'no release date is known'.; Meta description: 'led by Hudayriyat Island' implies the island led overall growth. It only led off-plan home sales by value. Rewritten (148 characters).; Keywords: 'Abu Dhabi luxury villas sales' is not supported. The source refers to luxury homes and residential deals, not villas. Changed to 'Abu Dhabi luxury homes'.; Projectory weekly figures: the fact sheet warns against comparing them with monthly totals. Added a note that the counting methods differ and named Projectory's stated driver (first-time off-plan registrations).; Sourcing caveat: all November figures rest on a search summary of one Arabian Business article, with no ADREC or WAM confirmation. The article correctly flags this, and it is kept.; Not used, correctly: the unattributed quote and the unexplained '$1.16bn average home sale values' line."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/abu-dhabi-property-sales-hit-dh12-5bn-in-november-homes-up-51.jpg",
+    "thumb": "/images/2026/12/abu-dhabi-property-sales-hit-dh12-5bn-in-november-homes-up-51-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Abu Dhabi's high-rise skyline seen across blue water under a clear sky, with small sailing boats in the foreground",
+    "alt_ar": "أفق أبوظبي بأبراجه الشاهقة يظهر عبر المياه الزرقاء تحت سماء صافية، مع قوارب شراعية صغيرة في المقدمة",
+    "caption": "File photo: Abu Dhabi's skyline, pictured in December 2014.",
+    "caption_ar": "صورة أرشيفية: أفق مدينة أبوظبي، في صورة التُقطت في ديسمبر 2014.",
+    "credit": "Wadiia / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Hudayriyat Island",
+    "Abu Dhabi skyline",
+    "residential towers"
+  ],
+  "photo_tries": 1
 }

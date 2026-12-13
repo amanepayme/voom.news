@@ -93,5 +93,25 @@
     "notes": "Dek says Iran is 'on the agenda'. The fact sheet lists the agenda as unknown, and the administration said the talks would focus on the economy. Iran comes up only in analysts' comments, so the phrase was removed.; Meta description was empty. A 153-character description with the main keyword 'G20 summit' has been added.; Keywords list was empty. Eight UAE-relevant search terms have been added.; Key point 3 used a shortened, non-standard title ('Abu Dhabi Crown Prince Sheikh Khaled bin Mohamed bin Zayed'). It is rewritten with a correct title and now mentions that he acts on behalf of the UAE President.; Key point 3 said the UAE delegation was 'alongside invited Saudi Arabia and Qatar'. This implied joint attendance, and the fact sheet does not say which Saudi or Qatari officials are going. It was rephrased, and the Saudi and Qatari invitations are kept in the body.; Why it matters credited 'their fourth meeting this year' to the White House. That fact comes from The National, so the attribution was corrected.; Why it matters said 'differences remain over... US access to Chinese rare earths'. The source says only that Trump wants to keep access to rare earths. The wording was fixed and attributed to The National.; Why it matters said Israel's absence 'may make this harder'. The source says it is 'likely' to, so the wording was corrected.; The midterm defeat was not attributed. It is now credited to The National and The Guardian, with the supported fact that Democrats take control of Congress in January.; The Reuters and Politico claims come only from headlines in an aggregator that was not fetched. They are now clearly labelled as headlines.; Mar-a-Lago dinner sentence had no explicit attribution. It is now attributed to The National."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/trump-hosts-g20-leaders-in-miami-as-putin-set-to-join-by-video.jpg",
+    "thumb": "/images/2026/12/trump-hosts-g20-leaders-in-miami-as-putin-set-to-join-by-video-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Fountain in a lake beside the 18th green of the Blue Monster golf course, lined with palm trees",
+    "alt_ar": "نافورة في بحيرة بجانب الحفرة الثامنة عشرة في ملعب بلو مونستر للغولف تحيط بها أشجار النخيل",
+    "caption": "File photo: The 18th hole of the Blue Monster course at the Doral golf resort in Miami, Florida.",
+    "caption_ar": "صورة أرشيفية: الحفرة الثامنة عشرة في ملعب بلو مونستر بمنتجع دورال للغولف في ميامي بولاية فلوريدا.",
+    "credit": "Cfmyers / Wikimedia Commons",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DoralGolfResortNovember2010.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Trump Doral Miami",
+    "Miami skyline",
+    "world flags"
+  ],
+  "photo_tries": 1
 }

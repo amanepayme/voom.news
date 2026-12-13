@@ -119,5 +119,25 @@
     "notes": "What happened, paragraph 4 had four sentences; the Voom format allows 2 to 3. It has been restructured into three sentences.; What happened, paragraph 3 said the ships' details 'have not been made public'. The fact sheet only shows they were not in the reports retrieved, so this was softened to 'were not given in the reports available'.; Why it matters opened with an unsourced background claim ('a key route for Gulf oil and shipping') and an unsourced inference about added risk to tankers serving Gulf ports. It was replaced with sourced material and the attributed Investing.com framing.; Kowsari was described only as an 'Iranian lawmaker'. The fact sheet gives his role, so he is now 'a member of Iran's parliamentary national security committee'.; The meta description placed all three tankers 'off Musandam', but the Guards said one was hit in the eastern part of the strait. It was rewritten (150 characters).; Key point 1 used 'hit' with 'since Saturday night', which is ungrammatical. It now reads 'have hit'.; The dek's structure implied all the ships caught fire 'on routes ... including two north of Ghannam Island'. It was reworded to give the second-most-important fact (unauthorised routes and US air escort) cleanly, at 27 words.; The keyword 'Musandam tanker attack' framed the incident as an attack, which goes beyond the Guards' mine claim. It was changed to 'Musandam tankers mines'.; Caveat for publication: every mine fact comes from search excerpts, not full articles, per the fact sheet. The 13 December details should be checked against the full Arab News, Shafaq News and Iran International articles before publishing."
   },
   "breaking": true,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz.jpg",
+    "thumb": "/images/2026/12/iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Sunlight breaking through clouds over dark sea water, with a ship and an offshore platform on the horizon",
+    "alt_ar": "أشعة الشمس تخترق الغيوم فوق مياه البحر، مع سفينة ومنصة بحرية في الأفق",
+    "caption": "File photo: The Strait of Hormuz near Bandar Abbas, Iran.",
+    "caption_ar": "صورة أرشيفية: مضيق هرمز قرب بندر عباس في إيران.",
+    "credit": "Ali khodabakhsh / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D8%AA%D8%A7%D8%A8%D8%B4_%D8%A2%D9%81%D8%AA%D8%A7%D8%A8_%D8%A7%D8%B2_%D8%A8%DB%8C%D9%86_%D8%A7%D8%A8%D8%B1%D9%87%D8%A7_-_panoramio.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Strait of Hormuz",
+    "Musandam",
+    "oil tanker"
+  ],
+  "photo_tries": 1
 }

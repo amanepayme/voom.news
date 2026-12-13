@@ -112,5 +112,25 @@
     "notes": "Key point 2 and the meta-level wording 'the foreign aid authority' implied a specific named body; the sources only say 'the authority responsible for foreign aid', which is unidentified. Fixed.; What happened para 3: the electronic register was attributed to 'WAM and Arabian Business', but the fact sheet sources it to The National, Gulf News and Arabian Business, not WAM. The overseas-approval sentence had no attribution. Both fixed.; What happened para 1: 'Sunday' comes from The National, not WAM. Reattributed. 'Certain provisions' is WAM's wording and is now quoted.; What happened para 4 left out the duty to check that funds go to their stated purpose and said nothing on the source split. WAM alone supports the overseas monitoring duty. Clarified.; Why it matters para 2 linked Gaza and disaster appeals to being 'now subject to prior approval'. The sources do not say these approved drives were affected, and the effective date is unknown. Removed, and the Gaza context is restated as reported by The National.; Why it matters para 1 implied a 'shift towards ongoing project monitoring'. This was partly unattributed interpretation. Reworded to set out what the sources list. The 'strengthen existing disclosure and reporting rules' point is now attributed to The National.; What's next asserted that 'the official announcement did not state' the timing and bodies. Only WAM excerpts were available, so this was changed to 'the reports reviewed'.; What's next said details 'will be set out' in the Executive Regulations. No date or issuance is confirmed, so this was reworded to avoid implying a timeline.; Dek and key point 3 called them 'charities'. The law covers organisations licensed to handle donations, so this was changed to 'organisations' for precision.; Sourcing caveat: WAM, Gulf News, Khaleej Times, Emirates 24|7 and Arabian Business were checked only from search excerpts. The publicity-approval detail (The National only) should be verified against the full WAM text before publication."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/uae-tightens-donation-law-with-new-rules-on-overseas-fundraising.jpg",
+    "thumb": "/images/2026/12/uae-tightens-donation-law-with-new-rules-on-overseas-fundraising-thumb.jpg",
+    "kind": "illustrative",
+    "alt": "Labelled plastic storage boxes of donated clothing, including adult socks, shirts and shorts, on metal shelves",
+    "alt_ar": "صناديق تخزين بلاستيكية تحمل ملصقات وتحتوي على ملابس متبرع بها، منها جوارب وقمصان وسراويل قصيرة للبالغين، على رفوف معدنية",
+    "caption": "Illustrative image: Donated clothing sorted into labelled boxes on shelves.",
+    "caption_ar": "صورة تعبيرية: ملابس متبرع بها مرتبة في صناديق تحمل ملصقات على الرفوف.",
+    "credit": "Unknown author / rawpixel",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://www.rawpixel.com/image/8726369/photo-image-public-domain-2021",
+    "provider": "openverse"
+  },
+  "image_queries": [
+    "UAE Red Crescent",
+    "Abu Dhabi skyline",
+    "charity donation box"
+  ],
+  "photo_tries": 1
 }

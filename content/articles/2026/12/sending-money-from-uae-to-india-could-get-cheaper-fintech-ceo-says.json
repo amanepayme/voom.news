@@ -93,5 +93,25 @@
     "notes": "Misattribution: 'could fall sharply' and the three reasons (digital payments, competition with banks and exchange houses, products beyond remittances) come from Khaleej Times in the fact sheet, not from Nagammy. The draft put them in his mouth in key point 1 and in What happened paragraphs 1 and 2.; Key point 2: 'no official data yet shows fees falling' goes beyond the source. The fact sheet only shows that the article cited no such data. Reworded to say the report cited no official data.; Why it matters: 'the large Indian community in the UAE relies on it to support families at home' is not in the fact sheet. Replaced with Nagammy's attributed claim about expatriate workers and small businesses.; Why it matters: 'Even small fees add up for workers who send money regularly' paraphrases beyond what Nagammy said. Replaced with his actual Dh5 example for workers on 12 to 18 hour shifts.; What's next: 'will launch a programme' overstates the source, which says Wizz Financial 'plans' a programme. Changed to 'plans'.; Dek implied the near-free outcome was specifically for small businesses 'sending money home'. Reworded to separate the forecast from the groups he said could benefit."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/sending-money-from-uae-to-india-could-get-cheaper-fintech-ceo-says.jpg",
+    "thumb": "/images/2026/12/sending-money-from-uae-to-india-could-get-cheaper-fintech-ceo-says-thumb.jpg",
+    "kind": "illustrative",
+    "alt": "Indian 100 and 2,000 rupee banknotes spread on a table",
+    "alt_ar": "أوراق نقدية هندية من فئتي 100 و2000 روبية منثورة على طاولة",
+    "caption": "Illustrative image: Indian 100 and 2,000 rupee banknotes.",
+    "caption_ar": "صورة تعبيرية: أوراق نقدية هندية من فئتي 100 و2000 روبية.",
+    "credit": "Monito - Money Transfer Comparison / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Indian_100_and_2000_rupee_notes_(32190943222).jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Indian rupee notes",
+    "Dubai currency exchange",
+    "mobile banking app"
+  ],
+  "photo_tries": 1
 }

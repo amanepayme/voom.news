@@ -106,5 +106,25 @@
     "notes": "Why it matters: 'Saudi Arabia is one of the busiest destinations from UAE airports, used by business travellers, families and pilgrims heading to Medina' is not in the fact sheet. The effect on Umrah travel to Medina is listed as unknown. Removed.; Why it matters: 'The repeated targeting of the capital is why airlines are reviewing schedules' is an unsupported causal claim. The fact sheet says Khaleej Times does not link Sunday's cancellations to any particular strike, and Sunday's drone was intercepted. Rewritten to say that.; Why it matters: 'attacks on towers in the King Abdullah Financial District that injured people from India, Nepal, Egypt and other countries' is inaccurate. The 19 Nov KAFD attack caused no injuries. Only the 24 Nov attack injured 11 people (Saudis, Indians, Nepalis, Egyptians), and 'other countries' is unsupported. Corrected.; Why it matters: 'may face cancellations at short notice' speculates about future cancellations that the fact sheet lists as unknown. Rephrased as an unknown.; Key point 3: 'Saudi carriers are largely operating normally' overstates the source. Khaleej Times says flights are 'largely operational' and that some were delayed or cancelled. Corrected and attributed.; What's next: 'No airline has said whether flights beyond Sunday will be cancelled' contradicts the Etihad suspension to 31 December mentioned in the same paragraph. Narrowed to flydubai and Air Arabia.; What happened para 4: 'repairs to Kingdom Tower would begin after the attack' misstates Prince Alwaleed's post, which said repair of the major damage begins the next day. Also added that Civil Defense did not name the building, so the Kingdom Tower identification is attributed to him.; What happened para 4 had four sentences, above the 2 to 3 sentence limit. Condensed to three.; 'a Civil Defense spokesperson told Arab News': the fact sheet does not show the spokesperson spoke directly to Arab News. Changed to 'according to a Civil Defense spokesperson cited by Arab News'.; Dek and key point 2 said Etihad halted flights 'to' Riyadh and Dammam. The source says all flights 'between' Abu Dhabi and both cities. Corrected.; Key points lacked attribution. Added Khaleej Times attribution where it fit within the word limit."
   },
   "breaking": true,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/flydubai-and-air-arabia-cancel-saudi-flights-amid-houthi-attacks.jpg",
+    "thumb": "/images/2026/12/flydubai-and-air-arabia-cancel-saudi-flights-amid-houthi-attacks-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "A white flydubai Boeing 737-800 with a blue and orange tail on an airport taxiway",
+    "alt_ar": "طائرة بوينغ 737-800 بيضاء تابعة لفلاي دبي بذيل أزرق وبرتقالي على مدرج مطار",
+    "caption": "File photo: A flydubai Boeing 737-800 aircraft.",
+    "caption_ar": "صورة أرشيفية: طائرة بوينغ 737-800 تابعة لفلاي دبي.",
+    "credit": "Lumikus1 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boeing_737-800,_flydubai,_PRG.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "flydubai aircraft",
+    "Riyadh airport",
+    "airport departures board"
+  ],
+  "photo_tries": 1
 }

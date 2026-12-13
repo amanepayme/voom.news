@@ -122,5 +122,25 @@
     "notes": "Dek: 'at least 30' arrests is an editorial figure. Police said 30, so the police figure is now used. The unattributed 'death to Arabs' chant is now attributed to The Guardian and Haaretz.; Key point 3: the journalist attacks were attributed to Haaretz, but the fact sheet sources them to The Guardian, ABC/AP and Ynet, not Haaretz. The point is rewritten.; Key point 2: the sentence was awkward and implied police used water cannon while making the arrests. It is rephrased.; What happened, para 2: four sentences, over the 2 to 3 sentence limit. It has been tightened.; What happened, para 3: 'cars driven by Arab citizens' changed The Guardian's wording ('Palestinian citizens of Israel'). The original wording is restored, and the journalists' claim is now attributed to AP.; What happened, para 4: the video quote was unattributed and is now credited to The National. Ben-Gvir's quote was paraphrased loosely and is restored to the wording in the fact sheet.; Why it matters: 'Israel's first government without Netanyahu in years' is not in the fact sheet and has been removed.; Why it matters: the 'five-party' coalition description was stated as fact, but the sources disagree. Both The National's and Reuters' descriptions are now given and attributed.; Why it matters: Reuters' line on critics was tied specifically to the 'broken pledges' accusation. Reuters actually says critics call Netanyahu's wider rhetoric against Arab-led parties baseless and racism-stoking. Fixed.; Why it matters: 'The episode points to deepening divisions over the role of Arab citizens in Israeli politics' is unsourced analysis. It is replaced with Eisenkot's sourced remarks to young Arab citizens.; Golan quote was not attributed to a source and is now credited to AP.; What's next: the commission of inquiry claim is now attributed to AP.; Meta description was empty. It is now written at 152 characters with the main keyword."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/netanyahu-vows-struggle-against-new-government-after-tel-aviv-violence.jpg",
+    "thumb": "/images/2026/12/netanyahu-vows-struggle-against-new-government-after-tel-aviv-violence-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Aerial view of the Ayalon Highway and parallel railway running south through Tel Aviv towards high-rise towers",
+    "alt_ar": "منظر جوي لطريق أيالون السريع وسكة الحديد الموازية له باتجاه الجنوب في تل أبيب نحو الأبراج الشاهقة",
+    "caption": "File photo: The Ayalon Highway and Ayalon railway in Tel Aviv, looking south, in June 2023.",
+    "caption_ar": "صورة أرشيفية: طريق أيالون السريع وسكة حديد أيالون في تل أبيب باتجاه الجنوب، يونيو 2023.",
+    "credit": "Chezki Mozes / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ayalon_railway_4.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Ayalon Highway",
+    "Tel Aviv skyline",
+    "Israeli police"
+  ],
+  "photo_tries": 1
 }

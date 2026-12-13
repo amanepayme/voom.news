@@ -121,5 +121,25 @@
     "notes": "Meta description was empty; the Voom format requires 140 to 155 characters including the main keyword.; Dek: 'Hatta's mountain town' is not in the fact sheet. Removed.; Why it matters: 'Hatta's mountains during the cooler months' and 'without... paying for parking' are not supported by the fact sheet. Removed.; Why it matters: 'busy holiday dates ahead' and 'the bus and shuttle network is likely to be the simplest option for many families' are speculation and opinion. Removed.; What happened para 4: the Hatta Festival at Leem Lake dates (11 December to 3 January) come from Eventfaqs Middle East but were unattributed. Attribution added.; What happened para 4: 'the season includes six festivals' was unattributed. Now attributed to Khaleej Times, Gulf News and Eventfaqs.; Dubai Culture needs its full name on first mention: Dubai Culture and Arts Authority.; Frequency conflict not flagged: 'every two hours, 7am to 7pm' (about 7 departures) versus 'more than 14 daily trips' in the 2026 plan. The uncertainty is now stated.; Journey time conflict left out Dubai.news's estimate of about 1.5 hours. Added for completeness.; The Dh2 hop-on, hop-off fare comes only from a travel blog (Holidayys). It is now noted as not confirmed by an official source.; Last-season RTA advice closely mirrored the source wording ('follow road signs and use public transport where possible') and lacked attribution. Rephrased and attributed to Gulf News.; Sourcing caveat: the WAM, Khaleej Times, Gulf News 2026 and Eventfaqs facts were seen only as search excerpts, and the Emirates 24|7 body came from a search copy. Dates, timings and the 11 December RTA announcement should be checked against WAM or the RTA before publishing.; Time Out's details (departure point, launch date, timetable) are about a year old and written for the 2025 season. They are attributed but may be out of date."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/hatta-winter-festival-how-to-get-there-from-dubai-by-bus-for-dh25.jpg",
+    "thumb": "/images/2026/12/hatta-winter-festival-how-to-get-there-from-dubai-by-bus-for-dh25-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Turquoise lake at Hatta Dam surrounded by rugged mountains, with small boats on the water and a floating jetty",
+    "alt_ar": "بحيرة فيروزية في سد حتا تحيط بها جبال وعرة، مع قوارب صغيرة على الماء ورصيف عائم",
+    "caption": "File photo: The lake at Hatta Dam in the UAE, a popular spot for kayaking.",
+    "caption_ar": "صورة أرشيفية: بحيرة سد حتا في دولة الإمارات، وهي وجهة شهيرة لرياضة التجديف بالكاياك.",
+    "credit": "Tms2007 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Picturesque_view_in_Hatta_Dam.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Hatta Dam",
+    "Hatta mountains",
+    "Dubai bus"
+  ],
+  "photo_tries": 1
 }
