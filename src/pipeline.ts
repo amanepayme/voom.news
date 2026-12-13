@@ -150,4 +150,10 @@ function queueSocial(a: Article, isUpdate: boolean) {
   writeState("social-queue", q);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+main().catch((e) => {
+  console.error(e);
+  // Keep a short, secret-free note of the failure with the content so it can be diagnosed later.
+  const err = e as { message?: string; status?: number; name?: string };
+  try { writeState("last-error", { at: new Date().toISOString(), name: err.name, status: err.status, message: String(err.message ?? e).slice(0, 1500) }); } catch { /* ignore */ }
+  process.exit(1);
+});
