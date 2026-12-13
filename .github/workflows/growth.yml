@@ -24,6 +24,7 @@ jobs:
       - run: npm run growth
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID || vars.ANTHROPIC_WORKSPACE_ID }}
       - run: |
           git config user.name "voom-newsroom[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

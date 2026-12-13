@@ -1,6 +1,0 @@
-{
-  "at": "2026-12-13T14:46:48.334Z",
-  "name": "BadRequestError",
-  "status": 400,
-  "message": "400 This API key is not scoped to a workspace, so this request must include the anthropic-workspace-id header with the ID of the workspace to use. Add the header, or use an API key that is scoped to a workspace. (request_id: req_011ChyuZBT2UXjkGrX3Ckzv8, path: /v1/messages, type: invalid_request_error)"
-}

@@ -2,7 +2,9 @@ import Anthropic from "@anthropic-ai/sdk";
 import { newsroom } from "./config.js";
 
 // Reads ANTHROPIC_API_KEY from the environment (a GitHub Actions secret in production).
-export const client = new Anthropic();
+// Keys that are not scoped to a workspace also need ANTHROPIC_WORKSPACE_ID.
+const workspaceId = process.env.ANTHROPIC_WORKSPACE_ID?.trim();
+export const client = new Anthropic(workspaceId ? { defaultHeaders: { "anthropic-workspace-id": workspaceId } } : {});
 
 type Effort = "low" | "medium" | "high" | "xhigh" | "max";
 

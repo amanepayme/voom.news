@@ -54,6 +54,7 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID || vars.ANTHROPIC_WORKSPACE_ID }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PUSH_MORNING: ${{ contains(github.event.head_commit.message, '[edition:morning]') }}
           PUSH_UPDATE: ${{ contains(github.event.head_commit.message, '[edition:update]') }}
