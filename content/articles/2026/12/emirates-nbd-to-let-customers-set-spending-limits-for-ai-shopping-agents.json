@@ -1,0 +1,113 @@
+{
+  "id": "c139c2254d97",
+  "slug": "emirates-nbd-to-let-customers-set-spending-limits-for-ai-shopping-agents",
+  "image_queries": [
+    "Emirates NBD",
+    "Dubai skyline",
+    "smartphone payment"
+  ],
+  "photo_tries": 2,
+  "story_key": "emirates-nbd-ai-shopping-limits-passkeys",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-14T08:25:25.119Z",
+  "updated_at": "2026-12-14T08:25:25.119Z",
+  "updates": [],
+  "sources": [],
+  "en": {
+    "headline": "Emirates NBD to let customers set spending limits for AI shopping agents",
+    "dek": "The bank's ENBD X app will also add payment passkeys that replace SMS codes with fingerprint or face checks, though no rollout date or fees have been given.",
+    "key_points": [
+      "Emirates NBD says ENBD X customers will be able to set monthly and per-purchase limits for AI agents that shop for them.",
+      "Payment passkeys use phone fingerprint or face recognition instead of SMS one-time codes and passwords to confirm online card payments.",
+      "The bank says it is the first in the region to offer these features, but no rollout date or fees have been given."
+    ],
+    "what_happened": [
+      "Emirates NBD announced on 14 December that it is launching agentic commerce, meaning shopping carried out by AI agents, along with payment passkeys, according to WAM. The bank says it is the first in the region to switch on these features. WAM, tbreak and Bankygate reported the claim, which has not been independently verified.",
+      "The tools sit inside the bank's ENBD X mobile app, in what it calls an Agentic Control Centre. According to tbreak and WAM, cardholders will be able to view and manage the AI agents linked to their cards. They can also track what those agents buy and set both monthly and per-purchase spending limits.",
+      "Payment passkeys confirm a payment by pairing tokenisation, which swaps card details for a substitute code, with the fingerprint or face recognition already on a customer's phone, WAM and Al Bayan reported. Al Bayan and Fintechgate said the bank describes itself as the first in the region to let customers create passkeys for Visa and Mastercard credit cards. Tbreak said it was not told a rollout date or any fees.",
+      "The launch comes after Visa started its Agentic Ready programme in the UAE on 20 May 2026, according to Ledgers.ae. The programme had nine participants, including Emirates NBD, ADCB, Mashreq, Wio and Tabby. Separately, around August the bank signed a partnership with the Dh1 billion Dubai Future District Fund (DFDF) to find and pilot fintech and AI solutions, according to an Emirates NBD press release reported at the time; the 14 December reports seen by Voom did not link that deal to this launch."
+    ],
+    "why_it_matters": [
+      "For Emirates NBD cardholders, the change would give more direct control if they let AI tools make purchases, with caps on how much an agent can spend each month or per order. Passkeys would also remove the wait for an SMS code at online checkout. Fintechgate said the bank expects passkeys to reduce fraud risk and speed up payments.",
+      "Several details remain unclear, including whether debit cards are covered, which AI agents or platforms can connect, and who is liable if an agent makes an unwanted purchase. The bank said it is helping shape \"a secure, customer-led future for digital commerce in the UAE and the wider region\", according to tbreak. A separate Emirates NBD report projects the UAE fintech market growing from $3.16 billion in 2024 to $5.71 billion by 2029, Fintech News Middle East reported."
+    ],
+    "whats_next": [
+      "Customers should watch for Emirates NBD to confirm when the features go live in ENBD X, whether all cardholders are eligible, whether debit cards are included and whether any fees apply. It is also not yet clear whether the Central Bank of the UAE will comment, or whether any pilots linked to the DFDF partnership have been announced."
+    ],
+    "meta_description": "Emirates NBD adds AI shopping agent spending limits and payment passkeys to its ENBD X app, replacing SMS codes with fingerprint or face checks.",
+    "keywords": [
+      "Emirates NBD",
+      "ENBD X app",
+      "Emirates NBD passkeys",
+      "AI shopping agents UAE",
+      "agentic commerce UAE",
+      "payment passkeys UAE",
+      "Visa Agentic Ready UAE",
+      "SMS OTP replacement UAE"
+    ]
+  },
+  "ar": {
+    "headline": "الإمارات دبي الوطني يتيح تحديد سقوف إنفاق لوكلاء التسوق بالذكاء الاصطناعي",
+    "dek": "سيضيف تطبيق ENBD X التابع للبنك أيضاً مفاتيح مرور للدفع تستبدل رموز الرسائل النصية بالتحقق عبر البصمة أو الوجه، من دون الإعلان عن موعد للإطلاق أو أي رسوم.",
+    "key_points": [
+      "يقول بنك الإمارات دبي الوطني إن عملاء ENBD X سيتمكنون من تحديد سقوف شهرية ولكل عملية شراء لوكلاء الذكاء الاصطناعي الذين يتسوقون نيابة عنهم.",
+      "تعتمد مفاتيح مرور الدفع على بصمة الإصبع أو التعرف على الوجه في الهاتف بدلاً من رموز التحقق النصية وكلمات المرور لتأكيد الدفع الإلكتروني بالبطاقات.",
+      "يقول البنك إنه الأول في المنطقة الذي يقدم هذه الخصائص، لكن لم يُعلن عن موعد للإطلاق أو أي رسوم."
+    ],
+    "what_happened": [
+      "أعلن بنك الإمارات دبي الوطني في 14 ديسمبر إطلاق خدمة التجارة الوكيلة، أي التسوق الذي ينفذه وكلاء الذكاء الاصطناعي، إلى جانب مفاتيح مرور الدفع، وفقاً لوكالة أنباء الإمارات (وام). ويقول البنك إنه أول بنك في المنطقة يفعّل هذه الخصائص، وهو ادعاء نقلته وام وموقعا tbreak وBankygate ولم يتم التحقق منه بشكل مستقل.",
+      "وتتوفر هذه الأدوات داخل تطبيق ENBD X للهاتف المحمول، ضمن ما يسميه البنك «مركز التحكم الوكيلي». وبحسب tbreak ووام، سيتمكن حاملو البطاقات من عرض وكلاء الذكاء الاصطناعي المرتبطين ببطاقاتهم وإدارتهم، إضافة إلى متابعة مشترياتهم وتحديد سقوف إنفاق شهرية وأخرى لكل عملية شراء.",
+      "وتؤكد مفاتيح مرور الدفع العملية من خلال الجمع بين الترميز، الذي يستبدل بيانات البطاقة برمز بديل، وخاصية بصمة الإصبع أو التعرف على الوجه الموجودة أصلاً في هاتف العميل، بحسب ما أوردته وام وصحيفة البيان. وذكرت البيان وموقع Fintechgate أن البنك يصف نفسه بأنه الأول في المنطقة الذي يتيح للعملاء إنشاء مفاتيح مرور لبطاقات فيزا وماستركارد الائتمانية، فيما قال موقع tbreak إنه لم يُبلَّغ بموعد للإطلاق أو بأي رسوم.",
+      "ويأتي الإطلاق بعد أن بدأت فيزا برنامج «Agentic Ready» في الإمارات في 20 مايو 2026، وفقاً لموقع Ledgers.ae، وضم البرنامج تسعة مشاركين، من بينهم الإمارات دبي الوطني وبنك أبوظبي التجاري والمشرق وWio وتابي. وفي سياق منفصل، وقّع البنك نحو أغسطس شراكة مع صندوق منطقة دبي للمستقبل (DFDF) البالغة قيمته مليار درهم، لاستكشاف حلول التكنولوجيا المالية والذكاء الاصطناعي وتجربتها، بحسب بيان صحفي للبنك نُشر حينها؛ ولم تربط تقارير 14 ديسمبر التي اطلعت عليها «Voom» بين تلك الصفقة وهذا الإطلاق."
+    ],
+    "why_it_matters": [
+      "بالنسبة لحاملي بطاقات الإمارات دبي الوطني، يمنح هذا التغيير تحكماً مباشراً أكبر في حال سمحوا لأدوات الذكاء الاصطناعي بإجراء مشتريات، مع سقوف لما يمكن للوكيل إنفاقه شهرياً أو في كل طلب. كما ستلغي مفاتيح المرور انتظار رمز الرسالة النصية عند الدفع الإلكتروني، وقال موقع Fintechgate إن البنك يتوقع أن تسهم مفاتيح المرور في خفض مخاطر الاحتيال وتسريع عمليات الدفع.",
+      "ولا تزال تفاصيل عدة غير واضحة، منها ما إذا كانت بطاقات الخصم مشمولة، وأي وكلاء أو منصات ذكاء اصطناعي يمكن ربطها، ومن يتحمل المسؤولية إذا أجرى الوكيل عملية شراء غير مرغوب فيها. وقال البنك إنه يسهم في صياغة «مستقبل آمن يقوده العملاء للتجارة الرقمية في الإمارات والمنطقة»، بحسب tbreak. ويتوقع تقرير منفصل صادر عن الإمارات دبي الوطني أن ينمو سوق التكنولوجيا المالية في الإمارات من 3.16 مليار دولار في 2024 إلى 5.71 مليار دولار بحلول 2029، وفقاً لموقع Fintech News Middle East."
+    ],
+    "whats_next": [
+      "ينبغي للعملاء ترقب إعلان الإمارات دبي الوطني عن موعد تفعيل الخصائص في تطبيق ENBD X، وما إذا كانت متاحة لجميع حاملي البطاقات، وما إذا كانت تشمل بطاقات الخصم، وما إذا كانت ستُفرض أي رسوم. كما لم يتضح بعد ما إذا كان مصرف الإمارات العربية المتحدة المركزي سيعلّق على الخطوة، أو ما إذا أُعلن عن أي تجارب مرتبطة بالشراكة مع صندوق منطقة دبي للمستقبل."
+    ],
+    "meta_description": "الإمارات دبي الوطني يضيف سقوف إنفاق لوكلاء التسوق بالذكاء الاصطناعي ومفاتيح مرور الدفع في تطبيق ENBD X بدلاً من رموز الرسائل النصية عبر البصمة والوجه.",
+    "keywords": [
+      "الإمارات دبي الوطني",
+      "تطبيق ENBD X",
+      "مفاتيح المرور الإمارات دبي الوطني",
+      "التسوق بالذكاء الاصطناعي الإمارات",
+      "التجارة الوكيلة الإمارات",
+      "الدفع بالبصمة الإمارات",
+      "بديل رمز التحقق OTP",
+      "فيزا Agentic Ready الإمارات"
+    ]
+  },
+  "social": {
+    "x": "",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "whatsapp": ""
+  },
+  "factcheck": {
+    "score": 8,
+    "notes": "Meta description and keywords were empty; both have been added.; Key point 1 said customers 'can now' set limits, and the headline 'lets customers' implied the features are live. Tbreak said no rollout date was given. Both have been reworded to the future tense.; What's next said other Agentic Ready participants 'may follow with their own agent-payment tools'. No source supports this. It has been removed.; What's next said DFDF pilots or startups 'have yet to be named'. The fact sheet lists this as unknown, not confirmed. It has been reworded so it no longer states this as fact.; The DFDF deal was dated 'in August' as if the date were confirmed. The fact sheet only shows coverage about four months old and lists the signing date as unknown. It has been hedged to 'around August', attributed to coverage at the time.; Paragraph 4 combined the Visa programme and the DFDF background in one long sentence. It has been split for readability, and the attribution to the press release kept.; Unrelated to the article text: the fact sheet was built from search extracts only. Before publishing, check the 'customer-led future' quote and the Visa programme details against the full tbreak, WAM and Ledgers.ae articles."
+  },
+  "breaking": false,
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/emirates-nbd-to-let-customers-set-spending-limits-for-ai-shopping-agents.jpg",
+    "thumb": "/images/2026/12/emirates-nbd-to-let-customers-set-spending-limits-for-ai-shopping-agents-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "An Emirates NBD branch building on a road in Riyadh, seen across a median with palm trees",
+    "alt_ar": "مبنى أحد فروع بنك الإمارات دبي الوطني على طريق في الرياض، يظهر خلف جزيرة وسطية بها أشجار نخيل",
+    "caption": "File photo: An Emirates NBD branch on the Eastern Ring Road in Riyadh, Saudi Arabia.",
+    "caption_ar": "صورة أرشيفية: أحد فروع بنك الإمارات دبي الوطني على الطريق الدائري الشرقي في الرياض بالمملكة العربية السعودية.",
+    "credit": "موسى / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%8C_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C_%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A.jpg",
+    "provider": "wikimedia"
+  }
+}

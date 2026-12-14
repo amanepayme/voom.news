@@ -1,5 +1,152 @@
 [
   {
+    "at": "2026-12-14T08:32:10.961Z",
+    "slug": "emirates-nbd-to-let-customers-set-spending-limits-for-ai-shopping-agents",
+    "queries": [
+      "Emirates NBD",
+      "Dubai skyline",
+      "smartphone payment"
+    ],
+    "found": {
+      "wikimedia": 20
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"بنك الإمارات دبي الوطني، الرياض، الدائري.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T08:30:10.382Z",
+    "slug": "indian-buyers-to-lead-overseas-demand-for-dubai-homes-in-2027-says-fam",
+    "queries": [
+      "Dubai Marina",
+      "Dubai skyline",
+      "apartment building"
+    ],
+    "found": {
+      "wikimedia": 21
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Marina Skyline.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-14T08:29:39.900Z",
+    "slug": "qatar-central-bank-adds-recurring-payments-to-qpay-gateway",
+    "queries": [
+      "Qatar Central Bank",
+      "Doha skyline",
+      "card payment"
+    ],
+    "found": {
+      "wikimedia": 20,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"Credit card payment, shopping\" (CC0)"
+  },
+  {
+    "at": "2026-12-14T08:29:39.027Z",
+    "slug": "k-pop-group-enhypen-to-play-first-middle-east-solo-concert-in-abu-dhabi",
+    "queries": [
+      "Etihad Arena",
+      "Abu Dhabi skyline",
+      "concert crowd"
+    ],
+    "found": {
+      "wikimedia": 20,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"SexBomb Girls performing in Abu Dhabi in 2026.jpg\" (CC0)"
+  },
+  {
+    "at": "2026-12-14T08:27:54.026Z",
+    "slug": "dubai-frame-plans-its-biggest-new-year-s-eve-show-with-36-lasers",
+    "queries": [
+      "Dubai Frame",
+      "Zabeel Park",
+      "fireworks"
+    ],
+    "found": {
+      "wikimedia": 17,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"190410 Dubai Frame.jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-14T08:25:45.863Z",
+    "slug": "emirates-nbd-to-let-customers-set-spending-limits-for-ai-shopping-agents",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-14T08:25:44.700Z",
+    "slug": "abu-dhabi-s-zayed-national-museum-wins-top-prix-versailles-museum-prize",
+    "queries": [
+      "Zayed National Museum",
+      "Abu Dhabi",
+      "falcon"
+    ],
+    "found": {
+      "wikimedia": 18
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Zayed National Museum, Abu Dhabi, UAE.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T08:23:34.982Z",
+    "slug": "ukrainian-strike-on-russia-s-taganrog-kills-14-rostov-governor-says",
+    "queries": [
+      "Taganrog",
+      "Rostov-on-Don",
+      "military drone"
+    ],
+    "found": {
+      "wikimedia": 23
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Taganrog DSC01594 2575.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T08:23:18.562Z",
+    "slug": "dubai-international-expects-7-million-passengers-in-december",
+    "queries": [
+      "Dubai International Airport",
+      "Dubai skyline",
+      "airport terminal"
+    ],
+    "found": {
+      "wikimedia": 19
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai International Airport - 2024-10-24 - Andy Mabbett - 54.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T08:20:56.213Z",
+    "slug": "meta-outage-hits-whatsapp-and-instagram-in-uae-before-gradual-return",
+    "queries": [
+      "Meta logo",
+      "Dubai skyline",
+      "smartphone apps"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Meta HQ 2023.png\" (CC BY-SA 4.0)"
+  },
+  {
     "at": "2026-12-14T04:17:50.371Z",
     "slug": "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
     "queries": [

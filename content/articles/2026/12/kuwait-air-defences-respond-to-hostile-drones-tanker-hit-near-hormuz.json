@@ -15,84 +15,124 @@
     "OM"
   ],
   "published_at": "2026-12-14T04:02:10.009Z",
-  "updated_at": "2026-12-14T04:02:10.009Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-14T08:20:55.109Z",
+  "updates": [
+    {
+      "at": "2026-12-14T08:20:55.109Z",
+      "note": "Kuwait's foreign ministry has now directly blamed Iran for the drone attack, Iraq has condemned it, and UKMTO has released the tanker strike's time and location."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/kuwait-calls-iranian-drone-attack-dangerous-escalation-3016381"
+    },
+    {
+      "name": "The New Region",
+      "url": "https://thenewregion.com/posts/7391"
+    },
+    {
+      "name": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    },
+    {
+      "name": "AP via KSAT",
+      "url": "https://www.ksat.com/news/2026/12/14/iran-claims-a-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/"
+    },
+    {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/world/2026/12/14/iran-hits-kuwait-with-drone-strike-gulf-nation-condemns-dangerous-escalation/247165"
+    },
+    {
+      "name": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-near-omans-coast-causing-fire-maritime-watchdog/4157756"
+    },
+    {
+      "name": "investingLive",
+      "url": "https://investinglive.com/commodities/ukmto-says-tanker-struck-by-projectile-and-set-alight-off-oman-as-it-left-strait-of-hormuz/"
+    },
+    {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+    }
+  ],
   "en": {
-    "headline": "Kuwait air defences respond to hostile drones; tanker hit near Hormuz",
-    "dek": "The Kuwaiti army did not say where the drones came from, while Iran's Revolutionary Guards claimed a strike on Ali Al Salem air base that remains unverified.",
+    "headline": "Kuwait blames Iran for drone attack; Iraq condemns, tanker hit off Oman",
+    "dek": "Kuwait's foreign ministry called Monday's dawn drone attack a dangerous escalation after Iran's Revolutionary Guards said they targeted Ali Al Salem Air Base, used by the US military.",
     "key_points": [
-      "Kuwait's army said its air defences were responding to hostile drone attacks early on Monday, 14 December 2026.",
-      "The army said any explosions heard were from interceptions, and outlets reported no casualties or damage in Kuwait.",
-      "UKMTO said an unidentified projectile hit a tanker leaving the Strait of Hormuz the same day, starting a fire with no casualties reported."
+      "Kuwait's foreign ministry blamed Iran for a dawn drone attack on Monday, 14 December, calling it a dangerous escalation.",
+      "Iran's IRGC said it targeted a US drone command centre at Ali Al Salem Air Base, a claim not independently verified.",
+      "Iraq condemned the attack, while UKMTO said a projectile set a tanker on fire off Oman's Musandam Peninsula."
     ],
     "what_happened": [
-      "Kuwait's air defences were responding to \"hostile\" drone attacks on Monday morning, 14 December, the General Staff of the Kuwait Army said in a statement posted on its X account. The army did not say where the drones came from, and Khaleej Times put the response at about 6am GST. Iran International said Kuwait last announced interceptions on 18 November, while Khaleej Times described Monday's response as the first in more than two weeks.",
-      "The General Staff said any explosions heard across the country were caused by air defence systems intercepting hostile targets, according to Times Kuwait, Arab Times and Siasat. Arab News noted the army did not specify whether the drones had been intercepted. The army urged citizens and residents to follow safety instructions from the relevant authorities, and Arab News, Times Kuwait, Arab Times and Siasat reported no casualties or damage.",
-      "Separately, Iranian state media carried a statement from the Islamic Revolutionary Guard Corps (IRGC) claiming it had used missiles and drones to destroy a US drone communications and control centre at Ali Al Salem Air Base in Kuwait. The claim has not been independently verified, and no source shows Kuwait or the US responding to it. The IRGC also warned that further violations of Iranian airspace would draw a stronger response, according to Newsquawk.",
-      "On the same day, UKMTO, the British maritime security agency, said an unidentified projectile struck a tanker on its starboard side about 20km north-east of Limah, Oman, as it sailed out of the Strait of Hormuz. The strike started a fire on board, but no casualties were reported, according to Arab News, which said it was not immediately clear whether the incident was linked to claims made by Iran."
+      "Kuwait's foreign ministry has condemned a drone attack at dawn on Monday, 14 December, and directly blamed Iran, according to a statement on its X account reported by Arab News and Iran International. \"The continuation of these attacks constitutes a dangerous escalation that threatens regional security and stability and undermines diplomatic efforts aimed at de-escalation and reducing tensions,\" the ministry said. In Arabic, it described the attack as a flagrant violation of Kuwait's sovereignty and a direct threat to its security, according to Arab News.",
+      "Iran International reported that Kuwait accused Iran of violating international law, the UN Charter and UN Security Council Resolution 2817, and its headline said Kuwait reserves the right to self-defence. The Kuwaiti army said on X that its air defences were \"responding to hostile drone threats\" and that any explosions heard were the result of interceptions, without saying where the drones came from. Kuwait has not confirmed any damage or casualties.",
+      "Iran's state news agency IRNA reported that the Islamic Revolutionary Guard Corps (IRGC) used drones and missiles against a communications centre guiding US drones at Ali Al Salem Air Base, according to Arab News. AP, which describes the base as used by the US military, cited IRNA as saying the IRGC called the target a \"radio command-and-control center for American drones supporting oil smuggling\". Accounts differ: Iran International said the IRGC claimed it destroyed the centre in a strike on Sunday, while Kuwait says the attack came at dawn on Monday and mentions only drones.",
+      "Iraq condemned the attack on Monday and rejected \"all forms of aggression\" threatening Kuwait's security and stability, The New Region reported, adding that Iraqi Prime Minister Ali al-Zaidi left Baghdad the same day for an official visit to Kuwait, according to his office. Separately, UKMTO said a tanker leaving the Strait of Hormuz was hit on its starboard side by an unknown projectile at 00:05 GMT (04:05 GST), about 11 nautical miles (roughly 20km) north-east of Limah, causing a fire on board, with no casualties reported, according to Anadolu Agency and investingLive."
     ],
     "why_it_matters": [
-      "For residents of Kuwait, the army's statement means explosions heard overhead may come from air defence interceptions, and the army has asked people to follow instructions from the relevant authorities. No source has reported any disruption to flights at Kuwait International Airport or wider Gulf airspace.",
-      "According to Arab News, the incidents come amid the war that began with US and Israeli strikes on Iran in February 2026, during which Tehran has tried to restrict traffic through the Strait of Hormuz. The strait carries a large share of the world's traded oil and liquefied natural gas, and Arab News says the conflict has raised concerns over energy supplies, shipping costs and the security of commercial ships in the Gulf."
+      "Arab News described Monday's incident as the first Iranian drone attack on Kuwait since a strike in late November that killed two Italian nationals, which Kuwait blamed on Iran and Tehran denied. The New Region reported that the attack came a day after Iran warned it could respond against countries from which recent US attacks had been launched. It also reported that earlier in December an Iranian lawmaker said Tehran had warned Gulf countries, including Iraq, that \"everywhere within their borders\" would become legitimate targets if attacks on Iran came from their territory. For residents of Kuwait, which Arab News says hosts several US military bases, the army has said any explosions heard may be air defences intercepting hostile targets.",
+      "The tanker strike came during a war that began with US-Israeli strikes on Iran in late February, according to Arab News; Anadolu Agency puts the date at 28 February. UKMTO said the environmental impact was unknown and told vessels in transit to take care and report anything suspicious while authorities investigate. investingLive called the UKMTO notice the first independent report of an attack after a day of competing claims from Tehran and Washington."
     ],
     "whats_next": [
-      "Watch for any further statement from Kuwait's Ministry of Defence or the state news agency KUNA on how many drones were involved, where they came from and whether all were intercepted. Kuwait and the US have yet to address the IRGC's Ali Al Salem claim, and UKMTO has not named the tanker hit off Limah or said what fired the projectile."
+      "Watch for whether Prime Minister al-Zaidi's visit to Kuwait goes ahead and what is discussed, and whether Kuwait takes diplomatic steps such as summoning Iran's envoy, as it did after the November strike. Kuwait has not given figures for drones launched or intercepted, no US government or military comment has been reported, and UKMTO has yet to name the tanker or say what hit it."
     ],
-    "meta_description": "Kuwait air defences responded to hostile drone attacks on 14 December as Iran's IRGC claimed an unverified strike and a tanker was hit near Hormuz.",
+    "meta_description": "Kuwait blames Iran for a drone attack it calls a dangerous escalation, as the IRGC claims it targeted Ali Al Salem Air Base and Iraq condemns the strike.",
     "keywords": [
       "Kuwait drone attack",
-      "Kuwait air defences",
-      "Kuwait explosions today",
+      "Kuwait Iran attack",
       "Ali Al Salem air base",
+      "Kuwait foreign ministry Iran",
+      "Iraq condemns Kuwait attack",
+      "tanker hit off Oman",
       "Strait of Hormuz tanker",
-      "UKMTO Hormuz",
-      "Iran war Gulf"
+      "UKMTO Musandam"
     ]
   },
   "ar": {
-    "headline": "الدفاعات الجوية الكويتية تتصدى لمسيّرات معادية وإصابة ناقلة قرب هرمز",
-    "dek": "لم يحدد الجيش الكويتي مصدر الطائرات المسيّرة، فيما أعلن الحرس الثوري الإيراني استهداف قاعدة علي السالم الجوية، وهو ادعاء لم يتم التحقق منه بعد.",
+    "headline": "الكويت تحمّل إيران مسؤولية هجوم بمسيّرات والعراق يدين وناقلة تُصاب قبالة عُمان",
+    "dek": "وصفت وزارة الخارجية الكويتية هجوم المسيّرات فجر الاثنين بأنه تصعيد خطير، بعدما أعلن الحرس الثوري الإيراني استهداف قاعدة علي السالم الجوية التي يستخدمها الجيش الأمريكي.",
     "key_points": [
-      "أعلن الجيش الكويتي أن دفاعاته الجوية تتعامل مع هجمات بطائرات مسيّرة معادية صباح الاثنين 14 ديسمبر 2026.",
-      "أكد الجيش أن أي أصوات انفجارات ناجمة عن عمليات اعتراض، ولم تُسجّل وسائل الإعلام أي إصابات أو أضرار في الكويت.",
-      "أفادت هيئة UKMTO بأن مقذوفاً مجهولاً أصاب ناقلة لدى خروجها من مضيق هرمز في اليوم نفسه، ما أدى إلى اندلاع حريق دون إصابات."
+      "حمّلت وزارة الخارجية الكويتية إيران مسؤولية هجوم بطائرات مسيّرة فجر الاثنين 14 ديسمبر، ووصفته بأنه تصعيد خطير.",
+      "قال الحرس الثوري الإيراني إنه استهدف مركز قيادة للمسيّرات الأمريكية في قاعدة علي السالم الجوية، وهو ادعاء لم يُتحقق منه بشكل مستقل.",
+      "أدان العراق الهجوم، فيما أفادت هيئة UKMTO بأن مقذوفاً أشعل حريقاً في ناقلة قبالة شبه جزيرة مسندم العُمانية."
     ],
     "what_happened": [
-      "أعلنت رئاسة الأركان العامة للجيش الكويتي، في بيان نشرته عبر حسابها على منصة إكس، أن الدفاعات الجوية تتعامل مع هجمات بطائرات مسيّرة \"معادية\" صباح يوم الاثنين 14 ديسمبر، من دون أن تحدد مصدر هذه الطائرات. وذكرت صحيفة خليج تايمز أن عملية التصدي جرت نحو الساعة 6 صباحاً بتوقيت الخليج، فيما أشارت قناة إيران إنترناشونال إلى أن آخر إعلان كويتي عن عمليات اعتراض كان في 18 نوفمبر، بينما وصفت خليج تايمز تصدي الاثنين بأنه الأول منذ أكثر من أسبوعين.",
-      "وأوضحت رئاسة الأركان أن أي أصوات انفجارات سُمعت في أنحاء البلاد ناتجة عن اعتراض منظومات الدفاع الجوي لأهداف معادية، بحسب تايمز كويت وعرب تايمز وسياست. ولفتت صحيفة عرب نيوز إلى أن الجيش لم يوضح ما إذا كانت المسيّرات قد اعتُرضت. ودعا الجيش المواطنين والمقيمين إلى الالتزام بتعليمات السلامة الصادرة عن الجهات المختصة، فيما أفادت عرب نيوز وتايمز كويت وعرب تايمز وسياست بعدم وقوع إصابات أو أضرار.",
-      "وفي سياق منفصل، بثت وسائل الإعلام الرسمية الإيرانية بياناً للحرس الثوري الإيراني ادعى فيه أنه استخدم صواريخ وطائرات مسيّرة لتدمير مركز أمريكي للاتصالات والتحكم بالطائرات المسيّرة في قاعدة علي السالم الجوية في الكويت. ولم يتم التحقق من هذا الادعاء بشكل مستقل، ولا تُظهر أي من المصادر رداً كويتياً أو أمريكياً عليه. كما حذّر الحرس الثوري من أن أي انتهاكات أخرى للأجواء الإيرانية ستُقابل برد أقوى، وفقاً لموقع نيوزسكواك.",
-      "وفي اليوم ذاته، أعلنت هيئة عمليات التجارة البحرية البريطانية (UKMTO) أن مقذوفاً مجهولاً أصاب ناقلة في جانبها الأيمن على بعد نحو 20 كيلومتراً شمال شرق ليما في سلطنة عُمان، أثناء خروجها من مضيق هرمز. وأدت الإصابة إلى اندلاع حريق على متن الناقلة دون الإبلاغ عن إصابات، بحسب عرب نيوز التي أشارت إلى أنه لم يتضح على الفور ما إذا كانت الحادثة مرتبطة بادعاءات إيران."
+      "أدانت وزارة الخارجية الكويتية هجوماً بطائرات مسيّرة وقع فجر الاثنين 14 ديسمبر، وحمّلت إيران مسؤوليته مباشرة، وفق بيان نشرته على حسابها في منصة إكس ونقلته صحيفة عرب نيوز وقناة إيران إنترناشونال. وقالت الوزارة إن \"استمرار هذه الاعتداءات يشكل تصعيداً خطيراً يهدد أمن المنطقة واستقرارها ويقوّض الجهود الدبلوماسية الرامية إلى خفض التصعيد وتخفيف التوترات\". ووصفت الوزارة في بيانها بالعربية الهجوم بأنه انتهاك صارخ لسيادة الكويت وتهديد مباشر لأمنها، بحسب عرب نيوز.",
+      "وذكرت إيران إنترناشونال أن الكويت اتهمت إيران بانتهاك القانون الدولي وميثاق الأمم المتحدة وقرار مجلس الأمن الدولي رقم 2817، وأشارت في عنوانها إلى أن الكويت تحتفظ بحق الدفاع عن النفس. من جهته، قال الجيش الكويتي عبر منصة إكس إن دفاعاته الجوية \"تتعامل مع تهديدات طائرات مسيّرة معادية\"، وإن أي انفجارات تُسمع ناتجة عن عمليات الاعتراض، من دون أن يحدد مصدر المسيّرات. ولم تؤكد الكويت وقوع أي أضرار أو إصابات.",
+      "وأفادت وكالة الأنباء الإيرانية الرسمية (إرنا) بأن الحرس الثوري الإيراني استخدم طائرات مسيّرة وصواريخ ضد مركز اتصالات يوجّه المسيّرات الأمريكية في قاعدة علي السالم الجوية، بحسب عرب نيوز. ونقلت وكالة أسوشيتد برس، التي تصف القاعدة بأنها يستخدمها الجيش الأمريكي، عن إرنا أن الحرس الثوري وصف الهدف بأنه \"مركز قيادة وتحكم لاسلكي للمسيّرات الأمريكية الداعمة لتهريب النفط\". وتتباين الروايات، إذ ذكرت إيران إنترناشونال أن الحرس الثوري أعلن تدمير المركز في ضربة يوم الأحد، بينما تقول الكويت إن الهجوم وقع فجر الاثنين وتشير إلى مسيّرات فقط.",
+      "وأدان العراق الهجوم يوم الاثنين، ورفض \"جميع أشكال الاعتداء\" التي تهدد أمن الكويت واستقرارها، وفق ما أورده موقع ذا نيو ريجن، الذي أضاف أن رئيس الوزراء العراقي علي الزيدي غادر بغداد في اليوم نفسه في زيارة رسمية إلى الكويت، بحسب مكتبه. وفي سياق منفصل، قالت هيئة عمليات التجارة البحرية البريطانية (UKMTO) إن ناقلة كانت تغادر مضيق هرمز أُصيبت في جانبها الأيمن بمقذوف مجهول عند الساعة 00:05 بتوقيت غرينتش (04:05 بتوقيت الإمارات)، على بعد نحو 11 ميلاً بحرياً (قرابة 20 كيلومتراً) شمال شرقي ليما، ما أدى إلى اندلاع حريق على متنها، من دون الإبلاغ عن إصابات، وفق وكالة الأناضول وموقع investingLive."
     ],
     "why_it_matters": [
-      "بالنسبة للمقيمين في الكويت، يعني بيان الجيش أن الانفجارات المسموعة في الأجواء قد تكون ناجمة عن عمليات اعتراض الدفاع الجوي، وقد دعا الجيش السكان إلى اتباع تعليمات الجهات المختصة. ولم يُبلغ أي مصدر عن تعطّل في الرحلات بمطار الكويت الدولي أو في الأجواء الخليجية عموماً.",
-      "وبحسب عرب نيوز، تأتي هذه الحوادث في ظل الحرب التي اندلعت إثر ضربات أمريكية وإسرائيلية على إيران في فبراير 2026، والتي سعت طهران خلالها إلى تقييد حركة الملاحة عبر مضيق هرمز. ويمر عبر المضيق جزء كبير من تجارة النفط والغاز الطبيعي المسال عالمياً، وتقول عرب نيوز إن النزاع أثار مخاوف بشأن إمدادات الطاقة وتكاليف الشحن وأمن السفن التجارية في الخليج."
+      "وصفت عرب نيوز حادثة الاثنين بأنها أول هجوم إيراني بالمسيّرات على الكويت منذ ضربة أواخر نوفمبر أودت بحياة مواطنَين إيطاليَّين، حمّلت الكويت إيران مسؤوليتها ونفتها طهران. وذكر موقع ذا نيو ريجن أن الهجوم جاء بعد يوم من تحذير إيران من أنها قد ترد على الدول التي انطلقت منها الهجمات الأمريكية الأخيرة، كما أفاد بأن نائباً إيرانياً قال في وقت سابق من ديسمبر إن طهران حذرت دول الخليج، ومنها العراق، من أن \"كل مكان داخل حدودها\" سيصبح هدفاً مشروعاً إذا انطلقت هجمات على إيران من أراضيها. وبالنسبة للمقيمين في الكويت، التي تستضيف عدة قواعد عسكرية أمريكية بحسب عرب نيوز، أوضح الجيش أن أي انفجارات تُسمع قد تكون ناتجة عن اعتراض الدفاعات الجوية لأهداف معادية.",
+      "وجاءت إصابة الناقلة في ظل حرب اندلعت بضربات أمريكية إسرائيلية على إيران أواخر فبراير، وفق عرب نيوز، فيما تحدد وكالة الأناضول تاريخها في 28 فبراير. وقالت هيئة UKMTO إن الأثر البيئي غير معروف، ودعت السفن العابرة إلى توخي الحذر والإبلاغ عن أي نشاط مريب ريثما تحقق السلطات في الحادث. ووصف موقع investingLive إشعار الهيئة بأنه أول تقرير مستقل عن هجوم بعد يوم من الروايات المتضاربة بين طهران وواشنطن."
     ],
     "whats_next": [
-      "يُترقب صدور أي بيان إضافي من وزارة الدفاع الكويتية أو وكالة الأنباء الكويتية (كونا) بشأن عدد المسيّرات ومصدرها وما إذا كانت جميعها قد اعتُرضت. ولم تعلّق الكويت والولايات المتحدة بعد على ادعاء الحرس الثوري بشأن قاعدة علي السالم، كما لم تكشف هيئة UKMTO عن اسم الناقلة المستهدفة قبالة ليما أو الجهة التي أطلقت المقذوف."
+      "تتجه الأنظار إلى ما إذا كانت زيارة رئيس الوزراء العراقي علي الزيدي إلى الكويت ستمضي قدماً وما ستتناوله من ملفات، وإلى ما إذا كانت الكويت ستتخذ خطوات دبلوماسية مثل استدعاء المبعوث الإيراني، كما فعلت بعد ضربة نوفمبر. ولم تعلن الكويت أعداد المسيّرات التي أُطلقت أو اعتُرضت، ولم يُنقل أي تعليق من الحكومة أو الجيش الأمريكي، كما لم تكشف هيئة UKMTO بعد اسم الناقلة أو طبيعة المقذوف الذي أصابها."
     ],
-    "meta_description": "الدفاعات الجوية الكويتية تتصدى لهجمات بمسيّرات معادية في 14 ديسمبر، والحرس الثوري يدّعي استهداف قاعدة علي السالم، وإصابة ناقلة قرب مضيق هرمز.",
+    "meta_description": "الكويت تحمّل إيران مسؤولية هجوم بالمسيّرات وتصفه بالتصعيد الخطير، والحرس الثوري يعلن استهداف قاعدة علي السالم، والعراق يدين، وإصابة ناقلة قبالة مسندم.",
     "keywords": [
       "هجوم مسيرات الكويت",
-      "الدفاعات الجوية الكويتية",
-      "انفجارات الكويت اليوم",
-      "قاعدة علي السالم الجوية",
-      "ناقلة مضيق هرمز",
-      "الحرس الثوري الكويت",
-      "حرب إيران الخليج"
+      "الكويت إيران",
+      "قاعدة علي السالم",
+      "الخارجية الكويتية إيران",
+      "العراق يدين الهجوم على الكويت",
+      "ناقلة نفط مسندم",
+      "مضيق هرمز ناقلة",
+      "الحرس الثوري الكويت"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "Kuwait's foreign ministry blames Iran for a dawn drone attack, calling it a 'dangerous escalation'. The IRGC says it targeted Ali Al Salem Air Base. Iraq condemns; a tanker is hit off Oman. #Kuwait #Iran",
+    "telegram": "🚨 Kuwait blames Iran for Monday's dawn drone attack, calling it a dangerous escalation.\nIran's IRGC says it targeted a US drone centre at Ali Al Salem Air Base; Iraq condemns.\nUKMTO: tanker set on fire by a projectile off Oman's Musandam, no casualties reported.",
+    "facebook": "Kuwait's foreign ministry has blamed Iran for a drone attack at dawn on Monday, calling it a dangerous escalation, after Iran's Revolutionary Guards said they targeted Ali Al Salem Air Base. Iraq has condemned the attack. Separately, a tanker leaving the Strait of Hormuz caught fire after being hit by an unknown projectile off Oman.",
+    "instagram": "Kuwait names Iran over Monday's drone attack.\n🇰🇼 Foreign ministry calls it a 'dangerous escalation'\n🎯 IRGC says it targeted Ali Al Salem Air Base\n🛢️ Tanker set on fire by a projectile off Oman\nFull story: link in bio\n#Kuwait #Iran #Iraq #StraitOfHormuz #GulfNews",
+    "linkedin": "Kuwait's foreign ministry has formally blamed Iran for a dawn drone attack on Monday, saying it undermines diplomatic efforts to reduce tensions, after the IRGC claimed it targeted a US drone facility at Ali Al Salem Air Base. Iraq condemned the attack as its prime minister set off for an official visit to Kuwait. On the same day, UKMTO reported a tanker struck and set alight after leaving the Strait of Hormuz, with environmental impact unknown. The developments raise fresh security questions for Gulf shipping and energy flows.",
+    "whatsapp": "Kuwait blames Iran for dawn drone attack as IRGC claims Ali Al Salem strike and Iraq condemns.\nWhy it matters: it is the first such attack on Kuwait since November, and a tanker was also hit off Oman."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Meta description and keywords were empty; the Voom format requires both.; Key point 3 had no attribution for the tanker strike. It is now attributed to UKMTO, and 'causing no casualties' is changed to 'no casualties reported'.; 'Which matches Gulf Standard Time based on when the statement was first reported' was the fact sheet compiler's own arithmetic, presented as fact. It is replaced with 'about 6am GST, according to Khaleej Times', as the fact sheet advises.; 'The army did not say ... how many there were' is not directly sourced. The number of drones is listed only as unknown, so it now sits in What's next as an open question.; The full name 'UK Maritime Trade Operations' does not appear in the fact sheet. It is replaced with the fact sheet's own description, 'the British maritime security agency'.; 'Stopped Iranian attacks' did not match the source. It now reads 'intercepted Iranian attacks', called a violation of sovereignty, per Iran International.; What happened paragraph 4 mixed the 18 November gap with the unrelated tanker story. The gap moves to paragraph 1, and paragraph 4 now covers only the tanker, with Arab News's caveat that any link to Iran's claims was unclear.; Why it matters said 'authorities have asked'. It was the army that urged people to follow instructions from the relevant authorities, and this is corrected.; The war background in Why it matters is now attributed to Arab News from the start of the paragraph."
+    "notes": "'The army urged citizens and residents to follow safety instructions' is not in the fact sheet. Removed.; 'Carries a large share of the world's traded oil and liquefied natural gas' (Strait of Hormuz) is not in the fact sheet. Removed.; 'Where Tehran has tried to restrict traffic during the war' is not in the fact sheet. Removed.; The war start date of '28 February' was unattributed. Arab News says late February and Anadolu gives 28 February, so both are now attributed.; 'The US has not commented on the IRGC claim' overstates the sources. US comment is only listed as unknown. Reworded to 'no US government or military comment has been reported'.; 'Earlier, the Kuwaiti army said...' implies a timing order that the fact sheet does not support. 'Earlier' removed.; 'Kuwait reserves the right to self-defence' comes from Iran International's headline, not a direct Kuwaiti statement. Now attributed to that headline.; The lawmaker's warning was paraphrased loosely as 'Gulf states hosting such attacks' and its attribution to The New Region was ambiguous. Rewritten to match the fact sheet, with clear attribution.; The body never attributed the description of Ali Al Salem as 'used by the US military', which comes from AP. Attribution added.; The army's explosions line was embellished with 'overhead'. Aligned with the army's wording."
   },
   "breaking": true,
   "status": "published",

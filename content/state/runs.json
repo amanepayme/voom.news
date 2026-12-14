@@ -1,5 +1,35 @@
 [
   {
+    "started_at": "2026-12-14T08:17:22.777Z",
+    "edition": "update",
+    "wire_items": 406,
+    "published": [
+      "meta-outage-hits-whatsapp-and-instagram-in-uae-before-gradual-return",
+      "dubai-international-expects-7-million-passengers-in-december",
+      "ukrainian-strike-on-russia-s-taganrog-kills-14-rostov-governor-says",
+      "emirates-nbd-to-let-customers-set-spending-limits-for-ai-shopping-agents",
+      "abu-dhabi-s-zayed-national-museum-wins-top-prix-versailles-museum-prize",
+      "dubai-frame-plans-its-biggest-new-year-s-eve-show-with-36-lasers",
+      "k-pop-group-enhypen-to-play-first-middle-east-solo-concert-in-abu-dhabi",
+      "qatar-central-bank-adds-recurring-payments-to-qpay-gateway",
+      "indian-buyers-to-lead-overseas-demand-for-dubai-homes-in-2027-says-fam"
+    ],
+    "updated": [
+      "earthquake-in-china-s-gansu-province-kills-at-least-39-injures-88",
+      "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
+      "netanyahu-vows-struggle-against-new-government-after-tel-aviv-violence",
+      "microsoft-azure-outage-disrupts-indigo-forcing-flight-cancellations",
+      "uae-sends-water-aid-to-tuvalu-and-el-nino-relief-to-latin-america"
+    ],
+    "held": [
+      {
+        "story": "st-regis-residences-financial-center-road-handover",
+        "reason": "fact-check score 6: Core claim is unverified. The handover and sell-out rest only on an unread Zawya headline and summary. The fact sheet asks for confirmation with Refine before anything is written, so the corrected version should be held until the Zawya text or Refine's press release is obtained.; Dek and key point 2 said 'The developer says'. No statement from Refine has been seen; the sell-out claim comes from Zawya's headline. Re-attributed to Zawya.; Dek said listings disagree on 'who built it'. The conflict is over the developer; Propsearch names General Construction Company as main contractor. Changed to 'who developed it'.; Unit mix stated as one-bedroom to five-bedroom penthouses without noting that the same Propsearch page also lists two- and three-bedrooms plus duplexes. Conflict added.; Adventz Group 'or' Zuari Infraworld SJM Properties wrongly implied two separate claims. Both names come from the same listings. Reworded, and added that Refine's relationship to these firms is unknown.; Why it matters said 'owners receive concierge and hotel booking services'. Propsearch says residents get these services and owners additionally get Bonvoy status. Corrected.; Key point 3 gave buyer advice that is not in the sources. Replaced with the key verification caveat (Voom has not seen the announcement) and the unit-mix conflict.; Listing handover dates come from snippets that are months or years old. Added that context.; Data oddity for desk to check. The Propsearch page says 'Updated 15 Nov 2026' but lists transactions dated 25 and 26 Nov 2026.; Data oddity for desk to check. The dxboffplan snippet is about 1,357 days old yet cites 2026 resales.; Meta description was empty. Written at 153 characters."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-14T03:58:39.879Z",
     "edition": "morning",
     "wire_items": 843,

@@ -14,84 +14,122 @@
     "US"
   ],
   "published_at": "2026-12-14T04:04:38.855Z",
-  "updated_at": "2026-12-14T04:04:38.855Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-14T08:25:26.673Z",
+  "updates": [
+    {
+      "at": "2026-12-14T08:25:26.673Z",
+      "note": "Microsoft now says the Azure outage is broadly mitigated, and the IndiGo figure is updated to about 1,100 flights disrupted, made up of more than 230 cancellations and about 870 delays."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gulf Business",
+      "url": "https://gulfbusiness.com/en/2026/aviation/microsoft-azure-outage-indigo-flight-cancellations-india/"
+    },
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+    },
+    {
+      "name": "News.az (citing Reuters)",
+      "url": "https://news.az/news/over-1-100-indigo-flights-hit-by-delays-cancellations-due-to-microsoft-service-outage"
+    },
+    {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-indigo-cancels-flights-amid-microsoft-services-outage"
+    },
+    {
+      "name": "Invezz",
+      "url": "https://invezz.com/news/2026/12/14/microsoft-azure-outage-today-flight-cancellations/"
+    },
+    {
+      "name": "3News",
+      "url": "https://3news.com/tech/microsoft-azure-outage-indigo-flights"
+    },
+    {
+      "name": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/en/azure-storage-outage-indigo-flights-cancelled"
+    },
+    {
+      "name": "The Traveler",
+      "url": "https://www.thetraveler.org/microsoft-azure-outage-triggers-mass-indigo-cancellations-at-hyderabad/"
+    }
+  ],
   "en": {
-    "headline": "Microsoft Azure outage disrupts IndiGo, forcing flight cancellations",
-    "dek": "A fault in Microsoft's cloud storage spread to at least 12 services in most regions, disrupting IndiGo's booking systems before the airline said they were working again.",
+    "headline": "Microsoft outage disrupts about 1,100 IndiGo flights in India",
+    "dek": "Microsoft says the Azure Storage outage behind the disruption is now broadly mitigated after about 11 hours, while IndiGo says its systems are working and services are stabilising.",
     "key_points": [
-      "A Microsoft Azure Storage fault that began on 13 December affected cloud services in every Azure region except China.",
-      "India's largest airline, IndiGo, cancelled and rescheduled flights after the outage disrupted its reservation systems, with media reporting more than 250 cancellations.",
-      "IndiGo says its systems are back up, Reuters reported, and affected passengers can choose a full refund or free rescheduling on the same route."
+      "IndiGo cancelled more than 230 flights and delayed about 870 on Monday, FlightAware data cited by Reuters shows.",
+      "Microsoft says the multi-region Azure Storage outage is broadly mitigated, with most recovery completed by 08:30 GST on 14 December.",
+      "Reports have not said whether any Gulf routes were affected, but travellers flying IndiGo between the Gulf and India should check their bookings."
     ],
     "what_happened": [
-      "A problem in part of Microsoft's Azure Storage infrastructure began at about 17:30 UTC on Sunday 13 December, according to Microsoft's Azure status page, which listed the issue as affecting storage across multiple regions. That was about 21:30 GST. An earlier version of the status page put the start at 18:00 UTC, SmartScope reported.",
-      "Microsoft said a host agent called RDAgent, which runs the servers behind Azure Storage, was shutting down unexpectedly or failing to start, leaving affected servers unable to handle storage requests. Neowin and a summary of a report by The Register said Microsoft linked the fault to memory corruption. Because many Azure services rely on storage, at least 12 dependent services went offline, according to the summary of The Register's report, with Cyber Security News and other outlets naming virtual machines, Azure SQL Database, MySQL and Key Vault among them.",
-      "IndiGo, India's largest airline, cancelled and rescheduled flights across its network after the outage hit its reservation and online systems, The Traveler reported. Reported totals differ: a CNBC headline said hundreds of flights, an NDTV headline said more than 250, and The Traveler said more than 260. Voom News has not seen a final figure from IndiGo.",
-      "IndiGo has since said its systems are working again, according to a Reuters headline. Microsoft said engineers had found a way to repair the agent without rebooting servers, and at 01:31 UTC on 14 December it reported that about 80% of affected virtual machines had recovered."
+      "A Microsoft Azure Storage outage disrupted about 1,100 IndiGo flights in India on Monday 14 December, with more than 230 cancelled and about 870 delayed, according to FlightAware data cited by Reuters. India's Ministry of Civil Aviation said on X that about 12% of IndiGo's scheduled flights that day were cancelled, and that it was coordinating with airports, IndiGo and other airlines to help passengers.",
+      "Microsoft now says the multi-region outage is broadly mitigated and that the vast majority of affected resources have recovered, ShiftDelete.Net reported. According to ShiftDelete.Net, Microsoft's status history lists incident YG6T-SK8 from 17:30 UTC on Sunday to 04:30 UTC on Monday, or 21:30 to 08:30 GST; 3News put the start at about 17:20 GMT. Gulf Business, citing Microsoft's incident report, said the outage lasted about 11 hours, and Gulf Business and Invezz reported that Microsoft had ruled out a cyberattack.",
+      "IndiGo said at 20:33 GMT on Sunday that a global Microsoft service outage was causing intermittent faults in some of its systems, 3News reported. At 6:55am India time on Monday, the airline said on X that its systems were up and its services were progressively stabilising, according to Bloomberg.",
+      "Reported cancellation totals vary and appear to have risen through the day. CNBC put the figure at more than 250, citing IndiGo's website; Invezz counted at least 292 by 10:18 local time; and ShiftDelete.Net said IndiGo's official cancellation page listed 293 domestic flights for 14 December. The Traveler reported dozens of cancellations at Hyderabad's Rajiv Gandhi International Airport."
     ],
     "why_it_matters": [
-      "The incident shows how a fault in one layer of a major cloud platform can spread to airlines and other businesses that depend on it. Microsoft said only part of its storage infrastructure was affected, that customer data was not at risk and that it had found no evidence of a cybersecurity incident. An NDTV headline said businesses were also hit.",
-      "IndiGo passengers whose flights were cancelled can take a full refund or rebook free of charge on the same route, according to The Traveler. No source so far says whether any IndiGo flights between the UAE and India were affected, so travellers should check their booking status directly with the airline."
+      "The outage shows how a fault at one cloud provider can force widespread flight cancellations at a major airline during the busy year-end travel season, when Gulf Business said passengers were left stranded at airports. According to The Traveler and Invezz, IndiGo passengers with cancelled flights can take a full refund or rebook free of charge, subject to seats on other IndiGo services.",
+      "For South Asian residents of the UAE and the Gulf, no report has said whether any IndiGo flights between the Gulf and India were cancelled or delayed; the official list cited by ShiftDelete.Net covers domestic flights. Only IndiGo has publicly said it was hit, according to 3News, and CNBC said the wider effect on aviation remains unclear. Travellers should check their booking status directly with the airline."
     ],
     "whats_next": [
-      "Microsoft said some storage clusters need manual recovery, which could take longer, and that database services were improving as the fix spread to more groups of storage servers. A summary of The Register's report said Microsoft expected full recovery to take at least three hours and that two US regions were healthy again, though it is unclear when that estimate was made. Watch for Microsoft to declare the outage resolved and publish any post-incident review, and for IndiGo or India's aviation regulator to confirm the final number of cancelled flights and the deadline for refunds and rebooking."
+      "The Traveler expects some IndiGo disruption to continue through at least the rest of 14 December as the airline clears rebookings. Microsoft said it is still investigating the exact change that corrupted the agent's memory and that a preliminary review is due within 72 hours of full mitigation, 3News reported. Watch for Microsoft to declare the incident fully resolved, for IndiGo to give a final count of affected flights and passengers, and for any word on whether its 15 December schedule is affected."
     ],
-    "meta_description": "Microsoft Azure outage disrupted IndiGo's booking systems, forcing flight cancellations, as a storage fault knocked services offline in most regions.",
+    "meta_description": "Microsoft Azure outage disrupted about 1,100 IndiGo flights in India: over 230 cancelled, about 870 delayed. Microsoft says the fault is broadly mitigated.",
     "keywords": [
-      "Microsoft Azure outage",
-      "Azure down",
       "IndiGo flights cancelled",
-      "IndiGo refund",
-      "IndiGo rebooking",
+      "Microsoft Azure outage",
       "IndiGo flight status",
+      "IndiGo refund",
+      "Azure down",
+      "IndiGo Dubai India flights",
       "Microsoft outage today"
     ]
   },
   "ar": {
-    "headline": "عطل في مايكروسوفت أزور يربك إنديغو ويؤدي إلى إلغاء رحلات",
-    "dek": "امتد خلل في خدمات التخزين السحابي لدى مايكروسوفت إلى 12 خدمة على الأقل في معظم المناطق، وعطّل أنظمة الحجز لدى إنديغو قبل أن تعلن الشركة عودتها للعمل.",
+    "headline": "عطل لدى مايكروسوفت يربك نحو 1,100 رحلة لطيران إنديغو في الهند",
+    "dek": "أعلنت مايكروسوفت احتواء عطل خدمة Azure Storage المسبب للاضطراب على نطاق واسع بعد نحو 11 ساعة، فيما أكدت إنديغو أن أنظمتها تعمل وأن خدماتها تستقر تدريجياً.",
     "key_points": [
-      "بدأ عطل في خدمة Azure Storage التابعة لمايكروسوفت في 13 ديسمبر، وطال الخدمات السحابية في جميع مناطق أزور باستثناء الصين.",
-      "ألغت إنديغو، أكبر شركة طيران في الهند، رحلات وأعادت جدولة أخرى بعد تعطل أنظمة الحجز، فيما أفادت وسائل إعلام بإلغاء أكثر من 250 رحلة.",
-      "أعلنت إنديغو عودة أنظمتها للعمل بحسب رويترز، ويمكن للمسافرين المتضررين اختيار استرداد كامل المبلغ أو إعادة الحجز مجاناً على المسار نفسه."
+      "ألغت إنديغو أكثر من 230 رحلة وأخّرت نحو 870 أخرى يوم الاثنين، وفق بيانات FlightAware التي نقلتها رويترز.",
+      "تقول مايكروسوفت إن عطل Azure Storage متعدد المناطق احتُوي على نطاق واسع، واكتمل معظم التعافي بحلول 08:30 بتوقيت الإمارات في 14 ديسمبر.",
+      "لم تذكر التقارير ما إذا تأثرت أي رحلات خليجية، لكن على المسافرين مع إنديغو بين الخليج والهند التحقق من حجوزاتهم."
     ],
     "what_happened": [
-      "بدأت مشكلة في جزء من البنية التحتية لخدمة Azure Storage التابعة لمايكروسوفت نحو الساعة 17:30 بالتوقيت العالمي المنسق يوم الأحد 13 ديسمبر، أي نحو الساعة 21:30 بتوقيت الإمارات، وفق صفحة حالة خدمات أزور التي أشارت إلى أن الخلل أثّر في التخزين عبر مناطق متعددة. وذكر موقع SmartScope أن نسخة سابقة من صفحة الحالة حددت بداية العطل عند الساعة 18:00 بالتوقيت العالمي المنسق.",
-      "وأوضحت مايكروسوفت أن برنامجاً وسيطاً يُعرف باسم RDAgent، يشغّل الخوادم التي تقوم عليها خدمة Azure Storage، كان يتوقف بشكل مفاجئ أو يتعذر تشغيله، ما جعل الخوادم المتأثرة عاجزة عن معالجة طلبات التخزين. وأفاد موقع Neowin وملخص لتقرير نشره موقع The Register بأن مايكروسوفت ربطت العطل بتلف في الذاكرة. ونظراً لاعتماد كثير من خدمات أزور على التخزين، توقفت 12 خدمة تابعة على الأقل وفق ملخص تقرير The Register، فيما ذكر موقع Cyber Security News ومنافذ أخرى من بينها الأجهزة الافتراضية وقاعدة بيانات Azure SQL وMySQL وKey Vault.",
-      "وألغت إنديغو، أكبر شركة طيران في الهند، رحلات وأعادت جدولة أخرى عبر شبكتها بعدما أصاب العطل أنظمة الحجز والأنظمة الإلكترونية لديها، بحسب موقع The Traveler. وتتباين الأرقام المعلنة؛ إذ تحدث عنوان لشبكة CNBC عن مئات الرحلات، وعنوان لقناة NDTV عن أكثر من 250 رحلة، فيما ذكر The Traveler أكثر من 260 رحلة. ولم تطّلع Voom News على رقم نهائي من إنديغو.",
-      "وأعلنت إنديغو لاحقاً أن أنظمتها عادت للعمل، وفق عنوان لوكالة رويترز. وقالت مايكروسوفت إن مهندسيها توصلوا إلى طريقة لإصلاح البرنامج الوسيط دون إعادة تشغيل الخوادم، وأفادت عند الساعة 01:31 بالتوقيت العالمي المنسق يوم 14 ديسمبر بتعافي نحو 80% من الأجهزة الافتراضية المتأثرة."
+      "تسبب عطل في خدمة Azure Storage التابعة لمايكروسوفت في اضطراب نحو 1,100 رحلة لشركة إنديغو في الهند يوم الاثنين 14 ديسمبر، بينها أكثر من 230 رحلة ملغاة ونحو 870 رحلة متأخرة، بحسب بيانات FlightAware التي أوردتها رويترز. وذكرت وزارة الطيران المدني الهندية عبر منصة إكس أن نحو 12% من رحلات إنديغو المجدولة في ذلك اليوم أُلغيت، وأنها تنسق مع المطارات وإنديغو وشركات الطيران الأخرى لمساعدة المسافرين.",
+      "وتقول مايكروسوفت الآن إن العطل متعدد المناطق احتُوي على نطاق واسع، وإن الغالبية العظمى من الموارد المتأثرة تعافت، وفق ما أورده موقع ShiftDelete.Net. وبحسب الموقع، يُظهر سجل الحالة لدى مايكروسوفت الحادثة YG6T-SK8 من الساعة 17:30 بالتوقيت العالمي المنسق يوم الأحد حتى 04:30 يوم الاثنين، أي من 21:30 إلى 08:30 بتوقيت الإمارات، في حين حدد موقع 3News بدايتها عند نحو 17:20 بتوقيت غرينتش. ونقلت مجلة Gulf Business عن تقرير الحادثة الصادر عن مايكروسوفت أن العطل استمر نحو 11 ساعة، وأفادت Gulf Business وInvezz بأن مايكروسوفت استبعدت وقوع هجوم إلكتروني.",
+      "وأعلنت إنديغو عند الساعة 20:33 بتوقيت غرينتش يوم الأحد أن عطلاً عالمياً في خدمات مايكروسوفت يسبب أعطالاً متقطعة في بعض أنظمتها، بحسب 3News. وفي الساعة 6:55 صباحاً بتوقيت الهند يوم الاثنين، قالت الشركة عبر إكس إن أنظمتها عادت للعمل وإن خدماتها تستقر تدريجياً، وفق بلومبرغ.",
+      "وتتفاوت أرقام الإلغاء المعلنة ويبدو أنها ارتفعت على مدار اليوم؛ إذ قدّرتها CNBC بأكثر من 250 رحلة استناداً إلى موقع إنديغو، فيما أحصى Invezz ما لا يقل عن 292 رحلة حتى الساعة 10:18 بالتوقيت المحلي، وذكر ShiftDelete.Net أن صفحة الإلغاءات الرسمية لإنديغو أدرجت 293 رحلة داخلية ليوم 14 ديسمبر. وأفاد موقع The Traveler بإلغاء عشرات الرحلات في مطار راجيف غاندي الدولي في حيدر أباد."
     ],
     "why_it_matters": [
-      "تكشف هذه الحادثة كيف يمكن لخلل في طبقة واحدة من منصة سحابية كبرى أن يمتد إلى شركات الطيران وغيرها من الشركات المعتمدة عليها. وأكدت مايكروسوفت أن العطل طال جزءاً فقط من بنيتها التحتية للتخزين، وأن بيانات العملاء لم تكن معرضة للخطر، وأنها لم تجد أي دليل على وقوع حادث أمني سيبراني. وأشار عنوان لقناة NDTV إلى تضرر شركات أيضاً.",
-      "ويمكن لمسافري إنديغو الذين أُلغيت رحلاتهم استرداد كامل المبلغ أو إعادة الحجز مجاناً على المسار نفسه، بحسب The Traveler. ولم يذكر أي مصدر حتى الآن ما إذا كانت رحلات إنديغو بين الإمارات والهند قد تأثرت، لذا يُنصح المسافرون بالتحقق من حالة حجوزاتهم مباشرة مع شركة الطيران."
+      "يكشف العطل كيف يمكن لخلل لدى مزوّد واحد للخدمات السحابية أن يجبر شركة طيران كبرى على إلغاء رحلات على نطاق واسع خلال موسم سفر نهاية العام المزدحم، حين علق مسافرون في المطارات بحسب Gulf Business. ووفق The Traveler وInvezz، يحق لركاب إنديغو الذين أُلغيت رحلاتهم استرداد كامل قيمة التذكرة أو إعادة الحجز مجاناً، رهناً بتوافر مقاعد على رحلات أخرى للشركة.",
+      "وبالنسبة للمقيمين من جنوب آسيا في الإمارات والخليج، لم يذكر أي تقرير ما إذا كانت رحلات لإنديغو بين الخليج والهند قد أُلغيت أو تأخرت، إذ تشمل القائمة الرسمية التي أشار إليها ShiftDelete.Net الرحلات الداخلية. وبحسب 3News، فإن إنديغو وحدها أعلنت تأثرها علناً، فيما قالت CNBC إن التأثير الأوسع على قطاع الطيران لا يزال غير واضح. وينبغي للمسافرين التحقق من حالة حجوزاتهم مباشرة مع شركة الطيران."
     ],
     "whats_next": [
-      "قالت مايكروسوفت إن بعض مجموعات التخزين تحتاج إلى استعادة يدوية قد تستغرق وقتاً أطول، وإن خدمات قواعد البيانات تتحسن مع تعميم الإصلاح على مزيد من مجموعات خوادم التخزين. وذكر ملخص تقرير The Register أن مايكروسوفت توقعت أن يستغرق التعافي الكامل ثلاث ساعات على الأقل، وأن منطقتين في الولايات المتحدة استعادتا عملهما الطبيعي، وإن لم يتضح توقيت صدور هذا التقدير. ويُرتقب أن تعلن مايكروسوفت انتهاء العطل وتنشر أي مراجعة لاحقة للحادثة، وأن تؤكد إنديغو أو الجهة التنظيمية للطيران في الهند العدد النهائي للرحلات الملغاة والموعد النهائي لطلبات الاسترداد وإعادة الحجز."
+      "يتوقع موقع The Traveler استمرار بعض الاضطراب في رحلات إنديغو حتى نهاية يوم 14 ديسمبر على الأقل، ريثما تنتهي الشركة من إعادة الحجوزات. وقالت مايكروسوفت إنها لا تزال تحقق في التغيير المحدد الذي أفسد ذاكرة الوكيل، وإن مراجعة أولية ستصدر خلال 72 ساعة من الاحتواء الكامل، بحسب 3News. ويُترقب أن تعلن مايكروسوفت الحل النهائي للحادثة، وأن تكشف إنديغو الحصيلة النهائية للرحلات والركاب المتأثرين، وما إذا كان جدول رحلاتها ليوم 15 ديسمبر سيتأثر."
     ],
-    "meta_description": "عطل مايكروسوفت أزور يعطّل أنظمة الحجز لدى إنديغو ويؤدي إلى إلغاء رحلات، بعد خلل في التخزين السحابي أوقف خدمات في معظم المناطق. تعرّف على خيارات الاسترداد.",
+    "meta_description": "عطل مايكروسوفت Azure يربك نحو 1,100 رحلة لطيران إنديغو في الهند: إلغاء أكثر من 230 رحلة وتأخير نحو 870، ومايكروسوفت تعلن احتواء الخلل على نطاق واسع.",
     "keywords": [
-      "عطل مايكروسوفت أزور",
-      "توقف أزور",
       "إلغاء رحلات إنديغو",
-      "استرداد تذاكر إنديغو",
-      "إعادة حجز إنديغو",
+      "عطل مايكروسوفت",
+      "عطل Azure",
       "حالة رحلات إنديغو",
+      "استرداد تذاكر إنديغو",
+      "رحلات إنديغو دبي الهند",
       "عطل مايكروسوفت اليوم"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "A Microsoft Azure outage disrupted about 1,100 IndiGo flights in India: 230+ cancelled, about 870 delayed. Microsoft says the fault is now broadly mitigated. Flying IndiGo from the Gulf? Check your booking. #IndiGo #Azure",
+    "telegram": "✈️ Microsoft Azure outage disrupted about 1,100 IndiGo flights in India.\nMore than 230 cancelled, about 870 delayed; Microsoft says the fault is broadly mitigated.\nGulf travellers on IndiGo should check their bookings.",
+    "facebook": "A Microsoft Azure outage disrupted about 1,100 IndiGo flights in India on Monday, with more than 230 cancelled and about 870 delayed. Microsoft says the problem is now broadly mitigated and IndiGo says its systems are stabilising. Passengers flying IndiGo between the Gulf and India should check their booking status.",
+    "instagram": "About 1,100 IndiGo flights hit by a Microsoft outage ✈️\nMore than 230 flights cancelled, about 870 delayed.\nMicrosoft says the Azure fault is broadly mitigated.\nCancelled passengers can get a full refund or free rebooking.\nFull story: link in bio\n#IndiGo #MicrosoftAzure #India #UAE #TravelNews",
+    "linkedin": "An overnight Microsoft Azure Storage outage lasting about 11 hours disrupted around 1,100 IndiGo flights in India, with more than 230 cancelled and about 870 delayed, according to FlightAware data cited by Reuters. Microsoft says the incident is broadly mitigated, has ruled out a cyberattack and plans a preliminary review within 72 hours of full mitigation. The episode underlines how dependent airline operations have become on a single cloud provider during peak travel periods.",
+    "whatsapp": "Microsoft outage disrupts about 1,100 IndiGo flights in India.\nFlying IndiGo between the Gulf and India? Check your booking status with the airline."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Meta description and keywords were empty; both are required by the Voom format.; Headline stated 'hundreds of flights' as fact. The fact sheet says the IndiGo figures are unverified and must be checked, and an unattributed number cannot sit in a headline. Changed to a figure-free headline; the reported totals are attributed in the body.; Key point 1 said services were 'knocked offline in every Azure region except China'. The fact sheet says all locations except China were 'affected', and Microsoft said a regional warning did not mean every workload was down. Reworded to 'affected'.; Key point 3 stated 'IndiGo says its systems are back up' without attribution. The only source is a Reuters headline, which the fact sheet flags for checking. Attribution added.; What happened: 'None of these figures has yet been confirmed in an IndiGo statement' overstated what is known. The fact sheet only says the figures have not been checked against an IndiGo statement. Reworded.; What happened: 'according to reports' was vague attribution for the affected-services list. Named The Register (via summary) and Cyber Security News.; What happened: '21:30 in the UAE' changed to '21:30 GST' per house style.; Why it matters: 'IndiGo flies between India and the UAE' is not stated as a fact in the fact sheet. Reworded so it makes no unsupported claim and does not imply a UAE impact.; What's next: the three-hour full-recovery estimate needed the fact sheet's caveat that it is unclear when the estimate was made. Caveat added, along with the supported detail that two US regions were healthy again.; Pre-publication caution: the fact sheet says the IndiGo cancellation figures and the 'systems back up' statement should be verified against Reuters, CNBC, IndiGo or the DGCA before publishing."
+    "score": 9,
+    "notes": "Why it matters: 'India's largest airline' is not in the fact sheet. Removed.; Why it matters: 'large South Asian community' adds an unsourced size judgement. Changed to neutral wording.; What happened: the start time was given only as 17:30 UTC. The fact sheet records a conflict, with 3News putting the start at about 17:20 GMT. Added both versions with attribution.; What happened: the sentence implied the 'ruled out a cyberattack' point came from Microsoft's incident report. The fact sheet sources it to Gulf Business and Invezz without that link. Re-attributed.; Meta description: 'with 230+ cancelled and 870 delayed' dropped 'about' before 870. Reworded to keep the precision (155 characters).; Key point 3: 'No source confirms' is newsroom phrasing. Reworded for readers without changing the meaning."
   },
   "breaking": false,
   "status": "published",

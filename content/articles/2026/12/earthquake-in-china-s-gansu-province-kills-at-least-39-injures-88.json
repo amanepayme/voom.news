@@ -27,48 +27,73 @@
     "CN"
   ],
   "published_at": "2026-12-14T04:04:05.242Z",
-  "updated_at": "2026-12-14T04:04:05.242Z",
-  "updates": [],
+  "updated_at": "2026-12-14T08:20:33.160Z",
+  "updates": [
+    {
+      "at": "2026-12-14T08:20:33.160Z",
+      "note": "The death toll rose from 39 to at least 61 and injuries from 88 to 121, with new details on damaged houses, freezing conditions, the relief effort and conflicting reports on the 41 people trapped."
+    }
+  ],
   "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/2026/12/14/china-gansu-earthquake/"
+    },
+    {
+      "name": "AP via Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/strong-earthquake-hits-chinas-gansu-013203017.html"
+    },
+    {
+      "name": "AP via Local10",
+      "url": "https://www.local10.com/news/world/2026/12/14/strong-earthquake-in-northwest-china-kills-at-least-61-as-rescuers-search-in-freezing-temperatures/"
+    },
+    {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+    },
+    {
+      "name": "RTÉ",
+      "url": "https://rte.ie/news/asia/2026/1214/1602793-china-earthquake"
+    },
+    {
+      "name": "Yahoo News Singapore",
+      "url": "https://sg.news.yahoo.com/china-earthquake-kills-61-injures-055842309.html"
+    },
     {
       "name": "Arab News (AFP)",
       "url": "https://www.arabnews.com/world/strong-earthquake-in-northwest-china-kills-at-least-39-3016378"
-    },
-    {
-      "name": "Xinhua",
-      "url": "https://english.news.cn/20261214/ed4318fcaaed4883a85e05326974a28b/c.html"
-    },
-    {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china"
     }
   ],
   "en": {
-    "headline": "Earthquake in China's Gansu province kills at least 39, injures 88",
-    "dek": "Rescuers are searching for 41 people believed trapped, state broadcaster CCTV said, as agencies differ on the quake's magnitude, putting it between 5.4 and 5.8.",
+    "headline": "Gansu earthquake death toll rises to 61 as rescuers work in freezing cold",
+    "dek": "Officials said 59 people died in Gansu and two in neighbouring Ningxia, while state media said snowfall and landslide-blocked roads were hampering relief work.",
     "key_points": [
-      "An earthquake struck Huining County in northwestern China's Gansu province at 5:13 a.m. Beijing time on Monday, 14 December.",
-      "State media said at least 39 people were killed and 88 injured, with 37 deaths in Gansu and two in neighbouring Ningxia.",
-      "Chinese agencies put the magnitude at 5.8, while the US Geological Survey measured it at 5.4."
+      "At least 61 people were killed in the earthquake in northwestern China, according to state media, up from an earlier toll of 39.",
+      "AP reported 121 injured, and more than 6,300 houses in Gansu have been confirmed damaged or destroyed, according to The National.",
+      "Rescuers faced snow, blocked rural roads and temperatures below freezing, while accounts differed on the status of 41 people reported trapped."
     ],
     "what_happened": [
-      "An earthquake hit Huining County, part of Baiyin City in Gansu province in northwestern China, at 5:13 a.m. Beijing time on Monday, 14 December, according to AFP and Xinhua. AFP reported that the quake struck at a depth of 10 kilometres.",
-      "At least 39 people were killed and 88 injured, according to state media, with Xinhua citing local emergency management authorities for the toll as of 10 a.m. Beijing time. AFP reported that 37 of the dead were in Gansu and two in the neighbouring Ningxia region, and Xinhua placed the Ningxia deaths in Xiji County of the Ningxia Hui Autonomous Region. Tolls rose through the morning, so some early international reports gave lower figures.",
-      "State broadcaster CCTV said rescuers were searching for 41 people believed to be trapped, according to AFP. CCTV footage showed entire buildings reduced to piles of stone and rescuers carrying a person under a blanket out of the debris in a Huining village, while other footage showed snow partly covering the rubble. Xinhua said a rescue team of more than 900 people was heading to the area with 202 vehicles and 26 dogs.",
-      "Measurements of the quake's strength differ. Chinese state media and the China Earthquake Networks Center gave a magnitude of 5.8, while the United States Geological Survey put it at 5.4, according to AFP. Germany's GFZ measured it at 5.6, according to Reuters."
+      "The death toll from the earthquake in Gansu province, northwestern China, has risen to at least 61, according to state media. Officials said 59 people died in Gansu and two in neighbouring Ningxia, AP and CBS News reported, replacing an earlier count of 39.",
+      "AP reported 121 people injured in total, with officials putting the figure at 116 in Gansu and five in Ningxia. Other outlets gave different injury figures, ranging from about 90 to more than 120, which may reflect different reporting times or areas. More than 6,300 houses in Gansu have been confirmed damaged or destroyed, The National reported, citing state media.",
+      "Accounts of the rescue differ. State broadcaster CCTV said rescuers were searching for 41 people believed to be trapped, according to AP, and RTÉ said 41 people remained trapped under collapsed buildings. Xinhua, however, said on-site search and rescue had \"basically concluded\" by the afternoon, and the sources do not explain how the two reports fit together.",
+      "The quake struck Huining County at 5.13am local time, or 21:13 GMT on Sunday, at a depth of 10km. Chinese state media and the China Earthquake Networks Center put its magnitude at 5.8, while the US Geological Survey measured 5.4. The epicentre lies in a semi-arid area of rugged hills and scattered rural communities about 140km from the provincial capital, Lanzhou, according to The National."
     ],
     "why_it_matters": [
-      "The quake struck in winter, and footage of snow on the rubble points to difficult conditions for rescuers and for those affected. With 41 people believed trapped, according to CCTV, the progress of the search will be central to whether the toll changes.",
-      "President Xi Jinping, who is in Miami for the Group of 20 leaders' summit, told rescuers to search thoroughly and to keep injuries as low as possible, CCTV reported. He also said those affected should be \"kept warm in the cold weather\"."
+      "Winter conditions are making relief harder. AP put the midday temperature at about minus 3°C, and The National said overnight lows were forecast to stay between minus 15°C and minus 7°C. State media said snowfall had hampered relief work and that collapses and landslides had blocked rural roads, while police in Huining County restricted access to emergency crews only.",
+      "The central government sent a working group to lead rescue efforts, along with 921 rescue personnel, 202 vehicles, 26 rescue dogs and 14,000 pieces of relief equipment including tents, stoves and warm clothing, according to Xinhua. The National, citing state media, said more than 1,000 rescue and emergency medical personnel had been mobilised. President Xi Jinping, who is in Miami for the G20 summit, urged \"all-out\" efforts to rescue victims and minimise casualties, Xinhua reported. The quake follows a December 2023 earthquake that killed at least 126 people in Gansu and Qinghai provinces, CBS News noted."
     ],
     "whats_next": [
-      "Watch for updated casualty figures from local emergency management authorities, since the latest official toll dates from 10 a.m. Beijing time and it is not clear whether the injury count was revised then. The main questions are whether any of the 41 trapped people are rescued, how many homes were damaged and how many residents have been moved to shelters. None of these points has yet been confirmed in official reports."
+      "Watch for official clarification on the 41 people reported trapped, since it is not yet confirmed whether they have been rescued, found dead or remain unaccounted for. Readers should also watch for updates on the number of residents moved to temporary shelters, damage in Ningxia and any revision to the 6,300 houses figure, with overnight lows forecast to stay below freezing."
     ],
-    "meta_description": "Gansu earthquake: at least 39 people killed and 88 injured in northwestern China, state media said, as rescuers search for 41 people believed trapped.",
+    "meta_description": "Gansu earthquake death toll rises to at least 61 in northwestern China, state media said, as snow, landslides and sub-zero cold hamper relief work.",
     "keywords": [
       "Gansu earthquake",
-      "China earthquake",
       "China earthquake death toll",
+      "China earthquake",
       "Huining County earthquake",
       "Ningxia earthquake",
       "earthquake today",
@@ -76,49 +101,49 @@
     ]
   },
   "ar": {
-    "headline": "زلزال في مقاطعة قانسو الصينية يودي بحياة 39 شخصاً ويصيب 88",
-    "dek": "قال التلفزيون الصيني الرسمي إن فرق الإنقاذ تبحث عن 41 شخصاً يُعتقد أنهم محاصرون، فيما تباينت تقديرات الوكالات لقوة الزلزال بين 5.4 و5.8 درجة.",
+    "headline": "ارتفاع حصيلة زلزال قانسو في الصين إلى 61 قتيلاً وسط برد قارس",
+    "dek": "أفاد مسؤولون بأن 59 شخصاً لقوا حتفهم في قانسو واثنين في نينغشيا المجاورة، فيما ذكرت وسائل الإعلام الرسمية أن الثلوج والطرق المغلقة بالانهيارات الأرضية تعرقل أعمال الإغاثة.",
     "key_points": [
-      "ضرب زلزال مقاطعة هويننغ في قانسو شمال غربي الصين عند 5:13 صباحاً بتوقيت بكين يوم الاثنين 14 ديسمبر.",
-      "أفادت وسائل الإعلام الرسمية بمقتل 39 شخصاً على الأقل وإصابة 88، بينهم 37 قتيلاً في قانسو واثنان في نينغشيا المجاورة.",
-      "قدّرت الجهات الصينية قوة الزلزال بـ5.8 درجة، بينما سجلته هيئة المسح الجيولوجي الأمريكية بقوة 5.4 درجة."
+      "لقي 61 شخصاً على الأقل حتفهم في الزلزال الذي ضرب شمال غربي الصين، بحسب وسائل الإعلام الرسمية، ارتفاعاً من حصيلة سابقة بلغت 39.",
+      "أفادت وكالة أسوشيتد برس بإصابة 121 شخصاً، فيما تأكد تضرر أو تدمير أكثر من 6,300 منزل في قانسو، وفقاً لصحيفة ذا ناشيونال.",
+      "واجه المنقذون الثلوج والطرق الريفية المغلقة ودرجات حرارة دون الصفر، في حين تباينت الروايات بشأن مصير 41 شخصاً أُفيد بأنهم محاصرون."
     ],
     "what_happened": [
-      "ضرب زلزال مقاطعة هويننغ التابعة لمدينة بايين في إقليم قانسو شمال غربي الصين، عند الساعة 5:13 صباحاً بتوقيت بكين يوم الاثنين 14 ديسمبر، وفقاً لوكالة فرانس برس ووكالة شينخوا. وذكرت فرانس برس أن الزلزال وقع على عمق 10 كيلومترات.",
-      "وأسفر الزلزال عن مقتل 39 شخصاً على الأقل وإصابة 88 آخرين، بحسب وسائل الإعلام الرسمية، إذ نقلت شينخوا الحصيلة عن سلطات إدارة الطوارئ المحلية حتى الساعة 10 صباحاً بتوقيت بكين. وأفادت فرانس برس بأن 37 من القتلى سقطوا في قانسو واثنين في منطقة نينغشيا المجاورة، فيما حددت شينخوا موقع الوفاتين في مقاطعة شيجي بمنطقة نينغشيا هوي ذاتية الحكم. وارتفعت الحصيلة على مدار الصباح، ما جعل بعض التقارير الدولية الأولى تورد أرقاماً أقل.",
-      "وقال التلفزيون المركزي الصيني الرسمي إن فرق الإنقاذ تبحث عن 41 شخصاً يُعتقد أنهم عالقون، بحسب فرانس برس. وأظهرت لقطات بثها التلفزيون مبانيَ بأكملها تحولت إلى أكوام من الحجارة، ومنقذين يحملون شخصاً مغطى ببطانية من تحت الأنقاض في إحدى قرى هويننغ، في حين أظهرت لقطات أخرى ثلوجاً تغطي الركام جزئياً. وذكرت شينخوا أن فريق إنقاذ يضم أكثر من 900 شخص يتجه إلى المنطقة مزوداً بـ202 مركبة و26 كلباً.",
-      "وتتباين قياسات قوة الزلزال، إذ قدّرتها وسائل الإعلام الرسمية الصينية والمركز الصيني لشبكات رصد الزلازل بـ5.8 درجة، بينما قدّرتها هيئة المسح الجيولوجي الأمريكية بـ5.4 درجة، وفقاً لفرانس برس. وسجّلها المركز الألماني لأبحاث علوم الأرض بقوة 5.6 درجة، بحسب رويترز."
+      "ارتفعت حصيلة ضحايا الزلزال الذي ضرب مقاطعة قانسو في شمال غربي الصين إلى 61 قتيلاً على الأقل، بحسب وسائل الإعلام الرسمية. وأوضح مسؤولون أن 59 شخصاً لقوا حتفهم في قانسو واثنين في منطقة نينغشيا المجاورة، وفق ما نقلته وكالة أسوشيتد برس وشبكة سي بي إس نيوز، لتحل هذه الأرقام محل حصيلة سابقة بلغت 39 قتيلاً.",
+      "وذكرت أسوشيتد برس أن إجمالي المصابين بلغ 121 شخصاً، منهم 116 في قانسو وخمسة في نينغشيا بحسب المسؤولين. وأوردت وسائل إعلام أخرى أعداداً مختلفة للمصابين تراوحت بين نحو 90 وأكثر من 120، وهو تفاوت قد يعود إلى اختلاف توقيت الإحصاء أو المناطق المشمولة به. ونقلت صحيفة ذا ناشيونال عن وسائل الإعلام الرسمية تأكيد تضرر أو تدمير أكثر من 6,300 منزل في قانسو.",
+      "وتتباين الروايات بشأن عمليات الإنقاذ؛ إذ نقلت أسوشيتد برس عن التلفزيون الصيني الرسمي (CCTV) أن فرق الإنقاذ تبحث عن 41 شخصاً يُعتقد أنهم محاصرون، وأفادت هيئة الإذاعة الأيرلندية (RTÉ) بأن 41 شخصاً لا يزالون عالقين تحت المباني المنهارة. في المقابل، ذكرت وكالة شينخوا أن عمليات البحث والإنقاذ الميدانية \"انتهت بشكل أساسي\" بحلول فترة بعد الظهر، من دون أن توضح المصادر كيفية التوفيق بين الروايتين.",
+      "ووقع الزلزال في مقاطعة هويننغ عند الساعة 5:13 صباحاً بالتوقيت المحلي، أي 21:13 بتوقيت غرينتش يوم الأحد، على عمق 10 كيلومترات. وقدّرت وسائل الإعلام الصينية الرسمية والمركز الصيني لشبكات رصد الزلازل قوته بـ5.8 درجات، بينما سجلته هيئة المسح الجيولوجي الأمريكية بقوة 5.4 درجات. ويقع مركز الزلزال في منطقة شبه قاحلة ذات تلال وعرة وتجمعات ريفية متفرقة، على بعد نحو 140 كيلومتراً من لانتشو عاصمة المقاطعة، بحسب ذا ناشيونال."
     ],
     "why_it_matters": [
-      "وقع الزلزال في فصل الشتاء، وتشير لقطات الثلوج فوق الأنقاض إلى ظروف صعبة تواجه فرق الإنقاذ والمتضررين. ومع وجود 41 شخصاً يُعتقد أنهم محاصرون، بحسب التلفزيون الصيني، سيكون سير عمليات البحث عاملاً حاسماً في أي تغير للحصيلة.",
-      "وأفاد التلفزيون المركزي الصيني بأن الرئيس شي جين بينغ، الموجود في ميامي لحضور قمة قادة مجموعة العشرين، وجّه فرق الإنقاذ بإجراء بحث شامل وتقليل الإصابات إلى أدنى حد ممكن، مؤكداً ضرورة \"توفير الدفء للمتضررين في ظل الطقس البارد\"."
+      "تزيد الظروف الشتوية من صعوبة جهود الإغاثة؛ إذ قدّرت أسوشيتد برس درجة الحرارة عند الظهيرة بنحو 3 درجات مئوية تحت الصفر، فيما أشارت ذا ناشيونال إلى توقعات بأن تتراوح درجات الحرارة الدنيا ليلاً بين 15 و7 درجات تحت الصفر. وذكرت وسائل الإعلام الرسمية أن تساقط الثلوج أعاق أعمال الإغاثة، وأن الانهيارات الأرضية أغلقت الطرق الريفية، في حين قصرت الشرطة في مقاطعة هويننغ الدخول على فرق الطوارئ فقط.",
+      "وأرسلت الحكومة المركزية فريق عمل لقيادة جهود الإنقاذ، إلى جانب 921 عنصر إنقاذ و202 مركبة و26 كلب إنقاذ و14,000 قطعة من معدات الإغاثة تشمل الخيام والمواقد والملابس الشتوية، بحسب شينخوا. ونقلت ذا ناشيونال عن وسائل الإعلام الرسمية أنه جرى حشد أكثر من 1,000 من عناصر الإنقاذ والطواقم الطبية الطارئة. وحثّ الرئيس الصيني شي جين بينغ، الموجود في ميامي لحضور قمة مجموعة العشرين، على بذل \"كل الجهود\" لإنقاذ الضحايا والحد من الخسائر البشرية، وفق شينخوا. ويأتي الزلزال بعد زلزال ديسمبر 2023 الذي أودى بحياة 126 شخصاً على الأقل في مقاطعتي قانسو وتشينغهاي، بحسب سي بي إس نيوز."
     ],
     "whats_next": [
-      "تتجه الأنظار إلى تحديثات أعداد الضحايا من سلطات إدارة الطوارئ المحلية، إذ تعود آخر حصيلة رسمية إلى الساعة 10 صباحاً بتوقيت بكين، ولم يتضح ما إذا كان عدد المصابين قد عُدّل حينها. وتبقى الأسئلة الرئيسية حول إنقاذ أي من المحاصرين الـ41، وعدد المنازل المتضررة، وعدد السكان الذين نُقلوا إلى مراكز الإيواء، ولم تؤكد التقارير الرسمية أياً من ذلك حتى الآن."
+      "يُرتقب صدور توضيح رسمي بشأن الأشخاص الـ41 الذين أُفيد بأنهم محاصرون، إذ لم يتأكد بعد ما إذا كانوا قد أُنقذوا أو عُثر عليهم متوفين أو لا يزالون في عداد المفقودين. كما تُنتظر تحديثات حول عدد السكان الذين نُقلوا إلى ملاجئ مؤقتة، وحجم الأضرار في نينغشيا، وأي تعديل على رقم المنازل المتضررة البالغ 6,300 منزل، في ظل توقعات باستمرار درجات الحرارة الليلية دون الصفر."
     ],
-    "meta_description": "زلزال قانسو: مقتل 39 شخصاً على الأقل وإصابة 88 في شمال غربي الصين بحسب الإعلام الرسمي، وفرق الإنقاذ تبحث عن 41 شخصاً يُعتقد أنهم محاصرون تحت الأنقاض.",
+    "meta_description": "ارتفاع حصيلة زلزال قانسو في الصين إلى 61 قتيلاً على الأقل بحسب الإعلام الرسمي، فيما تعرقل الثلوج والانهيارات الأرضية والبرد القارس جهود الإغاثة والإنقاذ.",
     "keywords": [
       "زلزال الصين",
       "زلزال قانسو",
-      "ضحايا زلزال الصين",
-      "زلزال اليوم",
+      "حصيلة زلزال الصين",
+      "زلزال الصين اليوم",
       "زلزال نينغشيا",
-      "عدد قتلى زلزال الصين",
-      "زلزال الصين 2026"
+      "زلزال هويننغ",
+      "زلزال اليوم"
     ]
   },
   "social": {
-    "x": "An earthquake in China's Gansu province has killed at least 39 people and injured 88, state media said. Rescuers are searching for 41 people believed trapped in snow-covered rubble. #China #Earthquake",
-    "telegram": "🚨 Earthquake in China's Gansu province kills at least 39, injures 88\nRescuers are searching for 41 people believed trapped\nMagnitude put at 5.8 by China, 5.4 by USGS",
-    "facebook": "An earthquake struck Huining County in northwestern China's Gansu province early on Monday, killing at least 39 people and injuring 88, according to state media. Rescuers are searching for 41 people believed to be trapped as snow partly covers the rubble.",
-    "instagram": "Deadly earthquake hits northwestern China\nAt least 39 killed and 88 injured, state media said\n41 people believed trapped under rubble\nMore than 900 rescuers sent with 202 vehicles and 26 dogs\nFull story: link in bio\n#China #Gansu #Earthquake #WorldNews #VoomNews",
-    "linkedin": "An earthquake in Gansu province, northwestern China, killed at least 39 people and injured 88 on Monday, according to state media citing local emergency authorities. Xinhua said a rescue team of more than 900 people was deployed with 202 vehicles and 26 dogs, as 41 people remained believed trapped. Agencies reported different magnitudes, with Chinese authorities at 5.8, GFZ at 5.6 and the USGS at 5.4. President Xi Jinping, attending the G20 summit in Miami, ordered a thorough search and rescue effort.",
-    "whatsapp": "Earthquake in China's Gansu province kills at least 39, injures 88. Rescuers are racing to reach 41 people believed trapped in cold, snowy conditions."
+    "x": "The death toll from the earthquake in China's Gansu province has risen to at least 61, state media said, with 121 injured. Rescuers are working through snow and sub-zero temperatures. #Gansu #ChinaEarthquake",
+    "telegram": "🚨 Gansu earthquake toll rises to at least 61, state media said\n121 injured; over 6,300 houses damaged or destroyed in Gansu\nSnow, landslides and freezing temperatures hamper relief work",
+    "facebook": "At least 61 people have been killed in the earthquake in northwestern China's Gansu province, according to state media, with 59 deaths in Gansu and two in Ningxia. Rescuers are working in snow and temperatures below freezing, with landslides blocking rural roads.",
+    "instagram": "Gansu earthquake toll rises to at least 61.\nAt least 61 dead and 121 injured, state media and AP reported.\nMore than 6,300 houses in Gansu damaged or destroyed.\nRescuers face snow and sub-zero temperatures.\nFull story: link in bio\n#Gansu #ChinaEarthquake #Earthquake #China #WorldNews",
+    "linkedin": "The death toll from Monday's earthquake in Gansu, northwestern China, has risen to at least 61, according to state media, with more than 6,300 houses in the province confirmed damaged or destroyed. Beijing has sent a central working group, 921 rescue personnel and 14,000 pieces of relief equipment, according to Xinhua. Snow, landslides and sub-zero temperatures are complicating logistics in the rural, hilly quake zone. Officials have yet to clarify the status of 41 people reported trapped.",
+    "whatsapp": "China's Gansu earthquake death toll rises to at least 61, state media said.\nRescuers are working in freezing cold, with 121 injured and thousands of homes damaged."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Meta description was empty; the format requires 140 to 155 characters including the main keyword.; Keywords list was empty; the format requires 5 to 8 search keywords.; 'Rural area' in Why it matters is not in the fact sheet, which mentions only a village in Huining. Removed.; 'Germany's GFZ research centre': the fact sheet says only 'Germany's GFZ'. The added description was removed.; What happened paragraph 2 had four sentences, above the 2 to 3 sentence limit. It was condensed to three.; Why it matters ran four sentences in one paragraph, mixing analysis with Xi's directive. It was split into two paragraphs and the speculative phrasing was softened.; The dek said the 41 people were trapped 'in collapsed buildings', which the sources do not state directly, and the claim was unattributed. It was rephrased with CCTV attribution.; The snow-on-rubble footage was attributed to CCTV, but the fact sheet says only 'other footage'. The attribution was adjusted."
+    "notes": "Dek said sub-zero temperatures 'slowed relief work'. The fact sheet attributes the hampering only to snowfall and blocked roads, and the claim was unattributed. Rewritten and attributed to state media.; 'Monday's earthquake' is not stated in the fact sheet. It gives only 5.13am local time, or 21:13 GMT on Sunday. The day was inferred, so it was removed.; Meta description said rescuers 'search rubble'. The fact sheet has no such detail, and Xinhua said on-site search and rescue had 'basically concluded'. Rewritten.; What's next stated as fact that overnight temperatures 'fall well below freezing', but this is a forecast (The National). It also said further updates 'are expected' without saying by whom. Both reworded as things to watch for, with the forecast attributed.; Minor: The 61 toll is 'at least 61' in sources. The headline drops 'at least' for length, but the body and key points keep it. Acceptable.; No legal, defamation or victim-identification issues found. No Gulf angle was forced, which is correct given the sources have none."
   },
-  "breaking": true,
+  "breaking": false,
   "status": "published"
 }
