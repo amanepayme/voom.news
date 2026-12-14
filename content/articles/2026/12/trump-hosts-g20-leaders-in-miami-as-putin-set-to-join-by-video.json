@@ -11,120 +11,128 @@
     "IR"
   ],
   "published_at": "2026-12-13T15:03:35.008Z",
-  "updated_at": "2026-12-13T19:12:37.292Z",
+  "updated_at": "2026-12-14T04:05:01.610Z",
   "updates": [
     {
       "at": "2026-12-13T19:12:37.292Z",
       "note": "Xi Jinping's arrival in Florida is now confirmed, and Saudi Defence Minister Prince Khalid bin Salman is in Miami to urge Trump on Iran after the Saudi Crown Prince cancelled his trip."
+    },
+    {
+      "at": "2026-12-14T04:05:01.610Z",
+      "note": "This update leads with Trump's call for respect towards Putin and UK Prime Minister Andy Burnham's pledge to confront him over Ukraine, replacing our earlier focus on Xi's arrival and the Saudi defence minister's expected meeting."
     }
   ],
   "sources": [
     {
+      "name": "Arab News (AFP/Reuters)",
+      "url": "https://www.arabnews.com/world/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20-3016376"
+    },
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/us/2026/12/13/russia-wealth-fund-i20-ukraine-g20/"
+    },
+    {
+      "name": "Reuters via WTAQ",
+      "url": "https://wtaq.com/2026/12/13/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/"
+    },
+    {
+      "name": "ANI",
+      "url": "https://www.aninews.in/news/world/us/trump-expects-respectful-exchange-if-uk-pm-burnham-confronts-putin-over-ukraine-at-g20-summit20261214060958/"
+    },
+    {
+      "name": "Fox News",
+      "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom"
+    },
+    {
+      "name": "Al-Quds",
+      "url": "https://alquds.com/en/posts/286426-g20-summit-in-miami-trump-expects-respectful-treatment-of-putin-and-burnham-vows"
+    },
+    {
+      "name": "France 24 (AFP)",
+      "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20"
+    },
+    {
       "name": "Arab News (AFP)",
       "url": "https://www.arabnews.com/world/xi-arrives-in-miami-for-g20-meeting-chinese-state-media-3016340"
-    },
-    {
-      "name": "Axios",
-      "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
-    },
-    {
-      "name": "Al-Quds (English)",
-      "url": "https://alquds.com/en/posts/286295-saudi-defense-minister-meets-trump-in-miami-to-discuss-de-escalation-with-iran"
-    },
-    {
-      "name": "Il Sole 24 Ore",
-      "url": "https://en.ilsole24ore.com/art/middle-east-latest-news-israel-netanyahu-incites-the-public-against-eisenkot-lebanon-new-clashes-between-the-army-and-hezbollah-AJF9qpkC"
-    },
-    {
-      "name": "Semafor",
-      "url": "https://www.semafor.com/article/12/09/2026/white-house-adviser-teases-g20-energy-deals"
-    },
-    {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/10/16/us-in-denuclearisation-talks-with-russia-and-china-trump"
-    },
-    {
-      "name": "Arms Control Today",
-      "url": "https://www.armscontrol.org/act/2026-11/news/nuclear-weapon-states-consult-trump-talks-denuclearization"
     }
   ],
   "en": {
-    "headline": "Xi arrives in Florida as Saudi defence minister set to urge Trump on Iran",
-    "dek": "Prince Khalid bin Salman is due to deliver a message from the Saudi Crown Prince, who cancelled his G20 trip, a senior Saudi official told Axios.",
+    "headline": "Trump urges respect for Putin as UK's Burnham vows to confront him at G20",
+    "dek": "Burnham said he would stay in the room and condemn Russia's invasion if Putin joins the Miami summit by video, while Trump said Lavrov is representing Moscow.",
     "key_points": [
-      "Chinese President Xi Jinping arrived in Florida on Sunday for the G20 summit, according to Chinese state broadcaster CCTV.",
-      "Saudi Defence Minister Prince Khalid bin Salman is expected to urge Trump in Miami on Sunday to ease tensions with Iran, Axios reported.",
-      "Saudi Crown Prince Mohammed bin Salman cancelled his summit trip because of escalating fighting with the Houthis in Yemen, Axios reported."
+      "US President Donald Trump said on Sunday he expected G20 leaders to be respectful if Vladimir Putin joins the Miami summit by video.",
+      "British Prime Minister Andy Burnham said if Putin joins, he would stay in the room, condemn Russia's invasion and call for a ceasefire.",
+      "Trump said Putin was invited but is sending Foreign Minister Sergei Lavrov, and would not confirm whether Putin will dial in."
     ],
     "what_happened": [
-      "Chinese President Xi Jinping arrived in Florida on Sunday ahead of the G20 summit in Miami, Chinese state broadcaster CCTV said, according to AFP. Xi is expected to hold talks with US President Donald Trump on the sidelines of the summit. Chinese official media said Foreign Minister Wang Yi and Vice Premier He Lifeng are travelling with him.",
-      "A senior Saudi official told Axios that Trump was expected to meet Saudi Defence Minister Prince Khalid bin Salman in Miami on Sunday, and Al-Quds also reported the meeting as set for Sunday. No source has yet confirmed that the meeting took place or reported its outcome. The White House did not immediately respond to Axios's request for comment.",
-      "According to the Saudi official, Prince Khalid, the brother and a close confidant of Crown Prince Mohammed bin Salman, will urge Trump to ease tensions with Iran and deliver a message from the Crown Prince. The Crown Prince had been expected at the summit on Monday but cancelled because of escalating fighting with the Houthis in Yemen, Axios reported. The official said Prince Khalid would discuss regional developments \"as part of the Kingdom's intensified efforts with its regional and international partners to deescalate tensions and safeguard regional security and stability\".",
-      "Prince Khalid is also expected to meet US Secretary of State Marco Rubio to discuss the Saudi-US strategic partnership \"and opportunities to deepen defense and military cooperation\", the official said. Separately, Axios cited a Wall Street Journal report that diplomatic notes formalising a pending US-Saudi nuclear deal could be exchanged as soon as Monday. A US official said in a briefing on Saturday that Saudi Arabia must first join the Abraham Accords and normalise relations with Israel."
+      "US President Donald Trump said on Sunday that he expected world leaders to be \"respectful\" if Russian President Vladimir Putin takes part in the G20 summit by video link, according to AFP and Reuters. \"I'm sure they'll be respectful. I would think they'd be respectful,\" Trump said, as quoted by AFP, while Reuters reported he was answering a question about remarks by British Prime Minister Andy Burnham. Trump is hosting the summit at his Trump National Doral resort in Miami, which ANI said runs on Monday and Tuesday.",
+      "Burnham told reporters on his plane to Miami on Sunday that he would remain in the room if Putin joins remotely, Arab News reported. \"I've thought carefully about this. The right thing to do is stay in the room and unequivocally call out Russia's illegal invasion of Ukraine, and to call for an immediate ceasefire,\" he said. He added that he would raise Russia's casualties, which he put in the \"hundreds of thousands\", and argued that confronting Putin directly would carry more weight than a walkout.",
+      "Trump said Putin had been invited but is sending Foreign Minister Sergei Lavrov instead, and ANI reported that Lavrov has arrived in Miami to lead the Russian delegation. Asked whether Putin would definitely join remotely, Trump said: \"We have Lavrov here representing and we'll be speaking to him soon,\" according to Reuters. Arab News said Trump had earlier signalled a video appearance, causing unease in some European capitals, and The National reported Putin \"will participate online\", but it was not clear whether the White House or the Kremlin had confirmed the format.",
+      "Burnham pledged Britain's \"unshakeable\" support for Ukraine and Ukrainian President Volodymyr Zelensky, whom the US hosts did not invite, Arab News and Reuters reported. The UK hosts next year's G20 in Manchester, and Burnham ruled out hosting Putin there, saying: \"He won't be coming to Manchester.\" He also said any future Ukraine-Russia peace talks should take place on neutral territory, following reports that Trump had suggested Zelensky travel to Moscow to meet Putin."
     ],
     "why_it_matters": [
-      "According to Axios, Trump has repeatedly said in recent weeks that he will settle on his next moves in the Iran war after the new year, and one option he has weighed is resuming strikes on Iran's nuclear programme and other strategic sites. Axios and Il Sole 24 Ore reported that Saudi Arabia and other Gulf states, including Qatar, fear Iran could target their oil and gas facilities if major fighting resumes. Axios also reported that Saudi Arabia and the UAE are encouraging Trump to maintain economic pressure on Tehran so that it returns to negotiations. On the nuclear deal, the Saudis say they are ready to normalise ties with Israel if Israel agrees to an irreversible, time-bound path to a Palestinian state, Axios reported.",
-      "Other issues are also on the summit's agenda. New York Times headlines describe Trump and China as at odds over nuclear arms control. In October Trump said the US was in talks with Russia and China on nuclear disarmament, Al Jazeera reported, while China's Foreign Ministry said it was \"neither fair, reasonable nor realistic\" to ask China to join trilateral talks at this stage, according to Arms Control Today. China has about 620 warheads, according to SIPRI, against more than 4,000 each for the US and Russia, Al Jazeera reported. On energy, Jarrod Agen, executive director of the White House National Energy Dominance Council, said on 9 December, \"I think you'll see a bunch of deals on energy and other issues coming out of the G20\", Semafor reported; he added that liquefied natural gas deals could help lower costs for Americans."
+      "The debate over how to treat Putin comes at a summit to which the US hosts did not invite Zelensky. During a visit to London last week, Zelensky criticised the prospect of Moscow being represented without Kyiv. Arab News and The National reported that he has voiced concern that Russia could shape the narrative and that the war could slip off the agenda. According to The National, Trump said in a Truth Social post this week that there would be two pauses in fighting, from 21 December to 2 January and from 6 to 8 January. He also said Russia and Ukraine had agreed to exchange 3,404 prisoners, split equally. The National's report did not include explicit confirmation from Moscow or Kyiv, though Zelensky wrote on X on Friday: \"We hope it all goes well.\" In a post on Friday, Jared Kushner, who leads negotiations with US special envoy Steve Witkoff, said there is still \"considerable work to do\" to reach a peace agreement, The National reported.",
+      "Washington's dealings with Moscow also have an energy dimension relevant to the Gulf. The National reported that in October, as part of an effort to ease rising energy costs from the Iran war, Trump said he had struck a deal with Putin allowing Russian diesel to be sold in US and international markets. It added that the New York Times reported Trump was considering lifting sanctions on the Russian Direct Investment Fund (RDIF) and its chief executive Kirill Dmitriev, whom the US sanctioned in February 2022. Speaking to The National on Sunday on the sidelines of the Investment 20 (I20) summit in Miami, Dmitriev said following steps of Trump's peace plan could bring progress in Ukraine, but did not say which steps."
     ],
     "whats_next": [
-      "On Monday, watch for whether the US-Saudi nuclear deal notes are exchanged, as the Wall Street Journal reported could happen, and for a White House or Saudi Press Agency readout of the expected Trump-Khalid bin Salman meeting. Also watch for which energy deals, if any, are announced at the summit, and with which countries. It is not yet known whether nuclear arms control will be formally raised at the Trump-Xi dinner planned for Tuesday."
+      "The summit runs on Monday and Tuesday, according to ANI. Watch for whether Putin actually joins by video and in which session, how Burnham and other European leaders respond if he does, any Kremlin reaction to Burnham, and whether Trump meets Lavrov. Also watch for whether Moscow and Kyiv confirm the holiday pauses and the prisoner exchange. Still unresolved from earlier reporting are a readout of the expected Trump meeting with Saudi Defence Minister Prince Khalid bin Salman, the possible exchange of US-Saudi nuclear deal notes and any energy deals."
     ],
-    "meta_description": "Xi Jinping arrives in Florida for the G20 summit in Miami as Saudi Defence Minister Prince Khalid bin Salman prepares to urge Donald Trump on Iran.",
+    "meta_description": "Trump says he expects leaders at the G20 summit in Miami to be respectful to Putin, as UK Prime Minister Andy Burnham vows to condemn Russia's invasion.",
     "keywords": [
       "G20 summit Miami",
-      "Xi Jinping G20",
-      "Khalid bin Salman Trump",
-      "Saudi Arabia Iran de-escalation",
-      "US Saudi nuclear deal",
-      "Trump Xi G20",
-      "G20 energy deals",
-      "Mohammed bin Salman G20"
+      "Trump Putin G20",
+      "Andy Burnham Putin",
+      "Putin video link G20",
+      "Russia Ukraine ceasefire",
+      "Lavrov Miami",
+      "Ukraine war news",
+      "G20 2026"
     ]
   },
   "ar": {
-    "headline": "شي يصل إلى فلوريدا ووزير الدفاع السعودي يحث ترامب على التهدئة مع إيران",
-    "dek": "من المقرر أن ينقل الأمير خالد بن سلمان رسالة من ولي العهد السعودي الذي ألغى مشاركته في قمة مجموعة العشرين، وفق ما أفاد مسؤول سعودي رفيع موقع أكسيوس.",
+    "headline": "ترامب يدعو لاحترام بوتين وبيرنهام يتعهد بمواجهته في قمة العشرين",
+    "dek": "قال بيرنهام إنه سيبقى في القاعة ويدين الغزو الروسي إذا شارك بوتين في قمة ميامي عبر الفيديو، فيما أكد ترامب أن لافروف يمثل موسكو.",
     "key_points": [
-      "وصل الرئيس الصيني شي جين بينغ إلى فلوريدا يوم الأحد للمشاركة في قمة مجموعة العشرين، بحسب التلفزيون الصيني الرسمي CCTV.",
-      "يُتوقع أن يحث وزير الدفاع السعودي الأمير خالد بن سلمان الرئيس ترامب في ميامي يوم الأحد على تخفيف التوتر مع إيران، وفق أكسيوس.",
-      "ألغى ولي العهد السعودي الأمير محمد بن سلمان مشاركته في القمة بسبب تصاعد القتال مع الحوثيين في اليمن، بحسب أكسيوس."
+      "قال الرئيس الأمريكي دونالد ترامب يوم الأحد إنه يتوقع أن يتحلى قادة مجموعة العشرين بالاحترام إذا شارك فلاديمير بوتين في قمة ميامي عبر الفيديو.",
+      "قال رئيس الوزراء البريطاني آندي بيرنهام إنه سيبقى في القاعة إذا شارك بوتين، وسيدين الغزو الروسي ويدعو إلى وقف إطلاق النار.",
+      "أوضح ترامب أن بوتين تلقى دعوة لكنه أوفد وزير الخارجية سيرغي لافروف، ولم يؤكد ما إذا كان بوتين سيشارك عن بُعد."
     ],
     "what_happened": [
-      "وصل الرئيس الصيني شي جين بينغ إلى ولاية فلوريدا يوم الأحد قبيل انعقاد قمة مجموعة العشرين في ميامي، بحسب ما نقلته وكالة فرانس برس عن التلفزيون الصيني الرسمي CCTV. ومن المتوقع أن يجري شي محادثات مع الرئيس الأمريكي دونالد ترامب على هامش القمة، فيما ذكرت وسائل الإعلام الصينية الرسمية أن وزير الخارجية وانغ يي ونائب رئيس مجلس الدولة خه لي فنغ يرافقانه في الزيارة.",
-      "وأفاد مسؤول سعودي رفيع موقع أكسيوس بأنه من المتوقع أن يلتقي ترامب صاحب السمو الملكي الأمير خالد بن سلمان، وزير الدفاع السعودي، في ميامي يوم الأحد، كما ذكرت صحيفة القدس أن اللقاء مقرر في اليوم نفسه. ولم يؤكد أي مصدر حتى الآن انعقاد اللقاء أو يكشف عن نتائجه، فيما لم يرد البيت الأبيض على الفور على طلب أكسيوس للتعليق.",
-      "وبحسب المسؤول السعودي، فإن الأمير خالد، شقيق صاحب السمو الملكي الأمير محمد بن سلمان ولي العهد وأحد المقربين منه، سيحث ترامب على تخفيف التوتر مع إيران وسينقل إليه رسالة من ولي العهد. وكان من المنتظر أن يحضر ولي العهد القمة يوم الاثنين، إلا أنه ألغى مشاركته بسبب تصاعد القتال مع الحوثيين في اليمن، بحسب أكسيوس. وأوضح المسؤول أن الأمير خالد سيبحث التطورات الإقليمية \"في إطار الجهود المكثفة للمملكة مع شركائها الإقليميين والدوليين لخفض التصعيد وصون أمن المنطقة واستقرارها\".",
-      "وأضاف المسؤول أنه من المتوقع أيضاً أن يلتقي الأمير خالد وزير الخارجية الأمريكي ماركو روبيو لبحث الشراكة الاستراتيجية السعودية الأمريكية \"وفرص تعميق التعاون الدفاعي والعسكري\". وفي سياق منفصل، نقل أكسيوس عن صحيفة وول ستريت جورنال أن المذكرات الدبلوماسية الخاصة بإضفاء الطابع الرسمي على اتفاق نووي مرتقب بين الولايات المتحدة والسعودية قد يجري تبادلها في وقت مبكر يوم الاثنين. غير أن مسؤولاً أمريكياً قال في إحاطة يوم السبت إن على السعودية أولاً الانضمام إلى اتفاقات أبراهام وتطبيع العلاقات مع إسرائيل."
+      "قال الرئيس الأمريكي دونالد ترامب يوم الأحد إنه يتوقع من قادة العالم أن يكونوا \"محترمين\" إذا شارك الرئيس الروسي فلاديمير بوتين في قمة مجموعة العشرين عبر الاتصال المرئي، وفقاً لوكالتي فرانس برس ورويترز. ونقلت فرانس برس عن ترامب قوله: \"أنا متأكد أنهم سيكونون محترمين. أعتقد أنهم سيكونون محترمين\"، فيما ذكرت رويترز أنه كان يرد على سؤال بشأن تصريحات رئيس الوزراء البريطاني آندي بيرنهام. ويستضيف ترامب القمة في منتجعه ترامب ناشيونال دورال في ميامي، والتي تُعقد يومي الاثنين والثلاثاء بحسب وكالة ANI.",
+      "وأبلغ بيرنهام الصحفيين على متن طائرته المتجهة إلى ميامي يوم الأحد بأنه سيبقى في القاعة إذا انضم بوتين عن بُعد، وفقاً لصحيفة عرب نيوز. وقال: \"فكرت ملياً في هذا الأمر. الصواب هو البقاء في القاعة والتنديد بشكل لا لبس فيه بالغزو الروسي غير القانوني لأوكرانيا، والدعوة إلى وقف فوري لإطلاق النار\". وأضاف أنه سيثير مسألة الخسائر البشرية الروسية التي قدّرها بـ\"مئات الآلاف\"، معتبراً أن مواجهة بوتين مباشرة سيكون لها وقع أكبر من الانسحاب.",
+      "وأوضح ترامب أن بوتين تلقى دعوة لكنه أوفد وزير الخارجية سيرغي لافروف بدلاً منه، وذكرت وكالة ANI أن لافروف وصل إلى ميامي لترؤس الوفد الروسي. وعندما سُئل عمّا إذا كان بوتين سيشارك عن بُعد بالتأكيد، قال ترامب: \"لدينا لافروف هنا ممثلاً، وسنتحدث معه قريباً\"، بحسب رويترز. وذكرت عرب نيوز أن ترامب كان قد ألمح في وقت سابق إلى مشاركة بوتين عبر الفيديو، ما أثار قلقاً في بعض العواصم الأوروبية، فيما أفادت صحيفة ذا ناشونال بأن بوتين \"سيشارك عبر الإنترنت\"، إلا أنه لم يتضح ما إذا كان البيت الأبيض أو الكرملين قد أكدا صيغة المشاركة.",
+      "وتعهد بيرنهام بدعم بريطاني \"لا يتزعزع\" لأوكرانيا وللرئيس الأوكراني فولوديمير زيلينسكي، الذي لم توجه إليه الدولة المضيفة دعوة، وفقاً لعرب نيوز ورويترز. وتستضيف المملكة المتحدة قمة مجموعة العشرين العام المقبل في مانشستر، واستبعد بيرنهام استضافة بوتين فيها قائلاً: \"لن يأتي إلى مانشستر\". كما قال إن أي محادثات سلام مستقبلية بين أوكرانيا وروسيا ينبغي أن تُعقد على أرض محايدة، وذلك عقب تقارير أفادت بأن ترامب اقترح أن يتوجه زيلينسكي إلى موسكو للقاء بوتين."
     ],
     "why_it_matters": [
-      "بحسب أكسيوس، كرر ترامب في الأسابيع الأخيرة أنه سيحسم خطواته المقبلة في الحرب مع إيران بعد رأس السنة الجديدة، ومن بين الخيارات التي درسها استئناف الضربات على البرنامج النووي الإيراني ومواقع استراتيجية أخرى. وذكر أكسيوس وصحيفة إيل سولي 24 أوري أن السعودية ودولاً خليجية أخرى، بينها قطر، تخشى أن تستهدف إيران منشآتها النفطية والغازية إذا تجدد القتال على نطاق واسع. كما أفاد أكسيوس بأن السعودية والإمارات تشجعان ترامب على مواصلة الضغط الاقتصادي على طهران لدفعها إلى العودة إلى المفاوضات. وفيما يتعلق بالاتفاق النووي، يقول السعوديون إنهم مستعدون لتطبيع العلاقات مع إسرائيل إذا وافقت على مسار لا رجعة فيه ومحدد زمنياً نحو إقامة دولة فلسطينية، بحسب أكسيوس.",
-      "وتتضمن أجندة القمة ملفات أخرى أيضاً، إذ تصف عناوين صحيفة نيويورك تايمز ترامب والصين بأنهما على خلاف بشأن الحد من الأسلحة النووية. وفي أكتوبر، قال ترامب إن الولايات المتحدة تجري محادثات مع روسيا والصين بشأن نزع السلاح النووي، بحسب الجزيرة، في حين قالت وزارة الخارجية الصينية إن مطالبة الصين بالانضمام إلى محادثات ثلاثية في هذه المرحلة \"ليست عادلة ولا معقولة ولا واقعية\"، وفق مجلة Arms Control Today. وتمتلك الصين نحو 620 رأساً نووياً بحسب معهد ستوكهولم الدولي لأبحاث السلام (سيبري)، مقابل أكثر من 4,000 رأس لكل من الولايات المتحدة وروسيا، بحسب الجزيرة. وعلى صعيد الطاقة، قال جارود أيجن، المدير التنفيذي لمجلس الهيمنة الوطنية على الطاقة في البيت الأبيض، في 9 ديسمبر: \"أعتقد أنكم سترون مجموعة من الصفقات في مجال الطاقة وقضايا أخرى تنبثق عن مجموعة العشرين\"، بحسب موقع سيمافور، مضيفاً أن صفقات الغاز الطبيعي المسال قد تسهم في خفض التكاليف على الأمريكيين."
+      "يأتي الجدل حول كيفية التعامل مع بوتين في قمة لم يدعُ إليها المضيفون الأمريكيون زيلينسكي، الذي انتقد خلال زيارته إلى لندن الأسبوع الماضي احتمال تمثيل موسكو في غياب كييف. وذكرت عرب نيوز وذا ناشونال أنه أبدى قلقه من أن تتمكن روسيا من فرض روايتها وأن تتراجع الحرب عن جدول الأعمال. وبحسب ذا ناشونال، قال ترامب في منشور على منصة تروث سوشيال هذا الأسبوع إن القتال سيشهد هدنتين، الأولى من 21 ديسمبر إلى 2 يناير والثانية من 6 إلى 8 يناير، مضيفاً أن روسيا وأوكرانيا اتفقتا على تبادل 3,404 أسرى مناصفةً. ولم يتضمن تقرير ذا ناشونال تأكيداً صريحاً من موسكو أو كييف، وإن كان زيلينسكي كتب على منصة إكس يوم الجمعة: \"نأمل أن يسير كل شيء على ما يرام\". وفي منشور يوم الجمعة، قال جاريد كوشنر، الذي يقود المفاوضات مع المبعوث الأمريكي الخاص ستيف ويتكوف، إنه لا يزال هناك \"عمل كبير يتعين إنجازه\" للتوصل إلى اتفاق سلام، وفقاً لذا ناشونال.",
+      "وتحمل تعاملات واشنطن مع موسكو بُعداً يتعلق بالطاقة يهم منطقة الخليج. فقد ذكرت ذا ناشونال أن ترامب قال في أكتوبر، ضمن مساعٍ لتخفيف ارتفاع تكاليف الطاقة الناجم عن الحرب مع إيران، إنه أبرم اتفاقاً مع بوتين يسمح ببيع الديزل الروسي في الأسواق الأمريكية والدولية. وأضافت أن صحيفة نيويورك تايمز أفادت بأن ترامب يدرس رفع العقوبات عن صندوق الاستثمار المباشر الروسي ورئيسه التنفيذي كيريل دميترييف، اللذين فرضت عليهما الولايات المتحدة عقوبات في فبراير 2022. وفي حديث إلى ذا ناشونال يوم الأحد على هامش قمة الاستثمار العشرين (I20) في ميامي، قال دميترييف إن اتباع خطوات خطة ترامب للسلام قد يحقق تقدماً في أوكرانيا، من دون أن يحدد هذه الخطوات."
     ],
     "whats_next": [
-      "يترقب المراقبون يوم الاثنين ما إذا كان سيجري تبادل مذكرات الاتفاق النووي الأمريكي السعودي كما أفادت وول ستريت جورنال، إلى جانب صدور بيان من البيت الأبيض أو وكالة الأنباء السعودية بشأن اللقاء المتوقع بين ترامب والأمير خالد بن سلمان. كما تتجه الأنظار إلى صفقات الطاقة التي قد تُعلن في القمة، إن وُجدت، والدول المعنية بها. ولم يتضح بعد ما إذا كان ملف الحد من الأسلحة النووية سيُطرح رسمياً خلال العشاء المقرر بين ترامب وشي يوم الثلاثاء."
+      "تُعقد القمة يومي الاثنين والثلاثاء بحسب وكالة ANI. وتتجه الأنظار إلى ما إذا كان بوتين سيشارك فعلاً عبر الفيديو وفي أي جلسة، وكيف سيرد بيرنهام وغيره من القادة الأوروبيين في حال مشاركته، وأي رد من الكرملين على بيرنهام، وما إذا كان ترامب سيلتقي لافروف. كما يُترقب ما إذا كانت موسكو وكييف ستؤكدان هدنتي العطلات وتبادل الأسرى. ولا تزال معلقة من تقارير سابقة تفاصيل اللقاء المرتقب بين ترامب وصاحب السمو الملكي الأمير خالد بن سلمان، وزير الدفاع السعودي، واحتمال تبادل مذكرات الاتفاق النووي الأمريكي السعودي، وأي صفقات في مجال الطاقة."
     ],
-    "meta_description": "وصول الرئيس الصيني شي جين بينغ إلى فلوريدا لحضور قمة مجموعة العشرين في ميامي، ووزير الدفاع السعودي خالد بن سلمان يستعد لحث ترامب على التهدئة مع إيران.",
+    "meta_description": "ترامب يتوقع أن يحترم قادة قمة مجموعة العشرين في ميامي بوتين إذا شارك عبر الفيديو، فيما يتعهد رئيس الوزراء البريطاني بيرنهام بإدانة الغزو الروسي لأوكرانيا.",
     "keywords": [
       "قمة مجموعة العشرين ميامي",
-      "خالد بن سلمان ترامب",
-      "شي جين بينغ قمة العشرين",
-      "السعودية إيران التهدئة",
-      "الاتفاق النووي السعودي الأمريكي",
-      "محمد بن سلمان قمة العشرين",
-      "ترامب وشي جين بينغ",
-      "صفقات الطاقة مجموعة العشرين"
+      "ترامب بوتين قمة العشرين",
+      "آندي بيرنهام بوتين",
+      "مشاركة بوتين عبر الفيديو",
+      "وقف إطلاق النار روسيا أوكرانيا",
+      "لافروف ميامي",
+      "أخبار الحرب في أوكرانيا",
+      "قمة العشرين 2026"
     ]
   },
   "social": {
-    "x": "Xi Jinping has arrived in Florida for the G20, while Saudi Defence Minister Prince Khalid bin Salman is set to urge Trump to ease tensions with Iran. The Saudi Crown Prince cancelled his trip. #G20 #Iran",
-    "telegram": "🌐 Xi Jinping arrives in Florida for the G20 summit in Miami.\nSaudi Defence Minister Prince Khalid bin Salman is set to urge Trump to de-escalate with Iran.\nCrown Prince Mohammed bin Salman cancelled his trip over fighting with the Houthis.",
-    "facebook": "Chinese President Xi Jinping has arrived in Florida for the G20 summit, which opens in Miami on Monday. Saudi Defence Minister Prince Khalid bin Salman is expected to meet Donald Trump to urge an easing of tensions with Iran, carrying a message from the Crown Prince, who cancelled his own trip.",
-    "instagram": "G20 Miami: Xi lands, Saudi Arabia pushes on Iran.\nXi Jinping arrived in Florida on Sunday, CCTV said.\nSaudi Defence Minister Prince Khalid bin Salman is set to urge Trump to ease Iran tensions.\nThe Saudi Crown Prince cancelled his trip over fighting with the Houthis.\nFull story: link in bio\n#G20 #Miami #SaudiArabia #Iran #China",
-    "linkedin": "Saudi Defence Minister Prince Khalid bin Salman is expected to meet President Trump in Miami to press for de-escalation with Iran, as Gulf states worry about risks to their oil and gas facilities if major combat resumes. Axios reports that Saudi Arabia and the UAE favour keeping economic pressure on Tehran to bring it back to negotiations. A pending US-Saudi civil nuclear deal could be formalised as soon as Monday, though Washington says normalisation with Israel must come first. Meanwhile, the White House is pitching energy deals, including LNG, at the summit.",
-    "whatsapp": "Xi arrives in Miami as Saudi defence minister set to urge Trump on Iran. Gulf states fear attacks on oil and gas sites if the Iran war reignites."
+    "x": "Trump says G20 leaders will be \"respectful\" if Putin joins the Miami summit by video. UK PM Andy Burnham says he will stay in the room and call out Russia's invasion of Ukraine. #G20 #Ukraine",
+    "telegram": "🌍 Trump expects leaders to be \"respectful\" if Putin joins the G20 by video.\nUK PM Burnham vows to stay in the room and condemn Russia's invasion.\nMoscow is represented in Miami by Sergei Lavrov.",
+    "facebook": "US President Donald Trump says he expects world leaders to be respectful if Vladimir Putin joins the G20 summit in Miami by video. British Prime Minister Andy Burnham says he will stay in the room, condemn Russia's invasion of Ukraine and call for an immediate ceasefire.",
+    "instagram": "Putin, Trump and Burnham set the tone for the Miami G20.\nTrump expects leaders to be \"respectful\" if Putin dials in.\nBurnham vows to call out Russia's invasion face to face.\nUkraine's Zelensky was not invited.\nFull story: link in bio\n#G20 #Miami #Ukraine #Russia #WorldNews",
+    "linkedin": "The G20 summit in Miami opens with a diplomatic split over Russia. Host Donald Trump says he expects leaders to be respectful if Vladimir Putin joins by video, while UK Prime Minister Andy Burnham plans to condemn the invasion of Ukraine directly. The backdrop includes Trump's October diesel deal with Russia aimed at easing energy costs from the Iran war and reports of possible sanctions relief for Russia's sovereign wealth fund.",
+    "whatsapp": "Trump urges respect for Putin as UK's Burnham vows to confront him at the G20.\nWhy it matters: Ukraine's war dominates a summit where Kyiv has no seat."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Unsupported facts: the summit dates ('Monday and Tuesday, 14 and 15 December') and the venue ('Trump National Doral Miami resort') are not in the fact sheet. Removed.; Key point 2 is 25 words, so not under the limit, and has no attribution. Shortened and attributed to Axios.; Headline and meta description say Xi arrived 'in Miami'. CCTV via AFP says 'Florida'. Changed to Florida, keeping Miami as the summit location.; Dek states as fact that Prince Khalid 'carries a message' and adds framing ('compete for attention') that no source supports. Attributed to the Saudi official and reworded.; China's Foreign Ministry quote was altered: 'not \"fair, reasonable nor realistic\"' versus the original 'neither fair, reasonable nor realistic'. Restored and attributed to Arms Control Today.; Trump's October disarmament remarks had no attribution. Attributed to Al Jazeera.; 'Jarrod Agen told Semafor' is not supported; the fact sheet says only that he said it, as reported by Semafor. Added his title and the 9 December date.; Agen's LNG remark was merged into his 'bunch of deals' quote ('including liquefied natural gas deals'), which implies more than the source says. Separated.; What's next states 'The summit opens on Monday 14 December' as an unsourced scheduling fact. Reworded around the known Monday and Tuesday items.; Several sentences closely track source wording (Trump's next steps after the new year; Gulf concern about oil and gas facilities; economic pressure to push Iran back to negotiations). Rephrased to reduce the risk of copying more than eight consecutive words."
+    "notes": "Why it matters: the claim that Axios reported Prince Khalid bin Salman was expected to urge Trump to ease tensions with Iran is not in the fact sheet. The fact sheet only says the outcome of the expected meeting is unknown. Removed, and the open item moved to What's next.; What's next: 'the Trump-Xi Jinping dinner planned for Tuesday' is not in the fact sheet. Removed.; What happened: 'the format has not been publicly confirmed' states as fact something the fact sheet lists as unknown. Reworded to say it was not clear whether the White House or the Kremlin had confirmed it.; Why it matters: the prisoner swap was presented as Trump announcing an exchange. The fact sheet says Trump said Russia and Ukraine agreed to exchange 3,404 prisoners. Corrected and attributed.; Why it matters: 'in our sources' is internal newsroom language. Replaced with attribution to The National's report and Zelensky's post on X.; Why it matters: the Kushner remark was not attributed and was presented as 'said'. It came in a post on Friday, according to The National. Fixed.; Why it matters: 'puts the war in Ukraine at the centre of a summit' is an interpretive judgement. 'The exchange' wrongly implies Burnham was responding to Trump, when his remarks came first. Reworded.; What happened: 'ruled out inviting Putin' changed to 'ruled out hosting Putin' to match the fact sheet.; Key point 2 dropped the condition that Burnham's plan applies only if Putin joins remotely. Restored.; Meta description: 'says leaders will be respectful' overstates Trump's 'I'm sure... I would think' remarks, and the main keyword was missing. Rewritten at 152 characters to include 'G20 summit in Miami'.; Energy angle: the date of the US sanctions on the RDIF and Dmitriev (February 2022) was added for context, from the fact sheet."
   },
   "breaking": false,
   "status": "published",

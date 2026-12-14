@@ -1,0 +1,124 @@
+{
+  "id": "38a8dd50cb83",
+  "slug": "stripe-gets-in-principle-uae-central-bank-nod-for-two-payment-licences",
+  "image": {
+    "file": "/images/2026/12/stripe-gets-in-principle-uae-central-bank-nod-for-two-payment-licences.jpg",
+    "thumb": "/images/2026/12/stripe-gets-in-principle-uae-central-bank-nod-for-two-payment-licences-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Aerial view of Downtown Dubai skyscrapers with Burj Khalifa rising above the city",
+    "alt_ar": "منظر جوي لناطحات السحاب في وسط مدينة دبي ويبرز برج خليفة فوق المدينة",
+    "caption": "File photo: The skyline of Downtown Dubai with Burj Khalifa, seen from a helicopter.",
+    "caption_ar": "صورة أرشيفية: أفق وسط مدينة دبي مع برج خليفة، كما يظهر من طائرة مروحية.",
+    "credit": "Tim.Reckmann / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_(crop).jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Central Bank UAE",
+    "Dubai skyline",
+    "payment terminal"
+  ],
+  "photo_tries": 1,
+  "story_key": "stripe-in-principle-approval-uae-payment-licences",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-14T04:06:07.913Z",
+  "updated_at": "2026-12-14T04:06:07.913Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Fintech News Middle East",
+      "url": "https://fintechnews.ae/35779/payments/stripe-uae-licence-in-principle-approval/"
+    },
+    {
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/stripe-secures-in-principle-approval-for-payment-licences-in-the-uae"
+    },
+    {
+      "name": "FinanceFeeds",
+      "url": "https://financefeeds.com/stripe-secures-preliminary-uae-payment-licenses-eyes-full-approval-in-2027/"
+    }
+  ],
+  "en": {
+    "headline": "Stripe gets in-principle UAE central bank nod for two payment licences",
+    "dek": "The approval covers Retail Payment Services and Stored Value Facilities licences, and Stripe says it is now on a path to full authorisation in 2027.",
+    "key_points": [
+      "The Central Bank of the UAE has given Stripe in-principle approval for Retail Payment Services and Stored Value Facilities licences, according to industry reports.",
+      "The approval is an interim step, not full authorisation, and Stripe says it expects its full licence in 2027.",
+      "Once licensed, Stripe plans more local payment methods, unified commerce tools and multi-currency settlement for UAE businesses."
+    ],
+    "what_happened": [
+      "Stripe has received in-principle approval from the Central Bank of the UAE (CBUAE) for two payment licences, according to reports by The Paypers, FinanceFeeds and Fintech News Middle East. The licences are for Retail Payment Services (RPS) and Stored Value Facilities (SVF), which The Paypers said would cover offering retail payment services and holding stored value in the UAE.",
+      "Eileen O'Mara, Vice Chair of Stripe, shared the news, according to Fintech News Middle East. \"This sets us on a path to get our full licence in 2027,\" she said. The Paypers described the approval as an interim step rather than full authorisation.",
+      "Once fully licensed, Stripe plans to add more local payment methods for UAE businesses, offer what it calls \"unified commerce solutions\", and support merchants selling across borders with settlement in multiple currencies, according to both Fintech News Middle East and The Paypers. Stripe said it would keep working closely with the central bank through the process, Fintech News Middle East reported.",
+      "O'Mara also referred to the CBUAE's Financial Infrastructure Transformation (FIT) Programme, which is modernising the country's payment systems, and said this work supports the UAE's aim of becoming a global hub for the digital economy, Fintech News Middle East reported. The Paypers and FinanceFeeds reported the approval on 10 December 2026, and Fintech News Middle East on 14 December. None of the outlets gave the date the approval was granted, and no statement from the central bank or WAM was found."
+    ],
+    "why_it_matters": [
+      "Under the UAE's RPS and SVF frameworks, payment providers need central bank authorisation to operate in the local market, The Paypers noted. The in-principle approval moves Stripe a step closer to full authorisation, after which it plans to give UAE merchants more ways to accept payments from customers in the country, according to the reports.",
+      "For UAE merchants who sell abroad, The Paypers said multi-currency settlement would reduce reliance on a single settlement currency. However, the outlet added that the timing of the full licence will determine when these features arrive. The sources do not say which payment methods or currencies would be added, or what fees in Dh would apply."
+    ],
+    "whats_next": [
+      "Stripe must complete the remaining licensing stages with the central bank before it can expand its UAE services, according to The Paypers. The company is targeting a full licence in 2027 but has not said when in the year, or what conditions remain. Merchants should watch for a CBUAE announcement on the final licence and for details from Stripe on local payment methods, supported currencies and pricing."
+    ],
+    "meta_description": "Stripe wins in-principle approval from the Central Bank of the UAE for two payment licences and expects its full UAE licence in 2027, reports say.",
+    "keywords": [
+      "Stripe UAE licence",
+      "Central Bank of the UAE payment licence",
+      "CBUAE Stored Value Facilities",
+      "Retail Payment Services UAE",
+      "Stripe in-principle approval",
+      "UAE payment providers",
+      "multi-currency settlement UAE"
+    ]
+  },
+  "ar": {
+    "headline": "«سترايب» تحصل على موافقة مبدئية من المصرف المركزي لرخصتي دفع",
+    "dek": "تشمل الموافقة رخصتي خدمات الدفع للتجزئة وتسهيلات القيمة المخزنة، وتقول «سترايب» إنها باتت على طريق الحصول على الترخيص الكامل في عام 2027.",
+    "key_points": [
+      "منح مصرف الإمارات العربية المتحدة المركزي شركة «سترايب» موافقة مبدئية لرخصتي خدمات الدفع للتجزئة وتسهيلات القيمة المخزنة، وفق تقارير متخصصة.",
+      "تمثل الموافقة خطوة مرحلية وليست ترخيصاً كاملاً، وتتوقع «سترايب» الحصول على رخصتها الكاملة في عام 2027.",
+      "تعتزم «سترايب» بعد الترخيص إضافة وسائل دفع محلية وحلول تجارة موحدة وتسوية بعملات متعددة للشركات في الإمارات."
+    ],
+    "what_happened": [
+      "حصلت شركة «سترايب» على موافقة مبدئية من مصرف الإمارات العربية المتحدة المركزي لرخصتي دفع، بحسب تقارير نشرتها مواقع «ذا بايبرز» و«فايننس فيدز» و«فينتك نيوز الشرق الأوسط». وتتعلق الرخصتان بخدمات الدفع للتجزئة وتسهيلات القيمة المخزنة، وقال موقع «ذا بايبرز» إنهما تغطيان تقديم خدمات الدفع للأفراد والاحتفاظ بالقيمة المخزنة في الدولة.",
+      "وأعلنت إيلين أومارا، نائبة رئيس مجلس إدارة «سترايب»، الخبر، وفق «فينتك نيوز الشرق الأوسط»، وقالت: «يضعنا هذا على طريق الحصول على رخصتنا الكاملة في عام 2027». ووصف موقع «ذا بايبرز» الموافقة بأنها خطوة مرحلية وليست ترخيصاً كاملاً.",
+      "وبحسب «فينتك نيوز الشرق الأوسط» و«ذا بايبرز»، تخطط الشركة بعد حصولها على الترخيص الكامل لإضافة مزيد من وسائل الدفع المحلية للشركات في الإمارات، وتقديم ما تسميه «حلول التجارة الموحدة»، ودعم التجار الذين يبيعون عبر الحدود من خلال التسوية بعملات متعددة. وأفاد «فينتك نيوز الشرق الأوسط» بأن «سترايب» قالت إنها ستواصل العمل عن كثب مع المصرف المركزي خلال هذه العملية.",
+      "وأشارت أومارا أيضاً إلى برنامج تحول البنية التحتية المالية الذي يطلقه المصرف المركزي لتحديث أنظمة الدفع في الدولة، مؤكدة أن هذا العمل يدعم هدف الإمارات في أن تصبح مركزاً عالمياً للاقتصاد الرقمي، بحسب الموقع نفسه. ونشر «ذا بايبرز» و«فايننس فيدز» الخبر في 10 ديسمبر 2026، و«فينتك نيوز الشرق الأوسط» في 14 ديسمبر، ولم تحدد أي منها تاريخ منح الموافقة، ولم يُعثر على بيان من المصرف المركزي أو وكالة أنباء الإمارات «وام»."
+    ],
+    "why_it_matters": [
+      "أوضح موقع «ذا بايبرز» أن مزودي خدمات الدفع يحتاجون، بموجب إطاري خدمات الدفع للتجزئة وتسهيلات القيمة المخزنة في الإمارات، إلى ترخيص من المصرف المركزي للعمل في السوق المحلية. وتقرّب الموافقة المبدئية «سترايب» خطوة من الترخيص الكامل، الذي تعتزم بعده منح التجار في الدولة طرقاً أكثر لقبول المدفوعات من العملاء داخلها، بحسب التقارير.",
+      "وبالنسبة للتجار في الإمارات الذين يبيعون إلى الخارج، قال «ذا بايبرز» إن التسوية بعملات متعددة ستقلل الاعتماد على عملة تسوية واحدة، لكنه أضاف أن توقيت الترخيص الكامل سيحدد موعد إطلاق هذه الميزات. ولا تذكر المصادر وسائل الدفع أو العملات التي ستضاف، ولا الرسوم المطبقة بالدرهم."
+    ],
+    "whats_next": [
+      "يتعين على «سترايب» استكمال مراحل الترخيص المتبقية مع المصرف المركزي قبل توسيع خدماتها في الإمارات، وفق «ذا بايبرز». وتستهدف الشركة الحصول على الترخيص الكامل في عام 2027 من دون أن تحدد موعده خلال العام أو الشروط المتبقية. ويترقب التجار إعلاناً من المصرف المركزي بشأن الرخصة النهائية، وتفاصيل من «سترايب» حول وسائل الدفع المحلية والعملات المدعومة والأسعار."
+    ],
+    "meta_description": "سترايب تحصل على موافقة مبدئية من مصرف الإمارات المركزي لرخصتي خدمات الدفع للتجزئة وتسهيلات القيمة المخزنة، وتتوقع الترخيص الكامل في 2027 وفق تقارير.",
+    "keywords": [
+      "سترايب الإمارات",
+      "ترخيص سترايب المصرف المركزي",
+      "مصرف الإمارات المركزي رخص الدفع",
+      "تسهيلات القيمة المخزنة الإمارات",
+      "خدمات الدفع للتجزئة الإمارات",
+      "شركات الدفع الإلكتروني في الإمارات",
+      "Stripe UAE"
+    ]
+  },
+  "social": {
+    "x": "Stripe has won in-principle approval from the Central Bank of the UAE for Retail Payment Services and Stored Value Facilities licences. Full licence targeted for 2027. #UAE #Fintech",
+    "telegram": "💳 Stripe gets in-principle CBUAE approval for two payment licences\nCovers Retail Payment Services and Stored Value Facilities\nFull licence expected in 2027, the company says",
+    "facebook": "Stripe has received in-principle approval from the Central Bank of the UAE for Retail Payment Services and Stored Value Facilities licences. The company says it expects its full licence in 2027, after which it plans more local payment methods and multi-currency settlement for UAE businesses.",
+    "instagram": "Stripe moves closer to a full UAE payments licence 💳\nIn-principle approval from the Central Bank of the UAE\nCovers retail payments and stored value licences\nFull licence targeted for 2027\nFull story: link in bio\n#Stripe #UAE #Fintech #Payments #Dubai",
+    "linkedin": "Stripe has secured in-principle approval from the Central Bank of the UAE for Retail Payment Services and Stored Value Facilities licences, an interim step towards full authorisation that it expects in 2027. Once licensed, the company plans to add local payment methods, unified commerce tools and multi-currency settlement for UAE merchants. Vice Chair Eileen O'Mara linked the move to the central bank's Financial Infrastructure Transformation Programme. The timing of the full licence will determine when UAE businesses can use the new services.",
+    "whatsapp": "Stripe gets in-principle UAE central bank approval for two payment licences.\nIt could mean more local payment options for UAE merchants once the full licence arrives, expected in 2027."
+  },
+  "factcheck": {
+    "score": 8,
+    "notes": "Meta description was empty; the format requires 140 to 155 characters including the main keyword.; 'The Paypers ... first reported it on 10 December' is not supported. The fact sheet shows The Paypers and FinanceFeeds both published on 10 December 2026, so neither can be named as first. Changed to report both outlets and the 14 December Fintech News date.; What happened paragraph 2 had four sentences; the format allows 2 to 3. Restructured, and moved the dates and missing-statement note to paragraph 4.; 'Payments company Stripe' is a description not found in the fact sheet. Removed.; 'Stripe said it would keep working closely with the central bank' was unattributed; it comes only from Fintech News Middle East. Attribution added.; 'Moves Stripe a step closer to serving UAE merchants under a local licence' implies Stripe already serves UAE merchants without one. How Stripe operates in the UAE now is listed as unknown, so this was rephrased.; 'Could give businesses more ways to accept payments' was unattributed speculation. It is now tied to Stripe's stated plans as reported by the outlets.; 'For exporters and online sellers' goes beyond the source, which says 'merchants who sell abroad'. Rephrased to match.; Keyword 'Stripe Dubai' is not supported: no source mentions Dubai. Replaced with 'Stripe in-principle approval'.; The article rests on trade-press reports with no CBUAE, WAM or official Stripe statement. It discloses this, but publication carries residual sourcing risk until official confirmation."
+  },
+  "breaking": false,
+  "status": "published"
+}

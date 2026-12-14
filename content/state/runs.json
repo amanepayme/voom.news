@@ -1,5 +1,41 @@
 [
   {
+    "started_at": "2026-12-14T03:58:39.879Z",
+    "edition": "morning",
+    "wire_items": 843,
+    "published": [
+      "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
+      "sheikh-khaled-leads-uae-delegation-at-g20-summit-in-miami",
+      "earthquake-in-china-s-gansu-province-kills-at-least-39-injures-88",
+      "microsoft-azure-outage-disrupts-indigo-forcing-flight-cancellations",
+      "stripe-gets-in-principle-uae-central-bank-nod-for-two-payment-licences",
+      "trump-says-he-is-not-happy-about-houthi-strikes-on-saudi-arabia",
+      "uae-central-bank-starts-post-quantum-readiness-for-financial-sector",
+      "dubai-freehold-rental-contracts-reach-384-954-in-11-months-up-6-5",
+      "emaar-properties-tops-97-of-emaar-development-as-buyout-nears-close",
+      "abu-dhabi-court-ordered-two-men-to-repay-dh174-800-lost-in-telegram-scam",
+      "dubai-s-aber-mobile-car-inspection-25-minute-visits-from-dh370",
+      "hong-kong-ends-dubai-s-six-year-run-as-world-travel-awards-top-airport",
+      "australia-vows-to-stamp-out-antisemitism-a-year-after-bondi-shooting",
+      "uk-military-chief-to-warn-russia-likely-to-intensify-ukraine-war-in-2027",
+      "former-canadian-pm-paul-martin-who-helped-create-the-g20-dies-at-88",
+      "3iq-opens-abu-dhabi-office-with-adgm-licence-names-rachel-pether-to-lead",
+      "mariah-carey-closes-christmastime-tour-at-abu-dhabi-s-etihad-arena"
+    ],
+    "updated": [
+      "iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz",
+      "trump-hosts-g20-leaders-in-miami-as-putin-set-to-join-by-video",
+      "netanyahu-vows-struggle-against-new-government-after-tel-aviv-violence"
+    ],
+    "held": [
+      {
+        "story": "dubai-bling-season-4-january-release",
+        "reason": "fact-check score 7: Publication risk: the fact sheet comes from search excerpts only. No full article or the Netflix press release was read, so the date, the cast list and the quotes need checking against Netflix before publishing.; Dek credited the cast list to 'reports citing a Netflix press release'. The fact sheet links the press release only to the date and the 'biggest yet' line, so the cast list is now credited to Curly Tales and tbreak.; Key point 2 stated four newcomers and a 12-strong cast without attribution, although What's On names only two newcomers. Added 'reports say'.; The newcomer's spelling is still unresolved ('Khalil' per Curly Tales and tbreak, 'Kahlil' per What's On). Check Netflix's spelling before publishing.; Why it matters: 'putting the city's lifestyle in front of viewers worldwide' is not in the sources and was removed.; Why it matters: the claim that the series 'showcases the emirate's business and social scene' is editorial inference and was removed. The cast members' professions are now attributed to What's On.; Why it matters: 'plan a binge around' assumes all episodes drop at once, which is listed as unknown. Removed, along with the promotional tone.; Why it matters: the 27 October 2022 launch date and the show description come only from Wikipedia, a background source. They are now attributed to its Wikipedia entry and reworded to avoid tracking the source phrasing.; Why it matters: the January 2026 Arabic slate announcement was unattributed. It is now attributed to Curly Tales and tbreak.; What's next: 'Netflix has not confirmed the release time' overstates what we know, since we only know the reports seen do not give it. Reworded."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-13T19:08:48.224Z",
     "edition": "update",
     "wire_items": 391,

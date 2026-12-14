@@ -1,0 +1,132 @@
+{
+  "id": "3a99f31d00e8",
+  "slug": "uae-central-bank-starts-post-quantum-readiness-for-financial-sector",
+  "image": {
+    "file": "/images/2026/12/uae-central-bank-starts-post-quantum-readiness-for-financial-sector.jpg",
+    "thumb": "/images/2026/12/uae-central-bank-starts-post-quantum-readiness-for-financial-sector-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Abu Dhabi skyline with high-rise towers along the waterfront under a blue sky, with sailboats on the water",
+    "alt_ar": "أفق أبوظبي بأبراجه الشاهقة على الواجهة البحرية تحت سماء زرقاء مع قوارب شراعية في المياه",
+    "caption": "File photo: Abu Dhabi's skyline in December 2014.",
+    "caption_ar": "صورة أرشيفية: أفق أبوظبي في ديسمبر 2014.",
+    "credit": "Wadiia / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Central Bank UAE",
+    "Abu Dhabi skyline",
+    "data encryption"
+  ],
+  "photo_tries": 1,
+  "story_key": "cbuae-post-quantum-readiness-first-phase",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-14T04:08:32.961Z",
+  "updated_at": "2026-12-14T04:08:32.961Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Fintech News Middle East",
+      "url": "https://fintechnews.ae/35790/security/post-quantum-cryptography-uae-cbuae-banks/"
+    },
+    {
+      "name": "WAM (Emirates News Agency)",
+      "url": "https://www.wam.ae/en/article/c3p58mt-cbuae-uae-cyber-security-council-strengthen"
+    },
+    {
+      "name": "GRC Report",
+      "url": "https://www.grcreport.com/post/uae-central-bank-steps-up-financial-sector-preparations-for-post-quantum-cryptography-2"
+    },
+    {
+      "name": "PostQuantum.com",
+      "url": "https://postquantum.com/quantum-policy/cbuae-pqc-financial-sector/"
+    },
+    {
+      "name": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/"
+    }
+  ],
+  "en": {
+    "headline": "UAE Central Bank starts post-quantum readiness for financial sector",
+    "dek": "Working with the UAE Cyber Security Council, the CBUAE is asking regulated firms to map where they use encryption and assess their exposure to quantum computing risks.",
+    "key_points": [
+      "The Central Bank of the UAE and the UAE Cyber Security Council have started preparing the financial sector for post-quantum cryptography.",
+      "In the first phase, institutions will list where they use encryption, assess the risks and set priorities by data sensitivity.",
+      "No completion date has been reported, and none of the sources mention any action required from bank customers."
+    ],
+    "what_happened": [
+      "The Central Bank of the UAE (CBUAE) is working with the UAE Cyber Security Council to help the financial sector get ready for post-quantum cryptography, according to the Emirates News Agency (WAM) in a release dated 11 December 2026 from Abu Dhabi. WAM describes post-quantum cryptography as advanced encryption designed to protect data against decryption attempts using quantum computers.",
+      "As part of the effort, the two bodies held a workshop for representatives of banks operating in the UAE, WAM and Fintech News Middle East reported. Fintech News said the session examined how future progress in quantum computing could challenge the encryption used today. The date, venue and number of participating banks were not given in the material available.",
+      "In the first phase, institutions will build an inventory of their cryptographic assets, meaning the places where they rely on encryption, and assess the associated risks, according to WAM. They will then rank transition priorities by how sensitive the data is and how critical each system is. Fintech News reported that the CBUAE asked firms to assess their quantum exposure now and to build transition plans into their technology and resilience programmes, while PostQuantum.com said the central bank has asked for an inventory and assessment first and set no completion date.",
+      "QuantumGate, which PostQuantum.com describes as an Abu Dhabi cyber security company, is providing technical support and tools for the inventory, risk assessment and transition planning through its collaboration with the Council, WAM and GRC Report said. Saif Humaid Al Dhaheri, Assistant Governor for Banking Operations and Support Services at the CBUAE, said the shift “will affect all aspects of the sector, from technology and infrastructure to third-party relationships and governance frameworks”, according to Fintech News. Dr Mohamed Al Kuwaiti, described by Fintech News as Head of Cybersecurity at the UAE Government, said post-quantum readiness “is essential to protecting the UAE's digital infrastructure over the long term”."
+    ],
+    "why_it_matters": [
+      "Encryption underpins payments, digital banking and data protection, Fintech News noted. Because some systems stay in service for many years and some data must remain private for years or even decades, the outlet reported that preparation has to begin before such quantum computers arrive. Fintech News said the work covers all CBUAE-regulated firms: banks, insurers, finance companies, payment service providers and exchange houses.",
+      "For customers, none of the sources mention any action they need to take, and the cost to firms has not been disclosed in the material available. For regulated firms, the initiative points to new planning work. It stresses “crypto-agility”, the ability to update encryption as standards, technology and risks change, according to Fintech News. It also aims to set a shared framework for planning, implementation and verification, Fintech News and GRC Report said."
+    ],
+    "whats_next": [
+      "No timeline for later phases, or the number of phases, appears in the material available, and it is not yet clear whether formal guidance or a circular will follow. Readers should watch for details on which post-quantum standards firms will be expected to adopt. The move sits alongside a separate programme for Abu Dhabi government entities, launched by the Department of Government Enablement with QuantumGate, The Quantum Insider reported on 4 December."
+    ],
+    "meta_description": "The UAE Central Bank and Cyber Security Council start phase one of post-quantum cryptography readiness, asking banks and payment firms to map encryption.",
+    "keywords": [
+      "UAE Central Bank post-quantum cryptography",
+      "CBUAE quantum computing banks",
+      "UAE Cyber Security Council",
+      "QuantumGate UAE",
+      "UAE bank data security",
+      "post-quantum encryption UAE",
+      "crypto-agility UAE banks"
+    ]
+  },
+  "ar": {
+    "headline": "المصرف المركزي يبدأ تهيئة القطاع المالي للتشفير ما بعد الكم",
+    "dek": "بالتعاون مع مجلس الأمن السيبراني لحكومة الإمارات، يطلب مصرف الإمارات المركزي من المؤسسات المرخصة حصر مواقع استخدامها للتشفير وتقييم تعرضها لمخاطر الحوسبة الكمية.",
+    "key_points": [
+      "بدأ مصرف الإمارات العربية المتحدة المركزي ومجلس الأمن السيبراني تهيئة القطاع المالي لاعتماد التشفير ما بعد الكم.",
+      "تحصر المؤسسات في المرحلة الأولى مواقع استخدام التشفير وتقيّم المخاطر وتحدد الأولويات وفق حساسية البيانات.",
+      "لم يُعلن موعد لإنجاز العمل، ولا تشير المصادر إلى أي إجراء مطلوب من عملاء البنوك."
+    ],
+    "what_happened": [
+      "يعمل مصرف الإمارات العربية المتحدة المركزي بالتعاون مع مجلس الأمن السيبراني لحكومة دولة الإمارات على مساعدة القطاع المالي في الاستعداد للتشفير ما بعد الكم، وفق ما أفادت به وكالة أنباء الإمارات (وام) في خبر صادر من أبوظبي بتاريخ 11 ديسمبر 2026. وتصف الوكالة التشفير ما بعد الكم بأنه تشفير متقدم مصمم لحماية البيانات من محاولات فك تشفيرها باستخدام الحواسيب الكمية.",
+      "وفي إطار هذه الجهود، عقدت الجهتان ورشة عمل لممثلي البنوك العاملة في الدولة، بحسب وام وموقع فينتك نيوز الشرق الأوسط. وذكر فينتك نيوز أن الورشة تناولت كيف يمكن للتقدم المستقبلي في الحوسبة الكمية أن يشكل تحدياً لأساليب التشفير المستخدمة حالياً. ولم تتضمن المواد المتاحة تاريخ الورشة أو مكان انعقادها أو عدد البنوك المشاركة فيها.",
+      "وأوضحت وام أن المؤسسات ستعمل في المرحلة الأولى على إعداد سجل بأصولها التشفيرية، أي المواضع التي تعتمد فيها على التشفير، وتقييم المخاطر المرتبطة بها، ثم ترتيب أولويات الانتقال بحسب حساسية البيانات وأهمية كل نظام. وأفاد فينتك نيوز بأن المصرف المركزي طلب من المؤسسات تقييم تعرضها للمخاطر الكمية الآن وإدراج خطط الانتقال ضمن برامجها التقنية وبرامج المرونة، فيما ذكر موقع PostQuantum.com أن المصرف طلب الحصر والتقييم أولاً دون تحديد موعد للإنجاز.",
+      "وتقدم شركة كوانتم جيت، التي يصفها موقع PostQuantum.com بأنها شركة للأمن السيبراني في أبوظبي، الدعم الفني والأدوات اللازمة للحصر وتقييم المخاطر وتخطيط الانتقال من خلال تعاونها مع المجلس، وفق وام وموقع GRC Report. وقال سيف حميد الظاهري، مساعد المحافظ للعمليات المصرفية وخدمات الدعم في المصرف المركزي، إن هذا التحول «سيؤثر في جميع جوانب القطاع، من التكنولوجيا والبنية التحتية إلى العلاقات مع الأطراف الثالثة وأطر الحوكمة»، بحسب فينتك نيوز. وقال الدكتور محمد الكويتي، الذي وصفه فينتك نيوز برئيس الأمن السيبراني لحكومة الإمارات، إن الجاهزية للتشفير ما بعد الكم «ضرورية لحماية البنية التحتية الرقمية لدولة الإمارات على المدى الطويل»."
+    ],
+    "why_it_matters": [
+      "أشار فينتك نيوز إلى أن التشفير يشكل أساس المدفوعات والخدمات المصرفية الرقمية وحماية البيانات، موضحاً أن الاستعداد يجب أن يبدأ قبل ظهور هذه الحواسيب الكمية، لأن بعض الأنظمة تبقى في الخدمة سنوات طويلة، وبعض البيانات يجب أن تظل سرية لسنوات أو حتى عقود. وبحسب الموقع، يشمل العمل جميع المؤسسات الخاضعة لرقابة المصرف المركزي، من بنوك وشركات تأمين وشركات تمويل ومزودي خدمات الدفع ومحلات الصرافة.",
+      "أما بالنسبة للعملاء، فلا تذكر أي من المصادر إجراءً مطلوباً منهم، كما لم تكشف المواد المتاحة عن الكلفة على المؤسسات. وبالنسبة للمؤسسات المرخصة، تعني المبادرة أعمال تخطيط جديدة، إذ تركز على «المرونة التشفيرية»، أي القدرة على تحديث التشفير مع تغير المعايير والتقنيات والمخاطر، وفق فينتك نيوز. كما تهدف إلى وضع إطار مشترك للتخطيط والتنفيذ والتحقق، بحسب فينتك نيوز وGRC Report."
+    ],
+    "whats_next": [
+      "لا تتضمن المواد المتاحة جدولاً زمنياً للمراحل اللاحقة أو عدد المراحل، ولم يتضح بعد ما إذا كانت ستصدر إرشادات رسمية أو تعميم. ويُنتظر الكشف عن تفاصيل معايير التشفير ما بعد الكم التي سيُطلب من المؤسسات اعتمادها. وتأتي هذه الخطوة إلى جانب برنامج منفصل للجهات الحكومية في أبوظبي أطلقته دائرة التمكين الحكومي بالتعاون مع كوانتم جيت، بحسب ما أفاد موقع ذا كوانتم إنسايدر في 4 ديسمبر."
+    ],
+    "meta_description": "مصرف الإمارات المركزي ومجلس الأمن السيبراني يطلقان المرحلة الأولى للاستعداد للتشفير ما بعد الكم، ويطلبان من البنوك وشركات الدفع حصر استخدامات التشفير.",
+    "keywords": [
+      "المصرف المركزي الإماراتي التشفير ما بعد الكم",
+      "الحوسبة الكمية البنوك الإمارات",
+      "مجلس الأمن السيبراني الإمارات",
+      "كوانتم جيت أبوظبي",
+      "أمن البيانات المصرفية الإمارات",
+      "التشفير الكمي الإمارات",
+      "المرونة التشفيرية البنوك"
+    ]
+  },
+  "social": {
+    "x": "The UAE Central Bank and Cyber Security Council have begun phase one of preparing banks and payment firms for post-quantum cryptography, starting with an inventory of where they use encryption. #UAE #Fintech",
+    "telegram": "🔐 UAE Central Bank and Cyber Security Council start post-quantum readiness for the financial sector.\nPhase one: firms map where they use encryption and assess risks.\nNo completion date set; no customer action mentioned.",
+    "facebook": "The Central Bank of the UAE and the UAE Cyber Security Council have started preparing banks, insurers and payment firms for post-quantum cryptography. In the first phase, institutions will list where they use encryption, assess the risks and set priorities. No action from customers has been mentioned.",
+    "instagram": "UAE banks are preparing for the quantum computing era 🔐\nThe Central Bank and Cyber Security Council have launched phase one.\nFirms will map where they use encryption and assess risks.\nNo deadline set, and no customer action mentioned.\nFull story: link in bio\n#UAE #Fintech #CyberSecurity #Banking #QuantumComputing",
+    "linkedin": "The Central Bank of the UAE and the UAE Cyber Security Council have begun the first phase of post-quantum cryptography readiness for regulated financial institutions. Firms are being asked to build an inventory of cryptographic assets, assess quantum exposure and set transition priorities by data sensitivity and system criticality. The initiative emphasises crypto-agility and aims to set a shared framework for planning, implementation and verification, with QuantumGate providing technical support. No completion date has been published.",
+    "whatsapp": "UAE Central Bank starts preparing banks for post-quantum encryption. Why it matters: it aims to keep payment and customer data secure as quantum computing advances."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Key point 3 states 'No completion date has been set' as flat fact. This comes only from PostQuantum.com (an analysis site, search-result text only), and the full WAM release was not read. Softened to 'No completion date has been reported'.; Headline says 'for banks', but the initiative covers all CBUAE-regulated firms (insurers, finance firms, payment providers, exchange houses). Changed to 'financial sector'.; Para 4 describes QuantumGate as an 'Abu Dhabi cyber security firm' and attributes the sentence to WAM and GRC Report. That description comes only from PostQuantum.com [5]. Re-attributed.; Para 2: 'undermine the encryption used today' overstates the source, which says 'challenge current encryption'. Changed to 'challenge'.; Why it matters: 'card payments' and 'personal data' are narrower than the source ('payments', 'data protection'). Fixed.; Why it matters: 'some records must remain confidential for decades' drops 'years or even' from the source. Fixed.; Why it matters: the claim that exchange houses 'handle remittances for many of the UAE's expatriate residents' is not in the fact sheet. Removed.; Why it matters: 'fintech start-ups' is not in the fact sheet's list of covered firms. Replaced with firm types from the source.; What's next: 'The CBUAE has not published a timeline' is stated as fact, but the full WAM release could not be read. Reframed as 'no timeline appears in the material available'.; Cost to firms 'has not been disclosed' was qualified to 'in the material available', since the full release was not read.; Al Kuwaiti's title is correctly hedged as Fintech News's description. Retained; the official title should still be verified before publishing."
+  },
+  "breaking": false,
+  "status": "published"
+}

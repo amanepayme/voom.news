@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-14",
+  "created_at": "2026-12-14T04:17:06.754Z",
+  "en": {
+    "title": "Voom Morning Brief: Monday 14 December",
+    "intro": "Gulf security is in focus after Kuwait's air defences responded to hostile drones and a tanker was hit near Hormuz, while Sheikh Khaled leads the UAE at the G20 in Miami. At home, Guggenheim Abu Dhabi opens its doors and JVT villa residents prepare for paid parking from tomorrow.",
+    "items": [
+      {
+        "slug": "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
+        "line": "Kuwait's army says air defences responded to hostile drones, and a tanker was hit near the Strait of Hormuz."
+      },
+      {
+        "slug": "trump-says-he-is-not-happy-about-houthi-strikes-on-saudi-arabia",
+        "line": "Donald Trump said he is 'not happy' about Houthi strikes on Saudi Arabia after meeting Prince Khalid bin Salman in Florida."
+      },
+      {
+        "slug": "sheikh-khaled-leads-uae-delegation-at-g20-summit-in-miami",
+        "line": "The Crown Prince of Abu Dhabi represents the UAE President at the two-day G20 summit hosted by the US in Miami."
+      },
+      {
+        "slug": "earthquake-in-china-s-gansu-province-kills-at-least-39-injures-88",
+        "line": "An earthquake in China's Gansu province has killed at least 39 people, with 41 believed trapped, according to CCTV."
+      },
+      {
+        "slug": "guggenheim-abu-dhabi-opens-on-saadiyat-with-28-galleries",
+        "line": "Guggenheim Abu Dhabi, designed by the late Frank Gehry, has opened on Saadiyat with 28 galleries of art from the 1960s onwards."
+      },
+      {
+        "slug": "emaar-properties-tops-97-of-emaar-development-as-buyout-nears-close",
+        "line": "Emaar Properties now holds over 97 per cent of Emaar Development, with Dh15-a-share payments expected on December 22."
+      },
+      {
+        "slug": "paid-parking-comes-to-jvt-villa-areas-in-dubai-from-december-15",
+        "line": "Paid parking starts in Jumeirah Village Triangle villa areas tomorrow, with one free annual Parkin permit per villa, reports say."
+      },
+      {
+        "slug": "stripe-gets-in-principle-uae-central-bank-nod-for-two-payment-licences",
+        "line": "Stripe has won in-principle UAE Central Bank approval for two payment licences and expects full authorisation in 2027."
+      },
+      {
+        "slug": "uk-military-chief-to-warn-russia-likely-to-intensify-ukraine-war-in-2027",
+        "line": "Britain's armed forces chief will warn that Russia is likely to intensify its war in Ukraine in 2027."
+      },
+      {
+        "slug": "hong-kong-ends-dubai-s-six-year-run-as-world-travel-awards-top-airport",
+        "line": "Hong Kong International Airport has ended Dubai's six-year run as the World Travel Awards' World's Leading Airport."
+      }
+    ]
+  },
+  "ar": {
+    "title": "موجز فوم الصباحي: الاثنين 14 ديسمبر",
+    "intro": "يتصدر أمن الخليج المشهد بعد تصدي الدفاعات الجوية الكويتية لطائرات مسيّرة معادية وإصابة ناقلة قرب مضيق هرمز، فيما يترأس الشيخ خالد وفد الإمارات في قمة العشرين بميامي. ومحلياً، يفتتح متحف غوغنهايم أبوظبي أبوابه ويستعد سكان فلل مثلث قرية جميرا لبدء المواقف المدفوعة غداً.",
+    "items": [
+      {
+        "slug": "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
+        "line": "أعلن الجيش الكويتي تصدي دفاعاته الجوية لطائرات مسيّرة معادية، فيما أصيبت ناقلة قرب مضيق هرمز."
+      },
+      {
+        "slug": "trump-says-he-is-not-happy-about-houthi-strikes-on-saudi-arabia",
+        "line": "قال الرئيس الأمريكي دونالد ترامب إنه غير راضٍ عن هجمات الحوثيين على السعودية، خلال لقائه الأمير خالد بن سلمان في فلوريدا."
+      },
+      {
+        "slug": "sheikh-khaled-leads-uae-delegation-at-g20-summit-in-miami",
+        "line": "يمثل ولي عهد أبوظبي رئيس الدولة في قمة مجموعة العشرين التي تستضيفها الولايات المتحدة في ميامي على مدى يومين."
+      },
+      {
+        "slug": "earthquake-in-china-s-gansu-province-kills-at-least-39-injures-88",
+        "line": "أودى زلزال في مقاطعة قانسو الصينية بحياة 39 شخصاً على الأقل، ويُعتقد أن 41 آخرين عالقون، بحسب التلفزيون المركزي الصيني."
+      },
+      {
+        "slug": "guggenheim-abu-dhabi-opens-on-saadiyat-with-28-galleries",
+        "line": "افتُتح متحف غوغنهايم أبوظبي في جزيرة السعديات، من تصميم الراحل فرانك غيري، ويضم 28 صالة عرض لفنون منذ الستينيات."
+      },
+      {
+        "slug": "emaar-properties-tops-97-of-emaar-development-as-buyout-nears-close",
+        "line": "باتت إعمار العقارية تملك أكثر من 97% من إعمار للتطوير، مع توقع سداد 15 درهماً للسهم في 22 ديسمبر."
+      },
+      {
+        "slug": "paid-parking-comes-to-jvt-villa-areas-in-dubai-from-december-15",
+        "line": "تبدأ المواقف المدفوعة في مناطق فلل مثلث قرية جميرا غداً، مع تصريح سنوي مجاني من باركن لكل فيلا، وفق تقارير."
+      },
+      {
+        "slug": "stripe-gets-in-principle-uae-central-bank-nod-for-two-payment-licences",
+        "line": "حصلت سترايب على موافقة مبدئية من مصرف الإمارات المركزي لرخصتي دفع، وتتوقع الترخيص الكامل في 2027."
+      },
+      {
+        "slug": "uk-military-chief-to-warn-russia-likely-to-intensify-ukraine-war-in-2027",
+        "line": "سيحذر رئيس أركان الدفاع البريطاني من أن روسيا ستصعّد على الأرجح حربها في أوكرانيا خلال 2027."
+      },
+      {
+        "slug": "hong-kong-ends-dubai-s-six-year-run-as-world-travel-awards-top-airport",
+        "line": "أنهى مطار هونغ كونغ الدولي تفرد دبي لست سنوات بلقب المطار الرائد عالمياً في جوائز السفر العالمية."
+      }
+    ]
+  }
+}

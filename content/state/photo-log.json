@@ -1,5 +1,320 @@
 [
   {
+    "at": "2026-12-14T04:17:50.371Z",
+    "slug": "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
+    "queries": [
+      "Strait of Hormuz",
+      "Kuwait City",
+      "oil tanker"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Kuwait City from Sulaibikhat.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:17:41.504Z",
+    "slug": "microsoft-azure-outage-disrupts-indigo-forcing-flight-cancellations",
+    "queries": [
+      "IndiGo aircraft",
+      "Delhi airport",
+      "data center"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"IndiGo VT-IJB A320neo Mumbai Apr22 R16 05934.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:17:32.180Z",
+    "slug": "trump-says-he-is-not-happy-about-houthi-strikes-on-saudi-arabia",
+    "queries": [
+      "Mar-a-Lago",
+      "Riyadh skyline",
+      "stock market screen"
+    ],
+    "found": {
+      "wikimedia": 16,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 01.jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-14T04:17:24.196Z",
+    "slug": "dubai-freehold-rental-contracts-reach-384-954-in-11-months-up-6-5",
+    "queries": [
+      "Dubai Marina",
+      "Dubai skyline",
+      "apartment building"
+    ],
+    "found": {
+      "wikimedia": 21
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Marina Skyline.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-14T04:17:16.577Z",
+    "slug": "abu-dhabi-court-ordered-two-men-to-repay-dh174-800-lost-in-telegram-scam",
+    "queries": [
+      "Telegram app",
+      "Abu Dhabi skyline",
+      "smartphone banking"
+    ],
+    "found": {
+      "wikimedia": 15,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:17:08.032Z",
+    "slug": "uk-military-chief-to-warn-russia-likely-to-intensify-ukraine-war-in-2027",
+    "queries": [
+      "Ministry of Defence London",
+      "Whitehall London",
+      "military uniform"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Ministry of Defence Main Building Mars 2014.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-14T04:16:39.816Z",
+    "slug": "mariah-carey-closes-christmastime-tour-at-abu-dhabi-s-etihad-arena",
+    "queries": [
+      "Etihad Arena",
+      "Yas Island",
+      "concert stage"
+    ],
+    "found": {
+      "wikimedia": 15,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"SexBomb Girls performing in Abu Dhabi in 2026.jpg\" (CC0)"
+  },
+  {
+    "at": "2026-12-14T04:16:05.454Z",
+    "slug": "3iq-opens-abu-dhabi-office-with-adgm-licence-names-rachel-pether-to-lead",
+    "queries": [
+      "Abu Dhabi Global Market",
+      "Abu Dhabi skyline",
+      "Bitcoin"
+    ],
+    "found": {
+      "wikimedia": 17
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:14:58.345Z",
+    "slug": "former-canadian-pm-paul-martin-who-helped-create-the-g20-dies-at-88",
+    "queries": [
+      "Parliament Hill",
+      "Ottawa",
+      "Canadian flag"
+    ],
+    "found": {
+      "wikimedia": 20
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Centre Block - Parliament Hill.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-14T04:14:35.421Z",
+    "slug": "uk-military-chief-to-warn-russia-likely-to-intensify-ukraine-war-in-2027",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-14T04:13:35.735Z",
+    "slug": "australia-vows-to-stamp-out-antisemitism-a-year-after-bondi-shooting",
+    "queries": [
+      "Bondi Beach",
+      "Sydney",
+      "surf lifesavers"
+    ],
+    "found": {
+      "wikimedia": 19,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Bondi Beach, southwest view 20230224 2.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:12:27.518Z",
+    "slug": "hong-kong-ends-dubai-s-six-year-run-as-world-travel-awards-top-airport",
+    "queries": [
+      "Hong Kong airport",
+      "Dubai airport",
+      "airport terminal"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"HONG KONG INTERNATIONAL AIRPORT (6).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:11:52.622Z",
+    "slug": "dubai-s-aber-mobile-car-inspection-25-minute-visits-from-dh370",
+    "queries": [
+      "RTA Dubai",
+      "Dubai road",
+      "car inspection"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"RTA center dubai.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:10:58.639Z",
+    "slug": "abu-dhabi-court-ordered-two-men-to-repay-dh174-800-lost-in-telegram-scam",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-14T04:10:12.528Z",
+    "slug": "emaar-properties-tops-97-of-emaar-development-as-buyout-nears-close",
+    "queries": [
+      "Dubai Financial Market",
+      "Dubai skyline",
+      "stock ticker"
+    ],
+    "found": {
+      "wikimedia": 20,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"Stock Market\" (CC0)"
+  },
+  {
+    "at": "2026-12-14T04:09:47.645Z",
+    "slug": "dubai-freehold-rental-contracts-reach-384-954-in-11-months-up-6-5",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-14T04:08:53.282Z",
+    "slug": "uae-central-bank-starts-post-quantum-readiness-for-financial-sector",
+    "queries": [
+      "Central Bank UAE",
+      "Abu Dhabi skyline",
+      "data encryption"
+    ],
+    "found": {
+      "wikimedia": 11,
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:07:38.287Z",
+    "slug": "trump-says-he-is-not-happy-about-houthi-strikes-on-saudi-arabia",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-14T04:06:25.076Z",
+    "slug": "stripe-gets-in-principle-uae-central-bank-nod-for-two-payment-licences",
+    "queries": [
+      "Central Bank UAE",
+      "Dubai skyline",
+      "payment terminal"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-14T04:04:59.304Z",
+    "slug": "microsoft-azure-outage-disrupts-indigo-forcing-flight-cancellations",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-14T04:04:22.966Z",
+    "slug": "earthquake-in-china-s-gansu-province-kills-at-least-39-injures-88",
+    "queries": [
+      "Gansu",
+      "Northwest China",
+      "collapsed building"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"甘肃兰州，建于1958年12月的五〇四厂专用黄河铁桥.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-14T04:02:29.346Z",
+    "slug": "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-14T04:02:20.690Z",
+    "slug": "sheikh-khaled-leads-uae-delegation-at-g20-summit-in-miami",
+    "queries": [
+      "G20 summit",
+      "Miami skyline",
+      "world flags"
+    ],
+    "found": {
+      "wikimedia": 17
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Miami, Florida skyline.jpg\" (CC0)"
+  },
+  {
     "at": "2026-12-13T19:23:24.532Z",
     "slug": "israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures",
     "queries": [

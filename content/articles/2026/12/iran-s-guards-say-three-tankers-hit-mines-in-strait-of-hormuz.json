@@ -10,122 +10,128 @@
     "US"
   ],
   "published_at": "2026-12-13T15:00:26.492Z",
-  "updated_at": "2026-12-13T19:12:33.700Z",
+  "updated_at": "2026-12-14T04:02:33.097Z",
   "updates": [
     {
       "at": "2026-12-13T19:12:33.700Z",
       "note": "Iran's Guards raised the count of mined tankers on Sunday from three to five, naming Qeshm Island as a new location, and a Houthi drone was downed near Riyadh."
+    },
+    {
+      "at": "2026-12-14T04:02:33.097Z",
+      "note": "Updated with a UKMTO-confirmed projectile strike on a tanker off Oman, CENTCOM's rejection of Iran's mine claims, and Iranian claims of a US strike on Hengam Island and an attack on a Kuwait base."
     }
   ],
   "sources": [
     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+      "name": "Arab News (with Reuters and AFP)",
+      "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381"
     },
     {
-      "name": "Reuters via US News",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
     },
     {
-      "name": "Reuters via gCaptain",
-      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-14-2026"
     },
     {
-      "name": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40453419/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
+      "name": "Reuters via Yahoo News",
+      "url": "https://www.yahoo.com/news/articles/irans-irgc-says-targeted-us-034207046.html"
     },
     {
-      "name": "The New Arab",
-      "url": "https://www.newarab.com/news/saudi-coalition-downs-houthi-drone-near-riyadh"
+      "name": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612126297"
     },
     {
-      "name": "3news",
-      "url": "https://3news.com/news/world/iran-five-tankers-mines-hormuz-fire"
+      "name": "Arab Times",
+      "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-off-oman-coast/"
     },
     {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
+      "name": "FXStreet",
+      "url": "https://www.fxstreet.com/news/wti-remains-stronger-near-7700-as-ukmto-report-projectile-struck-tanker-exiting-hormuz-202612140228"
     },
     {
-      "name": "Shafaq News",
-      "url": "https://shafaq.com/en/Middle-East/IRGC-Three-oil-tankers-hit-naval-mines-in-Strait-of-Hormuz"
+      "name": "Breaking The News",
+      "url": "https://breakingthenews.net/Article/IRGC-claims-strike-on-US-drone-center-in-Kuwait/67761387"
     }
   ],
   "en": {
-    "headline": "Iran's Guards now say five tankers hit mines in Strait of Hormuz",
-    "dek": "A second Revolutionary Guards navy statement on Sunday raised the count from three, while Al Jazeera and The New Arab reported a Houthi drone aimed at Riyadh was downed.",
+    "headline": "Projectile sets tanker on fire near Hormuz as Iran claims US strike",
+    "dek": "US Central Command has rejected Iran's claim that tankers hit mines, while the Revolutionary Guards say the US struck Hengam Island and they targeted a base in Kuwait.",
     "key_points": [
-      "Iran's Revolutionary Guards navy said on Sunday that five tankers struck naval mines and caught fire in the Strait of Hormuz.",
-      "Reuters said it could not verify the claim, and the Guards gave no ship names or casualty figures.",
-      "Al Jazeera and The New Arab reported that the Saudi-led coalition backing Yemen's government downed a Houthi drone aimed at Riyadh."
+      "An unknown projectile struck a tanker leaving the Strait of Hormuz early on Monday, setting it on fire, UKMTO said.",
+      "US Central Command rejected the Revolutionary Guards' claim that tankers had hit sea mines, saying the main transit routes remain clear.",
+      "Iran's Guards said the US struck Hengam Island and that they targeted Kuwait's Ali Al Salem base; neither claim has been independently confirmed."
     ],
     "what_happened": [
-      "The navy of Iran's Islamic Revolutionary Guard Corps (IRGC) said in two statements on Sunday 13 December that five tankers had struck naval mines and caught fire in the Strait of Hormuz, according to Reuters. The second statement, issued later on Sunday, raised the Guards' earlier count from three to five, 3news reported. Accounts of the timing differ: Reuters said the incidents had taken place since the early hours of Sunday, while Al Jazeera said they began on Saturday night.",
-      "Al Jazeera reported at 15:50 GMT (19:50 GST) that the Guards said two more \"rogue oil tankers\" had exploded and caught fire. \"Both were engulfed in flames and explosions after colliding with naval mines,\" the second statement said, as carried by Reuters. According to The New Arab, one of the two was \"in the northern area of Qeshm Island\" and the other in the eastern part of the strait. 3news reported that the first statement had placed one tanker in the eastern strait and two north of Ghanam Island, off Oman's Musandam Peninsula.",
-      "Reuters said the incidents happened despite US military aircraft escorting some of the vessels. The Guards also claimed the US military had lost another MQ-9 drone overnight, and warned that vessels ignoring their maritime instructions would face action. Reuters said it could not verify the Guards' account, which named no ships and gave no casualty figures. A CNBC headline still cited three tankers, and a NewsNation headline described them as US tankers, a detail no other source reported.",
-      "In their live coverage on Sunday, Al Jazeera and The New Arab reported that the Saudi-led coalition backing Yemen's internationally recognised government had downed a Houthi drone aimed at Riyadh. The New Arab said the drone was targeting the Riyadh region, while a Yemen Online headline said it was intercepted over Riyadh. In Yemen, the government said a Houthi drone attack in Aden, its temporary capital, killed five people, and Houthi-affiliated media said an air strike on a cement factory in Hodeidah killed at least two, according to Al Jazeera."
+      "A tanker leaving the Strait of Hormuz was hit on its starboard side by an unknown projectile, causing a fire on board, according to the UK Maritime Trade Operations (UKMTO) centre. The incident was reported at 00:05 UTC on Monday 14 December (04:05 GST), about 11 nautical miles north-east of Limah, Oman, according to UKMTO-based reports; Arab News put the distance at about 20km. Iran International described the hit as happening on Sunday.",
+      "UKMTO reported no casualties, said the environmental impact was not yet known and did not name the ship or identify the projectile. It said authorities were investigating and advised vessels nearby to transit with caution and report suspicious activity. Arab News said the tanker was struck by a projectile rather than a naval mine, and that any link to Iran's earlier claims was unclear.",
+      "US Central Command (CENTCOM) rejected the Revolutionary Guards' Sunday claim that five tankers had hit mines. \"No ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz,\" it said on X on Sunday, adding that US forces had cleared the main transit routes of mines earlier this year, according to Arab News. Reuters said it could not independently verify the Iranian claims.",
+      "Separately, the Guards said the US carried out an \"unsuccessful\" air strike on a telecommunications tower on Hengam Island late on Sunday, calling it a violation of Iranian airspace, state news agency IRNA reported; no US response was available. The Guards also said they targeted a communications centre guiding US drones at Kuwait's Ali Al Salem air base and claimed it was \"destroyed\", though Reuters described it only as targeted and there has been no Kuwaiti or US confirmation of damage. Kuwait's army said it was responding to hostile drone threats at around 6am on Monday and that any explosions heard came from air defences intercepting drones, without saying where they came from; Iran International dated the Guards' strikes to Sunday, and it is unclear whether the two accounts describe the same event."
     ],
     "why_it_matters": [
-      "The Guards' claims concern tankers in the Strait of Hormuz, in waters from Qeshm Island to Oman's Musandam Peninsula. The sources reviewed gave no information on any effect on oil prices, shipping insurance, traffic through the strait or flights. They also carried no response from the UAE, Oman, US Central Command (CENTCOM), UKMTO or the ship operators.",
-      "A headline in Bangladesh's New Age said Dhaka had condemned a Houthi attack in Saudi Arabia that killed two Bangladeshis. No date, place or details were available, and it is not clear whether that attack is linked to Sunday's reported drone interception."
+      "Since the war began on 28 February, when the US and Israel attacked Iran, Tehran has sought to limit traffic through the strait, threatening or attacking vessels that cross without its approval, according to Reuters and Arab News. An unexplained strike on a tanker leaving the waterway adds to the uncertainty facing ships and crews, and FXStreet reported that US crude (WTI) was holding firmer near $77.00 a barrel after the UKMTO report. There was no information yet on effects on shipping insurance, traffic through the strait or flights, and no response from the UAE or Oman.",
+      "The claimed attack on Kuwait would be the first reported Iranian strike there in weeks, according to Reuters; Khaleej Times said it had been more than two weeks since the last one. In late November, two Italians were killed in a drone attack in Kuwait that Italy and Kuwait blamed on Iran, which denied involvement. Speaking in Florida after meeting Saudi Defence Minister Prince Khalid bin Salman, US President Donald Trump signalled he would veto a defence bill restricting military action against Iran, saying \"we may go offensive and just finish it all off\", Gulf News reported."
     ],
     "whats_next": [
-      "Watch for any statement from US Central Command, Oman, UKMTO or the ship operators that confirms or disputes the Guards' account, including the tankers' names, flags, owners and crew status. Also watch for whether the US confirms losing an MQ-9 drone, for official details of the Riyadh interception and the Bangladeshi deaths, and for any guidance from UAE authorities for residents or shipping."
+      "Watch for UKMTO or the operator to identify the tanker, its flag, cargo and crew, and to confirm whether the fire is out. Also watch for any US response to the Hengam Island and Ali Al Salem claims, details from Kuwait on the timing of the drone threats, whether the drones were intercepted or caused damage, the fate of the defence bill Trump has signalled he will veto, and any guidance from UAE or Omani authorities for shipping and residents."
     ],
-    "meta_description": "Iran's Revolutionary Guards said on Sunday that five tankers hit naval mines and caught fire in the Strait of Hormuz. Reuters could not verify the claim.",
+    "meta_description": "A projectile set a tanker on fire leaving the Strait of Hormuz off Oman, UKMTO reported, as Iran's Guards claimed a US strike on Hengam Island.",
     "keywords": [
-      "Strait of Hormuz tankers mines",
-      "Iran five tankers Hormuz",
-      "Hormuz shipping news",
-      "Houthi drone Riyadh",
-      "Qeshm Island tanker",
-      "Musandam tankers",
-      "Gulf oil tankers Iran"
+      "Strait of Hormuz tanker",
+      "tanker fire Oman Limah",
+      "UKMTO warning Hormuz",
+      "Hengam Island strike",
+      "Ali Al Salem base Kuwait",
+      "Kuwait drone attack",
+      "CENTCOM Hormuz mines",
+      "oil price Hormuz"
     ]
   },
   "ar": {
-    "headline": "الحرس الثوري الإيراني: 5 ناقلات اصطدمت بألغام في مضيق هرمز",
-    "dek": "رفع بيان ثانٍ لبحرية الحرس الثوري يوم الأحد العدد من ثلاث ناقلات إلى خمس، فيما أفادت الجزيرة والعربي الجديد بإسقاط مسيّرة حوثية كانت متجهة نحو الرياض.",
+    "headline": "مقذوف يشعل النار في ناقلة قرب هرمز وإيران تتحدث عن ضربة أمريكية",
+    "dek": "القيادة المركزية الأمريكية نفت ادعاء إيران اصطدام ناقلات بألغام، فيما قال الحرس الثوري إن واشنطن قصفت جزيرة هنجام وإنه استهدف قاعدة في الكويت.",
     "key_points": [
-      "قالت بحرية الحرس الثوري الإيراني يوم الأحد إن خمس ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز.",
-      "ذكرت رويترز أنها لم تتمكن من التحقق من الرواية، ولم يكشف الحرس عن أسماء السفن أو أعداد الضحايا.",
-      "أفادت الجزيرة والعربي الجديد بأن التحالف بقيادة السعودية الداعم للحكومة اليمنية أسقط مسيّرة حوثية كانت تستهدف الرياض."
+      "أصاب مقذوف مجهول ناقلة نفط لدى مغادرتها مضيق هرمز فجر الاثنين ما أدى إلى اندلاع حريق على متنها، بحسب هيئة UKMTO.",
+      "نفت القيادة المركزية الأمريكية ادعاء الحرس الثوري اصطدام ناقلات بألغام بحرية، مؤكدة أن ممرات العبور الرئيسية لا تزال آمنة.",
+      "قال الحرس الثوري إن الولايات المتحدة قصفت جزيرة هنجام وإنه استهدف قاعدة علي السالم في الكويت، ولم يتأكد أي من الادعاءين بشكل مستقل."
     ],
     "what_happened": [
-      "أعلنت بحرية الحرس الثوري الإيراني في بيانين صدرا يوم الأحد 13 ديسمبر أن خمس ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز، بحسب رويترز. وأفاد موقع 3news بأن البيان الثاني، الذي صدر في وقت لاحق من اليوم نفسه، رفع العدد الذي أعلنه الحرس في وقت سابق من ثلاث ناقلات إلى خمس. وتتباين الروايات بشأن التوقيت، إذ قالت رويترز إن الحوادث وقعت منذ الساعات الأولى من صباح الأحد، بينما ذكرت الجزيرة أنها بدأت مساء السبت.",
-      "وأوردت الجزيرة عند الساعة 15:50 بتوقيت غرينتش (19:50 بتوقيت الإمارات) أن الحرس أعلن انفجار ناقلتي نفط \"مارقتين\" إضافيتين واشتعال النيران فيهما. وجاء في البيان الثاني، وفق ما نقلته رويترز: \"اشتعلت النيران والانفجارات في كلتيهما بعد اصطدامهما بألغام بحرية\". وبحسب العربي الجديد، كانت إحدى الناقلتين \"في المنطقة الشمالية من جزيرة قشم\" والأخرى في الجزء الشرقي من المضيق، فيما ذكر موقع 3news أن البيان الأول حدد موقع ناقلة في شرق المضيق واثنتين شمال جزيرة غنم قبالة شبه جزيرة مسندم العُمانية.",
-      "وقالت رويترز إن الحوادث وقعت رغم مرافقة طائرات عسكرية أمريكية لبعض السفن. وادعى الحرس أيضاً أن الجيش الأمريكي فقد طائرة مسيّرة أخرى من طراز MQ-9 خلال الليل، محذراً من أن السفن التي تتجاهل تعليماته البحرية ستواجه إجراءات. وأكدت رويترز أنها لم تتمكن من التحقق من رواية الحرس التي لم تسمِّ أي سفينة ولم تذكر أعداد الضحايا، في حين أشار عنوان لشبكة CNBC إلى ثلاث ناقلات فقط، ووصف عنوان لشبكة NewsNation الناقلات بأنها أمريكية، وهو تفصيل لم يرد في أي مصدر آخر.",
-      "وفي تغطيتهما المباشرة يوم الأحد، أفادت الجزيرة والعربي الجديد بأن التحالف بقيادة السعودية الداعم للحكومة اليمنية المعترف بها دولياً أسقط مسيّرة حوثية كانت متجهة نحو الرياض. وذكر العربي الجديد أن المسيّرة كانت تستهدف منطقة الرياض، بينما أشار عنوان لموقع يمن أونلاين إلى اعتراضها فوق الرياض. وفي اليمن، قالت الحكومة إن هجوماً بمسيّرة حوثية على عدن، العاصمة المؤقتة، أسفر عن مقتل خمسة أشخاص، فيما ذكرت وسائل إعلام تابعة للحوثيين أن غارة جوية على مصنع إسمنت في الحديدة قتلت شخصين على الأقل، بحسب الجزيرة."
+      "تعرضت ناقلة نفط كانت تغادر مضيق هرمز لإصابة بمقذوف مجهول في جانبها الأيمن، ما تسبب في اندلاع حريق على متنها، وفقاً لمركز عمليات التجارة البحرية البريطانية (UKMTO). وأُبلغ عن الحادث عند الساعة 00:05 بالتوقيت العالمي يوم الاثنين 14 ديسمبر (04:05 بتوقيت الإمارات)، على بعد نحو 11 ميلاً بحرياً شمال شرقي ليما في سلطنة عُمان، بحسب تقارير مستندة إلى المركز، في حين قدّرت صحيفة عرب نيوز المسافة بنحو 20 كيلومتراً. أما قناة إيران إنترناشيونال فذكرت أن الإصابة وقعت يوم الأحد.",
+      "وأفاد المركز بعدم وقوع إصابات، مشيراً إلى أن الأثر البيئي لم يُعرف بعد، ولم يكشف اسم السفينة أو نوع المقذوف. وأوضح أن السلطات تجري تحقيقاً، ونصح السفن القريبة بالعبور بحذر والإبلاغ عن أي نشاط مريب. وذكرت عرب نيوز أن الناقلة أُصيبت بمقذوف وليس بلغم بحري، وأن أي صلة بين الحادث وادعاءات إيران السابقة لا تزال غير واضحة.",
+      "ونفت القيادة المركزية الأمريكية (سنتكوم) ادعاء الحرس الثوري يوم الأحد بأن خمس ناقلات اصطدمت بألغام، وقالت في منشور على منصة إكس يوم الأحد: \"لم تصطدم أي سفن على الإطلاق بألغام بحرية أثناء عبورها ممرات الملاحة المعترف بها دولياً في مضيق هرمز\"، مضيفة أن القوات الأمريكية طهّرت ممرات العبور الرئيسية من الألغام في وقت سابق من هذا العام، بحسب عرب نيوز. وقالت وكالة رويترز إنها لم تتمكن من التحقق بشكل مستقل من الادعاءات الإيرانية.",
+      "وفي سياق منفصل، قال الحرس الثوري إن الولايات المتحدة نفذت غارة جوية \"فاشلة\" على برج اتصالات في جزيرة هنجام في وقت متأخر من يوم الأحد، معتبراً ذلك انتهاكاً للأجواء الإيرانية، وفق ما أوردته وكالة الأنباء الرسمية إرنا، ولم يصدر رد أمريكي. كما قال الحرس إنه استهدف مركز اتصالات يوجّه الطائرات المسيّرة الأمريكية في قاعدة علي السالم الجوية في الكويت، وادعى أنه \"دُمّر\"، غير أن رويترز وصفته بأنه استُهدف فقط، ولم يصدر أي تأكيد كويتي أو أمريكي لوقوع أضرار. وقال الجيش الكويتي إنه كان يتعامل مع تهديدات من طائرات مسيّرة معادية نحو الساعة 6 صباح الاثنين، وإن أي انفجارات سُمعت ناجمة عن اعتراض الدفاعات الجوية للمسيّرات، دون أن يحدد مصدرها، فيما أرّخت إيران إنترناشيونال ضربات الحرس بيوم الأحد، ولا يُعرف ما إذا كانت الروايتان تتعلقان بالحدث نفسه."
     ],
     "why_it_matters": [
-      "تتعلق ادعاءات الحرس الثوري بناقلات في مضيق هرمز، في المياه الممتدة من جزيرة قشم إلى شبه جزيرة مسندم العُمانية. ولم تتضمن المصادر التي جرت مراجعتها أي معلومات عن تأثير ذلك على أسعار النفط أو تأمين الشحن أو حركة الملاحة في المضيق أو الرحلات الجوية، كما لم تتضمن أي رد من الإمارات أو سلطنة عُمان أو القيادة المركزية الأمريكية (سنتكوم) أو هيئة عمليات التجارة البحرية البريطانية (UKMTO) أو مشغلي السفن.",
-      "وأفاد عنوان في صحيفة New Age البنغلاديشية بأن دكا أدانت هجوماً حوثياً في السعودية أودى بحياة اثنين من مواطنيها، من دون توافر تاريخ أو مكان أو تفاصيل، وليس واضحاً ما إذا كان لهذا الهجوم صلة باعتراض المسيّرة الذي أُعلن عنه يوم الأحد."
+      "منذ اندلاع الحرب في 28 فبراير، حين شنّت الولايات المتحدة وإسرائيل هجوماً على إيران، تسعى طهران إلى تقييد الملاحة عبر المضيق، عبر تهديد السفن التي تعبر دون موافقتها أو مهاجمتها، بحسب رويترز وعرب نيوز. ويزيد استهداف ناقلة مغادرة للممر المائي دون تفسير من حالة عدم اليقين التي تواجه السفن وطواقمها، وأفاد موقع FXStreet بأن خام غرب تكساس الوسيط الأمريكي حافظ على تماسكه قرب 77.00 دولاراً للبرميل بعد تقرير المركز. ولا تتوفر حتى الآن معلومات عن التأثير على التأمين البحري أو حركة العبور في المضيق أو الرحلات الجوية، ولم يصدر أي رد من الإمارات أو سلطنة عُمان.",
+      "وسيكون الهجوم المزعوم على الكويت أول ضربة إيرانية يُبلغ عنها هناك منذ أسابيع، وفقاً لرويترز، فيما ذكرت صحيفة خليج تايمز أن أكثر من أسبوعين مرّا على آخر هجوم. وفي أواخر نوفمبر، قُتل إيطاليان في هجوم بطائرة مسيّرة في الكويت حمّلت إيطاليا والكويت إيران مسؤوليته، بينما نفت طهران أي تورط. وفي ولاية فلوريدا، وبعد لقائه صاحب السمو الملكي الأمير خالد بن سلمان، وزير الدفاع السعودي، ألمح الرئيس الأمريكي دونالد ترامب إلى أنه سيستخدم حق النقض ضد مشروع قانون دفاعي يقيّد العمل العسكري ضد إيران، قائلاً: \"قد نتحول إلى الهجوم وننهي الأمر برمّته\"، بحسب صحيفة غلف نيوز."
     ],
     "whats_next": [
-      "يُترقب صدور أي بيان من القيادة المركزية الأمريكية أو سلطنة عُمان أو هيئة UKMTO أو مشغلي السفن يؤكد رواية الحرس الثوري أو ينفيها، بما في ذلك أسماء الناقلات وأعلامها ومالكيها ووضع أطقمها. كما يُنتظر معرفة ما إذا كانت الولايات المتحدة ستؤكد فقدان مسيّرة MQ-9، وصدور تفاصيل رسمية عن اعتراض المسيّرة فوق الرياض ووفاة المواطنين البنغلاديشيين، وأي إرشادات من السلطات الإماراتية للمقيمين أو لقطاع الشحن."
+      "يُترقب أن يكشف مركز UKMTO أو الجهة المشغلة هوية الناقلة وعلمها وحمولتها وطاقمها، وأن يؤكدا ما إذا كان الحريق قد أُخمد. كما يُنتظر أي رد أمريكي على ادعاءات جزيرة هنجام وقاعدة علي السالم، وتفاصيل من الكويت حول توقيت تهديدات المسيّرات وما إذا كانت قد اعتُرضت أو تسببت بأضرار، ومصير مشروع القانون الدفاعي الذي ألمح ترامب إلى نقضه، وأي إرشادات من السلطات الإماراتية أو العُمانية بشأن الملاحة والسكان."
     ],
-    "meta_description": "الحرس الثوري الإيراني يعلن اصطدام 5 ناقلات بألغام بحرية واشتعالها في مضيق هرمز يوم الأحد، ورويترز تؤكد أنها لم تتمكن من التحقق من الرواية حتى الآن.",
+    "meta_description": "مقذوف مجهول يشعل حريقاً في ناقلة نفط لدى مغادرتها مضيق هرمز قبالة ليما في عُمان، والحرس الثوري الإيراني يتحدث عن ضربة أمريكية على جزيرة هنجام.",
     "keywords": [
-      "مضيق هرمز ناقلات ألغام",
-      "الحرس الثوري ناقلات النفط",
-      "أخبار مضيق هرمز اليوم",
-      "مسيرة حوثية الرياض",
-      "جزيرة قشم ناقلة",
-      "مسندم ناقلات",
-      "ناقلات النفط الخليج إيران"
+      "ناقلة نفط مضيق هرمز",
+      "حريق ناقلة قبالة عمان",
+      "مضيق هرمز اليوم",
+      "جزيرة هنجام",
+      "قاعدة علي السالم الكويت",
+      "هجوم مسيرات الكويت",
+      "ألغام هرمز سنتكوم",
+      "أسعار النفط هرمز"
     ]
   },
   "social": {
-    "x": "Iran's Revolutionary Guards now say five tankers hit naval mines and caught fire in the Strait of Hormuz on Sunday, up from three. Reuters could not verify the claim. A Houthi drone was also downed near Riyadh. #Hormuz #Iran",
-    "telegram": "⚓ Iran's Guards now say five tankers hit mines and caught fire in the Strait of Hormuz on Sunday.\nNo ship names or casualties given; Reuters could not verify.\nSaudi-led coalition says it downed a Houthi drone aimed at Riyadh.",
-    "facebook": "Iran's Revolutionary Guards navy now says five tankers struck naval mines and caught fire in the Strait of Hormuz on Sunday, raising its earlier count of three. Reuters said it could not verify the claim. Separately, the Saudi-led coalition said it downed a Houthi drone aimed at Riyadh.",
-    "instagram": "Iran's Guards raise Hormuz tanker count to five.\nTwo more tankers reported on fire after hitting mines on Sunday.\nOne was north of Qeshm Island, the other in the eastern strait.\nA Houthi drone aimed at Riyadh was downed, reports say.\nFull story: link in bio\n#StraitOfHormuz #Iran #Shipping #Riyadh #GulfNews",
-    "linkedin": "Iran's Revolutionary Guards navy says five tankers struck naval mines and caught fire in the Strait of Hormuz on Sunday, up from three in its first statement. Reuters said it could not verify the account, and no ship names, owners or casualty figures were given. The Guards also warned that vessels ignoring Iranian maritime instructions would face action. Shipping operators and energy markets will be watching for confirmation from the US, Oman and maritime security agencies.",
-    "whatsapp": "Iran's Guards now say five tankers hit mines in Hormuz on Sunday. Why it matters: the strait is a key Gulf oil route close to the UAE."
+    "x": "A projectile set a tanker on fire as it left the Strait of Hormuz off Oman, UKMTO says. CENTCOM rejects Iran's mine claims; Iran's Guards say the US struck Hengam Island. #Hormuz #Kuwait",
+    "telegram": "🚢 Tanker hit by unknown projectile and set on fire leaving Strait of Hormuz, off Limah, Oman (UKMTO)\nCENTCOM rejects Iran's claim that tankers hit mines\nIran's Guards claim US strike on Hengam Island and attack on Kuwait base",
+    "facebook": "An unknown projectile struck a tanker leaving the Strait of Hormuz early on Monday, starting a fire on board, according to UKMTO; no casualties were reported. US Central Command has rejected Iran's claim that tankers hit mines, while Iran's Revolutionary Guards say the US struck Hengam Island and that they targeted a base in Kuwait.",
+    "instagram": "Another tanker on fire near the Strait of Hormuz.\nA projectile hit the ship off Limah, Oman, at 04:05 GST on Monday, UKMTO said.\nCENTCOM rejects Iran's claim that tankers struck sea mines.\nIran's Guards claim a US strike on Hengam Island and an attack in Kuwait.\nFull story: link in bio\n#StraitOfHormuz #Oman #Kuwait #Shipping #GulfNews",
+    "linkedin": "UKMTO reports that an unknown projectile struck a tanker exiting the Strait of Hormuz early on Monday, setting it on fire about 11 nautical miles north-east of Limah, Oman. US Central Command has publicly rejected Iran's claim that tankers hit mines in the recognised traffic lanes, while Iran's Revolutionary Guards claim a US strike on Hengam Island and an attack on Kuwait's Ali Al Salem base. FXStreet reported WTI crude holding firmer near $77 a barrel after the report. Shipping operators should note UKMTO's advice to transit with caution and report suspicious activity.",
+    "whatsapp": "Projectile sets tanker on fire leaving Strait of Hormuz off Oman, UKMTO says.\nIt raises risks for Gulf shipping as Iran claims a US strike and an attack on a Kuwait base."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Dek and key point 3 said the Saudi-led coalition 'said' it downed the drone. The fact sheet only has Al Jazeera and The New Arab reporting it, not a coalition statement, so the claim is now attributed to those outlets.; The dek used 'near Riyadh', which is one of four conflicting descriptions. It now uses 'aimed at Riyadh', and the variants are attributed in the body, including Yemen Online's 'intercepted over Riyadh', which was previously missing.; 'Also on Sunday' gave the Riyadh drone a date the fact sheet does not state. The body now attributes the report to Sunday's live coverage instead.; Key point 1 and the meta description said the tankers struck mines 'on Sunday'. Timing is disputed (Reuters says early Sunday, Al Jazeera says Saturday night), so they now say the Guards 'said on Sunday'.; 'North of Iran's Qeshm Island' changed the source's location ('in the northern area of Qeshm Island'), and 'Iran's' is not in the fact sheet. Replaced with the attributed wording.; The three-to-five count change and the first statement's locations come from 3news, not Reuters, so they are now attributed to 3news.; 'Ignoring Iran's maritime instructions' was changed to 'its' (the Guards') instructions, as in the fact sheet.; Why it matters had unsourced background and analysis: Hormuz as a 'key route for Gulf oil', 'close to the UAE', 'brings the regional conflict closer to Saudi Arabia's capital' and 'home to large expatriate communities'. All removed or rewritten using sourced facts only.; 'Maritime security agency' describing UKMTO is not in the fact sheet and was removed.; What's next speculated that Saudi authorities 'may' release details and Gulf governments 'could' issue guidance. Reframed as items to watch for.; Sourcing caveat: every fact is snippet- or headline-level, and the Bangladesh deaths and the Qeshm location rest on a headline and a single outlet. Reuters, The National and Gulf News should be opened directly before publication."
+    "score": 9,
+    "notes": "Key point 2 implied the Guards claimed mine strikes inside the 'recognised traffic lanes'. That phrase comes from CENTCOM's rebuttal, not from the Guards' claim. Reworded.; Dek and key point 3 said Iran 'hit' the Kuwait base. The sources only support that the Guards said they 'targeted' it, and Reuters says only 'targeted'. Changed to 'targeted'.; What happened left out a conflict listed in the fact sheet. Iran International dates the Guards' Kuwait strikes to Sunday, Kuwait's army reported drone threats around 6am Monday, and it is unclear whether these are the same event. Added with attribution.; What happened did not say there is no Kuwaiti or US confirmation of damage at Ali Al Salem. Added.; Why it matters opened with an unsourced claim that the strait is a key route for Gulf energy exports. Replaced with sourced context: Tehran's restrictions on shipping since the war began on 28 February, per Reuters and Arab News.; 'The sources gave no information' is newsroom language and should not reach readers. Rephrased.; Khaleej Times' 'more than two weeks' since the last attack on Kuwait was missing next to Reuters' 'in weeks'. Added for completeness.; What's next did not flag that the time zone for Kuwait's 'around 6am' is unconfirmed. Added.; Keyword 'Kuwait drones intercepted' presents an unconfirmed outcome as a search term. Replaced with 'Kuwait drone attack'."
   },
   "breaking": true,
   "status": "published",
