@@ -10,7 +10,7 @@
     "US"
   ],
   "published_at": "2026-12-13T15:00:26.492Z",
-  "updated_at": "2026-12-14T04:02:33.097Z",
+  "updated_at": "2026-12-14T15:07:16.764Z",
   "updates": [
     {
       "at": "2026-12-13T19:12:33.700Z",
@@ -19,9 +19,29 @@
     {
       "at": "2026-12-14T04:02:33.097Z",
       "note": "Updated with a UKMTO-confirmed projectile strike on a tanker off Oman, CENTCOM's rejection of Iran's mine claims, and Iranian claims of a US strike on Hengam Island and an attack on a Kuwait base."
+    },
+    {
+      "at": "2026-12-14T15:07:16.764Z",
+      "note": "Oil price rebound, Houthi attacks on Saudi Arabia and the East-West pipeline now lead the story, the outdated WTI figure is replaced, and Trump's meeting is now attributed to The National's White House account with the spelling Khaled."
     }
   ],
   "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+    },
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/how-saudi-arabias-red-sea-pipeline-kept-oil-flowing-through-the-hormuz-crisis-3016421"
+    },
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/energy/saudi-oil-supply-recovers-to-94-of-pre-war-levels-opec-3016441"
+    },
+    {
+      "name": "Quartz",
+      "url": "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426"
+    },
     {
       "name": "Arab News (with Reuters and AFP)",
       "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381"
@@ -37,103 +57,85 @@
     {
       "name": "Reuters via Yahoo News",
       "url": "https://www.yahoo.com/news/articles/irans-irgc-says-targeted-us-034207046.html"
-    },
-    {
-      "name": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612126297"
-    },
-    {
-      "name": "Arab Times",
-      "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-off-oman-coast/"
-    },
-    {
-      "name": "FXStreet",
-      "url": "https://www.fxstreet.com/news/wti-remains-stronger-near-7700-as-ukmto-report-projectile-struck-tanker-exiting-hormuz-202612140228"
-    },
-    {
-      "name": "Breaking The News",
-      "url": "https://breakingthenews.net/Article/IRGC-claims-strike-on-US-drone-center-in-Kuwait/67761387"
     }
   ],
   "en": {
-    "headline": "Projectile sets tanker on fire near Hormuz as Iran claims US strike",
-    "dek": "US Central Command has rejected Iran's claim that tankers hit mines, while the Revolutionary Guards say the US struck Hengam Island and they targeted a base in Kuwait.",
+    "headline": "Oil rebounds from four-month low on Hormuz and Houthi attack fears",
+    "dek": "The Houthis said they hit a pumping station on Saudi Arabia's East-West oil pipeline on Saturday; Saudi Arabia did not immediately comment, according to The National.",
     "key_points": [
-      "An unknown projectile struck a tanker leaving the Strait of Hormuz early on Monday, setting it on fire, UKMTO said.",
-      "US Central Command rejected the Revolutionary Guards' claim that tankers had hit sea mines, saying the main transit routes remain clear.",
-      "Iran's Guards said the US struck Hengam Island and that they targeted Kuwait's Ali Al Salem base; neither claim has been independently confirmed."
+      "Brent crude rose 1.22% to $85.88 a barrel at 9:19am UAE time on Monday, recovering from a four-month low, The National reported.",
+      "Iranian attacks on Hormuz shipping and Houthi strikes on Saudi energy sites revived supply worries after Brent fell 6% on Friday, The National said.",
+      "The Houthis said they attacked a pumping station on Saudi Arabia's East-West oil pipeline on Saturday; Saudi Arabia did not immediately comment."
     ],
     "what_happened": [
-      "A tanker leaving the Strait of Hormuz was hit on its starboard side by an unknown projectile, causing a fire on board, according to the UK Maritime Trade Operations (UKMTO) centre. The incident was reported at 00:05 UTC on Monday 14 December (04:05 GST), about 11 nautical miles north-east of Limah, Oman, according to UKMTO-based reports; Arab News put the distance at about 20km. Iran International described the hit as happening on Sunday.",
-      "UKMTO reported no casualties, said the environmental impact was not yet known and did not name the ship or identify the projectile. It said authorities were investigating and advised vessels nearby to transit with caution and report suspicious activity. Arab News said the tanker was struck by a projectile rather than a naval mine, and that any link to Iran's earlier claims was unclear.",
-      "US Central Command (CENTCOM) rejected the Revolutionary Guards' Sunday claim that five tankers had hit mines. \"No ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz,\" it said on X on Sunday, adding that US forces had cleared the main transit routes of mines earlier this year, according to Arab News. Reuters said it could not independently verify the Iranian claims.",
-      "Separately, the Guards said the US carried out an \"unsuccessful\" air strike on a telecommunications tower on Hengam Island late on Sunday, calling it a violation of Iranian airspace, state news agency IRNA reported; no US response was available. The Guards also said they targeted a communications centre guiding US drones at Kuwait's Ali Al Salem air base and claimed it was \"destroyed\", though Reuters described it only as targeted and there has been no Kuwaiti or US confirmation of damage. Kuwait's army said it was responding to hostile drone threats at around 6am on Monday and that any explosions heard came from air defences intercepting drones, without saying where they came from; Iran International dated the Guards' strikes to Sunday, and it is unclear whether the two accounts describe the same event."
+      "Oil prices climbed from a four-month low on Monday 14 December, as escalating Iranian attacks on Strait of Hormuz shipping and continuing Houthi strikes on Saudi energy infrastructure renewed supply concerns, according to The National. Brent, which The National describes as the benchmark for two-thirds of the world's oil, was up 1.22% at $85.88 a barrel at 9:19am UAE time, while WTI gained 1.05% to $78.01. Quartz, citing The Wall Street Journal, reported slightly higher figures of $86.01 for Brent and $78.32 for WTI, saying prices bounced after touching their weakest level since August.",
+      "The rise followed heavy losses: Brent fell 6% and WTI 5.75% on Friday 11 December, The National said, while Quartz reported that both benchmarks lost 7% over the past week. Sources differ on the main driver. The National linked Monday's gain to the Hormuz and Houthi attacks, but Quartz, citing the WSJ, said traders remain focused on an expected crude surplus next year, with leading Gulf producers cutting official selling prices and Saudi Aramco lowering its January prices for Asian buyers.",
+      "On Friday the Houthis told people to leave towers in Riyadh's financial district and Jeddah's Red Sea port immediately, saying military operations were planned. On Saturday their military spokesman claimed strikes on Jeddah port and on a pumping station along the East-West oil pipeline, The National reported. Saudi Arabia did not immediately comment, and it is not known whether the strike caused damage or disrupted flows; US President Donald Trump said he was \"not happy\" about Houthi attacks on Saudi Arabia after meeting Saudi Defence Minister Prince Khaled bin Salman ahead of the G20 leaders' summit, according to The National.",
+      "In the Gulf, the Revolutionary Guards' navy claimed that five tankers caught fire after hitting naval mines on Sunday, with incidents reported north of Ghanem Island off Oman's Musandam Peninsula and east of the strait, The National said. US Central Command said the claims were false, and they could not be independently verified. Kuwait's army said its air defences were \"countering hostile drone threats\", while IRNA reported that Iran said it had targeted a communication centre in Kuwait that it claimed was guiding US drones."
     ],
     "why_it_matters": [
-      "Since the war began on 28 February, when the US and Israel attacked Iran, Tehran has sought to limit traffic through the strait, threatening or attacking vessels that cross without its approval, according to Reuters and Arab News. An unexplained strike on a tanker leaving the waterway adds to the uncertainty facing ships and crews, and FXStreet reported that US crude (WTI) was holding firmer near $77.00 a barrel after the UKMTO report. There was no information yet on effects on shipping insurance, traffic through the strait or flights, and no response from the UAE or Oman.",
-      "The claimed attack on Kuwait would be the first reported Iranian strike there in weeks, according to Reuters; Khaleej Times said it had been more than two weeks since the last one. In late November, two Italians were killed in a drone attack in Kuwait that Italy and Kuwait blamed on Iran, which denied involvement. Speaking in Florida after meeting Saudi Defence Minister Prince Khalid bin Salman, US President Donald Trump signalled he would veto a defence bill restricting military action against Iran, saying \"we may go offensive and just finish it all off\", Gulf News reported."
+      "The East-West pipeline, known as Petroline, runs about 1,200km from the Abqaiq processing hub to Yanbu on the Red Sea and has a capacity of about 7 million barrels a day, according to Arab News. A drone attack halted it in September and it restarted on 22 September; Saudi Energy Minister Prince Abdulaziz bin Salman said in October it was carrying 5.8 million b/d. Before the war began on 28 February, when the US and Israel attacked Iran, about 15 million b/d of crude and condensate typically passed through Hormuz, but only a handful of vessels a day have crossed in recent weeks, Arab News reported. \"Fuel prices would be a lot higher if the East-West pipeline did not exist,\" said Jim Krane, energy fellow at Rice University's Baker Institute.",
+      "Rahul Choudhary of Rystad Energy told Arab News that South Asian countries are \"the most hit right now\", with Pakistan and Bangladesh rationing fuel and India imposing some restrictions. He said freight from the Gulf to China has risen from about $0.50–$1 a barrel before the war to $25–$30. OPEC's December report puts Saudi supply to the market at 9.534 million b/d in November, up from 9.203 million in October, which Arab News described as 94% of pre-war levels; Rystad separately estimates that 9.2 million b/d reached the market in November. None of the sources reported any effect on UAE fuel prices or exports."
     ],
     "whats_next": [
-      "Watch for UKMTO or the operator to identify the tanker, its flag, cargo and crew, and to confirm whether the fire is out. Also watch for any US response to the Hengam Island and Ali Al Salem claims, details from Kuwait on the timing of the drone threats, whether the drones were intercepted or caused damage, the fate of the defence bill Trump has signalled he will veto, and any guidance from UAE or Omani authorities for shipping and residents."
+      "G20 leaders are discussing energy security in Miami on 14 and 15 December, and Krane said members could offer diplomatic assistance with the Houthis and air defence support. Prince Abdulaziz said in October that Saudi Arabia wants to lift its pipeline capacity to export points beyond the Gulf to 10 million b/d in two to three years. Commonwealth Bank of Australia, in a note by economist John Oh, expects Brent to rebound to $100–$115 on a limited escalation, then fall sharply once a US-Iran deal is reached in the next three to six months. Watch for any Saudi statement on the pumping station strike and for the outcome of the G20 talks."
     ],
-    "meta_description": "A projectile set a tanker on fire leaving the Strait of Hormuz off Oman, UKMTO reported, as Iran's Guards claimed a US strike on Hengam Island.",
+    "meta_description": "Oil prices rose from a four-month low on Monday as Hormuz and Houthi attacks renewed supply fears; Brent hit $85.88. Saudi East-West pipeline in focus.",
     "keywords": [
-      "Strait of Hormuz tanker",
-      "tanker fire Oman Limah",
-      "UKMTO warning Hormuz",
-      "Hengam Island strike",
-      "Ali Al Salem base Kuwait",
-      "Kuwait drone attack",
-      "CENTCOM Hormuz mines",
-      "oil price Hormuz"
+      "oil prices today",
+      "Brent crude price",
+      "Strait of Hormuz",
+      "Houthi attack Saudi Arabia",
+      "East-West pipeline",
+      "Saudi Aramco",
+      "oil price UAE"
     ]
   },
   "ar": {
-    "headline": "مقذوف يشعل النار في ناقلة قرب هرمز وإيران تتحدث عن ضربة أمريكية",
-    "dek": "القيادة المركزية الأمريكية نفت ادعاء إيران اصطدام ناقلات بألغام، فيما قال الحرس الثوري إن واشنطن قصفت جزيرة هنجام وإنه استهدف قاعدة في الكويت.",
+    "headline": "النفط يتعافى من أدنى مستوى في 4 أشهر وسط مخاوف هرمز والحوثيين",
+    "dek": "قال الحوثيون إنهم استهدفوا محطة ضخ على خط أنابيب النفط شرق-غرب في السعودية يوم السبت، فيما لم تعلّق المملكة على الفور، بحسب صحيفة ذا ناشونال.",
     "key_points": [
-      "أصاب مقذوف مجهول ناقلة نفط لدى مغادرتها مضيق هرمز فجر الاثنين ما أدى إلى اندلاع حريق على متنها، بحسب هيئة UKMTO.",
-      "نفت القيادة المركزية الأمريكية ادعاء الحرس الثوري اصطدام ناقلات بألغام بحرية، مؤكدة أن ممرات العبور الرئيسية لا تزال آمنة.",
-      "قال الحرس الثوري إن الولايات المتحدة قصفت جزيرة هنجام وإنه استهدف قاعدة علي السالم في الكويت، ولم يتأكد أي من الادعاءين بشكل مستقل."
+      "ارتفع خام برنت 1.22% إلى 85.88 دولار للبرميل عند 9:19 صباحاً بتوقيت الإمارات يوم الاثنين، متعافياً من أدنى مستوى في أربعة أشهر، وفق ذا ناشونال.",
+      "أعادت الهجمات الإيرانية على الملاحة في هرمز وضربات الحوثيين على منشآت الطاقة السعودية مخاوف الإمدادات بعد تراجع برنت 6% يوم الجمعة.",
+      "قال الحوثيون إنهم هاجموا محطة ضخ على خط أنابيب النفط شرق-غرب في السعودية يوم السبت، ولم تعلّق المملكة على الفور."
     ],
     "what_happened": [
-      "تعرضت ناقلة نفط كانت تغادر مضيق هرمز لإصابة بمقذوف مجهول في جانبها الأيمن، ما تسبب في اندلاع حريق على متنها، وفقاً لمركز عمليات التجارة البحرية البريطانية (UKMTO). وأُبلغ عن الحادث عند الساعة 00:05 بالتوقيت العالمي يوم الاثنين 14 ديسمبر (04:05 بتوقيت الإمارات)، على بعد نحو 11 ميلاً بحرياً شمال شرقي ليما في سلطنة عُمان، بحسب تقارير مستندة إلى المركز، في حين قدّرت صحيفة عرب نيوز المسافة بنحو 20 كيلومتراً. أما قناة إيران إنترناشيونال فذكرت أن الإصابة وقعت يوم الأحد.",
-      "وأفاد المركز بعدم وقوع إصابات، مشيراً إلى أن الأثر البيئي لم يُعرف بعد، ولم يكشف اسم السفينة أو نوع المقذوف. وأوضح أن السلطات تجري تحقيقاً، ونصح السفن القريبة بالعبور بحذر والإبلاغ عن أي نشاط مريب. وذكرت عرب نيوز أن الناقلة أُصيبت بمقذوف وليس بلغم بحري، وأن أي صلة بين الحادث وادعاءات إيران السابقة لا تزال غير واضحة.",
-      "ونفت القيادة المركزية الأمريكية (سنتكوم) ادعاء الحرس الثوري يوم الأحد بأن خمس ناقلات اصطدمت بألغام، وقالت في منشور على منصة إكس يوم الأحد: \"لم تصطدم أي سفن على الإطلاق بألغام بحرية أثناء عبورها ممرات الملاحة المعترف بها دولياً في مضيق هرمز\"، مضيفة أن القوات الأمريكية طهّرت ممرات العبور الرئيسية من الألغام في وقت سابق من هذا العام، بحسب عرب نيوز. وقالت وكالة رويترز إنها لم تتمكن من التحقق بشكل مستقل من الادعاءات الإيرانية.",
-      "وفي سياق منفصل، قال الحرس الثوري إن الولايات المتحدة نفذت غارة جوية \"فاشلة\" على برج اتصالات في جزيرة هنجام في وقت متأخر من يوم الأحد، معتبراً ذلك انتهاكاً للأجواء الإيرانية، وفق ما أوردته وكالة الأنباء الرسمية إرنا، ولم يصدر رد أمريكي. كما قال الحرس إنه استهدف مركز اتصالات يوجّه الطائرات المسيّرة الأمريكية في قاعدة علي السالم الجوية في الكويت، وادعى أنه \"دُمّر\"، غير أن رويترز وصفته بأنه استُهدف فقط، ولم يصدر أي تأكيد كويتي أو أمريكي لوقوع أضرار. وقال الجيش الكويتي إنه كان يتعامل مع تهديدات من طائرات مسيّرة معادية نحو الساعة 6 صباح الاثنين، وإن أي انفجارات سُمعت ناجمة عن اعتراض الدفاعات الجوية للمسيّرات، دون أن يحدد مصدرها، فيما أرّخت إيران إنترناشيونال ضربات الحرس بيوم الأحد، ولا يُعرف ما إذا كانت الروايتان تتعلقان بالحدث نفسه."
+      "صعدت أسعار النفط من أدنى مستوياتها في أربعة أشهر يوم الاثنين 14 ديسمبر، مع تصاعد الهجمات الإيرانية على الملاحة في مضيق هرمز واستمرار ضربات الحوثيين على البنية التحتية للطاقة في السعودية، ما جدّد المخاوف بشأن الإمدادات، بحسب صحيفة ذا ناشونال. وارتفع خام برنت، الذي تصفه الصحيفة بأنه المؤشر المرجعي لثلثي نفط العالم، بنسبة 1.22% إلى 85.88 دولار للبرميل عند الساعة 9:19 صباحاً بتوقيت الإمارات، فيما زاد خام غرب تكساس الوسيط 1.05% إلى 78.01 دولار. في المقابل، أورد موقع كوارتز، نقلاً عن صحيفة وول ستريت جورنال، أرقاماً أعلى قليلاً بلغت 86.01 دولار لبرنت و78.32 دولار لغرب تكساس، مشيراً إلى أن الأسعار ارتدّت بعد أن لامست أضعف مستوى لها منذ أغسطس.",
+      "وجاء الارتفاع عقب خسائر حادة، إذ تراجع برنت 6% وغرب تكساس 5.75% يوم الجمعة 11 ديسمبر، وفق ذا ناشونال، بينما ذكر كوارتز أن الخامين خسرا 7% خلال الأسبوع الماضي. وتتباين المصادر حول المحرك الرئيسي؛ فقد ربطت ذا ناشونال مكاسب الاثنين بهجمات هرمز والحوثيين، في حين قال كوارتز، نقلاً عن وول ستريت جورنال، إن المتداولين لا يزالون يركزون على فائض متوقع في الخام العام المقبل، مع خفض كبار المنتجين الخليجيين أسعار البيع الرسمية، وتخفيض أرامكو السعودية أسعار يناير للمشترين الآسيويين.",
+      "ويوم الجمعة، دعا الحوثيون إلى إخلاء أبراج في الحي المالي بالرياض وميناء جدة على البحر الأحمر فوراً، قائلين إن عمليات عسكرية مخطط لها. ويوم السبت، أعلن متحدثهم العسكري تنفيذ ضربات على ميناء جدة ومحطة ضخ على امتداد خط أنابيب النفط شرق-غرب، بحسب ذا ناشونال. ولم تعلّق السعودية على الفور، ولا يُعرف ما إذا كانت الضربة قد ألحقت أضراراً أو عطّلت التدفقات. وقال الرئيس الأمريكي دونالد ترامب إنه \"غير سعيد\" بهجمات الحوثيين على السعودية، وذلك بعد لقائه صاحب السمو الملكي الأمير خالد بن سلمان، وزير الدفاع السعودي، قبيل قمة قادة مجموعة العشرين، وفق ذا ناشونال.",
+      "وفي الخليج، زعمت بحرية الحرس الثوري أن خمس ناقلات اشتعلت فيها النيران بعد اصطدامها بألغام بحرية يوم الأحد، مع الإبلاغ عن حوادث شمال جزيرة غانم قبالة شبه جزيرة مسندم العُمانية وشرق المضيق، بحسب ذا ناشونال. وقالت القيادة المركزية الأمريكية إن هذه المزاعم كاذبة، ولم يتسنَّ التحقق منها بشكل مستقل. وأعلن الجيش الكويتي أن دفاعاته الجوية \"تتصدى لتهديدات طائرات مسيّرة معادية\"، فيما أفادت وكالة إرنا بأن إيران قالت إنها استهدفت مركز اتصالات في الكويت زعمت أنه يوجّه طائرات مسيّرة أمريكية."
     ],
     "why_it_matters": [
-      "منذ اندلاع الحرب في 28 فبراير، حين شنّت الولايات المتحدة وإسرائيل هجوماً على إيران، تسعى طهران إلى تقييد الملاحة عبر المضيق، عبر تهديد السفن التي تعبر دون موافقتها أو مهاجمتها، بحسب رويترز وعرب نيوز. ويزيد استهداف ناقلة مغادرة للممر المائي دون تفسير من حالة عدم اليقين التي تواجه السفن وطواقمها، وأفاد موقع FXStreet بأن خام غرب تكساس الوسيط الأمريكي حافظ على تماسكه قرب 77.00 دولاراً للبرميل بعد تقرير المركز. ولا تتوفر حتى الآن معلومات عن التأثير على التأمين البحري أو حركة العبور في المضيق أو الرحلات الجوية، ولم يصدر أي رد من الإمارات أو سلطنة عُمان.",
-      "وسيكون الهجوم المزعوم على الكويت أول ضربة إيرانية يُبلغ عنها هناك منذ أسابيع، وفقاً لرويترز، فيما ذكرت صحيفة خليج تايمز أن أكثر من أسبوعين مرّا على آخر هجوم. وفي أواخر نوفمبر، قُتل إيطاليان في هجوم بطائرة مسيّرة في الكويت حمّلت إيطاليا والكويت إيران مسؤوليته، بينما نفت طهران أي تورط. وفي ولاية فلوريدا، وبعد لقائه صاحب السمو الملكي الأمير خالد بن سلمان، وزير الدفاع السعودي، ألمح الرئيس الأمريكي دونالد ترامب إلى أنه سيستخدم حق النقض ضد مشروع قانون دفاعي يقيّد العمل العسكري ضد إيران، قائلاً: \"قد نتحول إلى الهجوم وننهي الأمر برمّته\"، بحسب صحيفة غلف نيوز."
+      "يمتد خط أنابيب شرق-غرب، المعروف باسم بترولاين، نحو 1,200 كيلومتر من مركز المعالجة في بقيق إلى ينبع على البحر الأحمر، بطاقة تبلغ نحو 7 ملايين برميل يومياً، بحسب صحيفة عرب نيوز. وقد أوقفه هجوم بطائرة مسيّرة في سبتمبر، ثم استأنف العمل في 22 سبتمبر، وقال صاحب السمو الملكي الأمير عبدالعزيز بن سلمان، وزير الطاقة السعودي، في أكتوبر إنه ينقل 5.8 مليون برميل يومياً. وقبل اندلاع الحرب في 28 فبراير، حين هاجمت الولايات المتحدة وإسرائيل إيران، كان نحو 15 مليون برميل يومياً من الخام والمكثفات يعبر هرمز عادة، لكن عدداً قليلاً فقط من السفن يعبره يومياً في الأسابيع الأخيرة، وفق عرب نيوز. وقال جيم كرين، الباحث في شؤون الطاقة بمعهد بيكر التابع لجامعة رايس: \"كانت أسعار الوقود ستكون أعلى بكثير لو لم يكن خط أنابيب شرق-غرب موجوداً\".",
+      "وقال راهول تشودري من شركة ريستاد إنرجي لعرب نيوز إن دول جنوب آسيا هي \"الأكثر تضرراً حالياً\"، إذ تقنّن باكستان وبنغلاديش الوقود وتفرض الهند بعض القيود. وأضاف أن تكلفة الشحن من الخليج إلى الصين ارتفعت من نحو 0.50 إلى 1 دولار للبرميل قبل الحرب إلى ما بين 25 و30 دولاراً. ويقدّر تقرير أوبك لشهر ديسمبر الإمدادات السعودية إلى السوق بـ9.534 مليون برميل يومياً في نوفمبر، ارتفاعاً من 9.203 مليون في أكتوبر، وهو ما وصفته عرب نيوز بأنه 94% من مستويات ما قبل الحرب، فيما تقدّر ريستاد بشكل منفصل أن 9.2 مليون برميل يومياً وصلت إلى السوق في نوفمبر. ولم تُشر أي من المصادر إلى تأثير على أسعار الوقود أو الصادرات في الإمارات."
     ],
     "whats_next": [
-      "يُترقب أن يكشف مركز UKMTO أو الجهة المشغلة هوية الناقلة وعلمها وحمولتها وطاقمها، وأن يؤكدا ما إذا كان الحريق قد أُخمد. كما يُنتظر أي رد أمريكي على ادعاءات جزيرة هنجام وقاعدة علي السالم، وتفاصيل من الكويت حول توقيت تهديدات المسيّرات وما إذا كانت قد اعتُرضت أو تسببت بأضرار، ومصير مشروع القانون الدفاعي الذي ألمح ترامب إلى نقضه، وأي إرشادات من السلطات الإماراتية أو العُمانية بشأن الملاحة والسكان."
+      "يناقش قادة مجموعة العشرين أمن الطاقة في ميامي يومي 14 و15 ديسمبر، وقال كرين إن الدول الأعضاء قد تقدّم مساعدة دبلوماسية في ملف الحوثيين ودعماً في مجال الدفاع الجوي. وكان الأمير عبدالعزيز بن سلمان قد قال في أكتوبر إن السعودية تسعى إلى رفع طاقة خطوط أنابيبها إلى منافذ التصدير خارج الخليج إلى 10 ملايين برميل يومياً خلال عامين إلى ثلاثة أعوام. ويتوقع بنك الكومنولث الأسترالي، في مذكرة للخبير الاقتصادي جون أو، أن يرتد برنت إلى ما بين 100 و115 دولاراً في حال تصعيد محدود، ثم يتراجع بقوة عند التوصل إلى اتفاق أمريكي-إيراني خلال الأشهر الثلاثة إلى الستة المقبلة. ويترقب المتابعون أي بيان سعودي بشأن استهداف محطة الضخ ونتائج محادثات مجموعة العشرين."
     ],
-    "meta_description": "مقذوف مجهول يشعل حريقاً في ناقلة نفط لدى مغادرتها مضيق هرمز قبالة ليما في عُمان، والحرس الثوري الإيراني يتحدث عن ضربة أمريكية على جزيرة هنجام.",
+    "meta_description": "أسعار النفط اليوم ترتفع من أدنى مستوى في 4 أشهر مع مخاوف هرمز وهجمات الحوثيين على السعودية، وبرنت يسجل 85.88 دولار وخط أنابيب شرق-غرب في الواجهة.",
     "keywords": [
-      "ناقلة نفط مضيق هرمز",
-      "حريق ناقلة قبالة عمان",
-      "مضيق هرمز اليوم",
-      "جزيرة هنجام",
-      "قاعدة علي السالم الكويت",
-      "هجوم مسيرات الكويت",
-      "ألغام هرمز سنتكوم",
-      "أسعار النفط هرمز"
+      "أسعار النفط اليوم",
+      "سعر خام برنت",
+      "مضيق هرمز",
+      "هجوم الحوثيين على السعودية",
+      "خط أنابيب شرق غرب",
+      "أرامكو السعودية",
+      "أسعار النفط في الإمارات"
     ]
   },
   "social": {
-    "x": "A projectile set a tanker on fire as it left the Strait of Hormuz off Oman, UKMTO says. CENTCOM rejects Iran's mine claims; Iran's Guards say the US struck Hengam Island. #Hormuz #Kuwait",
-    "telegram": "🚢 Tanker hit by unknown projectile and set on fire leaving Strait of Hormuz, off Limah, Oman (UKMTO)\nCENTCOM rejects Iran's claim that tankers hit mines\nIran's Guards claim US strike on Hengam Island and attack on Kuwait base",
-    "facebook": "An unknown projectile struck a tanker leaving the Strait of Hormuz early on Monday, starting a fire on board, according to UKMTO; no casualties were reported. US Central Command has rejected Iran's claim that tankers hit mines, while Iran's Revolutionary Guards say the US struck Hengam Island and that they targeted a base in Kuwait.",
-    "instagram": "Another tanker on fire near the Strait of Hormuz.\nA projectile hit the ship off Limah, Oman, at 04:05 GST on Monday, UKMTO said.\nCENTCOM rejects Iran's claim that tankers struck sea mines.\nIran's Guards claim a US strike on Hengam Island and an attack in Kuwait.\nFull story: link in bio\n#StraitOfHormuz #Oman #Kuwait #Shipping #GulfNews",
-    "linkedin": "UKMTO reports that an unknown projectile struck a tanker exiting the Strait of Hormuz early on Monday, setting it on fire about 11 nautical miles north-east of Limah, Oman. US Central Command has publicly rejected Iran's claim that tankers hit mines in the recognised traffic lanes, while Iran's Revolutionary Guards claim a US strike on Hengam Island and an attack on Kuwait's Ali Al Salem base. FXStreet reported WTI crude holding firmer near $77 a barrel after the report. Shipping operators should note UKMTO's advice to transit with caution and report suspicious activity.",
-    "whatsapp": "Projectile sets tanker on fire leaving Strait of Hormuz off Oman, UKMTO says.\nIt raises risks for Gulf shipping as Iran claims a US strike and an attack on a Kuwait base."
+    "x": "Oil rebounds from a four-month low: Brent up 1.22% to $85.88 at 9:19am UAE time Monday as Hormuz attacks and Houthi strikes on Saudi energy sites revive supply fears. #OilPrices #Hormuz",
+    "telegram": "🛢️ Brent rises to $85.88 from a four-month low (9:19am UAE time)\nHormuz attacks and Houthi strikes on Saudi sites renew supply fears\nSaudi Arabia leans on its East-West pipeline to the Red Sea",
+    "facebook": "Oil prices climbed from a four-month low on Monday as Iranian attacks on Hormuz shipping and Houthi strikes on Saudi energy sites renewed supply worries. Saudi Arabia is relying on its East-West pipeline to Yanbu, which the Houthis say they attacked on Saturday.",
+    "instagram": "Oil is climbing again.\nBrent rose to $85.88 a barrel on Monday morning, UAE time.\nHouthis say they hit a Saudi East-West pipeline pumping station.\nPakistan and Bangladesh are rationing fuel, an analyst says.\nFull story: link in bio\n#OilPrices #Hormuz #SaudiArabia #Brent #Energy",
+    "linkedin": "Oil prices rose from a four-month low on Monday, with Brent at $85.88 at 9:19am UAE time, as attacks on Hormuz shipping and Houthi strikes on Saudi infrastructure revived supply concerns. Analysts quoted by Quartz and the WSJ say an expected 2027 surplus and Gulf price cuts still dominate trading. Saudi Arabia's East-West pipeline has become central to its exports, and Riyadh aims to lift bypass capacity to 10 million b/d. Energy security is on the G20 agenda in Miami this week.",
+    "whatsapp": "Oil rebounds from four-month low as Hormuz and Houthi attacks stir supply fears.\nHigher freight and rationing are hitting South Asian importers hardest, an analyst says."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Key point 2 implied the Guards claimed mine strikes inside the 'recognised traffic lanes'. That phrase comes from CENTCOM's rebuttal, not from the Guards' claim. Reworded.; Dek and key point 3 said Iran 'hit' the Kuwait base. The sources only support that the Guards said they 'targeted' it, and Reuters says only 'targeted'. Changed to 'targeted'.; What happened left out a conflict listed in the fact sheet. Iran International dates the Guards' Kuwait strikes to Sunday, Kuwait's army reported drone threats around 6am Monday, and it is unclear whether these are the same event. Added with attribution.; What happened did not say there is no Kuwaiti or US confirmation of damage at Ali Al Salem. Added.; Why it matters opened with an unsourced claim that the strait is a key route for Gulf energy exports. Replaced with sourced context: Tehran's restrictions on shipping since the war began on 28 February, per Reuters and Arab News.; 'The sources gave no information' is newsroom language and should not reach readers. Rephrased.; Khaleej Times' 'more than two weeks' since the last attack on Kuwait was missing next to Reuters' 'in weeks'. Added for completeness.; What's next did not flag that the time zone for Kuwait's 'around 6am' is unconfirmed. Added.; Keyword 'Kuwait drones intercepted' presents an unconfirmed outcome as a search term. Replaced with 'Kuwait drone attack'."
+    "notes": "Dek: said Saudi Arabia 'leaned on' the East-West pipeline after the Houthi strike claim. That implies current flows and a causal link the sources do not establish, since post-attack flow rates are unknown. It also repeated the Brent price from key point 1 instead of adding a second fact.; Key point 2: the claim that the attacks 'revived supply worries' had no attribution. Quartz/WSJ disputes that this is the main driver, so it must be attributed to The National.; Key point 3: 'Saudi Arabia is relying on' its pipeline states current reliance, which is unverified after the latest attack. The pipeline length is 'about' 1,200km. The Houthis claimed a strike on a pumping station, not on the pipeline itself.; What happened, para 4: misread the fact sheet. The sources say two incidents were north of Ghanem Island and east of the strait, not that both were north of Ghanem Island.; What happened, para 3: Trump's meeting location (White House per The National, Florida per Gulf News in our earlier version) is an unresolved conflict. Removed the location until it is checked. The G20 is now named 'G20 leaders' summit'.; Several phrases copied more than 8 consecutive words from the source wording. Examples: 'immediate evacuation of towers in Riyadh's financial district and of Jeddah's Red Sea port'; 'said the group had attacked Jeddah port and a pumping station on the East-West oil pipeline'; 'raise pipeline capacity to outlets outside the Gulf to 10 million b/d within two to three years'. All rewritten.; 'Brent, the global benchmark' replaced with the sourced description: the benchmark for two-thirds of the world's oil.; 'Sharp sell-off' is an evaluative adjective. Replaced with neutral wording.; Why it matters: said the pipeline 'carries' crude, a present-tense flow claim that is unverified after the latest attack. Changed to 'runs'. Added the sourced capacity figure.; Why it matters: 'The disruption is hitting importers hardest in Asia' was an unattributed judgement. Now attributed to Rahul Choudhary of Rystad Energy, who specifically named South Asia.; Why it matters: freight costs lacked the 'before the war' baseline. Krane was described as having 'told the paper', but the sheet does not say he spoke directly to Arab News, so changed to 'said'. His title was added.; What's next: the reference to a 'tanker hit near Limah, Oman' does not appear anywhere in the article. The fact sheet lists it only as an unknown and does not place Limah in Oman. Removed.; What's next: the Commonwealth Bank forecast now names economist John Oh and specifies a US-Iran deal, per the sheet.; Meta description and keywords were empty. Both added; the meta description is 151 characters and includes 'oil prices'."
   },
-  "breaking": true,
+  "breaking": false,
   "status": "published",
   "image": {
     "file": "/images/2026/12/iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz.jpg",

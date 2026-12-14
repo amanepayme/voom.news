@@ -1,5 +1,182 @@
 [
   {
+    "at": "2026-12-14T15:08:06.121Z",
+    "slug": "abu-dhabi-and-virgin-galactic-to-study-spaceflights-from-al-dhafra",
+    "queries": [
+      "Virgin Galactic SpaceShipTwo",
+      "Liwa desert",
+      "rocket launch"
+    ],
+    "found": {
+      "wikimedia": 17
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Galactic 07 takeoff.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T15:07:57.766Z",
+    "slug": "dubai-has-attracted-or-nurtured-16-unicorns-worth-dh244-4bn-guide-says",
+    "queries": [
+      "Dubai Internet City",
+      "Dubai skyline",
+      "startup office"
+    ],
+    "found": {
+      "wikimedia": 22,
+      "openverse": 3
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Internet City Amphitheater.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T15:04:16.838Z",
+    "slug": "work-starts-on-dubai-s-dh4-7bn-mohammed-bin-rashid-endowment-district",
+    "queries": [
+      "Dubai Academic City",
+      "Dubai skyline",
+      "construction site"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-14T15:02:46.147Z",
+    "slug": "uae-s-etisalat-agrees-to-buy-25-of-iraq-s-iq-group-for-85m",
+    "queries": [
+      "Abu Dhabi Securities Exchange",
+      "Baghdad",
+      "fibre optic cable"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Sunset in Baghdad, Iraq.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T15:01:57.426Z",
+    "slug": "sharjah-ruler-orders-dh60-6-million-in-debts-settled-for-170-cases",
+    "queries": [
+      "Sharjah Corniche",
+      "Sharjah skyline",
+      "UAE dirham"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Sharjah Corniche 2012 (1).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-14T15:01:50.784Z",
+    "slug": "dubai-has-attracted-or-nurtured-16-unicorns-worth-dh244-4bn-guide-says",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-14T15:00:28.083Z",
+    "slug": "abu-dhabi-and-virgin-galactic-to-study-spaceflights-from-al-dhafra",
+    "queries": [
+      "Al Dhafra",
+      "Abu Dhabi skyline",
+      "spaceport"
+    ],
+    "found": {
+      "wikimedia": 19
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "Photo Editor chose none of 8: None of the photos fits: the Al Dhafra Air Base images show US military personnel at events unrelated to spaceflight and would wrongly link the story to a military base, and the ship photos show a Casablanca cargo vessel that merely shares the Al Dhafra name."
+  },
+  {
+    "at": "2026-12-14T14:59:46.155Z",
+    "slug": "sheikh-zayed-festival-plans-70-minute-fireworks-7-000-drones-for-2027",
+    "queries": [
+      "Sheikh Zayed Festival",
+      "Abu Dhabi",
+      "fireworks"
+    ],
+    "found": {
+      "wikimedia": 22
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"The AFCENT Band performs at the Sheikh Zayed Festival (8882646).jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-14T14:59:36.119Z",
+    "slug": "diljit-dosanjh-s-abu-dhabi-new-year-s-eve-show-moves-to-november-2027",
+    "queries": [
+      "Etihad Park",
+      "Yas Island Abu Dhabi",
+      "concert stage"
+    ],
+    "found": {
+      "wikimedia": 5,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose openverse \"Concert Stage\" (CC0)"
+  },
+  {
+    "at": "2026-12-14T14:57:40.879Z",
+    "slug": "dubai-air-taxi-links-airport-and-marina-vertiports-in-piloted-trial",
+    "queries": [
+      "Dubai International Airport",
+      "Dubai Marina",
+      "electric helicopter"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Marina Skyline.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-14T14:57:14.231Z",
+    "slug": "burnham-says-uk-will-oppose-uae-s-nusseibeh-for-un-secretary-general",
+    "queries": [
+      "UN Security Council",
+      "New York",
+      "UN flag",
+      "UN Security"
+    ],
+    "found": {
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 1,
+    "result": "chose openverse \"Free UN flag image\" (CC0)"
+  },
+  {
+    "at": "2026-12-14T14:57:07.142Z",
+    "slug": "aldar-unveils-dh30bn-plus-the-grounds-in-dubai-with-nearly-12-000-homes",
+    "queries": [
+      "Nad Al Sheba",
+      "Dubai skyline",
+      "townhouse construction"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
     "at": "2026-12-14T08:32:10.961Z",
     "slug": "emirates-nbd-to-let-customers-set-spending-limits-for-ai-shopping-agents",
     "queries": [
