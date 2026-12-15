@@ -1,5 +1,221 @@
 [
   {
+    "at": "2026-12-15T14:41:13.030Z",
+    "slug": "dubai-approves-record-dh403-5bn-budget-for-2027-to-2029",
+    "queries": [
+      "Dubai Metro",
+      "Sheikh Zayed Road",
+      "construction crane"
+    ],
+    "found": {
+      "wikimedia": 8,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Sheikh Zayed Road on 10 January 2008.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-15T14:40:03.534Z",
+    "slug": "trump-and-xi-due-to-meet-at-miami-g20-as-trade-truce-nears-expiry",
+    "queries": [
+      "Trump National Doral",
+      "Miami Beach",
+      "US China flags",
+      "Trump National",
+      "US China"
+    ],
+    "found": {
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 1,
+    "result": "Photo Editor chose none of 1: The only photo is a coloured historical engraving of Chinese irrigation machinery with a text caption; it has nothing to do with a Trump-Xi meeting or the G20 in Miami."
+  },
+  {
+    "at": "2026-12-15T14:39:48.306Z",
+    "slug": "dubai-home-prices-hold-steady-for-fourth-month-still-6-8-down-on-year",
+    "queries": [
+      "Dubai villas",
+      "Dubai skyline",
+      "apartment building"
+    ],
+    "found": {
+      "openverse": 1,
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-15T14:39:12.160Z",
+    "slug": "shah-rukh-khan-to-visit-dubai-on-19-and-20-december-before-king-opens",
+    "queries": [
+      "Burj Khalifa lights",
+      "Dubai Mall",
+      "movie theatre",
+      "Burj Khalifa"
+    ],
+    "found": {
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 2,
+    "result": "chose openverse \"Dubai Fountain Burj Khalifa sunset\" (CC0)"
+  },
+  {
+    "at": "2026-12-15T14:38:28.458Z",
+    "slug": "critics-get-first-look-inside-guggenheim-abu-dhabi-on-saadiyat-island",
+    "queries": [
+      "Guggenheim Abu Dhabi",
+      "Saadiyat Island",
+      "art museum"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Maquetas de edificios-abu dhabi-2011 (3).JPG\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-15T14:38:26.955Z",
+    "slug": "critics-get-first-look-inside-guggenheim-abu-dhabi-on-saadiyat-island",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-15T14:37:45.626Z",
+    "slug": "shah-rukh-khan-to-visit-dubai-on-19-and-20-december-before-king-opens",
+    "queries": [
+      "Burj Khalifa",
+      "Downtown Dubai",
+      "cinema screen"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-15T14:35:51.355Z",
+    "slug": "nakheel-unveils-palm-springs-phase-two-with-aliso-townhouses",
+    "queries": [
+      "Palm Jebel Ali",
+      "Dubai skyline",
+      "townhouse"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-15T14:35:23.402Z",
+    "slug": "pay10-launches-jaywan-only-prepaid-card-for-uae-wallet-and-wps-users",
+    "queries": [
+      "UAE Central Bank",
+      "Dubai skyline",
+      "payment card"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-15T14:35:07.501Z",
+    "slug": "tern-deal-lets-uae-tenants-earn-etihad-guest-miles-on-rent",
+    "queries": [
+      "Etihad Airways",
+      "Dubai skyline",
+      "credit card"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-15T14:33:36.592Z",
+    "slug": "dubai-home-prices-hold-steady-for-fourth-month-still-6-8-down-on-year",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-15T14:32:44.245Z",
+    "slug": "trump-and-xi-due-to-meet-at-miami-g20-as-trade-truce-nears-expiry",
+    "queries": [
+      "Mar-a-Lago",
+      "Miami skyline",
+      "shipping containers"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-15T14:32:34.832Z",
+    "slug": "almost-one-in-three-online-frauds-in-uae-uses-ai-survey-finds",
+    "queries": [
+      "mobile banking app",
+      "Dubai skyline",
+      "smartphone security",
+      "mobile banking"
+    ],
+    "found": {
+      "openverse": 1,
+      "wikimedia": 5
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose openverse \"Free mobile phone image\" (CC0)"
+  },
+  {
+    "at": "2026-12-15T14:30:48.734Z",
+    "slug": "russia-and-ukraine-begin-largest-prisoner-swap-of-the-war-in-belarus",
+    "queries": [
+      "Gomel Belarus",
+      "Belarus Ukraine border",
+      "border checkpoint",
+      "Belarus Ukraine"
+    ],
+    "found": {
+      "wikimedia": 3
+    },
+    "errors": [],
+    "previews_ok": 3,
+    "result": "chose wikimedia \"Centraĺny District, Gomel, Belarus - panoramio.jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-15T14:30:17.983Z",
+    "slug": "dubai-approves-record-dh403-5bn-budget-for-2027-to-2029",
+    "queries": [
+      "Dubai Executive Council",
+      "Dubai skyline",
+      "government building",
+      "Dubai Executive"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-15T10:38:02.806Z",
     "slug": "putin-tells-g20-russia-is-open-to-peace-as-european-leaders-blame-moscow",
     "queries": [

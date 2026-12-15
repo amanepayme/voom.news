@@ -1,0 +1,121 @@
+{
+  "id": "13965ce658f1",
+  "slug": "almost-one-in-three-online-frauds-in-uae-uses-ai-survey-finds",
+  "image": {
+    "file": "/images/2026/12/almost-one-in-three-online-frauds-in-uae-uses-ai-survey-finds.jpg",
+    "thumb": "/images/2026/12/almost-one-in-three-online-frauds-in-uae-uses-ai-survey-finds-thumb.jpg",
+    "kind": "illustrative",
+    "alt": "A hand holding a smartphone showing a passcode entry screen",
+    "alt_ar": "يد تحمل هاتفاً ذكياً تظهر عليه شاشة إدخال رمز المرور",
+    "caption": "Illustrative image: A smartphone displaying a passcode lock screen.",
+    "caption_ar": "صورة تعبيرية: هاتف ذكي تظهر عليه شاشة قفل برمز مرور.",
+    "credit": "Unknown author / rawpixel",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://www.rawpixel.com/image/5920814/photo-image-phone-public-domain-hand",
+    "provider": "openverse"
+  },
+  "image_queries": [
+    "mobile banking app",
+    "Dubai skyline",
+    "smartphone security"
+  ],
+  "photo_tries": 1,
+  "story_key": "ai-used-in-third-of-uae-online-fraud",
+  "category": "uae",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-15T14:32:12.603Z",
+  "updated_at": "2026-12-15T14:32:12.603Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/15/ai-used-in-one-third-of-uae-online-fraud-analysts-find/"
+    },
+    {
+      "name": "tafs.uz",
+      "url": "https://tafs.uz/en/2026/12/15/ai-is-used-in-nearly-a-third-of-online-fraud-cases-in-the-uae-lexisnexis-study"
+    }
+  ],
+  "en": {
+    "headline": "Almost one in three online frauds in UAE uses AI, survey finds",
+    "dek": "A LexisNexis Risk Solutions survey of 21 financial institutions found 59 per cent of money lost to fraud went through websites and mobile apps.",
+    "key_points": [
+      "Almost one in three online frauds in the UAE involves artificial intelligence, according to a LexisNexis Risk Solutions report.",
+      "Websites and mobile apps accounted for 59 per cent of all money lost, the State of Fraud report found.",
+      "Experts warned that deepfakes could be used to get around the biometric checks banks now use to verify customers."
+    ],
+    "what_happened": [
+      "Artificial intelligence is used in almost one in three online frauds in the UAE, according to a State of Fraud report by LexisNexis Risk Solutions, reported by The National on 15 December 2026. Another outlet, tafs.uz, puts the figure at 29 per cent. The National's report also links a 29 per cent AI figure to fraud at the account set-up stage, so it is not fully clear which group of cases the number describes.",
+      "The findings come from a survey rather than national fraud data. The report asked financial services firms, businesses and lending organisations about their exposure to fraud and how they prevent it, and analysts questioned senior staff at 21 financial institutions, The National said. Respondents had roles involving decisions on risk and fraud.",
+      "According to the report, 59 per cent of all money lost went through websites and mobile apps, and 68 per cent of losses occurred when accounts were being opened, before any transaction took place. The sources do not give a total value for the losses or say what period the report covers.",
+      "Rob Woods, director of fraud and identity at LexisNexis Risk Solutions, said deepfake tools had become easier to obtain. \"The dark web is a rich marketplace; for a $1,000 we could be set up ready to do some scamming. It's really easy and accessible,\" he said, according to The National. He added that the company is helping banks build control frameworks to tell real users from deepfakes."
+    ],
+    "why_it_matters": [
+      "Banks in the UAE have moved away from one-time passcodes sent by SMS and email. The National reported that the phase-out began under central bank directives in July 2025 and was completed in March 2026. Experts quoted by The National said biometric checks could become more exposed to cybercrime as deepfake images improve. Mr Woods said economies with a high share of online and instant payments are more exposed, and that tighter controls push scammers to trick customers into handing over biometrics or two-factor codes.",
+      "For residents, experts pointed to the value of a recognised device and phone number tied to a digital identity, which forces fraudsters to change both for every scam. They also said closing mule accounts used to move stolen money can deter fraudsters. The National said such accounts usually belong to criminals using synthetic identities, victims tricked through romance scams or fake job applications, or people who take part willingly for a cut of the proceeds. Mike Nathan, a fraud and identity expert at LexisNexis Risk Solutions, said the networks behind these crimes \"exploit human vulnerability\" and operate across jurisdictions."
+    ],
+    "whats_next": [
+      "The sources do not say whether the full report will be published or whether earlier UAE editions exist for comparison, so it is not yet possible to say whether AI-enabled fraud is rising. No response from the UAE Central Bank, police or the UAE Cyber Security Council has been reported. Watch for official guidance on reporting fraud and for any further measures by banks to verify that biometric checks come from real customers."
+    ],
+    "meta_description": "AI is used in almost one in three online frauds in the UAE, a LexisNexis survey finds, with 59 per cent of losses via websites and mobile apps.",
+    "keywords": [
+      "AI fraud UAE",
+      "online fraud UAE",
+      "deepfake scam UAE",
+      "UAE bank fraud",
+      "LexisNexis State of Fraud report",
+      "mule accounts UAE",
+      "UAE OTP biometrics"
+    ]
+  },
+  "ar": {
+    "headline": "الذكاء الاصطناعي حاضر في نحو ثلث عمليات الاحتيال الإلكتروني بالإمارات",
+    "dek": "استطلاع لـ\"ليكسس نيكسس ريسك سوليوشنز\" شمل 21 مؤسسة مالية أظهر أن 59% من الأموال المفقودة بسبب الاحتيال مرت عبر المواقع الإلكترونية وتطبيقات الهاتف المحمول.",
+    "key_points": [
+      "يُستخدم الذكاء الاصطناعي في نحو عملية واحدة من كل ثلاث عمليات احتيال إلكتروني في الإمارات، بحسب تقرير لـ\"ليكسس نيكسس ريسك سوليوشنز\".",
+      "استحوذت المواقع الإلكترونية وتطبيقات الهاتف المحمول على 59% من إجمالي الأموال المفقودة، وفق تقرير \"حالة الاحتيال\".",
+      "حذّر خبراء من إمكانية استخدام التزييف العميق للتحايل على أنظمة التحقق البيومتري التي تعتمدها البنوك حالياً للتحقق من هوية العملاء."
+    ],
+    "what_happened": [
+      "أفاد تقرير \"حالة الاحتيال\" الصادر عن شركة \"ليكسس نيكسس ريسك سوليوشنز\" بأن الذكاء الاصطناعي يُستخدم في نحو عملية واحدة من كل ثلاث عمليات احتيال إلكتروني في الإمارات، بحسب ما نقلته صحيفة \"ذا ناشونال\" في 15 ديسمبر 2026. في المقابل، حدّد موقع tafs.uz النسبة بـ29%. كما ربط تقرير \"ذا ناشونال\" نسبة 29% المتعلقة بالذكاء الاصطناعي بعمليات الاحتيال في مرحلة إنشاء الحسابات، ما يجعل الفئة التي يشير إليها الرقم غير واضحة تماماً.",
+      "وتستند النتائج إلى استطلاع رأي لا إلى بيانات وطنية عن الاحتيال، إذ سأل التقرير شركات الخدمات المالية والشركات ومؤسسات الإقراض عن مدى تعرضها للاحتيال وأساليب الوقاية منه. وأوضحت \"ذا ناشونال\" أن المحللين استطلعوا آراء كبار الموظفين في 21 مؤسسة مالية، ممن تشمل مهامهم اتخاذ قرارات تتعلق بالمخاطر والاحتيال.",
+      "وبحسب التقرير، مرّت 59% من إجمالي الأموال المفقودة عبر المواقع الإلكترونية وتطبيقات الهاتف المحمول، فيما وقعت 68% من الخسائر خلال مرحلة فتح الحسابات وقبل إجراء أي معاملة. ولم تذكر المصادر القيمة الإجمالية للخسائر أو الفترة الزمنية التي يغطيها التقرير.",
+      "وقال روب وودز، مدير الاحتيال والهوية في \"ليكسس نيكسس ريسك سوليوشنز\"، إن الحصول على أدوات التزييف العميق بات أسهل. ونقلت عنه \"ذا ناشونال\" قوله: \"الإنترنت المظلم سوق غنية؛ بمبلغ 1,000 دولار يمكننا أن نكون جاهزين لممارسة الاحتيال. الأمر سهل ومتاح فعلاً\". وأضاف أن الشركة تساعد البنوك على بناء أطر رقابية للتمييز بين المستخدمين الحقيقيين والمحتوى المزيف بتقنية التزييف العميق."
+    ],
+    "why_it_matters": [
+      "تخلّت البنوك في الإمارات عن رموز التحقق لمرة واحدة المرسلة عبر الرسائل النصية والبريد الإلكتروني، إذ أفادت \"ذا ناشونال\" بأن الإلغاء التدريجي بدأ بموجب توجيهات المصرف المركزي في يوليو 2025 واكتمل في مارس 2026. ونقلت الصحيفة عن خبراء أن أنظمة التحقق البيومتري قد تصبح أكثر عرضة للجرائم الإلكترونية مع تطور صور التزييف العميق. وأشار وودز إلى أن الاقتصادات التي ترتفع فيها نسبة المدفوعات الإلكترونية والفورية أكثر عرضة للخطر، وأن تشديد الضوابط يدفع المحتالين إلى خداع العملاء لتسليم بياناتهم البيومترية أو رموز التحقق الثنائي.",
+      "وبالنسبة للسكان، شدّد الخبراء على أهمية ربط جهاز معروف ورقم هاتف بالهوية الرقمية، ما يجبر المحتالين على تغييرهما معاً في كل عملية احتيال. كما أكدوا أن إغلاق \"حسابات البغال\" المستخدمة لتحويل الأموال المسروقة قد يردع المحتالين. وذكرت \"ذا ناشونال\" أن هذه الحسابات تعود عادةً إلى مجرمين يستخدمون هويات مصطنعة، أو ضحايا خُدعوا عبر احتيال عاطفي أو طلبات توظيف وهمية، أو أشخاص يشاركون طوعاً مقابل حصة من العائدات. وقال مايك ناثان، خبير الاحتيال والهوية في \"ليكسس نيكسس ريسك سوليوشنز\"، إن الشبكات التي تقف وراء هذه الجرائم \"تستغل نقاط الضعف البشرية\" وتعمل عبر ولايات قضائية متعددة."
+    ],
+    "whats_next": [
+      "لم توضح المصادر ما إذا كان التقرير الكامل سيُنشر، أو ما إذا كانت هناك إصدارات سابقة خاصة بالإمارات تتيح المقارنة، لذا لا يمكن حتى الآن الجزم بما إذا كان الاحتيال المعتمد على الذكاء الاصطناعي في ازدياد. ولم يُعلن عن أي رد من مصرف الإمارات المركزي أو الشرطة أو مجلس الأمن السيبراني لدولة الإمارات. ويُترقب صدور إرشادات رسمية بشأن الإبلاغ عن الاحتيال، وأي إجراءات إضافية من البنوك للتأكد من أن عمليات التحقق البيومتري صادرة عن عملاء حقيقيين."
+    ],
+    "meta_description": "الذكاء الاصطناعي يُستخدم في نحو ثلث عمليات الاحتيال الإلكتروني في الإمارات وفق استطلاع ليكسس نيكسس، و59% من الخسائر عبر المواقع والتطبيقات الإلكترونية.",
+    "keywords": [
+      "الاحتيال الإلكتروني في الإمارات",
+      "احتيال الذكاء الاصطناعي",
+      "التزييف العميق احتيال",
+      "احتيال البنوك الإمارات",
+      "تقرير حالة الاحتيال ليكسس نيكسس",
+      "حسابات البغال",
+      "إلغاء رمز OTP البنوك الإمارات",
+      "التحقق البيومتري البنوك"
+    ]
+  },
+  "social": {
+    "x": "Almost one in three online frauds in the UAE uses AI, a LexisNexis Risk Solutions survey of 21 financial institutions finds. 59% of money lost went through websites and apps. #UAE #FraudAlert",
+    "telegram": "⚠️ Almost one in three online frauds in the UAE uses AI, a LexisNexis survey finds.\n59% of money lost went through websites and mobile apps.\nExperts warn deepfakes could target bank biometric checks.",
+    "facebook": "Almost one in three online frauds in the UAE now involves artificial intelligence, according to a LexisNexis Risk Solutions survey of 21 financial institutions. Most money was lost through websites and mobile apps, and experts warn deepfakes could be used to fool biometric checks.",
+    "instagram": "AI is behind almost one in three online frauds in the UAE.\n59% of money lost went through websites and apps.\n68% of losses happened when accounts were being opened.\nExperts warn deepfakes could target bank biometrics.\nFull story: link in bio\n#UAE #Dubai #AbuDhabi #CyberSecurity #FraudAwareness",
+    "linkedin": "A LexisNexis Risk Solutions State of Fraud survey of 21 UAE financial institutions finds almost one in three online frauds involves AI. Websites and mobile apps accounted for 59 per cent of losses, and 68 per cent occurred at account set-up, before any transaction. With SMS and email OTPs phased out, experts warn deepfakes could test the biometric checks banks now rely on. Device and phone identifiers and closing mule accounts were highlighted as key defences.",
+    "whatsapp": "Almost one in three online frauds in the UAE uses AI, survey finds.\nMost money is lost through websites and apps, and deepfakes could target bank biometric checks."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "What happened, para 2: the article says the 21 financial institutions included 'businesses and lenders'. The fact sheet keeps these separate: the report asked financial services firms, businesses and lending organisations, and analysts surveyed 21 financial institutions. Reworded so the two are not merged.; What happened, para 4: 'he told The National' suggests an interview the fact sheet does not confirm. Changed to 'he said, according to The National'.; Why it matters, para 2: 'fake job offers' changes The National's wording, which is 'fake job applications'. Corrected.; Why it matters, para 2: 'people paid a share of the proceeds' drops the point that these people take part willingly. Reworded to 'people who take part willingly for a cut of the proceeds'.; Key point 3: 'An expert warned' assigns to one person a warning the fact sheet gives to 'experts'. Changed to 'Experts warned'.; Why it matters, para 1: the article says biometric checks 'replaced' passcodes. The fact sheet only says banks moved away from passcodes and that biometrics may become more exposed. Softened to biometric checks now used to verify customers."
+  },
+  "breaking": false,
+  "status": "published"
+}
