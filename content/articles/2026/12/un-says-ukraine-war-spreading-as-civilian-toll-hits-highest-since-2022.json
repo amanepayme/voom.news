@@ -1,0 +1,138 @@
+{
+  "id": "3ca933f54ce4",
+  "slug": "un-says-ukraine-war-spreading-as-civilian-toll-hits-highest-since-2022",
+  "image": {
+    "file": "/images/2026/12/un-says-ukraine-war-spreading-as-civilian-toll-hits-highest-since-2022.jpg",
+    "thumb": "/images/2026/12/un-says-ukraine-war-spreading-as-civilian-toll-hits-highest-since-2022-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Empty UN Security Council chamber in New York with its horseshoe table and large mural, seen straight on",
+    "alt_ar": "قاعة مجلس الأمن الدولي الخالية في نيويورك بطاولتها على شكل حدوة حصان وجداريتها الكبيرة، من منظر أمامي",
+    "caption": "File photo: The United Nations Security Council chamber at UN Headquarters in New York.",
+    "caption_ar": "صورة أرشيفية: قاعة مجلس الأمن التابع للأمم المتحدة في مقر المنظمة بنيويورك.",
+    "credit": "Jdforrester / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "UN Security Council",
+    "Kyiv",
+    "power plant"
+  ],
+  "photo_tries": 1,
+  "story_key": "un-ukraine-civilian-casualties-high",
+  "category": "world",
+  "countries": [
+    "UA",
+    "RU",
+    "AE"
+  ],
+  "published_at": "2026-12-15T02:59:53.976Z",
+  "updated_at": "2026-12-15T02:59:53.976Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/2026/12/14/ukraine-war-is-spreading-as-civilian-casualties-reach-four-year-high-un-warns/"
+    },
+    {
+      "name": "Ukrainska Pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067085/"
+    },
+    {
+      "name": "The New Voice of Ukraine (NV)",
+      "url": "https://english.nv.ua/nation/civilian-casualties-in-ukraine-hit-highest-level-since-2022-un-report-says-50666755.html"
+    },
+    {
+      "name": "Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/civilian-casualties-ukraine-rose-highest-111400681.html"
+    },
+    {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/ukraine-civilian-casualties-rise-to-highest-since-2022-invasion"
+    },
+    {
+      "name": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008892814"
+    }
+  ],
+  "en": {
+    "headline": "UN says Ukraine war spreading as civilian toll hits highest since 2022",
+    "dek": "UN monitors verified at least 2,087 civilian deaths and 12,390 injuries in government-held Ukraine from June to November, 76 per cent more than a year earlier.",
+    "key_points": [
+      "UN officials told the Security Council on Monday that the war in Ukraine is escalating and spreading beyond the country's borders.",
+      "UN figures show civilian casualties from June to November rose 76 per cent year on year, the highest level since 2022.",
+      "The US urged both sides to honour holiday ceasefires, saying they would let more than 3,400 prisoners return home, as agreed in Abu Dhabi."
+    ],
+    "what_happened": [
+      "The United Nations warned the Security Council in New York on Monday, 14 December, that the war in Ukraine was intensifying and reaching beyond Ukraine's borders, according to The National. Rosemary DiCarlo, the UN Under-Secretary-General for Political and Peacebuilding Affairs, told members: \"Far from showing signs of slowing down, the war continues unabated.\"",
+      "DiCarlo said 2026 would be remembered \"as a particularly deadly chapter in the war\". She said attacks on commercial shipping in the Black Sea \"place civilian crews at risk and threaten the stability of global food supplies\". She added that Russian attacks on energy infrastructure had intensified, \"plunging entire cities into darkness\".",
+      "A report by the UN human rights office, published on 9 December according to Bloomberg, verified at least 2,087 civilian deaths and 12,390 injuries in Ukrainian government-controlled territory between 1 June and 30 November, 76 per cent more than in the same period last year. Ukrainska Pravda and NV reported that July had the highest monthly toll since March 2022, and that every month in the period exceeded the same month in each of the previous four years. The report cited Russia's wider use of glide bombs in populated areas and winter strikes on the power grid, and the UN said strikes on Kyiv were at times \"near continuous\".",
+      "At the council, Ukraine's representative accused Moscow of using the cold as a weapon, saying: \"The plan is to make Ukrainians freeze until we give up.\" Russia's ambassador Vasily Nebenzya said Moscow \"does not intend to attack European states\" and was ready to put security guarantees in writing, though he gave no details of what they would include. France's ambassador Jérôme Bonnafont called Russian claims based on an unverified transcript of a call between the French and British leaders \"brazen lies\"."
+    ],
+    "why_it_matters": [
+      "The rise in casualties comes as winter sets in and Ukraine's power system is under heavy strain. Ukraine's Ministry of Energy said more than 90 per cent of equipment at its thermal power plants was out of service by late November. The UN said autumn outages began earlier and covered a wider area than in 2025.",
+      "The war's effects reach beyond Ukraine, according to the UN, which warned that Black Sea shipping attacks threaten global food supplies. For the Gulf, the US envoy said the return of more than 3,400 prisoners had been agreed in Abu Dhabi."
+    ],
+    "whats_next": [
+      "According to US representative Dan Negrea, President Donald Trump announced holiday ceasefires on 11 December, after a call on Friday in which Russian President Vladimir Putin agreed to temporary pauses in fighting. The Russian military said on Monday it would observe ceasefires over Western Christmas, Orthodox Christmas and the New Year, and Ukrainian President Volodymyr Zelenskyy backed the proposal. Exact start and end times were not reported, and The National said the meeting showed little sign of progress towards a deal to end the war. Watch for whether the truces hold and when the prisoner exchange takes place."
+    ],
+    "meta_description": "The UN warns the Ukraine war is spreading beyond its borders as verified civilian casualties hit their highest level since Russia's 2022 invasion.",
+    "keywords": [
+      "Ukraine war",
+      "UN Security Council Ukraine",
+      "Ukraine civilian casualties 2026",
+      "Russia Ukraine ceasefire",
+      "Abu Dhabi prisoner exchange",
+      "Black Sea food supplies",
+      "Ukraine news today"
+    ]
+  },
+  "ar": {
+    "headline": "الأمم المتحدة: حرب أوكرانيا تتمدد وضحايا المدنيين في أعلى مستوى منذ 2022",
+    "dek": "وثّق مراقبو الأمم المتحدة مقتل 2,087 مدنياً على الأقل وإصابة 12,390 في المناطق الخاضعة للحكومة الأوكرانية بين يونيو ونوفمبر، بزيادة 76 في المئة عن العام السابق.",
+    "key_points": [
+      "أبلغ مسؤولون أمميون مجلس الأمن يوم الإثنين أن الحرب في أوكرانيا تتصاعد وتمتد إلى ما وراء حدود البلاد.",
+      "تُظهر أرقام الأمم المتحدة ارتفاع الإصابات بين المدنيين من يونيو إلى نوفمبر بنسبة 76 في المئة سنوياً، وهو الأعلى منذ 2022.",
+      "حثّت الولايات المتحدة الطرفين على احترام هدنات الأعياد، مؤكدة أنها ستتيح عودة أكثر من 3,400 أسير إلى ديارهم وفق ما اتُّفق عليه في أبوظبي."
+    ],
+    "what_happened": [
+      "حذّرت الأمم المتحدة مجلس الأمن في نيويورك يوم الإثنين 14 ديسمبر من أن الحرب في أوكرانيا تشتد وتتجاوز حدود البلاد، بحسب صحيفة ذا ناشونال. وقالت روزماري ديكارلو، وكيلة الأمين العام للشؤون السياسية وبناء السلام، أمام الأعضاء: \"بعيداً عن إظهار أي مؤشرات على التباطؤ، تتواصل الحرب بلا هوادة\".",
+      "وأضافت ديكارلو أن عام 2026 سيُذكر \"بوصفه فصلاً دامياً بشكل خاص في الحرب\"، مشيرة إلى أن الهجمات على السفن التجارية في البحر الأسود \"تعرّض الطواقم المدنية للخطر وتهدد استقرار إمدادات الغذاء العالمية\". كما لفتت إلى تصاعد الهجمات الروسية على البنية التحتية للطاقة، \"ما أغرق مدناً بأكملها في الظلام\".",
+      "ووثّق تقرير لمكتب الأمم المتحدة لحقوق الإنسان، نُشر في 9 ديسمبر وفقاً لوكالة بلومبرغ، مقتل 2,087 مدنياً على الأقل وإصابة 12,390 في الأراضي الخاضعة لسيطرة الحكومة الأوكرانية بين 1 يونيو و30 نوفمبر، بزيادة 76 في المئة عن الفترة ذاتها من العام الماضي. وأفادت أوكراينسكا برافدا وNV بأن شهر يوليو سجّل أعلى حصيلة شهرية منذ مارس 2022، وأن كل شهر في هذه الفترة تخطى الشهر المماثل في كل من السنوات الأربع السابقة. وعزا التقرير ذلك إلى توسّع روسيا في استخدام القنابل الانزلاقية في المناطق المأهولة وضرباتها الشتوية على شبكة الكهرباء، فيما قالت الأمم المتحدة إن الضربات على كييف كانت أحياناً \"شبه متواصلة\".",
+      "وفي جلسة المجلس، اتهم مندوب أوكرانيا موسكو باستخدام البرد سلاحاً، قائلاً: \"الخطة هي جعل الأوكرانيين يتجمدون حتى نستسلم\". في المقابل، قال السفير الروسي فاسيلي نيبينزيا إن موسكو \"لا تنوي مهاجمة دول أوروبية\" وإنها مستعدة لتقديم ضمانات أمنية مكتوبة، من دون أن يوضح مضمونها. ووصف السفير الفرنسي جيروم بونافون الادعاءات الروسية المستندة إلى نص غير موثّق لمكالمة بين الزعيمين الفرنسي والبريطاني بأنها \"أكاذيب وقحة\"."
+    ],
+    "why_it_matters": [
+      "يأتي ارتفاع أعداد الضحايا مع حلول الشتاء وتعرّض منظومة الكهرباء الأوكرانية لضغط شديد، إذ أعلنت وزارة الطاقة الأوكرانية أن أكثر من 90 في المئة من معدات محطاتها الحرارية كانت خارج الخدمة بحلول أواخر نوفمبر. وأوضحت الأمم المتحدة أن انقطاعات الخريف بدأت في وقت أبكر وشملت نطاقاً أوسع مقارنة بعام 2025.",
+      "وتمتد تداعيات الحرب إلى خارج أوكرانيا، بحسب الأمم المتحدة التي حذّرت من أن الهجمات على الملاحة في البحر الأسود تهدد إمدادات الغذاء العالمية. وعلى صعيد الخليج، قال المبعوث الأمريكي إن عودة أكثر من 3,400 أسير جرى الاتفاق عليها في أبوظبي."
+    ],
+    "whats_next": [
+      "وفقاً للمندوب الأمريكي دان نيغريا، أعلن الرئيس دونالد ترامب هدنات الأعياد في 11 ديسمبر، عقب اتصال يوم الجمعة وافق خلاله الرئيس الروسي فلاديمير بوتين على وقف مؤقت للقتال. وأعلن الجيش الروسي يوم الإثنين أنه سيلتزم بوقف إطلاق النار خلال عيد الميلاد الغربي وعيد الميلاد الأرثوذكسي ورأس السنة، فيما أيّد الرئيس الأوكراني فولوديمير زيلينسكي المقترح. ولم تُعلن مواعيد دقيقة لبدء الهدنات وانتهائها، وذكرت ذا ناشونال أن الاجتماع لم يُظهر تقدماً يُذكر نحو اتفاق لإنهاء الحرب. ويُترقب مدى صمود الهدنات وموعد تنفيذ تبادل الأسرى."
+    ],
+    "meta_description": "الأمم المتحدة تحذر من تمدد حرب أوكرانيا خارج حدودها مع بلوغ ضحايا المدنيين الموثقين أعلى مستوى منذ الغزو الروسي عام 2022، وهدنات أعياد وتبادل أسرى أُقر في أبوظبي.",
+    "keywords": [
+      "حرب أوكرانيا",
+      "مجلس الأمن أوكرانيا",
+      "ضحايا المدنيين في أوكرانيا",
+      "هدنة روسيا وأوكرانيا",
+      "تبادل الأسرى أبوظبي",
+      "البحر الأسود إمدادات الغذاء",
+      "أخبار أوكرانيا اليوم"
+    ]
+  },
+  "social": {
+    "x": "The UN told the Security Council the Ukraine war is spreading beyond its borders. Verified civilian casualties from June to November rose 76% year on year, the highest since 2022. #Ukraine #UN",
+    "telegram": "⚠️ UN: Ukraine war is escalating and spreading beyond its borders.\nAt least 2,087 civilians killed and 12,390 injured from June to November, up 76%.\nHoliday ceasefires announced; 3,400+ prisoner release agreed in Abu Dhabi.",
+    "facebook": "The UN has warned the Security Council that the war in Ukraine is escalating, with verified civilian casualties at their highest level since Russia's 2022 invasion. Monitors recorded at least 2,087 deaths and 12,390 injuries between June and November, 76 per cent more than a year earlier.",
+    "instagram": "Ukraine's civilian toll hits its highest level since 2022, the UN says.\n2,087 civilians killed and 12,390 injured from June to November.\nThat is 76% more than the same period last year.\nOver 90% of thermal power plant equipment is out of service.\nFull story: link in bio\n#Ukraine #UnitedNations #UkraineWar #WorldNews #VoomNews",
+    "linkedin": "The UN told the Security Council this week that the war in Ukraine is intensifying, with verified civilian casualties up 76 per cent year on year between June and November. Officials warned that Black Sea attacks on commercial shipping threaten the stability of global food supplies, while strikes have knocked out most of Ukraine's thermal power capacity. On the diplomatic track, the US cited a prisoner release of more than 3,400 people agreed in Abu Dhabi and urged both sides to honour holiday ceasefires.",
+    "whatsapp": "UN: Ukraine civilian casualties hit highest level since 2022 as war spreads.\nWhy it matters: Black Sea attacks threaten global food supplies, and a 3,400-prisoner release was agreed in Abu Dhabi."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Why it matters: 'highlighting the UAE's role in the diplomacy around the conflict' is an inference not in the fact sheet. Who mediated in Abu Dhabi is listed as unknown. Removed.; What happened: 'leaked Franco-British phone call' is unsupported. The fact sheet describes an 'unverified transcript'. Reworded, and the British PM is not named because the Andy Burnham reference is flagged as unconfirmed.; What's next: the fact sheet flags a conflict over who announced the ceasefires. The article omitted that, according to the US envoy, Trump announced the truces on 11 December, and that the Trump-Putin call was on Friday. Added with attribution.; Key point 2 had no attribution. It now says 'UN figures show'.; Key point 3 phrasing 'more than 3,400 prisoners agreed in Abu Dhabi' was garbled and misstated what was agreed. Rewritten to follow Negrea's words.; Why it matters: 'The figures point to a sharp deterioration for civilians' was an unattributed judgement. Replaced with neutral framing.; The 76 per cent year-on-year rise appeared only in the dek and key points. It has been added to the body with attribution.; Nebenzya 'offered written security guarantees' slightly overstated his words. He said Moscow was ready to put guarantees in writing. Reworded.; 'Exact timings have not been published' was stated as fact, but the sources only show the timings are unknown. Reworded to 'were not reported'.; Dek did not say the figures cover only government-controlled territory. Added."
+  },
+  "breaking": false,
+  "status": "published"
+}

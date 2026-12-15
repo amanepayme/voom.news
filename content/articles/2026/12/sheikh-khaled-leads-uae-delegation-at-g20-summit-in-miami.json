@@ -28,9 +28,26 @@
     "US"
   ],
   "published_at": "2026-12-14T04:02:02.078Z",
-  "updated_at": "2026-12-14T04:02:02.078Z",
-  "updates": [],
+  "updated_at": "2026-12-15T02:49:57.294Z",
+  "updates": [
+    {
+      "at": "2026-12-15T02:49:57.294Z",
+      "note": "Updated with Sheikh Khaled's address at the G20 opening session in Miami on 14 December, including his main quotes on growth, AI and ease of doing business."
+    }
+  ],
   "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/14/sheikh-khaled-tells-g20-economic-growth-is-founded-on-trust-openness-and-partnership/"
+    },
+    {
+      "name": "WAM",
+      "url": "https://www.wam.ae/en/article/c3qxk6k-crown-prince-abu-dhabi-delivers-uae-address"
+    },
+    {
+      "name": "The Arab Weekly",
+      "url": "https://thearabweekly.com/uae-showcases-economic-government-reforms-g20-summit"
+    },
     {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/14/sheikh-khaled-arrives-in-miami-to-lead-uae-delegation-at-g2o-summit/"
@@ -50,87 +67,83 @@
     {
       "name": "Dubai Eye 103.8",
       "url": "https://www.dubaieye1038.com/news/local/abu-dhabi-crown-prince-arrives-in-miami-for-g20-summit/"
-    },
-    {
-      "name": "Economy Middle East",
-      "url": "https://economymiddleeast.com/news/sheikh-khaled-to-lead-uae-delegation-at-g20-summit-in-miami-as-country-marks-seventh-participation/"
     }
   ],
   "en": {
-    "headline": "Sheikh Khaled leads UAE delegation at G20 summit in Miami",
-    "dek": "The Crown Prince of Abu Dhabi represents the UAE President at the two-day summit hosted by the US, marking the country's seventh G20 summit and fifth in a row.",
+    "headline": "Sheikh Khaled tells G20 growth is built on trust, openness and partnership",
+    "dek": "Speaking at the opening session in Miami, the Crown Prince of Abu Dhabi urged governments to ease doing business and turn summit commitments into concrete action.",
     "key_points": [
-      "Sheikh Khaled bin Mohamed has arrived in Miami to lead the UAE delegation at the G20 summit on behalf of the UAE President.",
-      "The 21st G20 summit runs on Monday and Tuesday, 14 and 15 December, with the US holding this year's presidency.",
-      "The UAE was invited by US President Donald Trump, and this is its seventh G20 summit since first taking part in 2011."
+      "Sheikh Khaled told G20 leaders in Miami that the UAE believes economic growth is built on trust, openness and partnership.",
+      "He said governments must create clear, flexible business environments so companies can benefit from opportunities brought by artificial intelligence.",
+      "He called for the summit's priorities to become concrete action and restated the UAE's commitment to easing trade and investment."
     ],
     "what_happened": [
-      "His Highness Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi and Chairman of the Abu Dhabi Executive Council, has arrived in Miami, Florida, to lead the UAE delegation at the G20 summit. He is attending on behalf of His Highness Sheikh Mohamed bin Zayed Al Nahyan, President of the UAE, according to the Abu Dhabi Media Office, which announced his arrival on 13 December. Gulf News reported that he arrived on Sunday, Miami time.",
-      "The summit, the 21st of its kind, takes place on 14 and 15 December, according to the Abu Dhabi Media Office and Gulf News. The UAE is taking part at the invitation of US President Donald Trump, who is hosting the event as the US holds the G20 presidency this year, The National reported.",
-      "The agenda set by the US presidency covers economic growth and making it easier to do business, faster innovation and use of advanced technology, especially artificial intelligence, and energy security through reliable and affordable supplies, according to Gulf News and The National. The National said the wars in Ukraine and Iran, along with the rise of AI, are expected to be major topics, and linked the focus on energy security to supply-chain disruption it attributed to the Iran war.",
-      "The National reported that Chinese President Xi Jinping and French President Emmanuel Macron are among the leaders attending. A White House official was quoted by The National as saying that only leaders of sovereign nations had been invited, not heads of international organisations. A headline in The National said Saudi Arabia's delegation will be led by its foreign minister."
+      "His Highness Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi and Chairman of the Abu Dhabi Executive Council, delivered the UAE's address at the opening session of the 21st G20 summit in Miami, Florida, on Monday, 14 December. According to WAM, he affirmed the UAE's belief that economic growth is built on trust, openness and partnership. The National reported the line as growth being \"founded on\" those three principles.",
+      "The National said the speech covered three themes: the opportunities created by artificial intelligence, the duty of governments to make doing business easier, and the need to turn international economic commitments into results. \"As artificial intelligence continues to advance at a rapid pace, opportunities to enhance productivity and strengthen international economic co-operation are expanding,\" Sheikh Khaled said, according to The National. \"It is the responsibility of governments to foster a business environment characterised by clarity and flexibility, enabling companies to capitalise on these opportunities.\"",
+      "Pointing to the UAE's own approach, he said the country had made ease of doing business a priority and built integrated government services that \"anticipate needs and are delivered with minimal time and effort\", The National reported. \"We measure the success of these efforts by the new investments and productive projects they generate,\" he said. He added that the shared aim was to translate the summit's priorities into \"concrete action that supports the global economy and contributes to the achievement of sustainable development\".",
+      "Sheikh Khaled opened by thanking US President Donald Trump for inviting the UAE and passed on the greetings of His Highness Sheikh Mohamed bin Zayed Al Nahyan, President of the UAE, according to The National and WAM. WAM said heads of state and government from G20 member and invited countries attended the session, along with representatives of participating international organisations. A photo caption in The Arab Weekly said he arrived at the Trump National Doral Miami golf club in Doral, Florida, on the summit's first day."
     ],
     "why_it_matters": [
-      "The G20 brings together 19 countries plus the European Union and the African Union, representing about two thirds of the world's population, 85 per cent of global GDP and 75 per cent of global trade, according to The National. Attending at the US invitation gives the UAE a place at leaders' talks on growth, technology and energy, the areas set out on the summit agenda.",
-      "According to The National, the UAE aims to strengthen international economic co-operation, widen trade and investment partnerships and support joint efforts towards sustainable global growth. The country has attended G20 summits in France in 2011, Saudi Arabia in 2020, and every year since 2022, Dubai Eye 103.8 reported. Sheikh Khaled also represented the UAE at the last two summits, in Brazil and South Africa, according to Economy Middle East. No deals or investment pledges involving the UAE have been reported so far."
+      "The speech set out the UAE's case to G20 leaders that clear, flexible rules and government services delivered with minimal time and effort lead to new investment and productive projects. The G20 is made up of 19 countries plus the European Union and the African Union, and accounts for about two thirds of the world's population, 85 per cent of global GDP and 75 per cent of global trade, according to The National.",
+      "For businesses and investors in the UAE, the address restated ease of doing business as a government priority and presented artificial intelligence as a source of higher productivity. WAM said Sheikh Khaled closed by restating the UAE's commitment to work with G20 partners to share expertise and make trade and investment easier. This is the UAE's seventh G20 summit and its fifth in a row since 2022, and Sheikh Khaled is leading the delegation on behalf of Sheikh Mohamed, The National reported. No UAE deals or investment pledges have been reported so far."
     ],
     "whats_next": [
-      "The summit closes on Tuesday, 15 December, though it is not yet known whether leaders will issue a final declaration. Watch for Abu Dhabi Media Office and WAM reports on any meetings Sheikh Khaled holds in Miami over the two days. The UK takes over the G20 presidency in 2027, according to The National."
+      "The summit, chaired by the US this year, concludes on Tuesday, 15 December, and it is not yet known whether leaders will issue a final declaration. The National said the wars in Ukraine and Iran and the rise of AI were expected to be high on the agenda, with energy security also under discussion because of supply-chain disruption it linked to the Iran war. Watch for WAM reports on any side meetings Sheikh Khaled holds and on when he leaves Miami. The UK takes over the G20 presidency in 2027, according to The National."
     ],
-    "meta_description": "Sheikh Khaled, Crown Prince of Abu Dhabi, leads the UAE delegation at the G20 summit in Miami on 14 and 15 December on behalf of the UAE President.",
+    "meta_description": "Sheikh Khaled told the G20 summit in Miami that economic growth is built on trust, openness and partnership, and urged easier business rules.",
     "keywords": [
       "Sheikh Khaled G20",
       "G20 summit Miami",
       "UAE G20 2026",
+      "Sheikh Khaled speech",
       "Abu Dhabi Crown Prince",
-      "UAE delegation G20",
-      "G20 summit 2026",
-      "Sheikh Khaled bin Mohamed"
+      "UAE ease of doing business",
+      "G20 summit 2026"
     ]
   },
   "ar": {
-    "headline": "الشيخ خالد بن محمد يترأس وفد الإمارات في قمة العشرين بميامي",
-    "dek": "ولي عهد أبوظبي يمثل رئيس الدولة في القمة التي تستضيفها الولايات المتحدة على مدى يومين، وهي سابع مشاركة للإمارات في قمم المجموعة والخامسة على التوالي.",
+    "headline": "الشيخ خالد أمام قمة العشرين: النمو يقوم على الثقة والانفتاح والشراكة",
+    "dek": "في الجلسة الافتتاحية للقمة في ميامي، دعا ولي عهد أبوظبي الحكومات إلى تسهيل ممارسة الأعمال وتحويل التزامات القمة إلى خطوات عملية ملموسة.",
     "key_points": [
-      "وصل الشيخ خالد بن محمد إلى ميامي لترؤس وفد الإمارات في قمة مجموعة العشرين نيابة عن رئيس الدولة.",
-      "تنعقد القمة الحادية والعشرون للمجموعة يومي الاثنين والثلاثاء 14 و15 ديسمبر، في ظل رئاسة الولايات المتحدة للمجموعة هذا العام.",
-      "تشارك الإمارات بدعوة من الرئيس الأمريكي دونالد ترامب، وهذه سابع قمة لها منذ مشاركتها الأولى عام 2011."
+      "أكد الشيخ خالد أمام قادة مجموعة العشرين في ميامي إيمان الإمارات بأن النمو الاقتصادي يقوم على الثقة والانفتاح والشراكة.",
+      "قال إن على الحكومات تهيئة بيئة أعمال واضحة ومرنة تمكّن الشركات من الاستفادة من الفرص التي يتيحها الذكاء الاصطناعي.",
+      "دعا إلى تحويل أولويات القمة إلى عمل ملموس، وجدد التزام الإمارات بتسهيل التجارة والاستثمار."
     ],
     "what_happened": [
-      "وصل سمو الشيخ خالد بن محمد بن زايد آل نهيان، ولي عهد أبوظبي رئيس المجلس التنفيذي لإمارة أبوظبي، إلى مدينة ميامي في ولاية فلوريدا لترؤس وفد دولة الإمارات المشارك في قمة مجموعة العشرين، وذلك نيابة عن صاحب السمو الشيخ محمد بن زايد آل نهيان، رئيس الدولة، بحسب المكتب الإعلامي لأبوظبي الذي أعلن وصوله في 13 ديسمبر. وذكرت صحيفة غلف نيوز أن سموه وصل يوم الأحد بتوقيت ميامي.",
-      "وتُعقد القمة، وهي الحادية والعشرون من نوعها، يومي 14 و15 ديسمبر، وفقاً للمكتب الإعلامي لأبوظبي وغلف نيوز. وأفادت صحيفة ذا ناشيونال بأن الإمارات تشارك بدعوة من الرئيس الأمريكي دونالد ترامب، الذي تستضيف بلاده الحدث بصفتها رئيسة المجموعة هذا العام.",
-      "ويتضمن جدول الأعمال الذي حددته الرئاسة الأمريكية تعزيز النمو الاقتصادي وتسهيل ممارسة الأعمال، وتسريع الابتكار واستخدام التكنولوجيا المتقدمة ولا سيما الذكاء الاصطناعي، وتحقيق أمن الطاقة عبر إمدادات موثوقة وبأسعار معقولة، بحسب غلف نيوز وذا ناشيونال. وأشارت ذا ناشيونال إلى أن الحربين في أوكرانيا وإيران وصعود الذكاء الاصطناعي يُتوقع أن تتصدر النقاشات، وربطت التركيز على أمن الطاقة باضطراب سلاسل الإمداد الذي عزته إلى الحرب في إيران.",
-      "وذكرت ذا ناشيونال أن من بين القادة المشاركين الرئيس الصيني شي جين بينغ والرئيس الفرنسي إيمانويل ماكرون. ونقلت الصحيفة عن مسؤول في البيت الأبيض قوله إن الدعوات اقتصرت على قادة الدول ذات السيادة دون رؤساء المنظمات الدولية. كما أفاد عنوان في الصحيفة بأن وزير الخارجية السعودي سيترأس وفد المملكة."
+      "ألقى سمو الشيخ خالد بن محمد بن زايد آل نهيان، ولي عهد أبوظبي رئيس المجلس التنفيذي لإمارة أبوظبي، كلمة دولة الإمارات في الجلسة الافتتاحية للقمة الحادية والعشرين لمجموعة العشرين في ميامي بولاية فلوريدا، يوم الاثنين 14 ديسمبر. وبحسب وكالة أنباء الإمارات (وام)، أكد سموه إيمان الدولة بأن النمو الاقتصادي يُبنى على الثقة والانفتاح والشراكة، فيما نقلت صحيفة ذا ناشونال العبارة بصيغة أن النمو \"يرتكز على\" هذه المبادئ الثلاثة.",
+      "وأوضحت ذا ناشونال أن الكلمة تناولت ثلاثة محاور: الفرص التي يوفرها الذكاء الاصطناعي، ومسؤولية الحكومات في تسهيل ممارسة الأعمال، وضرورة تحويل الالتزامات الاقتصادية الدولية إلى نتائج. ونقلت الصحيفة عن سموه قوله: \"مع التقدم المتسارع للذكاء الاصطناعي، تتسع فرص تعزيز الإنتاجية وتقوية التعاون الاقتصادي الدولي\"، مضيفاً: \"تقع على عاتق الحكومات مسؤولية تهيئة بيئة أعمال تتسم بالوضوح والمرونة، تمكّن الشركات من اغتنام هذه الفرص\".",
+      "واستشهد سموه بتجربة الإمارات، مشيراً إلى أن الدولة جعلت تسهيل ممارسة الأعمال أولوية، وبنت خدمات حكومية متكاملة \"تستبق الاحتياجات وتُقدَّم بأقل وقت وجهد\"، وفق ذا ناشونال. وقال: \"نقيس نجاح هذه الجهود بما تولّده من استثمارات جديدة ومشاريع منتجة\"، مضيفاً أن الهدف المشترك هو ترجمة أولويات القمة إلى \"عمل ملموس يدعم الاقتصاد العالمي ويسهم في تحقيق التنمية المستدامة\".",
+      "واستهل سموه كلمته بشكر الرئيس الأمريكي دونالد ترامب على دعوة الإمارات، ونقل تحيات صاحب السمو الشيخ محمد بن زايد آل نهيان، رئيس الدولة، بحسب ذا ناشونال و(وام). وذكرت (وام) أن الجلسة حضرها رؤساء دول وحكومات الدول الأعضاء في المجموعة والدول المدعوة، إلى جانب ممثلي المنظمات الدولية المشاركة. وأفاد تعليق على صورة نشرتها صحيفة ذا آراب ويكلي بأن سموه وصل إلى نادي ترامب ناشونال دورال ميامي للغولف في دورال بفلوريدا في اليوم الأول للقمة."
     ],
     "why_it_matters": [
-      "تضم مجموعة العشرين 19 دولة إلى جانب الاتحاد الأوروبي والاتحاد الأفريقي، وتمثل نحو ثلثي سكان العالم و85 في المئة من الناتج المحلي الإجمالي العالمي و75 في المئة من التجارة العالمية، بحسب ذا ناشيونال. وتمنح المشاركة بدعوة أمريكية دولة الإمارات مقعداً في محادثات القادة حول النمو والتكنولوجيا والطاقة، وهي المحاور المدرجة على جدول أعمال القمة.",
-      "ووفقاً لذا ناشيونال، تهدف الإمارات إلى تعزيز التعاون الاقتصادي الدولي وتوسيع شراكات التجارة والاستثمار ودعم الجهود المشتركة نحو نمو عالمي مستدام. وأفادت إذاعة دبي آي 103.8 بأن الدولة شاركت في قمم المجموعة في فرنسا عام 2011 والسعودية عام 2020، وفي كل عام منذ 2022. وبحسب موقع إيكونومي ميدل إيست، مثّل الشيخ خالد الإمارات أيضاً في القمتين الأخيرتين في البرازيل وجنوب أفريقيا. ولم تُعلن حتى الآن أي صفقات أو تعهدات استثمارية تخص الإمارات."
+      "عرضت الكلمة رؤية الإمارات أمام قادة مجموعة العشرين بأن القواعد الواضحة والمرنة والخدمات الحكومية المقدمة بأقل وقت وجهد تفضي إلى استثمارات جديدة ومشاريع منتجة. وتضم المجموعة 19 دولة إضافة إلى الاتحاد الأوروبي والاتحاد الأفريقي، وتمثل نحو ثلثي سكان العالم و85 في المائة من الناتج المحلي الإجمالي العالمي و75 في المائة من التجارة العالمية، بحسب ذا ناشونال.",
+      "وبالنسبة إلى الشركات والمستثمرين في الإمارات، جددت الكلمة التأكيد على تسهيل ممارسة الأعمال بوصفه أولوية حكومية، وقدّمت الذكاء الاصطناعي مصدراً لرفع الإنتاجية. وذكرت (وام) أن سموه اختتم كلمته بتجديد التزام الإمارات بالعمل مع شركائها في المجموعة لتبادل الخبرات وتسهيل التجارة والاستثمار. وأشارت ذا ناشونال إلى أن هذه هي المشاركة السابعة للإمارات في قمم مجموعة العشرين والخامسة على التوالي منذ 2022، وأن الشيخ خالد يترأس الوفد نيابة عن الشيخ محمد بن زايد. ولم تُعلن حتى الآن أي صفقات أو تعهدات استثمارية إماراتية."
     ],
     "whats_next": [
-      "تختتم القمة أعمالها يوم الثلاثاء 15 ديسمبر، ولم يتضح بعد ما إذا كان القادة سيصدرون بياناً ختامياً. ويُترقب ما سيصدر عن المكتب الإعلامي لأبوظبي ووكالة أنباء الإمارات (وام) بشأن أي لقاءات يعقدها الشيخ خالد في ميامي خلال اليومين. وتتسلم المملكة المتحدة رئاسة مجموعة العشرين عام 2027، بحسب ذا ناشيونال."
+      "تختتم القمة، التي تترأسها الولايات المتحدة هذا العام، أعمالها يوم الثلاثاء 15 ديسمبر، ولم يتضح بعد ما إذا كان القادة سيصدرون بياناً ختامياً. وذكرت ذا ناشونال أنه يُتوقع أن تتصدر جدول الأعمال الحربان في أوكرانيا وإيران وصعود الذكاء الاصطناعي، إلى جانب مناقشة أمن الطاقة في ظل اضطراب سلاسل الإمداد الذي ربطته الصحيفة بالحرب في إيران. ويُرتقب صدور تقارير (وام) بشأن أي لقاءات جانبية يعقدها الشيخ خالد وموعد مغادرته ميامي. وبحسب ذا ناشونال، تتسلم المملكة المتحدة رئاسة مجموعة العشرين في 2027."
     ],
-    "meta_description": "الشيخ خالد بن محمد بن زايد، ولي عهد أبوظبي، يترأس وفد الإمارات في قمة مجموعة العشرين في ميامي يومي 14 و15 ديسمبر نيابة عن رئيس الدولة، بدعوة أمريكية.",
+    "meta_description": "خالد بن محمد بن زايد في قمة مجموعة العشرين بميامي: النمو الاقتصادي يقوم على الثقة والانفتاح والشراكة، ودعوة لتسهيل ممارسة الأعمال وتحويل الالتزامات إلى عمل.",
     "keywords": [
-      "قمة مجموعة العشرين",
-      "الشيخ خالد بن محمد بن زايد",
-      "قمة العشرين ميامي",
-      "الإمارات مجموعة العشرين",
+      "خالد بن محمد بن زايد قمة العشرين",
+      "قمة مجموعة العشرين ميامي",
+      "الإمارات مجموعة العشرين 2026",
+      "كلمة ولي عهد أبوظبي",
       "ولي عهد أبوظبي",
-      "وفد الإمارات قمة العشرين",
+      "تسهيل ممارسة الأعمال الإمارات",
       "قمة العشرين 2026"
     ]
   },
   "social": {
-    "x": "Sheikh Khaled bin Mohamed, Crown Prince of Abu Dhabi, has arrived in Miami to lead the UAE delegation at the G20 summit on 14-15 December, on behalf of the UAE President. #G20 #UAE",
-    "telegram": "🇦🇪 Sheikh Khaled arrives in Miami to lead the UAE at the G20 summit\nTwo-day summit runs 14-15 December, hosted by the US\nIt is the UAE's seventh G20 summit",
-    "facebook": "Sheikh Khaled bin Mohamed, Crown Prince of Abu Dhabi, is leading the UAE delegation at the G20 summit in Miami on behalf of the UAE President. The two-day summit, hosted by the US, focuses on economic growth, AI and energy security. It is the UAE's seventh G20 summit.",
-    "instagram": "The UAE takes its seat at the G20 in Miami 🇦🇪\nSheikh Khaled leads the delegation on behalf of the UAE President\nThe summit runs 14-15 December, hosted by the US\nAI, growth and energy security top the agenda\nFull story: link in bio\n#G20 #UAE #AbuDhabi #Miami #SheikhKhaled",
-    "linkedin": "Sheikh Khaled bin Mohamed, Crown Prince of Abu Dhabi, is leading the UAE delegation at the 21st G20 summit in Miami on 14-15 December, at the invitation of the US presidency. The agenda centres on economic growth, easier business conditions, advanced technology including AI, and energy security. According to The National, the UAE aims to expand trade and investment partnerships and support sustainable global growth. This is the UAE's seventh G20 summit and fifth consecutive since 2022.",
-    "whatsapp": "Sheikh Khaled leads UAE delegation at G20 summit in Miami, 14-15 December.\nThe UAE joins talks on trade, AI and energy among economies covering 85% of global GDP."
+    "x": "Sheikh Khaled tells G20 leaders in Miami the UAE believes economic growth is built on trust, openness and partnership, urging clear, flexible business rules and concrete action on summit goals. #G20 #UAE",
+    "telegram": "🇦🇪 Sheikh Khaled addresses G20 opening session in Miami\nGrowth is built on trust, openness and partnership, he says\nCalls on governments to make doing business easier as AI advances",
+    "facebook": "Sheikh Khaled, Crown Prince of Abu Dhabi, delivered the UAE's address at the opening of the G20 summit in Miami. He said economic growth is built on trust, openness and partnership, and urged governments to create clear, flexible business environments.",
+    "instagram": "Sheikh Khaled speaks for the UAE at the G20 in Miami 🇦🇪\nGrowth is built on trust, openness and partnership\nGovernments must make doing business easier as AI advances\nSummit priorities should become concrete action\nFull story: link in bio\n#G20 #UAE #AbuDhabi #SheikhKhaled #Miami",
+    "linkedin": "At the opening session of the G20 summit in Miami, Sheikh Khaled bin Mohamed bin Zayed said the UAE sees trust, openness and partnership as the foundation of economic growth. He told leaders that governments are responsible for clear, flexible business environments that let companies capture productivity gains from AI. He cited the UAE's integrated government services and said success is measured by the new investments and projects they generate. The UAE also restated its commitment to work with G20 partners to ease trade and investment.",
+    "whatsapp": "Sheikh Khaled tells G20 in Miami that growth is built on trust, openness and partnership.\nThe UAE is pressing for easier business rules and real action on trade and investment."
   },
   "factcheck": {
     "score": 9,
-    "notes": "What happened, paragraph 4: 'A White House official told the paper' assumes the official spoke directly to The National. The fact sheet only says the quote appeared in source 4. Reworded to 'was quoted by The National as saying'.; Why it matters, paragraph 1: 'The UAE is not a member' and 'attending as an invited guest' go beyond the fact sheet, which says only that the UAE is attending because President Trump invited it. Reworded to 'at the US invitation'.; Why it matters, paragraph 1: the claim that the talks 'shape the global economy in which many UAE businesses and investors operate' is unsourced interpretation. Replaced with a link to the reported summit agenda.; Why it matters, paragraph 2: Economy Middle East says Sheikh Khaled 'represented' the UAE at the last two summits, not that he 'led' it. Wording aligned to the source.; What happened, paragraph 1: the arrival date did not name a time zone, as the fact sheet requires. Clarified that he arrived on Sunday, 13 December, Miami time, according to Gulf News, and that the Abu Dhabi Media Office announced it on 13 December.; Checked and correct: Andy Burnham is not named, the 'G2O' typo and the Particle 'Centennial 2071' claim are not used, the headline is 57 characters, the meta description is 147 characters, the dek is 29 words and there are 3 key points."
+    "notes": "Why it matters, paragraph 1: the framing ('fast, predictable government services', 'a base for investment and expansion', 'the world's largest economies') is unattributed editorial interpretation that goes beyond the fact sheet. Rewritten to stay close to what he said: clarity, flexibility, minimal time and effort, new investments and productive projects.; Why it matters, paragraph 2: 'the speech signals continued government focus on cutting red tape' is unsupported analysis. Reworded to describe only what the speech stated.; What's next: 'expected to feature prominently' overstated energy security, which The National described as also on the agenda because of supply-chain disruption it linked to the Iran war. Reworded to match the source and attributed.; What's next: 'The UK takes over the G20 presidency in 2027' had no attribution. Attributed to The National.; What happened, paragraph 4: the clause about leading the delegation on behalf of the UAE President comes only from The National but was credited to 'The National and WAM'. Moved to Why it matters and credited to The National alone.; What happened, paragraph 4: 'arrived on day one' could read as contradicting the background that he arrived in Miami on Sunday. Clarified that the Arab Weekly caption refers to arriving at the Trump National Doral Miami golf club on the summit's first day.; Note, not changed: the full name and the 'Chairman of the Abu Dhabi Executive Council' title are not in the fact sheet, which supports only 'Crown Prince of Abu Dhabi' via the WAM URL. They are the correct protocol title required by house style and are retained, but confirm against the previous published version.; Checked and fine: headline is 74 characters; meta description is 141 characters; dek is 26 words; key points are under 25 words each; quotes match the fact sheet; the unverified 'Andy Burnham' attendee claim and the disputed White House line on international organisations are correctly left out."
   },
   "breaking": false,
   "status": "published"

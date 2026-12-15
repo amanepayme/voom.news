@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-15",
+  "created_at": "2026-12-15T03:04:44.108Z",
+  "en": {
+    "title": "Voom Morning Brief: Tuesday 15 December",
+    "intro": "Gulf security and diplomacy lead the day, with conflicting claims over mines in the Strait of Hormuz and Washington tying a Saudi nuclear pact to recognition of Israel. At home, Dubai and Abu Dhabi announce major property, fintech and investment moves, under mild, partly cloudy skies.",
+    "items": [
+      {
+        "slug": "iran-says-five-tankers-hit-mines-in-hormuz-as-us-rejects-the-claim",
+        "line": "Iran says five tankers hit mines in Hormuz, which the US rejects, while India reports two crew missing after a UAE-flagged dhow was attacked."
+      },
+      {
+        "slug": "trump-urges-saudi-arabia-to-recognise-israel-as-nuclear-deal-hangs",
+        "line": "A US official says the civil nuclear pact with Riyadh awaits Saudi Arabia joining the Abraham Accords."
+      },
+      {
+        "slug": "uae-s-1-4tn-us-investment-plan-beat-first-year-targets-envoy-says",
+        "line": "Ambassador Yousef Al Otaiba says the UAE's $1.4tn US investment plan beat first-year targets, though no figures have been published."
+      },
+      {
+        "slug": "community-groups-back-uae-donations-law-tightening-charity-oversight",
+        "line": "Community groups back a new federal law requiring charities to report project impact and seek approval before collecting for causes abroad."
+      },
+      {
+        "slug": "uae-media-authority-takes-legal-action-against-three-over-campaign",
+        "line": "The National Media Authority has taken legal action against three people accused of circulating edited material to discredit a media institution."
+      },
+      {
+        "slug": "un-says-ukraine-war-spreading-as-civilian-toll-hits-highest-since-2022",
+        "line": "UN monitors verified at least 2,087 civilian deaths in Ukraine from June to November, a 76 per cent rise on a year earlier."
+      },
+      {
+        "slug": "work-starts-on-dubai-s-dh4-7bn-mohammed-bin-rashid-endowment-district",
+        "line": "Construction begins on the Dh4.7bn Mohammed Bin Rashid Endowment District, combining homes, healthcare and education."
+      },
+      {
+        "slug": "sharjah-ruler-orders-dh60-6-million-in-debts-settled-for-170-cases",
+        "line": "The Ruler of Sharjah ordered Dh60.6 million in debts settled for 170 cases, taking 2026's total to Dh126.45 million."
+      },
+      {
+        "slug": "dubai-police-service-paid-in-crypto-for-first-time-dubai-finance-says",
+        "line": "A Dubai Police clearance certificate was paid for in crypto for the first time, with public access expected in coming weeks."
+      },
+      {
+        "slug": "uae-weather-fair-to-partly-cloudy-lows-of-19-c-in-abu-dhabi-and-dubai",
+        "line": "Expect fair to partly cloudy skies, with possible overnight fog and temperatures from 14°C to 29°C."
+      }
+    ]
+  },
+  "ar": {
+    "title": "موجز فوom الصباحي: الثلاثاء 15 ديسمبر",
+    "intro": "يتصدر الأمن والدبلوماسية في الخليج المشهد اليوم، مع روايات متضاربة حول ألغام في مضيق هرمز وربط واشنطن اتفاقاً نووياً سعودياً بالاعتراف بإسرائيل. وفي الإمارات، تعلن دبي وأبوظبي خطوات بارزة في العقارات والتقنية المالية والاستثمار، وسط طقس معتدل وغائم جزئياً.",
+    "items": [
+      {
+        "slug": "iran-says-five-tankers-hit-mines-in-hormuz-as-us-rejects-the-claim",
+        "line": "إيران تقول إن خمس ناقلات اصطدمت بألغام في هرمز وواشنطن ترفض ذلك، والهند تعلن فقدان بحارين إثر هجوم على مركب إماراتي."
+      },
+      {
+        "slug": "trump-urges-saudi-arabia-to-recognise-israel-as-nuclear-deal-hangs",
+        "line": "مسؤول أمريكي يقول إن الاتفاق النووي المدني مع الرياض مرهون بانضمام السعودية إلى اتفاقيات أبراهام."
+      },
+      {
+        "slug": "uae-s-1-4tn-us-investment-plan-beat-first-year-targets-envoy-says",
+        "line": "السفير يوسف العتيبة يقول إن خطة الاستثمار الإماراتية في أمريكا بقيمة 1.4 تريليون دولار تجاوزت أهداف عامها الأول، دون نشر أرقام."
+      },
+      {
+        "slug": "community-groups-back-uae-donations-law-tightening-charity-oversight",
+        "line": "جهات مجتمعية تؤيد قانوناً اتحادياً يلزم الجمعيات بالإبلاغ عن أثر مشاريعها والحصول على موافقة مسبقة لجمع التبرعات للخارج."
+      },
+      {
+        "slug": "uae-media-authority-takes-legal-action-against-three-over-campaign",
+        "line": "الهيئة الوطنية للإعلام تتخذ إجراءات قانونية ضد ثلاثة أشخاص بتهمة نشر مواد مجتزأة للإساءة إلى مؤسسة إعلامية."
+      },
+      {
+        "slug": "un-says-ukraine-war-spreading-as-civilian-toll-hits-highest-since-2022",
+        "line": "الأمم المتحدة توثق مقتل 2,087 مدنياً على الأقل في أوكرانيا بين يونيو ونوفمبر، بزيادة 76 في المئة عن العام السابق."
+      },
+      {
+        "slug": "work-starts-on-dubai-s-dh4-7bn-mohammed-bin-rashid-endowment-district",
+        "line": "بدء العمل في حي محمد بن راشد الوقفي بقيمة 4.7 مليار درهم، ويضم مساكن ومرافق صحية وتعليمية."
+      },
+      {
+        "slug": "sharjah-ruler-orders-dh60-6-million-in-debts-settled-for-170-cases",
+        "line": "حاكم الشارقة يأمر بتسوية ديون بقيمة 60.6 مليون درهم لـ170 حالة، ليبلغ إجمالي 2026 نحو 126.45 مليون درهم."
+      },
+      {
+        "slug": "dubai-police-service-paid-in-crypto-for-first-time-dubai-finance-says",
+        "line": "سداد رسوم شهادة حسن سيرة وسلوك من شرطة دبي بالعملات المشفرة لأول مرة، مع إتاحتها للجمهور خلال أسابيع."
+      },
+      {
+        "slug": "uae-weather-fair-to-partly-cloudy-lows-of-19-c-in-abu-dhabi-and-dubai",
+        "line": "طقس صحو إلى غائم جزئياً مع احتمال تشكل ضباب ليلاً، ودرجات حرارة بين 14 و29 درجة مئوية."
+      }
+    ]
+  }
+}
