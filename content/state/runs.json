@@ -1,5 +1,32 @@
 [
   {
+    "started_at": "2026-12-15T10:19:10.015Z",
+    "edition": "update",
+    "wire_items": 439,
+    "published": [
+      "ajman-public-transport-to-go-cashless-from-january-15-2027",
+      "putin-tells-g20-russia-is-open-to-peace-as-european-leaders-blame-moscow",
+      "india-coal-mine-blast-kills-two-traps-more-than-50-in-west-bengal",
+      "trump-signs-india-trade-deal-he-values-at-500bn-tariffs-still-pending",
+      "dubai-s-top-court-upholds-joint-custody-in-muslim-family-dispute",
+      "uae-central-bank-lifts-rate-to-4-15-what-it-means-for-dubai-mortgages",
+      "trump-says-turkey-will-get-f-35-jets-after-deal-to-give-up-russian-s-400s",
+      "uae-central-bank-and-abu-dhabi-pension-fund-to-link-it-systems",
+      "pave-bank-gets-in-principle-approval-for-abu-dhabi-branch-in-adgm",
+      "abu-dhabi-begins-home-visits-to-about-2-000-families-for-childhood-index"
+    ],
+    "updated": [
+      "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
+      "iran-says-five-tankers-hit-mines-in-hormuz-as-us-rejects-the-claim",
+      "trump-says-he-is-not-happy-about-houthi-strikes-on-saudi-arabia",
+      "dubai-international-expects-7-million-passengers-in-december",
+      "liwa-international-festival-opens-at-tal-moreeb-runs-until-2-january",
+      "hezbollah-supporters-block-roads-to-lebanon-s-central-bank-in-beirut"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-15T02:43:30.785Z",
     "edition": "morning",
     "wire_items": 1021,

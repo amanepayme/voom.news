@@ -27,9 +27,22 @@
     "AE"
   ],
   "published_at": "2026-12-14T08:22:57.874Z",
-  "updated_at": "2026-12-14T08:22:57.874Z",
-  "updates": [],
+  "updated_at": "2026-12-15T10:25:17.678Z",
+  "updates": [
+    {
+      "at": "2026-12-15T10:25:17.678Z",
+      "note": "The story now leads with Khaleej Times reporting on 15 December that one tour operator's late-December inbound bookings are up 25 to 30 per cent, plus hotel demand comments, with the earlier DXB forecast moved lower."
+    }
+  ],
   "sources": [
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/business/dubai-christmas-nye-rush-more-people-flying-in-than-out-as-tour-bookings-jump-30"
+    },
+    {
+      "name": "Malayalam Daily News",
+      "url": "https://www.malayalamdailynews.com/english/681026/"
+    },
     {
       "name": "WAM (Emirates News Agency)",
       "url": "https://www.wam.ae/en/article/c3ojsy2-dxb-prepares-welcome-million-travellers-during"
@@ -53,87 +66,83 @@
     {
       "name": "Travel World Directory",
       "url": "https://travelworldonline.in/dubai-international-expects-7-million-passengers-in-december/"
-    },
-    {
-      "name": "Time Out Dubai",
-      "url": "https://www.timeoutdubai.com/news/dxb-winter-peak-travel-day-december-2026"
     }
   ],
   "en": {
-    "headline": "Dubai International expects 7 million passengers in December",
-    "dek": "Saturday 19 December is forecast to be the busiest day, with about 262,000 passengers, as Dubai Airports prepares for the year-end holiday travel rush.",
+    "headline": "Dubai holiday tour bookings up 25 to 30 per cent, operator says",
+    "dek": "Tripventura's chief executive says the rise covers inbound tours and activities, as Dubai Airports expects more passengers to fly into DXB than out in late December.",
     "key_points": [
-      "Dubai International (DXB) expects to handle 7 million passengers in December, according to operator Dubai Airports.",
-      "Saturday 19 December is forecast to be the month's busiest day, with about 262,000 passengers passing through.",
-      "Passengers are advised to check in online, confirm terminal details with airlines and consider the Dubai Metro to Terminals 1 and 3."
+      "Inbound tour and activity bookings for late December are up 25 to 30 per cent on last year, according to Tripventura's chief executive.",
+      "Dubai Airports expects more passengers to fly into Dubai than out in the last two weeks of December, with the gap widening.",
+      "Desert safaris, Marina dhow cruise dinners, water sports and Abu Dhabi sightseeing tours are the most requested experiences, the operator said."
     ],
     "what_happened": [
-      "Dubai International (DXB) is expected to handle 7 million passengers in December, the airport's operator Dubai Airports said in a statement reported by WAM on Thursday, 10 December 2026. Saturday 19 December is forecast to be the busiest single day, with about 262,000 travellers, according to WAM, Gulf Business, Gulf News and The National.",
-      "Direct traffic, meaning journeys that begin or end in Dubai, is expected to account for up to 58 per cent of the total, with connecting passengers making up the rest, WAM and Gulf Business reported. Across the month, arrivals are forecast at 51 per cent of direct traffic and departures at 49 per cent, according to Khaleej Times.",
-      "In the final two weeks of December, more passengers are expected to fly into Dubai than out, and that gap is set to widen towards the end of the year, according to WAM. Dubai Airports said visitors are being drawn by the city's winter weather and a full calendar of entertainment, sports and trade events.",
-      "WAM said several international carriers have resumed flights to DXB, including British Airways, Air France, Lufthansa, Eurowings, Royal Air Maroc, SunExpress and Philippine Airlines. Dubai Airports said it is working with airlines, government authorities, commercial partners and service teams to keep passengers moving during the holiday period."
+      "Bookings for inbound tours and activities in Dubai over the last two weeks of December are running 25 to 30 per cent above last year, Adil Tanrıverdi, chief executive of tour company Tripventura, told Khaleej Times in a report published on Tuesday, 15 December 2026. The figure comes from a single operator and covers tours and activities only, not the wider market. Khaleej Times headlined the rise as 30 per cent, while the article quotes Tanrıverdi as giving a 25 to 30 per cent range.",
+      "Tanrıverdi said growth is being led by visitors from Europe, Russia, China and the CIS markets, with freezing weather in Europe and Russia one reason tourists are choosing Dubai. \"Dubai's unbeatable winter sunshine, expanded global flight connectivity and hassle-free visa policies are the biggest catalysts,\" he said, also pointing to the city's safe, festive atmosphere, the Dubai Shopping Festival and its entertainment. He said tourists are booking excursions weeks in advance to avoid sell-outs between 19 December and 2 January, and that many international business visitors who arrived in early December are staying longer and flying their families in for New Year.",
+      "Hoteliers are seeing similar patterns, according to Ayman Ashor, general manager of Al Bandar Rotana and Al Bandar Arjaan by Rotana. He said demand is strongest towards New Year's Eve, with growing interest in premium rooms, suites with private plunge pools and waterfront dining. \"Dubai is no longer simply competing with other winter sun destinations. It is competing with the world's most celebrated destinations for experiences, lifestyle and special occasions,\" Ashor told Khaleej Times.",
+      "The trade comments follow Dubai Airports' forecast that Dubai International (DXB) will handle 7 million passengers in December, with Saturday 19 December the busiest day at 262,000 passengers. Direct traffic is expected to make up as much as 58 per cent of the total, with arrivals at 51 per cent of direct traffic and departures at 49 per cent, and more people are expected to fly in than out over the last two weeks of the year, according to Khaleej Times."
     ],
     "why_it_matters": [
-      "For residents and visitors travelling over the holidays, the forecast points to heavy demand around 19 December and in the last days of the year. Gulf News said Dubai Airports has issued a holiday travel advisory urging passengers to plan ahead. Travellers are advised to confirm terminal and check-in times with their airline, check in online where possible and keep documents to hand, Travel World Directory reported, with the Dubai Metro, which serves Terminals 1 and 3, suggested as an alternative to the roads.",
-      "The National described 2026 as \"a challenging year for the region's air travel sector.\" The December forecast is about 19.5 per cent below the 8.7 million passengers DXB handled in December 2025, its busiest month on record, according to Gulf News. DXB handled 50.4 million passengers in the first nine months of 2026, down 28.1 per cent year on year, The National reported, while Gulf News said scheduled airline capacity fell 13.4 per cent amid regional aviation disruption. Gulf News said DXB nonetheless remained the world's busiest international airport in 2026."
+      "For visitors heading to Dubai over Christmas and New Year, Tanrıverdi said tourists are already booking excursions weeks ahead to avoid sell-outs between 19 December and 2 January. Desert safaris, dhow cruise dinners along Dubai Marina, jet car and jet ski outings and Abu Dhabi sightseeing tours are in highest demand, he said. Ashor said travellers are increasingly choosing to spend on experiences rather than possessions, and that Dubai is becoming a destination people return to. Khaleej Times also reported that more UAE residents are staying in Dubai for the celebrations rather than travelling abroad, which widens the gap between arrivals and departures, though the newspaper did not cite a source or figure for this.",
+      "The holiday forecast follows a fall in traffic earlier in the year. DXB handled 50.4 million passengers from January to September 2026, down 28.1 per cent year on year, according to Khaleej Times, after a record 95.2 million in 2025. Airlines that have resumed flights to DXB include British Airways, Air France, Lufthansa, Eurowings, Royal Air Maroc, SunExpress and Philippine Airlines, the newspaper reported."
     ],
     "whats_next": [
-      "The next pressure point is Saturday 19 December, the busiest day forecast by Dubai Airports. After that, attention turns to the full-year total: Dubai Airports chief executive Paul Griffiths said in November that the operator expected more than 70 million passengers in 2026, according to Khaleej Times. Travellers should also watch for any forecast or advisory covering the early-January return rush from Dubai Airports and their airlines."
+      "The first test is Saturday 19 December, forecast as DXB's busiest day of the month, followed by peak hotel demand around New Year's Eve. Dubai Airports chief executive Paul Griffiths has said the operator expects more than 70 million passengers in 2026, according to Khaleej Times. Watch for any official figures from Dubai Airports or Dubai's Department of Economy and Tourism on hotel occupancy and visitor numbers, and for advice on the early-January return rush."
     ],
-    "meta_description": "Dubai International expects 7 million passengers in December, with 19 December the busiest day. Here is what DXB travellers need to know before flying.",
+    "meta_description": "Dubai tour bookings up 25 to 30 per cent for Christmas and New Year, one operator says, as DXB expects more arrivals than departures in late December.",
     "keywords": [
-      "Dubai International December passengers",
-      "DXB busiest day December",
-      "Dubai airport travel advisory",
-      "Dubai Airports holiday rush",
-      "DXB 19 December",
-      "Dubai airport Christmas travel",
-      "Dubai Metro airport"
+      "Dubai New Year 2027 tourism",
+      "Dubai Christmas holidays tours",
+      "Dubai tour bookings December",
+      "DXB arrivals December",
+      "Dubai New Year's Eve hotels",
+      "Dubai desert safari booking",
+      "Dubai Shopping Festival visitors"
     ]
   },
   "ar": {
-    "headline": "مطار دبي الدولي يتوقع استقبال 7 ملايين مسافر في ديسمبر",
-    "dek": "يُتوقع أن يكون السبت 19 ديسمبر اليوم الأكثر ازدحاماً بنحو 262 ألف مسافر، فيما تستعد مطارات دبي لموسم السفر في عطلات نهاية العام.",
+    "headline": "ارتفاع حجوزات الجولات السياحية في دبي خلال العطلات بنسبة 25 إلى 30%",
+    "dek": "الرئيس التنفيذي لشركة \"تريبفنتورا\" يؤكد أن الارتفاع يشمل الجولات والأنشطة للقادمين، فيما تتوقع مطارات دبي أن يفوق عدد القادمين إلى DXB المغادرين أواخر ديسمبر.",
     "key_points": [
-      "تتوقع مطارات دبي أن يستقبل مطار دبي الدولي 7 ملايين مسافر خلال شهر ديسمبر.",
-      "يُرجّح أن يكون السبت 19 ديسمبر أكثر أيام الشهر ازدحاماً، بعبور نحو 262 ألف مسافر.",
-      "يُنصح المسافرون بإنجاز إجراءات السفر إلكترونياً والتأكد من مبنى المغادرة، واستخدام مترو دبي للوصول إلى المبنيين 1 و3."
+      "ارتفعت حجوزات الجولات والأنشطة للقادمين خلال أواخر ديسمبر بنسبة 25 إلى 30% مقارنة بالعام الماضي، بحسب الرئيس التنفيذي لشركة \"تريبفنتورا\".",
+      "تتوقع مطارات دبي أن يتجاوز عدد القادمين إلى دبي عدد المغادرين في آخر أسبوعين من ديسمبر، مع اتساع الفارق بينهما.",
+      "تتصدر رحلات السفاري الصحراوية وعشاء الداو في المارينا والرياضات المائية وجولات أبوظبي قائمة التجارب الأكثر طلباً، وفق الشركة."
     ],
     "what_happened": [
-      "أعلنت مطارات دبي، الجهة المشغلة لمطار دبي الدولي، أنها تتوقع أن يستقبل المطار 7 ملايين مسافر خلال ديسمبر، وفق بيان نقلته وكالة أنباء الإمارات (وام) يوم الخميس 10 ديسمبر 2026. ووفقاً لـ(وام) و\"غلف بزنس\" و\"غلف نيوز\" و\"ذا ناشيونال\"، يُتوقع أن يكون السبت 19 ديسمبر أكثر الأيام ازدحاماً بنحو 262 ألف مسافر.",
-      "وأفادت (وام) و\"غلف بزنس\" بأن الحركة المباشرة، أي الرحلات التي تبدأ أو تنتهي في دبي، قد تصل إلى 58% من إجمالي المسافرين، فيما يشكّل مسافرو الترانزيت النسبة المتبقية. وبحسب \"خليج تايمز\"، يُتوقع أن تبلغ نسبة القادمين 51% من الحركة المباشرة على مدار الشهر، مقابل 49% للمغادرين.",
-      "وذكرت (وام) أن أعداد القادمين إلى دبي ستفوق أعداد المغادرين خلال الأسبوعين الأخيرين من ديسمبر، على أن تتسع هذه الفجوة مع اقتراب نهاية العام. وأوضحت مطارات دبي أن الزوار ينجذبون إلى أجواء الشتاء في المدينة وإلى أجندتها الحافلة بالفعاليات الترفيهية والرياضية والتجارية.",
-      "وأشارت (وام) إلى استئناف عدد من شركات الطيران الدولية رحلاتها إلى مطار دبي الدولي، من بينها الخطوط الجوية البريطانية، والخطوط الجوية الفرنسية، ولوفتهانزا، ويورووينغز، والخطوط الملكية المغربية، وصن إكسبريس، والخطوط الجوية الفلبينية. وقالت مطارات دبي إنها تعمل مع شركات الطيران والجهات الحكومية والشركاء التجاريين وفرق الخدمات لضمان انسيابية حركة المسافرين خلال موسم العطلات."
+      "قال عادل تانريفردي، الرئيس التنفيذي لشركة الجولات السياحية \"تريبفنتورا\"، لصحيفة خليج تايمز في تقرير نُشر يوم الثلاثاء 15 ديسمبر 2026، إن حجوزات الجولات والأنشطة للقادمين إلى دبي خلال آخر أسبوعين من ديسمبر تزيد بنسبة 25 إلى 30% على العام الماضي. ويستند هذا الرقم إلى شركة واحدة ويقتصر على الجولات والأنشطة دون السوق الأوسع. وقد أبرزت خليج تايمز في عنوانها نسبة 30%، في حين نقل متن التقرير عن تانريفردي نطاقاً يتراوح بين 25 و30%.",
+      "وأوضح تانريفردي أن النمو يقوده زوار من أوروبا وروسيا والصين وأسواق رابطة الدول المستقلة، مشيراً إلى أن البرد القارس في أوروبا وروسيا من أسباب اختيار السياح لدبي. وقال: \"إن شمس دبي الشتوية التي لا تُضاهى، وتوسّع الربط الجوي العالمي، وسياسات التأشيرات الميسّرة هي أكبر المحفزات\"، لافتاً أيضاً إلى الأجواء الآمنة والاحتفالية في المدينة ومهرجان دبي للتسوق وخياراتها الترفيهية. وأضاف أن السياح يحجزون رحلاتهم قبل أسابيع لتفادي نفاد الأماكن بين 19 ديسمبر و2 يناير، وأن كثيراً من زوار الأعمال الدوليين الذين وصلوا مطلع ديسمبر يمددون إقامتهم ويستقدمون عائلاتهم للاحتفال برأس السنة.",
+      "ويرصد قطاع الفنادق أنماطاً مماثلة، بحسب أيمن عاشور، المدير العام لفندق البندر روتانا والبندر أرجان من روتانا، الذي قال إن الطلب يبلغ ذروته مع اقتراب ليلة رأس السنة، مع تزايد الاهتمام بالغرف المميزة والأجنحة المزودة بمسابح خاصة والمطاعم المطلة على الواجهة المائية. وقال عاشور لخليج تايمز: \"لم تعد دبي تنافس وجهات الشمس الشتوية الأخرى فحسب، بل باتت تنافس أشهر وجهات العالم في التجارب وأسلوب الحياة والمناسبات الخاصة\".",
+      "وتأتي هذه التصريحات بعد توقعات مطارات دبي بأن يستقبل مطار دبي الدولي (DXB) سبعة ملايين مسافر في ديسمبر، على أن يكون السبت 19 ديسمبر أكثر الأيام ازدحاماً بـ262,000 مسافر. ويُتوقع أن تصل حركة المسافرين المباشرين إلى 58% من الإجمالي، تشكل منها حركة القدوم 51% والمغادرة 49%، مع توقع أن يفوق عدد القادمين عدد المغادرين في آخر أسبوعين من العام، وفقاً لخليج تايمز."
     ],
     "why_it_matters": [
-      "تشير هذه التوقعات إلى طلب مرتفع على السفر في محيط 19 ديسمبر وفي الأيام الأخيرة من العام، ما يهم المقيمين والزوار المسافرين خلال العطلات. وذكرت \"غلف نيوز\" أن مطارات دبي أصدرت إرشادات للسفر في موسم العطلات تحث المسافرين على التخطيط المسبق. وبحسب \"ترافل وورلد دايركتوري\"، يُنصح المسافرون بالتأكد من مبنى المغادرة ومواعيد إنهاء الإجراءات مع شركة الطيران، وإنجاز إجراءات السفر إلكترونياً متى أمكن، وإبقاء الوثائق في متناول اليد، مع اقتراح مترو دبي الذي يخدم المبنيين 1 و3 بديلاً عن الطرق.",
-      "ووصفت \"ذا ناشيونال\" عام 2026 بأنه \"عام صعب على قطاع السفر الجوي في المنطقة\". وبحسب \"غلف نيوز\"، تقل توقعات ديسمبر بنحو 19.5% عن 8.7 مليون مسافر استقبلهم المطار في ديسمبر 2025، وهو أكثر أشهره ازدحاماً على الإطلاق. وأفادت \"ذا ناشيونال\" بأن المطار استقبل 50.4 مليون مسافر في الأشهر التسعة الأولى من 2026، بتراجع 28.1% على أساس سنوي، فيما ذكرت \"غلف نيوز\" أن السعة المجدولة لشركات الطيران انخفضت 13.4% وسط اضطرابات في حركة الطيران الإقليمية، مشيرة إلى أن مطار دبي الدولي ظل رغم ذلك أكثر مطارات العالم ازدحاماً بالمسافرين الدوليين في 2026."
+      "بالنسبة للزوار المتجهين إلى دبي في عطلة عيد الميلاد ورأس السنة، قال تانريفردي إن السياح يحجزون الرحلات قبل أسابيع لتفادي نفاد الأماكن بين 19 ديسمبر و2 يناير، وإن الطلب الأعلى يتركز على رحلات السفاري الصحراوية وعشاء رحلات الداو في دبي مارينا وجولات السيارات المائية والدراجات المائية وجولات معالم أبوظبي. ورأى عاشور أن المسافرين يفضلون على نحو متزايد الإنفاق على التجارب بدلاً من المقتنيات، وأن دبي أصبحت وجهة يعود إليها الناس. كما أفادت خليج تايمز بأن عدداً أكبر من سكان الإمارات يفضلون البقاء في دبي للاحتفال بدلاً من السفر إلى الخارج، ما يوسع الفارق بين القادمين والمغادرين، دون أن تذكر الصحيفة مصدراً أو رقماً لذلك.",
+      "وتأتي توقعات موسم العطلات بعد تراجع في الحركة في وقت سابق من العام، إذ استقبل مطار دبي الدولي 50.4 مليون مسافر من يناير إلى سبتمبر 2026، بانخفاض نسبته 28.1% على أساس سنوي، بحسب خليج تايمز، بعد رقم قياسي بلغ 95.2 مليون مسافر في 2025. ومن شركات الطيران التي استأنفت رحلاتها إلى المطار: الخطوط الجوية البريطانية وإير فرانس ولوفتهانزا ويورووينغز والخطوط الملكية المغربية وصن إكسبريس والخطوط الجوية الفلبينية، وفق الصحيفة."
     ],
     "whats_next": [
-      "تتجه الأنظار أولاً إلى السبت 19 ديسمبر، اليوم الأكثر ازدحاماً وفق توقعات مطارات دبي، ثم إلى الحصيلة السنوية الكاملة؛ إذ قال بول غريفيث، الرئيس التنفيذي لمطارات دبي، في نوفمبر إن المشغل يتوقع تجاوز 70 مليون مسافر في 2026، بحسب \"خليج تايمز\". كما ينبغي للمسافرين متابعة أي توقعات أو إرشادات تصدرها مطارات دبي وشركات الطيران بشأن ذروة العودة في مطلع يناير."
+      "يأتي الاختبار الأول يوم السبت 19 ديسمبر، المتوقع أن يكون أكثر أيام الشهر ازدحاماً في مطار دبي الدولي، تليه ذروة الطلب الفندقي حول ليلة رأس السنة. وكان بول غريفيث، الرئيس التنفيذي لمطارات دبي، قد أعلن أن المشغل يتوقع أكثر من 70 مليون مسافر في 2026، بحسب خليج تايمز. ويُترقب صدور أي أرقام رسمية من مطارات دبي أو دائرة الاقتصاد والسياحة في دبي بشأن نسب إشغال الفنادق وأعداد الزوار، إضافة إلى إرشادات بشأن ذروة العودة مطلع يناير."
     ],
-    "meta_description": "مطار دبي الدولي يتوقع 7 ملايين مسافر في ديسمبر، و19 ديسمبر اليوم الأكثر ازدحاماً. تعرّف إلى أهم إرشادات السفر عبر مطار دبي قبل موعد رحلتك في العطلات.",
+    "meta_description": "ارتفاع حجوزات الجولات السياحية في دبي لعطلة رأس السنة بنسبة 25 إلى 30% وفق إحدى الشركات، ومطار دبي يتوقع قادمين أكثر من المغادرين أواخر ديسمبر.",
     "keywords": [
-      "مطار دبي الدولي ديسمبر",
-      "أكثر الأيام ازدحاما في مطار دبي",
-      "إرشادات السفر مطار دبي",
-      "مطارات دبي موسم العطلات",
-      "زحمة مطار دبي 19 ديسمبر",
-      "السفر في عطلة نهاية العام دبي",
-      "مترو دبي المطار"
+      "السياحة في دبي رأس السنة 2027",
+      "حجوزات الجولات السياحية دبي",
+      "مطار دبي ديسمبر",
+      "فنادق دبي ليلة رأس السنة",
+      "حجز سفاري صحراوي دبي",
+      "مهرجان دبي للتسوق",
+      "عطلة نهاية العام دبي"
     ]
   },
   "social": {
-    "x": "Dubai International expects 7 million passengers in December. Busiest day: Saturday 19 December, with about 262,000 travellers. Check in online and consider the Metro to T1 and T3. #Dubai #DXB",
-    "telegram": "✈️ DXB expects 7 million passengers in December.\nPeak day is Saturday 19 December, with about 262,000 travellers.\nCheck in online and allow extra time.",
-    "facebook": "Dubai International expects to handle 7 million passengers in December, with Saturday 19 December forecast as the busiest day at about 262,000 travellers. Dubai Airports advises checking in online, confirming terminal details with your airline and considering the Dubai Metro to Terminals 1 and 3.",
-    "instagram": "Flying out of Dubai this month? Plan ahead ✈️\nDXB expects 7 million passengers in December.\nSaturday 19 December is the peak, with about 262,000 travellers.\nThe Metro serves Terminals 1 and 3.\nFull story: link in bio\n#Dubai #DXB #DubaiAirport #UAE #HolidayTravel",
-    "linkedin": "Dubai Airports forecasts 7 million passengers at DXB in December, with up to 58 per cent of traffic starting or ending in Dubai. The figure is about 19.5 per cent below December 2025's record 8.7 million, reflecting a year in which scheduled capacity fell 13.4 per cent amid regional aviation disruption, according to Gulf News. Several international carriers, including British Airways, Air France and Lufthansa, have resumed DXB flights. Chief executive Paul Griffiths has said the operator expects more than 70 million passengers in 2026.",
-    "whatsapp": "DXB expects 7 million passengers in December, busiest on Saturday 19 December. Expect crowds: check in online and allow extra time."
+    "x": "More people are flying into Dubai than out this festive season, and one tour operator says late-December bookings are up 25 to 30% on last year. Safaris and dhow cruises lead demand. #Dubai #NewYear",
+    "telegram": "✈️ More passengers are flying into Dubai than out over Christmas and New Year.\nTour operator Tripventura says late-December bookings are up 25 to 30% on last year.\nBook early: excursions may sell out between 19 December and 2 January.",
+    "facebook": "Dubai's festive season is drawing a crowd, with more passengers expected to fly in than out over the last two weeks of December. One tour operator says inbound bookings are up 25 to 30 per cent on last year, led by visitors from Europe, Russia, China and the CIS. Desert safaris, Marina dhow cruise dinners and water sports top the wish lists.",
+    "instagram": "Dubai is the place to be this New Year ☀️\nTour bookings up 25 to 30% on last year, says one operator.\nMore people flying into DXB than out in late December.\nSafaris, dhow cruises and suites with plunge pools in demand.\nFull story: link in bio\n#Dubai #DubaiNewYear #VisitDubai #DubaiTourism #MyDubai",
+    "linkedin": "Dubai's tourism trade is reporting strong year-end demand, with Tripventura saying inbound tour and activity bookings for late December are 25 to 30 per cent above last year. Dubai Airports expects more passengers to fly into DXB than out over the last two weeks of the year. Rotana's Ayman Ashor points to rising interest in premium rooms and a shift towards spending on experiences. The momentum follows a 28.1 per cent fall in DXB traffic over the first nine months of 2026.",
+    "whatsapp": "Dubai festive rush: more flying in than out, tour bookings up 25-30% for late December.\nVisitors are told to book excursions early to avoid sell-outs between 19 December and 2 January."
   },
   "factcheck": {
     "score": 9,
-    "notes": "What's next: 'the only date Dubai Airports has singled out' relies on deeparrival.com, which the fact sheet marks as background only and not a listed source. The claim was removed.; What's next: 'No forecast has yet been published for the early-January return rush' states as fact something the fact sheet lists as UNKNOWN. It was reworded as something to watch for.; Why it matters: 'The figure also reflects a difficult year for the airport' was an unattributed characterisation. It was replaced with The National's attributed quote, 'a challenging year for the region's air travel sector.'; Why it matters: 'hosting visiting family' and 'crowded terminals and roads' went beyond the sources. They were softened to heavy demand on the forecast dates.; Why it matters: the passenger advice (check-in times, online check-in, documents, Metro) was in the passive voice with no attribution. It is now attributed to Travel World Directory, the only source for it.; Note: no full articles were fetched. The 262,000 peak, the 58/42 split and the airline list should be checked against the WAM original before publishing."
+    "notes": "Headline presented a single operator's booking figure as a market-wide fact ('tour bookings up') and stated the arrivals forecast as fact. Rewritten to attribute the figure to one operator.; Dek and meta description stated 'more passengers fly into DXB than out' as fact. This is a Dubai Airports forecast, so it is now worded as an expectation.; Key point 1 called Tripventura a 'Dubai operator'. The fact sheet does not say where the company is based, so the claim was removed.; What happened paragraph 2 said visitors from China and the CIS were 'escaping freezing weather at home'. Tanrıverdi only cited freezing weather in Europe and Russia, so this was narrowed.; Why it matters said excursions 'risk selling out', framed as 'the message from the trade is to book early'. This was an inference beyond the source. Reworded to what Tanrıverdi said: tourists are booking weeks ahead to avoid sell-outs.; Why it matters said 'no official figure has been published' on residents staying home. The fact sheet only lists this as unknown. Reworded to say the newspaper cited no source or figure.; 'After a difficult period for the airport' is evaluative framing. Replaced with a neutral reference to the fall in traffic.; Meta description implied market-wide growth and ended with a clickbait-style phrase. Rewritten to 150 characters with the figure attributed to one operator.; 'About 262,000' changed to '262,000' to match the fact sheet."
   },
   "breaking": false,
   "status": "published"

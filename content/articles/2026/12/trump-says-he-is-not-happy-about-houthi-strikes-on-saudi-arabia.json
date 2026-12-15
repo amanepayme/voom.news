@@ -16,86 +16,124 @@
     "QA"
   ],
   "published_at": "2026-12-14T04:07:15.007Z",
-  "updated_at": "2026-12-14T04:07:15.007Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-15T10:23:08.113Z",
+  "updates": [
+    {
+      "at": "2026-12-15T10:23:08.113Z",
+      "note": "This update leads with the coalition's interception of a Houthi ballistic missile aimed at Riyadh early on Tuesday and Monday evening's drone attack, replacing the earlier focus on President Trump's remarks and Sunday's Gulf market moves."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/15/live-iran-war-houthis-saudi-arabia/"
+    },
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-15-2026"
+    },
+    {
+      "name": "Reuters via ARY News",
+      "url": "https://arynews.tv/boom-heard-in-riyadh-as-saudi-coalition-says-it-intercepted-houthi-ballistic-missile"
+    },
+    {
+      "name": "AFP via Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/saudi-coalition-intercepts-houthi-ballistic-missile-fired-at-riyadh"
+    },
+    {
+      "name": "LaPresse",
+      "url": "https://uk.lapresse.it/world-en/2026/12/15/saudi-arabia-missile-launched-by-houthis-towards-riyadh-intercepted/"
+    },
+    {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/saudi-coalition-says-intercepted-houthi-ballistic-missile-fired-at-riyadh-1.500783956"
+    },
+    {
+      "name": "AP via Click2Houston",
+      "url": "https://www.click2houston.com/news/world/2026/12/15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/"
+    },
+    {
+      "name": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/4157161"
+    }
+  ],
   "en": {
-    "headline": "Trump says he is 'not happy' about Houthi strikes on Saudi Arabia",
-    "dek": "The US president spoke at a Florida meeting with Saudi Defence Minister Prince Khalid bin Salman as most Gulf stock indexes closed lower on Sunday.",
+    "headline": "Saudi coalition says it downed Houthi ballistic missile aimed at Riyadh",
+    "dek": "A Reuters witness heard a boom in the Saudi capital early on Tuesday, a day after the coalition said it had stopped a Houthi drone attack on a civilian site.",
     "key_points": [
-      "US President Donald Trump said the Houthis should not be attacking Saudi Arabia and that he was unhappy about the strikes.",
-      "He made the remarks on Sunday in Doral, Florida, while meeting Saudi Defence Minister Prince Khalid bin Salman before the G20 summit.",
-      "Saudi Arabia's benchmark index fell 0.4% and Qatar's index slipped 0.5% as investors weighed the Saudi-Houthi hostilities."
+      "The Saudi-led coalition said it intercepted and destroyed a Houthi ballistic missile launched towards Riyadh early on Tuesday, 15 December.",
+      "Civil defence warned of potential danger in Riyadh province before saying it had passed; Reuters said no damage or casualties were initially reported.",
+      "The coalition said it stopped a separate Houthi drone attack on a civilian site in Riyadh on Monday evening."
     ],
     "what_happened": [
-      "US President Donald Trump said on Sunday, 13 December, that Yemen's Houthis \"should not be doing what they're doing\" to Saudi Arabia, according to AP. He spoke during a meeting with Saudi Defence Minister Prince Khalid bin Salman at his golf resort in Doral, near Miami, the day before it began hosting the two-day G20 summit on Monday, according to AP, while India's ANI said the meeting was held on the summit's sidelines. Prince Khalid attended in place of his older brother, the crown prince, who called off his planned trip to Florida because of the conflict with the Houthis, AP reported.",
-      "\"But they are shooting in Saudi Arabia, so I'm not happy about that,\" Trump said, according to AP; ANI quoted him as saying \"shooting at Saudi Arabia\". AP also reported that he described the Houthis as \"very respectful\" towards the United States, while Russia's TASS quoted him as saying Washington gets along with the group and would tell it that strikes on Saudi Arabia are unacceptable. \"We have to have a little discussion with them,\" he said, according to TASS, which also reported him saying the Houthis were in serious financial trouble.",
-      "Trump said the US \"hit the Houthis very hard a couple of years ago\", according to ANI, while AP said he ordered a 52-day campaign against the group last year. On the group's ties to Tehran, he said: \"As goes Iran, so goes the Houthis.\" AP said he suggested his position on the Houthis had not changed.",
-      "Most Gulf stock indexes closed lower on Sunday, Business Recorder reported. Saudi Arabia's benchmark fell 0.4%, with Saudi Aramco down 0.7% and Saudi National Bank down 0.5%, while Qatar's index dropped 0.5%. Kingdom Holding Company gained 1.2% after it said it would acquire a 17% holding in Riyad Bank from the Public Investment Fund for SAR14.3 billion ($3.81 billion)."
+      "The Saudi-led coalition said early on Tuesday, 15 December, that it had intercepted and destroyed a ballistic missile fired by Yemen's Houthis towards Riyadh, according to Reuters, AFP, AP and LaPresse. Coalition spokesman Turki al-Malki said on X: \"Air defences intercepted and destroyed a ballistic missile launched by the terrorist Houthi militia toward Riyadh,\" AFP and Gulf News reported.",
+      "A Reuters witness heard a boom in Riyadh early on Tuesday. Residents said they heard what sounded like a large blast in the capital before the coalition issued its statement, according to AFP and Gulf News. AFP's first report on the interception was timestamped 05:28 GST.",
+      "Before the coalition statement, Saudi civil defence warned of \"potential danger\" in Riyadh province and later said the danger had passed, Reuters and LaPresse reported. Reuters said civil defence gave no further details at the time, and no damage or casualties were reported at first.",
+      "The missile followed a separate Houthi drone attack on a civilian site in Riyadh that the coalition said was stopped on Monday evening, 14 December, according to The National. AFP described the target as an unspecified civilian landmark and said one of its journalists heard a loud explosion and saw smoke near a well-known tower in the city minutes before the coalition's statement."
     ],
     "why_it_matters": [
-      "The remarks come as Houthi attacks on Saudi Arabia escalate. AP reported that more than a dozen people were injured last week when the group targeted Kingdom Tower, a 302-metre building that houses the IMF's regional headquarters, and that the better-equipped Saudi-led coalition has had difficulty countering the rising wave of strikes. The Houthis' military spokesperson claimed five operations against the kingdom on Saturday, including attacks on Jeddah port and a pumping station on the East-West oil pipeline, Business Recorder reported; the reports available to Voom did not include any Saudi confirmation of those claims.",
-      "For investors in the region, Business Recorder said traders weighed risks to shipping and the Saudi-Houthi hostilities against political moves in Israel and Washington that could ease tensions. The same report cited Iran's Revolutionary Guards navy as saying three tankers hit naval mines and caught fire in the Strait of Hormuz over the weekend despite an escort by US military aircraft. Figures for the Dubai and Abu Dhabi markets were not included in the reports available to Voom."
+      "The interception is the latest in a series of Houthi attacks on the Saudi capital. AFP said Tuesday's missile came after several attacks by the group on major skyscrapers across Riyadh. Reuters said the Houthis have stepped up missile and drone attacks on Saudi energy sites, airports and commercial sites, and that Saudi Arabia has responded with airstrikes in Yemen.",
+      "Earlier coalition announcements reported by Anadolu Agency included six drones intercepted on 6 December, three over Riyadh and three in the south; two drones aimed at Riyadh and western Saudi Arabia on 12 December; and one drone towards the Riyadh region on 13 December. The reports available did not mention any disruption to flights at King Khalid International Airport, or to schools or businesses in Riyadh, and travellers should check with their airlines for the latest information."
     ],
     "whats_next": [
-      "The G20 summit opens in Doral on Monday, and it is not yet clear whether the \"discussion\" Trump mentioned with the Houthis will be a formal US diplomatic step, or when it might happen. AP reported that Riyadh has been pressing Washington to take a more direct role against the Houthis while urging it not to restart major operations against Iran. AP also reported that Trump again urged the kingdom to normalise ties with Israel under the Abraham Accords, which Saudi Arabia has resisted without a path to a Palestinian state. Watch for any response from the Houthis or the Saudi government, and for how Gulf markets open on Monday."
+      "Watch for a fuller statement from Saudi authorities on where the missile was brought down, whether any debris fell and whether anyone was hurt on Monday or Tuesday, as well as any Houthi claim of responsibility for either attack. The wider regional picture also remains in focus: in an interview shown on Iranian state TV on Monday, Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said the armed forces had been ordered to break the US naval blockade, Khaleej Times reported."
     ],
-    "meta_description": "Trump says he is not happy about Houthi strikes on Saudi Arabia after meeting Prince Khalid bin Salman in Florida, as Saudi and Qatar stocks closed lower.",
+    "meta_description": "Saudi-led coalition says it intercepted a Houthi ballistic missile fired at Riyadh early on Tuesday, as a boom was heard in the Saudi capital.",
     "keywords": [
-      "Trump Houthis Saudi Arabia",
-      "Houthi attacks Saudi Arabia",
+      "Houthi missile Riyadh",
+      "Riyadh missile intercepted",
+      "Saudi coalition Houthi",
+      "Houthi drones Saudi Arabia",
+      "Riyadh boom today",
       "Saudi Houthi conflict",
-      "Prince Khalid bin Salman Trump",
-      "G20 summit Doral",
-      "Gulf stocks today",
-      "Saudi stock market"
+      "Riyadh civil defence warning"
     ]
   },
   "ar": {
-    "headline": "ترامب: لست سعيداً بهجمات الحوثيين على السعودية",
-    "dek": "جاءت تصريحات الرئيس الأمريكي خلال لقائه وزير الدفاع السعودي الأمير خالد بن سلمان في فلوريدا، فيما أغلقت معظم مؤشرات الأسهم الخليجية على تراجع يوم الأحد.",
+    "headline": "التحالف بقيادة السعودية يعترض صاروخاً باليستياً حوثياً أُطلق نحو الرياض",
+    "dek": "سمع شاهد من رويترز دوي انفجار في العاصمة السعودية فجر الثلاثاء، بعد يوم من إعلان التحالف إحباط هجوم حوثي بطائرة مسيّرة على موقع مدني.",
     "key_points": [
-      "قال الرئيس الأمريكي دونالد ترامب إنه لا ينبغي للحوثيين مهاجمة السعودية، وإنه غير راضٍ عن هذه الهجمات.",
-      "أدلى ترامب بتصريحاته الأحد في دورال بولاية فلوريدا خلال لقائه وزير الدفاع السعودي الأمير خالد بن سلمان قبيل قمة مجموعة العشرين.",
-      "تراجع المؤشر الرئيسي للسوق السعودية 0.4% ومؤشر قطر 0.5% مع تقييم المستثمرين للأعمال العدائية بين السعودية والحوثيين."
+      "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون نحو الرياض فجر الثلاثاء 15 ديسمبر.",
+      "حذّر الدفاع المدني من خطر محتمل في منطقة الرياض ثم أعلن زواله، وذكرت رويترز أنه لم تُسجَّل أضرار أو إصابات في البداية.",
+      "قال التحالف إنه أحبط هجوماً حوثياً منفصلاً بطائرة مسيّرة على موقع مدني في الرياض مساء الاثنين."
     ],
     "what_happened": [
-      "قال الرئيس الأمريكي دونالد ترامب يوم الأحد 13 ديسمبر إن الحوثيين في اليمن \"لا ينبغي أن يفعلوا ما يفعلونه\" بالسعودية، وفقاً لوكالة أسوشيتد برس. وجاءت تصريحاته خلال لقائه وزير الدفاع السعودي صاحب السمو الملكي الأمير خالد بن سلمان في منتجع الغولف الذي يملكه في دورال قرب ميامي، عشية استضافة المنتجع قمة مجموعة العشرين التي تستمر يومين اعتباراً من الإثنين، بحسب أسوشيتد برس، في حين ذكرت وكالة ANI الهندية أن اللقاء عُقد على هامش القمة. وأفادت أسوشيتد برس بأن الأمير خالد حضر بدلاً من شقيقه الأكبر ولي العهد، الذي ألغى زيارته المقررة إلى فلوريدا بسبب النزاع مع الحوثيين.",
-      "ونقلت أسوشيتد برس عن ترامب قوله: \"لكنهم يطلقون النار في السعودية، ولذلك لست سعيداً بذلك\"، بينما نقلت عنه ANI عبارة \"يطلقون النار على السعودية\". كما أفادت أسوشيتد برس بأنه وصف الحوثيين بأنهم \"يحترمون كثيراً\" الولايات المتحدة، في حين نقلت وكالة تاس الروسية عنه قوله إن واشنطن على وفاق مع الجماعة وإنها ستبلغها بأن الهجمات على السعودية غير مقبولة. وقال بحسب تاس: \"علينا أن نجري نقاشاً بسيطاً معهم\"، مضيفاً، وفق الوكالة نفسها، أن الحوثيين يعانون من أزمة مالية حادة.",
-      "وقال ترامب إن الولايات المتحدة \"ضربت الحوثيين بقوة شديدة قبل عامين\"، بحسب ANI، في حين ذكرت أسوشيتد برس أنه أمر العام الماضي بحملة استمرت 52 يوماً ضد الجماعة. وعن علاقة الجماعة بطهران قال: \"كما تمضي إيران، يمضي الحوثيون\". وأشارت أسوشيتد برس إلى أنه ألمح إلى أن موقفه من الحوثيين لم يتغير.",
-      "وأغلقت معظم مؤشرات الأسهم الخليجية على انخفاض يوم الأحد، بحسب صحيفة بزنس ريكوردر. وتراجع المؤشر الرئيسي للسوق السعودية 0.4%، مع انخفاض سهم أرامكو السعودية 0.7% والبنك الأهلي السعودي 0.5%، فيما هبط مؤشر قطر 0.5%. وارتفع سهم شركة المملكة القابضة 1.2% بعد إعلانها الاستحواذ على حصة 17% في بنك الرياض من صندوق الاستثمارات العامة مقابل 14.3 مليار ريال (3.81 مليار دولار)."
+      "أعلن التحالف بقيادة السعودية فجر الثلاثاء 15 ديسمبر أنه اعترض ودمّر صاروخاً باليستياً أطلقه الحوثيون في اليمن باتجاه الرياض، بحسب رويترز ووكالة فرانس برس وأسوشيتد برس ولابريسي. وقال المتحدث باسم التحالف تركي المالكي عبر منصة إكس: \"اعترضت الدفاعات الجوية ودمّرت صاروخاً باليستياً أطلقته الميليشيا الحوثية الإرهابية باتجاه الرياض\"، وفق ما نقلته فرانس برس وغلف نيوز.",
+      "وسمع شاهد من رويترز دوي انفجار في الرياض فجر الثلاثاء، فيما أفاد سكان بأنهم سمعوا ما بدا انفجاراً كبيراً في العاصمة قبل صدور بيان التحالف، بحسب فرانس برس وغلف نيوز. وحمل أول خبر لفرانس برس عن عملية الاعتراض توقيت 05:28 بتوقيت الإمارات.",
+      "وقبل بيان التحالف، حذّر الدفاع المدني السعودي من \"خطر محتمل\" في منطقة الرياض، ثم أعلن لاحقاً زوال الخطر، وفق رويترز ولابريسي. وأشارت رويترز إلى أن الدفاع المدني لم يقدّم تفاصيل إضافية حينها، ولم تُسجَّل أضرار أو إصابات في البداية.",
+      "وجاء الصاروخ بعد هجوم حوثي منفصل بطائرة مسيّرة على موقع مدني في الرياض قال التحالف إنه أحبطه مساء الاثنين 14 ديسمبر، بحسب ذا ناشيونال. ووصفت فرانس برس الهدف بأنه معلم مدني لم تحدده، وقالت إن أحد صحفييها سمع انفجاراً قوياً وشاهد دخاناً قرب برج معروف في المدينة قبل دقائق من بيان التحالف."
     ],
     "why_it_matters": [
-      "تأتي هذه التصريحات في ظل تصاعد هجمات الحوثيين على السعودية. وذكرت أسوشيتد برس أن أكثر من 12 شخصاً أصيبوا الأسبوع الماضي عندما استهدفت الجماعة برج المملكة، وهو مبنى بارتفاع 302 متر يضم المقر الإقليمي لصندوق النقد الدولي، وأن التحالف بقيادة السعودية، رغم تفوقه في التجهيز، يواجه صعوبة في التصدي للموجة المتزايدة من الهجمات. وادّعى المتحدث العسكري باسم الحوثيين تنفيذ خمس عمليات ضد المملكة يوم السبت، شملت هجمات على ميناء جدة ومحطة ضخ على خط أنابيب النفط شرق-غرب، بحسب بزنس ريكوردر، ولم تتضمن التقارير المتاحة لـ\"ڤووم\" أي تأكيد سعودي لهذه الادعاءات.",
-      "وبالنسبة للمستثمرين في المنطقة، قالت بزنس ريكوردر إن المتداولين وازنوا بين مخاطر الملاحة والأعمال العدائية بين السعودية والحوثيين من جهة، وتحركات سياسية في إسرائيل وواشنطن قد تخفف التوترات من جهة أخرى. ونقل التقرير ذاته عن بحرية الحرس الثوري الإيراني قولها إن ثلاث ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز خلال عطلة نهاية الأسبوع، رغم مرافقة طائرات عسكرية أمريكية لها. ولم تتضمن التقارير المتاحة لـ\"ڤووم\" أرقام سوقَي دبي وأبوظبي."
+      "يأتي هذا الاعتراض ضمن سلسلة هجمات حوثية على العاصمة السعودية، إذ ذكرت فرانس برس أن صاروخ الثلاثاء أعقب عدة هجمات شنّتها الجماعة على ناطحات سحاب كبرى في أنحاء الرياض. وقالت رويترز إن الحوثيين صعّدوا هجماتهم بالصواريخ والمسيّرات على منشآت الطاقة والمطارات والمواقع التجارية في السعودية، وإن المملكة ردّت بغارات جوية في اليمن.",
+      "وشملت إعلانات سابقة للتحالف نقلتها وكالة الأناضول اعتراض 6 مسيّرات في 6 ديسمبر، ثلاث منها فوق الرياض وثلاث في الجنوب، ومسيّرتين استهدفتا الرياض وغرب السعودية في 12 ديسمبر، ومسيّرة واحدة باتجاه منطقة الرياض في 13 ديسمبر. ولم تشر التقارير المتاحة إلى أي تعطّل في الرحلات بمطار الملك خالد الدولي أو في المدارس والأعمال بالرياض، ويُنصح المسافرون بمراجعة شركات الطيران للاطلاع على آخر المستجدات."
     ],
     "whats_next": [
-      "تنطلق قمة مجموعة العشرين في دورال يوم الإثنين، ولم يتضح بعد ما إذا كان \"النقاش\" الذي أشار إليه ترامب مع الحوثيين سيكون خطوة دبلوماسية أمريكية رسمية، أو موعد حدوثه. وذكرت أسوشيتد برس أن الرياض تضغط على واشنطن لأداء دور أكثر مباشرة في مواجهة الحوثيين، مع حثها على عدم استئناف عمليات كبرى ضد إيران. كما أفادت بأن ترامب جدّد دعوته للمملكة إلى تطبيع العلاقات مع إسرائيل في إطار اتفاقيات أبراهام، وهو ما تتحفظ عليه السعودية في غياب مسار نحو دولة فلسطينية. ويُترقب أي رد من الحوثيين أو الحكومة السعودية، إضافة إلى أداء الأسواق الخليجية عند افتتاح تداولات الإثنين."
+      "يُترقَّب صدور بيان أوفى من السلطات السعودية بشأن موقع إسقاط الصاروخ، وما إذا سقط أي حطام أو أُصيب أحد يومي الاثنين أو الثلاثاء، إضافة إلى أي إعلان حوثي بتبنّي أيٍّ من الهجومين. كما يظل المشهد الإقليمي الأوسع محط اهتمام، إذ قال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، في مقابلة بثّها التلفزيون الرسمي الإيراني يوم الاثنين، إن القوات المسلحة تلقّت أوامر بكسر الحصار البحري الأمريكي، بحسب خليج تايمز."
     ],
-    "meta_description": "ترامب يقول إنه غير سعيد بهجمات الحوثيين على السعودية بعد لقائه الأمير خالد بن سلمان في فلوريدا، وتراجع الأسهم السعودية والقطرية في ختام تداولات الأحد.",
+    "meta_description": "التحالف بقيادة السعودية يعلن اعتراض صاروخ باليستي حوثي أُطلق نحو الرياض فجر الثلاثاء، وسط سماع دوي انفجار في العاصمة السعودية وتحذير من الدفاع المدني.",
     "keywords": [
-      "ترامب الحوثيين السعودية",
-      "هجمات الحوثيين على السعودية",
-      "الأمير خالد بن سلمان ترامب",
-      "قمة مجموعة العشرين دورال",
-      "الأسهم الخليجية اليوم",
-      "السوق السعودية اليوم",
-      "الحوثي برج المملكة"
+      "صاروخ حوثي الرياض",
+      "اعتراض صاروخ باليستي الرياض",
+      "التحالف الحوثيين",
+      "مسيرات حوثية السعودية",
+      "انفجار الرياض اليوم",
+      "الدفاع المدني الرياض تحذير",
+      "تركي المالكي"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "Saudi-led coalition says it intercepted a Houthi ballistic missile fired at Riyadh early Tuesday. Residents heard a boom; civil defence later said the danger had passed. No damage initially reported. #Riyadh #SaudiArabia",
+    "telegram": "🚨 Saudi coalition says it intercepted a Houthi ballistic missile fired at Riyadh early Tuesday.\nResidents heard a boom; civil defence said the danger had passed.\nA separate drone attack on a civilian site was stopped on Monday evening.",
+    "facebook": "The Saudi-led coalition says its air defences intercepted and destroyed a Houthi ballistic missile launched towards Riyadh early on Tuesday. Residents reported hearing a loud boom, and no damage or casualties were initially reported. It comes hours after the coalition said it stopped a Houthi drone attack on a civilian site in the capital.",
+    "instagram": "Houthi missile intercepted over Riyadh.\nThe Saudi-led coalition says air defences destroyed a ballistic missile early Tuesday.\nResidents heard a boom; civil defence warned of danger, then gave the all-clear.\nA separate drone attack on a civilian site was stopped on Monday evening.\nFull story: link in bio\n#Riyadh #SaudiArabia #Houthis #Yemen #GulfNews",
+    "linkedin": "The Saudi-led coalition says it intercepted a Houthi ballistic missile aimed at Riyadh early on Tuesday, following a drone attack on a civilian site in the capital on Monday evening. Reuters reports the Houthis have stepped up strikes on Saudi energy sites, airports and commercial sites. No damage or casualties were initially reported, and no disruption to flights or businesses has been mentioned. Companies with staff and operations in Riyadh will be watching for official updates.",
+    "whatsapp": "Saudi coalition intercepts Houthi ballistic missile fired at Riyadh. Attacks on the Saudi capital are increasing, with a drone strike also stopped on Monday."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Meta description and keywords were empty; both are required by the Voom format.; 'Trump told reporters, according to ANI' adds a detail ('told reporters') that is not in the fact sheet; changed to 'Trump said'.; What happened paragraph 3 had four sentences (format allows 2 to 3). The crown prince sentence was moved into paragraph 1 and the venue-conflict sentences were merged.; The Kingdom Holding sentence copied more than 8 consecutive words of source wording ('after announcing plans to buy a 17% stake in Riyad Bank...'); rephrased.; The Strait of Hormuz tanker claim comes from Iran's Revolutionary Guards via Business Recorder but carried only the IRGC attribution; added the Business Recorder attribution because it is an unverified security claim.; 'The hostilities are adding to concern about shipping risks' recast the source. Business Recorder said investors weighed shipping risks and the hostilities against political moves that could ease tensions; restated faithfully.; The Abraham Accords sentence and the claim that Saudi Arabia resisted without a path to a Palestinian state were unattributed; attributed to AP.; Caveat for the desk: every fact comes from search-result excerpts, not full articles, and there is no UAE market data. Verify quotes, especially the TASS paraphrases and the 'in' versus 'at' wording, against the full AP, ANI and TASS texts before publishing."
+    "notes": "Six drones: the fourth What happened paragraph and the What's next section publish the Khaleej Times 'six drones' figure. It comes only from a headline nobody could read behind, and the fact sheet says not to publish it until confirmed. It could also be confused with Anadolu's 6 December report of six drones. Removed.; The phrase 'Voom could not see the time, location or official statement' describes newsroom research inside the copy. Removed along with the six-drone paragraph.; Misattribution in the second What happened paragraph: the Reuters witness's boom was credited to 'AFP and Gulf News'. The witness is Reuters' own; only the residents' account comes from AFP and Gulf News. Fixed.; 'AFP first reported the interception at 05:28 GST' implies AFP broke the story and that 05:28 is the interception time. The sheet only gives AFP's first timestamp (01:28 UTC). Reworded to 'first report was timestamped'.; The second What happened paragraph had four sentences, over the 2 to 3 limit. Split into two paragraphs.; Dek: 'hours after' is not supported. Only 'Monday evening' and 'early Tuesday' are known. The dek was also 28 words and attributed the 'loud boom' to residents loosely. Rewritten using the Reuters witness and 'a day after'.; Why it matters: 'bring the conflict closer to daily life' is unsourced interpretation. The list of Riyadh's expatriate communities is not in the fact sheet and is a forced angle. Removed.; Why it matters: 'The pace of attacks has quickened this month' is unattributed analysis. Replaced with Reuters' attributed 'stepped up' wording and the Anadolu chronology.; Headline: it stated the interception as fact without attribution, and closely mirrored the Gulf News and AFP headline wording. Reworded to 'says it downed... aimed at'.; Second key point: added attribution for 'no damage or casualties initially reported' (Reuters).; What's next: Rezaei's remarks were in an interview shown on state TV on Monday, so clarified. The unnamed Saudi Defence Minister and US adviser meeting has no detail and was dropped to keep the focus.; Spokesman's name: kept 'Turki al-Malki' per AFP and Gulf News. Spelling varies (al-Maliki in LaPresse), and his military rank is unverified, so no rank is used. The desk should confirm house style.; Meta description reworded to avoid implying the boom preceded the interception causally. Now 142 characters."
   },
-  "breaking": false,
+  "breaking": true,
   "status": "published",
   "image": {
     "file": "/images/2026/12/trump-says-he-is-not-happy-about-houthi-strikes-on-saudi-arabia.jpg",

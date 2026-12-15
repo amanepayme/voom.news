@@ -27,9 +27,34 @@
     "LB"
   ],
   "published_at": "2026-12-15T03:03:27.912Z",
-  "updated_at": "2026-12-15T03:03:27.912Z",
-  "updates": [],
+  "updated_at": "2026-12-15T10:35:14.920Z",
+  "updates": [
+    {
+      "at": "2026-12-15T10:35:14.920Z",
+      "note": "Updated with the prime minister's figure of 150 injured security personnel, the flag at the central bank, landfill and Metn disruption, Hezbollah MPs' escalation threats, Tuesday's barricades and Emirates' reported cancellation of extra Beirut flights."
+    }
+  ],
   "sources": [
+    {
+      "name": "Arab News (Asharq Al-Awsat)",
+      "url": "https://www.arabnews.com/middle-east/hezbollah-protests-spread-disrupting-public-institutions-and-services-3016511"
+    },
+    {
+      "name": "Levant Time",
+      "url": "https://levanttime.com/en/article/hezbollah-persists-in-its-attempts-to-disrupt-the-daily-lives-of-the-lebanese"
+    },
+    {
+      "name": "MTV Lebanon",
+      "url": "https://www.mtv.com.lb/en/news/1768270"
+    },
+    {
+      "name": "Arab News PK",
+      "url": "https://www.arabnews.pk/middle-east/hezbollah-supporters-block-beiruts-central-bank-and-turn-back-garbage-trucks-3009922"
+    },
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/15/trump-hypes-ukraine-russia-ceasefire-hezbollah-protests-expand-and-eisenkot-approves-october-7-inquiry/"
+    },
     {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/14/hezbollah-supporters-lay-siege-to-lebanons-central-bank-as-protests-expand/"
@@ -41,103 +66,83 @@
     {
       "name": "Arab News",
       "url": "https://www.arabnews.com/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand-3016396"
-    },
-    {
-      "name": "Anadolu Agency",
-      "url": "https://aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-roads-as-protests-on-arms-case-enter-14th-day/4158166"
-    },
-    {
-      "name": "The Times of Israel",
-      "url": "https://www.timesofisrael.com/hezbollah-threatens-to-escalate-protests-as-it-blocks-beirut-roads-for-hours/"
-    },
-    {
-      "name": "Anadolu Agency",
-      "url": "https://aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-as-protests-enter-12th-day/4157115"
-    },
-    {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/01/hezbollah-blocks-roads-in-beirut-after-cabinet-refers-explosives-case-to-lebanons-top-security-court/"
-    },
-    {
-      "name": "This is Beirut",
-      "url": "https://thisisbeirut.com.lb/news/politics/lebanese-cabinet-refers-hezbollah-explosives-case-to-judicial-council"
     }
   ],
   "en": {
-    "headline": "Hezbollah supporters block roads to Lebanon's central bank in Beirut",
-    "dek": "Protesters cut roads to the central bank and the Interior Ministry during rush hour, on the 14th day of rallies over the prosecution of 13 Hezbollah members.",
+    "headline": "Lebanon PM says 150 security personnel hurt as Hezbollah protests spread",
+    "dek": "Supporters raised the Hezbollah flag over the central bank and disrupted a landfill serving Beirut, while Emirates reportedly cancelled extra flights to and from Beirut.",
     "key_points": [
-      "Hezbollah supporters blocked roads to Lebanon's central bank and the Interior Ministry in Beirut on Monday morning, snarling traffic in Hamra.",
-      "The protests oppose the cabinet's referral of an explosives case against 13 Hezbollah members to the Judicial Council, whose rulings cannot be appealed.",
-      "Hezbollah has called another rally for Tuesday outside the Justice Palace in Beirut."
+      "Lebanese Prime Minister Nawaf Salam said 150 soldiers and Internal Security Forces members were injured during the unrest, and refused to reverse government decisions.",
+      "On Monday, protesters raised the Hezbollah flag at Lebanon's central bank, blocked roads and reportedly turned rubbish lorries away from the Costa Brava landfill.",
+      "A Hezbollah MP threatened a larger mobilisation, and security forces put up barbed wire near Beirut's Palace of Justice before a Tuesday sit-in."
     ],
     "what_happened": [
-      "Hezbollah supporters blocked roads in Beirut on Monday, 14 December, extending their protests against the government's decision to prosecute members of the group over a seized shipment of explosives, The National reported. At around 7am Beirut time, dozens of protesters massed outside the central bank's main entrance in west Beirut and hurled metal barricades and rubbish bins into the road, the newspaper said.",
-      "A placard on an entrance gate read \"the bank is closed by order of the Resistance\", according to The National, Arab News and AFP material carried by The Times of Israel. Arab News said some masked protesters stopped staff and pedestrians, and that the group left after more than two hours, when normal operations resumed and a sign reading \"The bank is open by order of the state\" appeared. Central bank governor Karim Souaid said in a television interview that the bank kept operating despite the disruption, Arab News reported.",
-      "Anadolu Agency said demonstrators blocked roads in Hamra, Wardieh, Clemenceau and Burj al-Murr, and closed access routes near the interior, tourism and information ministries, while Internal Security Forces deployed in the area. The National named only the Interior Ministry among the ministries affected. Lebanon's National News Agency said roads in Beirut's southern suburbs were partly blocked, and Arab News reported that protesters turned back rubbish trucks heading for the Costa Brava landfill near Khalde.",
-      "The case dates to 5 October, when security forces seized a truck carrying explosives at a checkpoint in Dahr al-Baydar, east of Beirut, according to Anadolu. Hezbollah acknowledged the shipment was its own and said it was intended for use against Israeli forces in southern Lebanon, Anadolu and This is Beirut reported. Accounts of the amount differ: The National put it at half a tonne or more, Anadolu at about 780 kilograms and This is Beirut at approximately 800 kilograms."
+      "Hezbollah supporters widened their protests in Lebanon on Monday, 14 December, disrupting the central bank, a landfill and roads in Beirut and the Metn, according to Arab News, which described it as the 14th day of the campaign. Levant Time said the disruption had lasted nearly 15 days. Prime Minister Nawaf Salam chaired a regular meeting and a security meeting at the Grand Serail, said 150 soldiers and Internal Security Forces members had been injured since the unrest began, and repeated that the government would not reverse its decisions, Levant Time reported.",
+      "Protesters raised the Hezbollah flag on one of three flagpoles in front of Banque du Liban, alongside a banner reading \"closed by order of the resistance\", and the bank's own flag was later restored, Arab News and Levant Time reported. Levant Time said the protest ended quickly, while Arab News had earlier reported it lasted more than two hours. Banque du Liban Governor Karim Souaid said on television that any action harming institutions such as the central bank, Beirut airport and Beirut port \"affects the interests of all Lebanese\", and urged political forces to keep public institutions out of disputes, Arab News reported.",
+      "Accounts of the wider disruption differ. Arab News said Hezbollah announced the closure of the Costa Brava landfill and that lorries from Beirut, Jezzine and Baabda were turned away, while those from Dahiyeh, Hadath, the Chouf and Aley could unload; Levant Time said the army prevented the closure and reopened the road soon afterwards. Arab News listed road closures at Hamra, Hazmieh, Ouzai and Salim Salam, while Levant Time named Hamra, Kantari and Clemenceau and said trucks of sand were sent to Salim Salam early in the morning.",
+      "MP Elias Hankash told Asharq Al-Awsat that, after seven days without incident in Beirut, protesters moved to the Metn and blocked roads there. One citizen told the newspaper the Ministry of Education in Beirut closed a few hours after opening for fear the protests would reach it; the closure has not been officially confirmed. Supporters blocked roads again in parts of west Beirut on Monday evening, Levant Time said, and on Tuesday morning security forces put up barbed-wire barricades near the Palace of Justice ahead of a Hezbollah sit-in set for 1pm Beirut time, MTV Lebanon reported."
     ],
     "why_it_matters": [
-      "The National reported that Monday's action expanded the campaign: until then, supporters had protested and clashed with security forces every day outside the government headquarters at the Grand Serail, while other state institutions had largely been left alone. A Washington Post headline called it a show of force that paralysed parts of Beirut. The National and Anadolu reported heavy morning congestion, including in Hamra, one of the city's busiest districts.",
-      "The cabinet voted to move the case from the Military Court to the Judicial Council, Lebanon's top state security court, The National reported. President Joseph Aoun signed the referral decree and said, \"We have made our decision, and we will proceed with it without retreat,\" according to The Hawk, while Prime Minister Nawaf Salam said the seriousness of the case justified the move, This is Beirut reported. Hezbollah Secretary-General Naim Qassem has warned that the case threatens the party's \"existence\" and called for it to be withdrawn, Anadolu said."
+      "The campaign has spread to services that affect daily life, including banking, waste collection and traffic. Levant Time said the Costa Brava landfill serves Beirut and nearby areas and that closing it could leave rubbish piling up in the capital, while Souaid pointed to efforts to keep the Lebanese pound stable. For Gulf travellers, Asharq Al-Awsat reported that Emirates cancelled the extra flights it had planned to and from Beirut between 18 December and 4 January; no Emirates statement was found, and the report did not give a reason or say whether regular flights are affected.",
+      "The standoff centres on a judicial referral that Hezbollah opposes. Salam said people may express their views, but not \"at the expense of the rights and freedoms of others\", and praised \"the restraint shown by troops\". Hezbollah MP Hassan Fadlallah threatened an \"even larger\" mobilisation unless the government backs down, and fellow MPs Hussein Hajj Hassan and Ali Mokdad said the confrontation would escalate, Levant Time reported, with all three calling the referral an attempt to \"criminalize the resistance\". Speaking to Asharq Al-Awsat, MP Ibrahim Mneimneh said there was \"no room to go back\" on the government's decisions, while Hankash said Hezbollah should respect cabinet decisions or resign from the government."
     ],
     "whats_next": [
-      "Hezbollah has called for another rally on Tuesday, 15 December, outside the Justice Palace in Beirut, The National reported, noting that the site is near where Hezbollah protests in 2021 turned into street violence that killed seven people. A Times of Israel headline said Hezbollah had threatened to escalate the protests, but it was not clear who made the threat or what was said. Lebanese authorities have so far refused to reverse the referral, according to The National, and no date has been reported for a Judicial Council hearing."
+      "The next test is Tuesday's sit-in outside the Palace of Justice, called after Hezbollah accused the government of \"politicizing the judiciary\", according to an Arab News PK summary; there was no report yet on turnout or whether it passed peacefully. Hezbollah leader Naim Qassem announced the mobilisation in a 5 December speech under the slogan \"To defend our existence\", and no date has been reported for a Judicial Council hearing. Travellers should watch for any confirmation from Emirates on its Beirut schedule between 18 December and 4 January."
     ],
-    "meta_description": "Hezbollah supporters blocked roads to Lebanon's central bank in Beirut on Monday, widening protests over an explosives case sent to the Judicial Council.",
+    "meta_description": "Hezbollah protests spread to Lebanon's central bank, a landfill and the Metn as PM Nawaf Salam says 150 soldiers and security forces have been hurt.",
     "keywords": [
       "Hezbollah protests Beirut",
-      "Lebanon central bank",
-      "Beirut road blockades",
-      "Hezbollah explosives case",
-      "Lebanon Judicial Council",
-      "Lebanon news today",
-      "Hamra Beirut protest"
+      "Lebanon central bank protest",
+      "Emirates Beirut flights cancelled",
+      "Beirut Palace of Justice sit-in",
+      "Costa Brava landfill",
+      "Nawaf Salam",
+      "Lebanon news today"
     ]
   },
   "ar": {
-    "headline": "أنصار حزب الله يقطعون الطرق المؤدية إلى مصرف لبنان في بيروت",
-    "dek": "قطع المحتجون الطرق المؤدية إلى المصرف المركزي ووزارة الداخلية في ساعة الذروة، في اليوم الرابع عشر من تحركات رافضة لملاحقة 13 عنصراً من حزب الله قضائياً.",
+    "headline": "سلام: إصابة 150 عنصراً أمنياً مع اتساع احتجاجات مناصري حزب الله",
+    "dek": "رفع مناصرون علم حزب الله فوق مصرف لبنان وعطّلوا مكباً يخدم بيروت، فيما أفادت تقارير بأن طيران الإمارات ألغت رحلات إضافية من بيروت وإليها.",
     "key_points": [
-      "قطع أنصار حزب الله صباح الاثنين الطرق المؤدية إلى مصرف لبنان ووزارة الداخلية في بيروت، ما تسبب في ازدحام مروري في الحمرا.",
-      "تأتي الاحتجاجات رفضاً لإحالة الحكومة قضية متفجرات بحق 13 عنصراً من الحزب إلى المجلس العدلي، الذي لا تقبل أحكامه الطعن.",
-      "دعا حزب الله إلى تجمع جديد يوم الثلاثاء أمام قصر العدل في بيروت."
+      "قال رئيس الحكومة اللبنانية نواف سلام إن 150 عسكرياً وعنصراً من قوى الأمن الداخلي أُصيبوا خلال الاضطرابات، رافضاً التراجع عن قرارات الحكومة.",
+      "رفع محتجون يوم الاثنين علم حزب الله أمام مصرف لبنان، وقطعوا طرقات، وأفادت تقارير بأنهم ردّوا شاحنات النفايات عن مكب الكوستا برافا.",
+      "هدّد نائب من حزب الله بتحرك أوسع، ونصبت القوى الأمنية أسلاكاً شائكة قرب قصر العدل في بيروت قبل اعتصام يوم الثلاثاء."
     ],
     "what_happened": [
-      "قطع أنصار حزب الله طرقاً في بيروت يوم الاثنين 14 ديسمبر، في توسيع لاحتجاجاتهم على قرار الحكومة ملاحقة عناصر من الحزب قضائياً على خلفية شحنة متفجرات مضبوطة، بحسب صحيفة ذا ناشونال. وأفادت الصحيفة بأن عشرات المحتجين احتشدوا نحو الساعة 7 صباحاً بتوقيت بيروت أمام المدخل الرئيسي للمصرف المركزي في غرب العاصمة، وألقوا حواجز معدنية وحاويات نفايات في الطريق.",
-      "ووفقاً لذا ناشونال وعرب نيوز ومواد لوكالة فرانس برس نشرها موقع تايمز أوف إسرائيل، عُلّقت على إحدى بوابات المدخل لافتة كُتب عليها \"المصرف مقفل بأمر من المقاومة\". وذكرت عرب نيوز أن بعض المحتجين الملثمين أوقفوا موظفين ومارة، وأن المجموعة غادرت بعد أكثر من ساعتين، حين استؤنف العمل بشكل طبيعي وظهرت لافتة تقول \"المصرف مفتوح بأمر من الدولة\". ونقلت عرب نيوز عن حاكم مصرف لبنان كريم سعيد قوله في مقابلة تلفزيونية إن المصرف واصل عمله رغم الإرباك.",
-      "وقالت وكالة الأناضول إن المتظاهرين قطعوا طرقاً في الحمرا والوردية وكليمنصو وبرج المر، وأغلقوا منافذ قريبة من وزارات الداخلية والسياحة والإعلام، فيما انتشرت قوى الأمن الداخلي في المنطقة، بينما لم تذكر ذا ناشونال من الوزارات المتأثرة سوى وزارة الداخلية. وأفادت الوكالة الوطنية للإعلام بأن طرقاً في الضاحية الجنوبية لبيروت قُطعت جزئياً، وذكرت عرب نيوز أن المحتجين أعادوا شاحنات نفايات كانت متجهة إلى مطمر كوستا برافا قرب خلدة.",
-      "وتعود القضية إلى 5 أكتوبر، حين ضبطت القوى الأمنية شاحنة محملة بالمتفجرات عند حاجز في ضهر البيدر شرق بيروت، بحسب الأناضول. وأقر حزب الله بأن الشحنة تعود إليه، وقال إنها كانت مخصصة للاستخدام ضد القوات الإسرائيلية في جنوب لبنان، وفق الأناضول وموقع This is Beirut. وتتباين الروايات بشأن الكمية: إذ قدّرتها ذا ناشونال بنصف طن أو أكثر، والأناضول بنحو 780 كيلوغراماً، وThis is Beirut بنحو 800 كيلوغرام."
+      "وسّع مناصرو حزب الله احتجاجاتهم في لبنان يوم الاثنين 14 ديسمبر، فعطّلوا العمل في محيط مصرف لبنان ومكب للنفايات وطرقات في بيروت والمتن، بحسب صحيفة عرب نيوز التي وصفته باليوم الرابع عشر من التحرك، فيما ذكر موقع ليفانت تايم أن التعطيل استمر نحو 15 يوماً. وترأس رئيس الحكومة نواف سلام اجتماعاً دورياً وآخر أمنياً في السراي الحكومي، وأعلن أن 150 عسكرياً وعنصراً من قوى الأمن الداخلي أُصيبوا منذ بدء الاضطرابات، مؤكداً أن الحكومة لن تتراجع عن قراراتها، وفق ليفانت تايم.",
+      "ورفع المحتجون علم حزب الله على إحدى ساريات الأعلام الثلاث أمام مصرف لبنان، إلى جانب لافتة كُتب عليها \"مغلق بأمر من المقاومة\"، قبل أن يُعاد رفع علم المصرف لاحقاً، بحسب عرب نيوز وليفانت تايم. وذكر ليفانت تايم أن الاحتجاج انتهى سريعاً، في حين أفادت عرب نيوز في وقت سابق بأنه استمر أكثر من ساعتين. وقال حاكم مصرف لبنان كريم سعيد في مقابلة تلفزيونية إن أي عمل يمس مؤسسات مثل المصرف المركزي ومطار بيروت ومرفأ بيروت \"يطال مصالح جميع اللبنانيين\"، داعياً القوى السياسية إلى إبعاد المؤسسات العامة عن الخلافات، وفق عرب نيوز.",
+      "وتباينت الروايات حول نطاق التعطيل؛ إذ ذكرت عرب نيوز أن حزب الله أعلن إقفال مكب الكوستا برافا، وأن الشاحنات القادمة من بيروت وجزين وبعبدا رُدّت، بينما سُمح لشاحنات الضاحية والحدث والشوف وعاليه بالتفريغ، في حين أفاد ليفانت تايم بأن الجيش منع الإقفال وأعاد فتح الطريق بعد وقت قصير. وأوردت عرب نيوز قطع طرقات في الحمرا والحازمية والأوزاعي وسليم سلام، بينما ذكر ليفانت تايم الحمرا والقنطاري وكليمنصو، مشيراً إلى إرسال شاحنات رمل إلى سليم سلام في الصباح الباكر.",
+      "وقال النائب إلياس حنكش لصحيفة الشرق الأوسط إن المحتجين انتقلوا إلى المتن وقطعوا طرقاته بعد سبعة أيام من دون حوادث في بيروت. وأفاد أحد المواطنين للصحيفة بأن وزارة التربية في بيروت أغلقت أبوابها بعد ساعات من فتحها خشية وصول الاحتجاجات إليها، من دون تأكيد رسمي لذلك. وعاد المناصرون إلى قطع الطرقات في أجزاء من بيروت الغربية مساء الاثنين، بحسب ليفانت تايم، وصباح الثلاثاء نصبت القوى الأمنية حواجز من الأسلاك الشائكة قرب قصر العدل قبل اعتصام دعا إليه حزب الله عند الساعة 1 ظهراً بتوقيت بيروت، وفق قناة إم تي في اللبنانية."
     ],
     "why_it_matters": [
-      "أفادت ذا ناشونال بأن تحرك الاثنين وسّع نطاق الحملة، إذ كان الأنصار حتى ذلك الحين يحتجون ويشتبكون يومياً مع القوى الأمنية أمام مقر الحكومة في السراي الكبير، فيما بقيت مؤسسات الدولة الأخرى بمنأى عنها إلى حد كبير. ووصف عنوان في صحيفة واشنطن بوست التحرك بأنه استعراض للقوة شلّ أجزاء من بيروت. وأفادت ذا ناشونال والأناضول بازدحام صباحي كثيف، بما في ذلك في الحمرا، أحد أكثر أحياء المدينة حركة.",
-      "وكان مجلس الوزراء قد صوّت على نقل القضية من المحكمة العسكرية إلى المجلس العدلي، أعلى محكمة لبنانية تنظر في قضايا أمن الدولة، بحسب ذا ناشونال. ووقّع رئيس الجمهورية جوزاف عون مرسوم الإحالة وقال: \"اتخذنا قرارنا وسنمضي فيه دون تراجع\"، وفق موقع The Hawk، فيما قال رئيس الحكومة نواف سلام إن خطورة القضية تبرر هذه الخطوة، بحسب This is Beirut. وحذّر الأمين العام لحزب الله نعيم قاسم من أن القضية تهدد \"وجود\" الحزب، مطالباً بسحبها، وفق الأناضول."
+      "امتد التحرك إلى خدمات تمس الحياة اليومية، من المصارف إلى جمع النفايات وحركة السير. وذكر ليفانت تايم أن مكب الكوستا برافا يخدم بيروت والمناطق المجاورة وأن إقفاله قد يؤدي إلى تكدّس النفايات في العاصمة، فيما أشار سعيد إلى الجهود المبذولة للحفاظ على استقرار الليرة اللبنانية. وبالنسبة إلى المسافرين من الخليج، أفادت صحيفة الشرق الأوسط بأن طيران الإمارات ألغت الرحلات الإضافية التي كانت مقررة من بيروت وإليها بين 18 ديسمبر و4 يناير، ولم يُعثر على بيان من الشركة، كما لم يذكر التقرير السبب أو ما إذا كانت الرحلات المنتظمة ستتأثر.",
+      "ويتمحور الخلاف حول إحالة قضائية يعارضها حزب الله. وقال سلام إن للناس حق التعبير عن آرائهم، ولكن ليس \"على حساب حقوق الآخرين وحرياتهم\"، مشيداً بـ\"ضبط النفس الذي أبداه الجنود\". وهدّد النائب عن حزب الله حسن فضل الله بتحرك \"أكبر\" ما لم تتراجع الحكومة، فيما قال زميلاه حسين الحاج حسن وعلي المقداد إن المواجهة ستتصاعد، بحسب ليفانت تايم، ووصف الثلاثة الإحالة بأنها محاولة \"لتجريم المقاومة\". وقال النائب إبراهيم منيمنة للشرق الأوسط إنه \"لا مجال للتراجع\" عن قرارات الحكومة، بينما رأى حنكش أن على حزب الله احترام قرارات مجلس الوزراء أو الاستقالة من الحكومة."
     ],
     "whats_next": [
-      "دعا حزب الله إلى تجمع جديد يوم الثلاثاء 15 ديسمبر أمام قصر العدل في بيروت، بحسب ذا ناشونال، التي أشارت إلى أن الموقع قريب من المكان الذي تحولت فيه احتجاجات للحزب عام 2021 إلى أعمال عنف في الشارع أودت بحياة سبعة أشخاص. وذكر عنوان في تايمز أوف إسرائيل أن الحزب هدد بتصعيد الاحتجاجات، من دون أن يتضح من أطلق التهديد أو مضمونه. ورفضت السلطات اللبنانية حتى الآن التراجع عن الإحالة، وفق ذا ناشونال، ولم يُعلن أي موعد لجلسة أمام المجلس العدلي."
+      "يتمثل الاختبار المقبل في اعتصام الثلاثاء أمام قصر العدل، الذي دُعي إليه بعد اتهام حزب الله الحكومة بـ\"تسييس القضاء\"، بحسب ملخص نشرته عرب نيوز باكستان، ولم ترد بعد أي تقارير عن حجم المشاركة أو ما إذا مرّ بسلام. وكان الأمين العام لحزب الله نعيم قاسم قد أعلن التعبئة في خطاب ألقاه في 5 ديسمبر تحت شعار \"دفاعاً عن وجودنا\"، ولم يُعلن أي موعد لجلسة أمام المجلس العدلي. وينبغي للمسافرين متابعة أي تأكيد من طيران الإمارات بشأن جدول رحلاتها إلى بيروت بين 18 ديسمبر و4 يناير."
     ],
-    "meta_description": "أنصار حزب الله يقطعون الطرق المؤدية إلى مصرف لبنان في بيروت، موسّعين احتجاجاتهم على إحالة قضية متفجرات تخص 13 عنصراً إلى المجلس العدلي.",
+    "meta_description": "اتسعت احتجاجات مناصري حزب الله في لبنان لتطال مصرف لبنان ومكب الكوستا برافا والمتن، ورئيس الحكومة نواف سلام يعلن إصابة 150 عسكرياً وعنصراً أمنياً.",
     "keywords": [
       "احتجاجات حزب الله بيروت",
-      "مصرف لبنان",
-      "قطع طرق بيروت",
-      "قضية متفجرات حزب الله",
-      "المجلس العدلي لبنان",
-      "أخبار لبنان اليوم",
-      "احتجاج الحمرا بيروت"
+      "مصرف لبنان علم حزب الله",
+      "طيران الإمارات إلغاء رحلات بيروت",
+      "اعتصام قصر العدل بيروت",
+      "مكب الكوستا برافا",
+      "نواف سلام",
+      "أخبار لبنان اليوم"
     ]
   },
   "social": {
-    "x": "Hezbollah supporters blocked roads to Lebanon's central bank and ministries in Beirut's Hamra district on day 14 of protests over the prosecution of 13 members in an explosives case. #Lebanon #Beirut",
-    "telegram": "🚧 Hezbollah supporters blocked roads around Lebanon's central bank in Beirut on Monday.\nThe protests target the referral of an explosives case against 13 members to the Judicial Council.\nAnother rally is called for Tuesday at the Justice Palace.",
-    "facebook": "Hezbollah supporters blocked roads around Lebanon's central bank and several ministries in Beirut on Monday, the 14th day of protests. They oppose the government's decision to send an explosives case against 13 members to the Judicial Council, whose rulings cannot be appealed. The bank's governor said operations continued despite the disruption.",
-    "instagram": "Beirut's Hamra district brought to a standstill.\nHezbollah supporters blocked roads to Lebanon's central bank on Monday.\nThey oppose the prosecution of 13 members over seized explosives.\nAnother rally is called for Tuesday at the Justice Palace.\nFull story: link in bio\n#Lebanon #Beirut #Hezbollah #MiddleEast #WorldNews",
-    "linkedin": "Protests by Hezbollah supporters reached Lebanon's central bank on Monday, as roads around the bank and several ministries in Beirut's Hamra district were blocked during the morning rush hour. Governor Karim Souaid said the bank kept operating despite the disruption, according to Arab News. The protests oppose the cabinet's referral of an explosives case against 13 Hezbollah members to the Judicial Council, a move backed by President Joseph Aoun and Prime Minister Nawaf Salam. The standoff is a test of state authority in Lebanon, with another rally called for Tuesday.",
-    "whatsapp": "Hezbollah supporters block roads to Lebanon's central bank in Beirut. The protests over an explosives case are widening beyond the government headquarters."
+    "x": "Lebanon's PM says 150 soldiers and security personnel have been hurt as Hezbollah protests spread to the central bank, a landfill and the Metn. Emirates reportedly cancels extra Beirut flights. #Lebanon #Beirut",
+    "telegram": "🇱🇧 Hezbollah protests spread to Lebanon's central bank, a landfill and the Metn.\nPM Nawaf Salam says 150 security personnel hurt and refuses to back down.\nEmirates reportedly cancels extra Beirut flights for 18 Dec–4 Jan.",
+    "facebook": "Hezbollah supporters raised the group's flag at Lebanon's central bank and disrupted a Beirut landfill as protests entered a third week. Prime Minister Nawaf Salam said 150 soldiers and security personnel have been injured and the government will not reverse its decisions. Emirates has reportedly cancelled extra holiday flights to and from Beirut.",
+    "instagram": "Hezbollah protests are spreading across Lebanon.\nProtesters raised the Hezbollah flag at the central bank in Beirut.\nPM Nawaf Salam says 150 soldiers and security personnel have been hurt.\nEmirates reportedly cancelled extra Beirut flights for 18 Dec to 4 Jan.\nFull story: link in bio\n#Lebanon #Beirut #Hezbollah #Emirates #MiddleEast",
+    "linkedin": "Protests by Hezbollah supporters in Lebanon have moved from government headquarters to core institutions, including the central bank, where the governor warned that disruption affects all Lebanese and stressed efforts to keep the pound stable. Prime Minister Nawaf Salam says 150 security personnel have been injured and the government will not reverse its referral of an explosives case to the Judicial Council. Asharq Al-Awsat reports that Emirates has cancelled extra holiday flights to and from Beirut, though the airline has not issued a statement.",
+    "whatsapp": "Hezbollah protests spread to Lebanon's central bank and a Beirut landfill; PM says 150 security personnel hurt.\nEmirates reportedly cancelled extra Beirut flights for 18 Dec to 4 Jan, so holiday travellers should check bookings."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Meta description was empty; it must be 140 to 155 characters and include the main keyword.; The 'Why it matters' section said 'near-daily protests'. The National says supporters protested and clashed with security forces every day at the Grand Serail.; The Hamra rush-hour disruption was stated as fact without attribution. It is now attributed to The National and Anadolu.; The explosives amount appeared as an unattributed range ('Reports put the amount...'). This is a listed conflict, so each figure is now attributed to its source.; Hezbollah's acknowledgement of the shipment and the 5 October seizure were not attributed. They are now credited to Anadolu and This is Beirut.; President Aoun's quote was unattributed (source: The Hawk), as was PM Salam's statement (source: This is Beirut). Both are now attributed.; 'According to Anadolu' was placed ambiguously, so it could be read as covering the Aoun and Salam claims as well.; 'The dispute pits Hezbollah against Lebanon's top leadership' was unattributed interpretation and has been removed.; The escalation threat was credited to 'The Times of Israel, carrying AFP material'. The fact sheet supports only the Times of Israel headline, and who made the threat is unknown. This is now stated precisely.; Key point 1 and the dek said 'several ministries' and 'ministries in Hamra' as fact. The sources conflict on which ministries were affected and do not place them in Hamra, so the summary now uses the Interior Ministry, which all sources name.; 'Cut access to the central bank' in the dek could imply the bank shut. The governor said it kept operating, so the dek now says roads were cut.; The first paragraph reproduced more than 8 consecutive words of fact-sheet/source phrasing ('Dozens gathered at the main entrance of the central bank in west Beirut at about 7am'). It has been rephrased.; The key points mention the cabinet's referral, but the body never stated that the cabinet voted or that the case moved from the Military Court. This has been added with attribution. The 1 December date is the fact sheet's inference, so it was omitted."
+    "notes": "Why it matters: 'referral of an explosives case against 13 Hezbollah members to the Judicial Council, whose rulings cannot be appealed' is not in the fact sheet. The explosives case, the figure 13 and the no-appeal claim are all unsupported. Replaced with a sourced description of the judicial referral and the absence of a hearing date.; Why it matters: 'moved from government headquarters' is not in the fact sheet. Removed.; What happened: 'a major landfill' adds an unsupported adjective. Removed 'major'.; What happened: Salam is described as chairing a 'regular cabinet meeting', but the fact sheet only says 'one regular and one on security' meetings at the Grand Serail. Removed 'cabinet'.; Dek: 'holiday flights' is an inference. The fact sheet only says extra flights between 18 December and 4 January. Removed 'holiday'.; Dek: 'a Beirut landfill' is not supported. The fact sheet says Costa Brava serves Beirut and surrounding areas, not that it is in Beirut. Changed to 'a landfill serving Beirut'.; Key point 1: was 25 words, but the rule is under 25. Shortened.; Key point 3: 'Hezbollah MPs threatened a larger mobilisation' overstates. Only Fadlallah threatened an 'even larger' mobilisation; the other two MPs said the confrontation would escalate. Reworded.; Why it matters: 'Mneimneh and Hankash told Asharq Al-Awsat the government should not retreat' attributes a view to Hankash that the fact sheet does not give him. Mneimneh said there was 'no room to go back'; Hankash said Hezbollah should respect decisions or resign. Separated and reworded.; Souaid lacked a full title on first mention. Changed to 'Banque du Liban Governor Karim Souaid'.; Levant Time's Costa Brava wording ('the army stopped the plan and quickly reopened the road') closely tracked the source phrasing. Rephrased.; Education Ministry line: 'a claim the ministry has not confirmed' implies the ministry was asked. Changed to 'the closure has not been officially confirmed'."
   },
   "breaking": false,
   "status": "published"

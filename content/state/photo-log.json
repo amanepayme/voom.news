@@ -1,5 +1,208 @@
 [
   {
+    "at": "2026-12-15T10:38:02.806Z",
+    "slug": "putin-tells-g20-russia-is-open-to-peace-as-european-leaders-blame-moscow",
+    "queries": [
+      "Kremlin Moscow",
+      "Red Square",
+      "video conference"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Red Square - Moscow 2024.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-15T10:37:06.341Z",
+    "slug": "trump-signs-india-trade-deal-he-values-at-500bn-tariffs-still-pending",
+    "queries": [
+      "White House",
+      "New Delhi",
+      "cargo containers"
+    ],
+    "found": {
+      "wikimedia": 10,
+      "openverse": 3
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"Free cargo container ship image\" (CC0)"
+  },
+  {
+    "at": "2026-12-15T10:36:26.302Z",
+    "slug": "uae-central-bank-lifts-rate-to-4-15-what-it-means-for-dubai-mortgages",
+    "queries": [
+      "UAE Central Bank",
+      "Dubai Marina apartments",
+      "house keys",
+      "UAE Central",
+      "Dubai Marina"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "Photo Editor chose none of 7: The two photos tied to the UAE Central Bank show past governors or officials in unrelated meetings years ago, which would mislead readers, and the others are maps, diagrams or unrelated scenes with no link to interest rates or Dubai mortgages."
+  },
+  {
+    "at": "2026-12-15T10:35:41.389Z",
+    "slug": "pave-bank-gets-in-principle-approval-for-abu-dhabi-branch-in-adgm",
+    "queries": [
+      "Al Maryah Island",
+      "Abu Dhabi",
+      "bank building"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Al Mariah Island- Abudhabi.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-15T10:33:26.537Z",
+    "slug": "abu-dhabi-begins-home-visits-to-about-2-000-families-for-childhood-index",
+    "queries": [
+      "UAE University",
+      "Abu Dhabi skyline",
+      "children playing"
+    ],
+    "found": {
+      "wikimedia": 17
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-15T10:32:15.164Z",
+    "slug": "pave-bank-gets-in-principle-approval-for-abu-dhabi-branch-in-adgm",
+    "queries": [
+      "Abu Dhabi Global Market",
+      "Abu Dhabi skyline",
+      "bank office"
+    ],
+    "found": {
+      "wikimedia": 4
+    },
+    "errors": [],
+    "previews_ok": 4,
+    "result": "Photo Editor chose none of 4: The options are two maps, which the rules exclude, and two photos of a private individual at a North Pole marathon, none of which relate to Pave Bank, ADGM or Abu Dhabi."
+  },
+  {
+    "at": "2026-12-15T10:30:54.095Z",
+    "slug": "uae-central-bank-and-abu-dhabi-pension-fund-to-link-it-systems",
+    "queries": [
+      "UAE Central Bank",
+      "Abu Dhabi skyline",
+      "server room"
+    ],
+    "found": {
+      "wikimedia": 3,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 4,
+    "result": "chose openverse \"Free computer server room image\" (CC0)"
+  },
+  {
+    "at": "2026-12-15T10:30:34.485Z",
+    "slug": "trump-says-turkey-will-get-f-35-jets-after-deal-to-give-up-russian-s-400s",
+    "queries": [
+      "F-35 fighter jet",
+      "Ankara",
+      "missile defence system"
+    ],
+    "found": {
+      "wikimedia": 7,
+      "openverse": 5
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Lockheed-Martin Lightning II ‘ZM137’ (35558725496).jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-15T10:30:11.754Z",
+    "slug": "uae-central-bank-lifts-rate-to-4-15-what-it-means-for-dubai-mortgages",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-15T10:28:46.027Z",
+    "slug": "dubai-s-top-court-upholds-joint-custody-in-muslim-family-dispute",
+    "queries": [
+      "Dubai Courts",
+      "Dubai skyline",
+      "gavel"
+    ],
+    "found": {
+      "wikimedia": 20
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-15T10:28:07.679Z",
+    "slug": "trump-signs-india-trade-deal-he-values-at-500bn-tariffs-still-pending",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-15T10:27:39.585Z",
+    "slug": "india-coal-mine-blast-kills-two-traps-more-than-50-in-west-bengal",
+    "queries": [
+      "Asansol",
+      "West Bengal",
+      "coal mine"
+    ],
+    "found": {
+      "wikimedia": 19
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Asansol Stadium located at Asansol 10.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-15T10:26:14.447Z",
+    "slug": "putin-tells-g20-russia-is-open-to-peace-as-european-leaders-blame-moscow",
+    "queries": [
+      "Trump National Doral",
+      "Miami skyline",
+      "world flags"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "Photo Editor chose none of 8: All the photos show Doral or Miami, and the story never names a G20 venue, so using any of them would suggest a location the sources do not confirm and would not illustrate Putin, the G20 or the war."
+  },
+  {
+    "at": "2026-12-15T10:24:53.305Z",
+    "slug": "ajman-public-transport-to-go-cashless-from-january-15-2027",
+    "queries": [
+      "Ajman bus",
+      "Ajman skyline",
+      "contactless payment"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Betaalpas en logo contactloos betalen - 8966256167.jpg\" (CC BY-SA 2.0)"
+  },
+  {
     "at": "2026-12-15T03:06:05.790Z",
     "slug": "iran-says-five-tankers-hit-mines-in-hormuz-as-us-rejects-the-claim",
     "queries": [
