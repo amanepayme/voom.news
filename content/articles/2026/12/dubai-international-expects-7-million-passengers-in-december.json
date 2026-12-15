@@ -27,14 +27,38 @@
     "AE"
   ],
   "published_at": "2026-12-14T08:22:57.874Z",
-  "updated_at": "2026-12-15T10:25:17.678Z",
+  "updated_at": "2026-12-15T20:04:27.238Z",
   "updates": [
     {
       "at": "2026-12-15T10:25:17.678Z",
       "note": "The story now leads with Khaleej Times reporting on 15 December that one tour operator's late-December inbound bookings are up 25 to 30 per cent, plus hotel demand comments, with the earlier DXB forecast moved lower."
+    },
+    {
+      "at": "2026-12-15T20:04:27.238Z",
+      "note": "The story now leads on Emirates' updated December advisory telling passengers to arrive at DXB four hours early, replacing the earlier focus on tour and hotel bookings."
     }
   ],
   "sources": [
+    {
+      "name": "Gulf Business",
+      "url": "https://gulfbusiness.com/en/2026/travel/flying-out-of-dubai-this-december-emirates-issues-travel-advisory-as-holiday-passenger-surge-builds/"
+    },
+    {
+      "name": "Arabian Business",
+      "url": "https://www.arabianbusiness.com/business/transport/emirates-christmas-travel-tips"
+    },
+    {
+      "name": "Time Out Dubai",
+      "url": "https://www.timeoutdubai.com/news/emirates-travel-advice-december-2026"
+    },
+    {
+      "name": "FTN News",
+      "url": "https://ftnnews.com/travel-news/aviation/emirates-advises-dubai-passengers-to-arrive-four-hours-early-in-december/"
+    },
+    {
+      "name": "Rus Tourism News",
+      "url": "https://www.rustourismnews.com/2026/12/09/emirates-tells-december-travelers-to-arrive-at-dubai-airport-four-hours-before-departure/"
+    },
     {
       "name": "Khaleej Times",
       "url": "https://www.khaleejtimes.com/business/dubai-christmas-nye-rush-more-people-flying-in-than-out-as-tour-bookings-jump-30"
@@ -46,103 +70,83 @@
     {
       "name": "WAM (Emirates News Agency)",
       "url": "https://www.wam.ae/en/article/c3ojsy2-dxb-prepares-welcome-million-travellers-during"
-    },
-    {
-      "name": "Gulf Business",
-      "url": "https://gulfbusiness.com/en/2026/transport/dubai-international-airport-expects-7-million-passengers-in-december/"
-    },
-    {
-      "name": "Gulf News",
-      "url": "https://gulfnews.com/business/aviation/dubai-airports-issues-december-travel-alert-as-7-million-passengers-expected-at-dxb-1.500778174"
-    },
-    {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/10/dubai-airport-expects-seven-million-passengers-this-month-in-christmas-holiday-rush/"
-    },
-    {
-      "name": "Khaleej Times via MENAFN",
-      "url": "https://menafn.com/1112092848/Flying-From-Dubai-Airport-This-Month-DXB-Expects-7-Million-Passengers-In-December"
-    },
-    {
-      "name": "Travel World Directory",
-      "url": "https://travelworldonline.in/dubai-international-expects-7-million-passengers-in-december/"
     }
   ],
   "en": {
-    "headline": "Dubai holiday tour bookings up 25 to 30 per cent, operator says",
-    "dek": "Tripventura's chief executive says the rise covers inbound tours and activities, as Dubai Airports expects more passengers to fly into DXB than out in late December.",
+    "headline": "Emirates tells Dubai passengers to arrive four hours early this December",
+    "dek": "The airline's updated holiday advisory also asks travellers to reach the gate 60 minutes before departure, as it forecasts more than 1.8 million departing passengers this month.",
     "key_points": [
-      "Inbound tour and activity bookings for late December are up 25 to 30 per cent on last year, according to Tripventura's chief executive.",
-      "Dubai Airports expects more passengers to fly into Dubai than out in the last two weeks of December, with the gap widening.",
-      "Desert safaris, Marina dhow cruise dinners, water sports and Abu Dhabi sightseeing tours are the most requested experiences, the operator said."
+      "Emirates is advising passengers to reach Dubai International at least four hours before departure during the December holiday peak.",
+      "Emirates said travellers should be at the boarding gate at least 60 minutes before departure, as security and immigration queues may be longer.",
+      "Emirates expects more than 1.8 million departures and 1.9 million arrivals in December, with weekends especially busy, according to several outlets."
     ],
     "what_happened": [
-      "Bookings for inbound tours and activities in Dubai over the last two weeks of December are running 25 to 30 per cent above last year, Adil Tanrıverdi, chief executive of tour company Tripventura, told Khaleej Times in a report published on Tuesday, 15 December 2026. The figure comes from a single operator and covers tours and activities only, not the wider market. Khaleej Times headlined the rise as 30 per cent, while the article quotes Tanrıverdi as giving a 25 to 30 per cent range.",
-      "Tanrıverdi said growth is being led by visitors from Europe, Russia, China and the CIS markets, with freezing weather in Europe and Russia one reason tourists are choosing Dubai. \"Dubai's unbeatable winter sunshine, expanded global flight connectivity and hassle-free visa policies are the biggest catalysts,\" he said, also pointing to the city's safe, festive atmosphere, the Dubai Shopping Festival and its entertainment. He said tourists are booking excursions weeks in advance to avoid sell-outs between 19 December and 2 January, and that many international business visitors who arrived in early December are staying longer and flying their families in for New Year.",
-      "Hoteliers are seeing similar patterns, according to Ayman Ashor, general manager of Al Bandar Rotana and Al Bandar Arjaan by Rotana. He said demand is strongest towards New Year's Eve, with growing interest in premium rooms, suites with private plunge pools and waterfront dining. \"Dubai is no longer simply competing with other winter sun destinations. It is competing with the world's most celebrated destinations for experiences, lifestyle and special occasions,\" Ashor told Khaleej Times.",
-      "The trade comments follow Dubai Airports' forecast that Dubai International (DXB) will handle 7 million passengers in December, with Saturday 19 December the busiest day at 262,000 passengers. Direct traffic is expected to make up as much as 58 per cent of the total, with arrivals at 51 per cent of direct traffic and departures at 49 per cent, and more people are expected to fly in than out over the last two weeks of the year, according to Khaleej Times."
+      "Emirates has updated its December travel advisory for passengers leaving Dubai, Gulf Business reported on 15 December 2026. The airline is asking them to arrive at Dubai International (DXB) at least four hours before their flight and to be at the boarding gate no later than 60 minutes before departure. It said queues at security and immigration may be longer than normal and that reaching gates could take more time.",
+      "The four-hour advice was first reported around 8 to 10 December by outlets including Arabian Business, FTN News, Time Out Dubai and Rus Tourism News, and Gulf Business said the advisory was last updated on 15 December. Rus Tourism News described the guidance as seasonal rather than a new permanent check-in deadline. According to Rus Tourism News, Emirates expects more than 1.8 million departing and 1.9 million arriving passengers in December, about 3.7 million journeys in total, and Time Out Dubai and FTN News reported the same departure and arrival figures.",
+      "Emirates also said roads around the airport are expected to be busier and advised passengers to allow extra time, Gulf Business reported, while FTN News pointed to higher demand for parking. Dubai Metro connects directly to Terminal 3 and runs from 5am to 1am during the period, according to Gulf Business and Time Out Dubai.",
+      "Gulf Business also reported that Emirates has opened a new Business Class lounge on Concourse C, which Premium Economy and Economy passengers can pay to use. Separately, in an update dated 11 December, Emirates said drones and their core components are banned from both checked and cabin baggage on flights to Beijing, and that such items may be confiscated or lead to penalties, according to Gulf Business."
     ],
     "why_it_matters": [
-      "For visitors heading to Dubai over Christmas and New Year, Tanrıverdi said tourists are already booking excursions weeks ahead to avoid sell-outs between 19 December and 2 January. Desert safaris, dhow cruise dinners along Dubai Marina, jet car and jet ski outings and Abu Dhabi sightseeing tours are in highest demand, he said. Ashor said travellers are increasingly choosing to spend on experiences rather than possessions, and that Dubai is becoming a destination people return to. Khaleej Times also reported that more UAE residents are staying in Dubai for the celebrations rather than travelling abroad, which widens the gap between arrivals and departures, though the newspaper did not cite a source or figure for this.",
-      "The holiday forecast follows a fall in traffic earlier in the year. DXB handled 50.4 million passengers from January to September 2026, down 28.1 per cent year on year, according to Khaleej Times, after a record 95.2 million in 2025. Airlines that have resumed flights to DXB include British Airways, Air France, Lufthansa, Eurowings, Royal Air Maroc, SunExpress and Philippine Airlines, the newspaper reported."
+      "For residents and visitors flying out over the holidays, the advice means planning journeys to the airport earlier and using options that reduce time spent at DXB. According to Gulf Business, online check-in on emirates.com or the app opens 48 hours before departure, and bags can be dropped at DXB 24 hours ahead, or 12 hours ahead for US flights; Arabian Business and FTN News said early bag drop is free. Emirates City Check-in in Ajman is open 24 hours, and the City Check-in and Travel Store at ICD Brookfield Place in DIFC is open daily from 8am to 10pm, Gulf Business said, with Time Out Dubai reporting that passengers can check in there between 24 and four hours before departure.",
+      "Families have dedicated check-in desks in Economy Class area 2, according to Gulf Business. Under Home Check-in, an agent weighs, tags and collects luggage from home, FTN News said, and Time Out Dubai said it must be booked at least 24 hours ahead. Gulf Business says the service is free for First Class only, while Arabian Business and Time Out Dubai say Skywards Platinum members also get it free. Gulf Business reported that passengers should check passport validity and visa rules and arrange any assisted-travel support in advance. They should also update contact details in Manage Your Booking to receive alerts, and Skywards members can register for biometric services in the app or at check-in. Emirates' figures cover only its own passengers and are separate from Dubai Airports' forecast of 7 million passengers across DXB in December."
     ],
     "whats_next": [
-      "The first test is Saturday 19 December, forecast as DXB's busiest day of the month, followed by peak hotel demand around New Year's Eve. Dubai Airports chief executive Paul Griffiths has said the operator expects more than 70 million passengers in 2026, according to Khaleej Times. Watch for any official figures from Dubai Airports or Dubai's Department of Economy and Tourism on hotel occupancy and visitor numbers, and for advice on the early-January return rush."
+      "Dubai Airports has forecast 19 December as DXB's busiest day overall, though the sources do not say which dates will see the most departures. FTN News and Rus Tourism News reported that Emirates expects weekends to be especially busy. Passengers should check Emirates' travel-updates page for further changes before flying. Voom has not been able to confirm whether other airlines at DXB, or airports in Abu Dhabi and Sharjah, have issued similar advice."
     ],
-    "meta_description": "Dubai tour bookings up 25 to 30 per cent for Christmas and New Year, one operator says, as DXB expects more arrivals than departures in late December.",
+    "meta_description": "Emirates travel advisory: arrive at Dubai International four hours early this December, be at the gate 60 minutes before, and use online or city check-in.",
     "keywords": [
-      "Dubai New Year 2027 tourism",
-      "Dubai Christmas holidays tours",
-      "Dubai tour bookings December",
-      "DXB arrivals December",
-      "Dubai New Year's Eve hotels",
-      "Dubai desert safari booking",
-      "Dubai Shopping Festival visitors"
+      "Emirates travel advisory December",
+      "Dubai airport four hours early",
+      "DXB Terminal 3 check-in",
+      "Emirates city check-in DIFC",
+      "Emirates home check-in",
+      "Dubai airport holiday rush",
+      "Emirates drone ban Beijing"
     ]
   },
   "ar": {
-    "headline": "ارتفاع حجوزات الجولات السياحية في دبي خلال العطلات بنسبة 25 إلى 30%",
-    "dek": "الرئيس التنفيذي لشركة \"تريبفنتورا\" يؤكد أن الارتفاع يشمل الجولات والأنشطة للقادمين، فيما تتوقع مطارات دبي أن يفوق عدد القادمين إلى DXB المغادرين أواخر ديسمبر.",
+    "headline": "طيران الإمارات تدعو مسافري دبي للحضور قبل 4 ساعات خلال ديسمبر",
+    "dek": "وتطلب الناقلة في إرشاداتها المحدّثة لموسم الأعياد الوصول إلى بوابة الصعود قبل 60 دقيقة من الإقلاع، متوقعة أكثر من 1.8 مليون مسافر مغادر هذا الشهر.",
     "key_points": [
-      "ارتفعت حجوزات الجولات والأنشطة للقادمين خلال أواخر ديسمبر بنسبة 25 إلى 30% مقارنة بالعام الماضي، بحسب الرئيس التنفيذي لشركة \"تريبفنتورا\".",
-      "تتوقع مطارات دبي أن يتجاوز عدد القادمين إلى دبي عدد المغادرين في آخر أسبوعين من ديسمبر، مع اتساع الفارق بينهما.",
-      "تتصدر رحلات السفاري الصحراوية وعشاء الداو في المارينا والرياضات المائية وجولات أبوظبي قائمة التجارب الأكثر طلباً، وفق الشركة."
+      "تنصح طيران الإمارات المسافرين بالوصول إلى مطار دبي الدولي قبل 4 ساعات على الأقل من موعد الإقلاع خلال ذروة عطلات ديسمبر.",
+      "وقالت الناقلة إن على المسافرين التواجد عند بوابة الصعود قبل 60 دقيقة على الأقل، إذ قد تطول طوابير التفتيش الأمني والجوازات.",
+      "وتتوقع طيران الإمارات أكثر من 1.8 مليون مغادر و1.9 مليون قادم في ديسمبر، مع ازدحام خاص في عطلات نهاية الأسبوع، وفق عدة وسائل إعلام."
     ],
     "what_happened": [
-      "قال عادل تانريفردي، الرئيس التنفيذي لشركة الجولات السياحية \"تريبفنتورا\"، لصحيفة خليج تايمز في تقرير نُشر يوم الثلاثاء 15 ديسمبر 2026، إن حجوزات الجولات والأنشطة للقادمين إلى دبي خلال آخر أسبوعين من ديسمبر تزيد بنسبة 25 إلى 30% على العام الماضي. ويستند هذا الرقم إلى شركة واحدة ويقتصر على الجولات والأنشطة دون السوق الأوسع. وقد أبرزت خليج تايمز في عنوانها نسبة 30%، في حين نقل متن التقرير عن تانريفردي نطاقاً يتراوح بين 25 و30%.",
-      "وأوضح تانريفردي أن النمو يقوده زوار من أوروبا وروسيا والصين وأسواق رابطة الدول المستقلة، مشيراً إلى أن البرد القارس في أوروبا وروسيا من أسباب اختيار السياح لدبي. وقال: \"إن شمس دبي الشتوية التي لا تُضاهى، وتوسّع الربط الجوي العالمي، وسياسات التأشيرات الميسّرة هي أكبر المحفزات\"، لافتاً أيضاً إلى الأجواء الآمنة والاحتفالية في المدينة ومهرجان دبي للتسوق وخياراتها الترفيهية. وأضاف أن السياح يحجزون رحلاتهم قبل أسابيع لتفادي نفاد الأماكن بين 19 ديسمبر و2 يناير، وأن كثيراً من زوار الأعمال الدوليين الذين وصلوا مطلع ديسمبر يمددون إقامتهم ويستقدمون عائلاتهم للاحتفال برأس السنة.",
-      "ويرصد قطاع الفنادق أنماطاً مماثلة، بحسب أيمن عاشور، المدير العام لفندق البندر روتانا والبندر أرجان من روتانا، الذي قال إن الطلب يبلغ ذروته مع اقتراب ليلة رأس السنة، مع تزايد الاهتمام بالغرف المميزة والأجنحة المزودة بمسابح خاصة والمطاعم المطلة على الواجهة المائية. وقال عاشور لخليج تايمز: \"لم تعد دبي تنافس وجهات الشمس الشتوية الأخرى فحسب، بل باتت تنافس أشهر وجهات العالم في التجارب وأسلوب الحياة والمناسبات الخاصة\".",
-      "وتأتي هذه التصريحات بعد توقعات مطارات دبي بأن يستقبل مطار دبي الدولي (DXB) سبعة ملايين مسافر في ديسمبر، على أن يكون السبت 19 ديسمبر أكثر الأيام ازدحاماً بـ262,000 مسافر. ويُتوقع أن تصل حركة المسافرين المباشرين إلى 58% من الإجمالي، تشكل منها حركة القدوم 51% والمغادرة 49%، مع توقع أن يفوق عدد القادمين عدد المغادرين في آخر أسبوعين من العام، وفقاً لخليج تايمز."
+      "حدّثت طيران الإمارات إرشادات السفر لشهر ديسمبر الخاصة بالمسافرين المغادرين من دبي، بحسب ما أفادت مجلة «غلف بزنس» في 15 ديسمبر 2026. وتطلب الناقلة من المسافرين الوصول إلى مطار دبي الدولي (DXB) قبل 4 ساعات على الأقل من موعد رحلاتهم، والتواجد عند بوابة الصعود في موعد لا يتجاوز 60 دقيقة قبل الإقلاع. وأوضحت أن طوابير التفتيش الأمني والجوازات قد تكون أطول من المعتاد، وأن الوصول إلى البوابات قد يستغرق وقتاً أطول.",
+      "وكانت نصيحة الحضور قبل 4 ساعات قد نُشرت للمرة الأولى بين 8 و10 ديسمبر تقريباً في وسائل إعلام منها «أرابيان بزنس» و«FTN News» و«تايم آوت دبي» و«Rus Tourism News»، فيما ذكرت «غلف بزنس» أن آخر تحديث للإرشادات جرى في 15 ديسمبر. ووصفت «Rus Tourism News» هذه التوجيهات بأنها موسمية وليست موعداً نهائياً دائماً جديداً لإنهاء إجراءات السفر. ووفقاً للموقع نفسه، تتوقع طيران الإمارات أكثر من 1.8 مليون مسافر مغادر و1.9 مليون قادم في ديسمبر، أي نحو 3.7 مليون رحلة إجمالاً، وهي أرقام المغادرة والوصول ذاتها التي أوردتها «تايم آوت دبي» و«FTN News».",
+      "وأفادت «غلف بزنس» بأن طيران الإمارات توقعت أيضاً ازدحاماً أكبر على الطرق المحيطة بالمطار، ونصحت المسافرين بتخصيص وقت إضافي، بينما أشارت «FTN News» إلى ارتفاع الطلب على مواقف السيارات. ويرتبط مترو دبي مباشرة بالمبنى 3، ويعمل من الساعة 5 صباحاً حتى 1 بعد منتصف الليل خلال هذه الفترة، بحسب «غلف بزنس» و«تايم آوت دبي».",
+      "كما ذكرت «غلف بزنس» أن طيران الإمارات افتتحت صالة جديدة لدرجة رجال الأعمال في المبنى C، يمكن لمسافري الدرجة السياحية الممتازة والدرجة السياحية استخدامها مقابل رسوم. وفي تحديث منفصل بتاريخ 11 ديسمبر، قالت الناقلة إن الطائرات المسيّرة (الدرونز) ومكوناتها الأساسية ممنوعة في الأمتعة المشحونة وأمتعة المقصورة على الرحلات المتجهة إلى بكين، وإن هذه المواد قد تُصادر أو تترتب عليها عقوبات، وفقاً لـ«غلف بزنس»."
     ],
     "why_it_matters": [
-      "بالنسبة للزوار المتجهين إلى دبي في عطلة عيد الميلاد ورأس السنة، قال تانريفردي إن السياح يحجزون الرحلات قبل أسابيع لتفادي نفاد الأماكن بين 19 ديسمبر و2 يناير، وإن الطلب الأعلى يتركز على رحلات السفاري الصحراوية وعشاء رحلات الداو في دبي مارينا وجولات السيارات المائية والدراجات المائية وجولات معالم أبوظبي. ورأى عاشور أن المسافرين يفضلون على نحو متزايد الإنفاق على التجارب بدلاً من المقتنيات، وأن دبي أصبحت وجهة يعود إليها الناس. كما أفادت خليج تايمز بأن عدداً أكبر من سكان الإمارات يفضلون البقاء في دبي للاحتفال بدلاً من السفر إلى الخارج، ما يوسع الفارق بين القادمين والمغادرين، دون أن تذكر الصحيفة مصدراً أو رقماً لذلك.",
-      "وتأتي توقعات موسم العطلات بعد تراجع في الحركة في وقت سابق من العام، إذ استقبل مطار دبي الدولي 50.4 مليون مسافر من يناير إلى سبتمبر 2026، بانخفاض نسبته 28.1% على أساس سنوي، بحسب خليج تايمز، بعد رقم قياسي بلغ 95.2 مليون مسافر في 2025. ومن شركات الطيران التي استأنفت رحلاتها إلى المطار: الخطوط الجوية البريطانية وإير فرانس ولوفتهانزا ويورووينغز والخطوط الملكية المغربية وصن إكسبريس والخطوط الجوية الفلبينية، وفق الصحيفة."
+      "بالنسبة للمقيمين والزوار المسافرين خلال العطلات، تعني هذه الإرشادات التخطيط المبكر للتوجه إلى المطار والاستفادة من الخيارات التي تقلّص الوقت المستغرق في مطار دبي الدولي. ووفقاً لـ«غلف بزنس»، يبدأ تسجيل الوصول عبر الإنترنت على موقع emirates.com أو التطبيق قبل 48 ساعة من الإقلاع، ويمكن تسليم الأمتعة في المطار قبل 24 ساعة، أو قبل 12 ساعة للرحلات المتجهة إلى الولايات المتحدة؛ وذكرت «أرابيان بزنس» و«FTN News» أن خدمة تسليم الأمتعة المبكر مجانية. وأضافت «غلف بزنس» أن مركز تسجيل الوصول في المدينة التابع لطيران الإمارات في عجمان يعمل على مدار 24 ساعة، وأن مركز تسجيل الوصول في المدينة ومتجر السفر في «آي سي دي بروكفيلد بليس» بمركز دبي المالي العالمي يعمل يومياً من 8 صباحاً حتى 10 مساءً، فيما أفادت «تايم آوت دبي» بأن بإمكان المسافرين إنهاء إجراءاتهم هناك بين 24 و4 ساعات قبل الإقلاع.",
+      "وتتوفر مكاتب مخصصة لتسجيل وصول العائلات في المنطقة 2 للدرجة السياحية، بحسب «غلف بزنس». وفي إطار خدمة تسجيل الوصول من المنزل، يتولى موظف وزن الأمتعة ووضع البطاقات عليها واستلامها من المنزل، وفق «FTN News»، فيما ذكرت «تايم آوت دبي» أن الخدمة يجب أن تُحجز قبل 24 ساعة على الأقل. وتقول «غلف بزنس» إن الخدمة مجانية لركاب الدرجة الأولى فقط، بينما تقول «أرابيان بزنس» و«تايم آوت دبي» إنها مجانية أيضاً لأعضاء «سكاي واردز» البلاتينيين. وأفادت «غلف بزنس» بضرورة أن يتحقق المسافرون من صلاحية جوازات سفرهم ومتطلبات التأشيرات، وأن يرتبوا مسبقاً أي خدمات مساعدة يحتاجونها، إضافة إلى تحديث بيانات الاتصال عبر خدمة «إدارة الحجز» لتلقي التنبيهات، كما يمكن لأعضاء «سكاي واردز» التسجيل في الخدمات البيومترية عبر التطبيق أو عند تسجيل الوصول. وتقتصر أرقام طيران الإمارات على ركابها فقط، وهي منفصلة عن توقعات مطارات دبي بعبور 7 ملايين مسافر عبر مطار دبي الدولي في ديسمبر."
     ],
     "whats_next": [
-      "يأتي الاختبار الأول يوم السبت 19 ديسمبر، المتوقع أن يكون أكثر أيام الشهر ازدحاماً في مطار دبي الدولي، تليه ذروة الطلب الفندقي حول ليلة رأس السنة. وكان بول غريفيث، الرئيس التنفيذي لمطارات دبي، قد أعلن أن المشغل يتوقع أكثر من 70 مليون مسافر في 2026، بحسب خليج تايمز. ويُترقب صدور أي أرقام رسمية من مطارات دبي أو دائرة الاقتصاد والسياحة في دبي بشأن نسب إشغال الفنادق وأعداد الزوار، إضافة إلى إرشادات بشأن ذروة العودة مطلع يناير."
+      "توقعت مطارات دبي أن يكون 19 ديسمبر اليوم الأكثر ازدحاماً إجمالاً في مطار دبي الدولي، وإن كانت المصادر لم تحدد الأيام التي ستشهد أعلى أعداد المغادرين. وذكرت «FTN News» و«Rus Tourism News» أن طيران الإمارات تتوقع ازدحاماً خاصاً في عطلات نهاية الأسبوع. ويُنصح المسافرون بمراجعة صفحة تحديثات السفر لدى طيران الإمارات قبل رحلاتهم تحسباً لأي تغييرات. ولم تتمكن «فووم» من التأكد مما إذا كانت شركات طيران أخرى في مطار دبي الدولي، أو مطارات أبوظبي والشارقة، قد أصدرت إرشادات مماثلة."
     ],
-    "meta_description": "ارتفاع حجوزات الجولات السياحية في دبي لعطلة رأس السنة بنسبة 25 إلى 30% وفق إحدى الشركات، ومطار دبي يتوقع قادمين أكثر من المغادرين أواخر ديسمبر.",
+    "meta_description": "طيران الإمارات تنصح المسافرين بالحضور إلى مطار دبي الدولي قبل 4 ساعات خلال ديسمبر والتواجد عند البوابة قبل 60 دقيقة، مع خيارات تسجيل الوصول المبكر.",
     "keywords": [
-      "السياحة في دبي رأس السنة 2027",
-      "حجوزات الجولات السياحية دبي",
-      "مطار دبي ديسمبر",
-      "فنادق دبي ليلة رأس السنة",
-      "حجز سفاري صحراوي دبي",
-      "مهرجان دبي للتسوق",
-      "عطلة نهاية العام دبي"
+      "طيران الإمارات إرشادات السفر ديسمبر",
+      "مطار دبي قبل 4 ساعات",
+      "تسجيل الوصول مطار دبي المبنى 3",
+      "تسجيل الوصول في المدينة طيران الإمارات",
+      "تسجيل الوصول من المنزل طيران الإمارات",
+      "ازدحام مطار دبي العطلات",
+      "حظر الدرونز رحلات بكين طيران الإمارات"
     ]
   },
   "social": {
-    "x": "More people are flying into Dubai than out this festive season, and one tour operator says late-December bookings are up 25 to 30% on last year. Safaris and dhow cruises lead demand. #Dubai #NewYear",
-    "telegram": "✈️ More passengers are flying into Dubai than out over Christmas and New Year.\nTour operator Tripventura says late-December bookings are up 25 to 30% on last year.\nBook early: excursions may sell out between 19 December and 2 January.",
-    "facebook": "Dubai's festive season is drawing a crowd, with more passengers expected to fly in than out over the last two weeks of December. One tour operator says inbound bookings are up 25 to 30 per cent on last year, led by visitors from Europe, Russia, China and the CIS. Desert safaris, Marina dhow cruise dinners and water sports top the wish lists.",
-    "instagram": "Dubai is the place to be this New Year ☀️\nTour bookings up 25 to 30% on last year, says one operator.\nMore people flying into DXB than out in late December.\nSafaris, dhow cruises and suites with plunge pools in demand.\nFull story: link in bio\n#Dubai #DubaiNewYear #VisitDubai #DubaiTourism #MyDubai",
-    "linkedin": "Dubai's tourism trade is reporting strong year-end demand, with Tripventura saying inbound tour and activity bookings for late December are 25 to 30 per cent above last year. Dubai Airports expects more passengers to fly into DXB than out over the last two weeks of the year. Rotana's Ayman Ashor points to rising interest in premium rooms and a shift towards spending on experiences. The momentum follows a 28.1 per cent fall in DXB traffic over the first nine months of 2026.",
-    "whatsapp": "Dubai festive rush: more flying in than out, tour bookings up 25-30% for late December.\nVisitors are told to book excursions early to avoid sell-outs between 19 December and 2 January."
+    "x": "Flying Emirates from Dubai this December? The airline says arrive at DXB at least four hours early and be at the gate 60 minutes before departure. It expects 1.8m+ departing passengers this month. #Dubai #Emirates",
+    "telegram": "✈️ Emirates: arrive at DXB at least four hours before your flight this December.\nBe at the gate 60 minutes before departure; expect longer queues.\nOnline check-in opens 48 hours ahead; bag drop 24 hours ahead.",
+    "facebook": "Emirates has updated its December advisory, asking passengers to arrive at Dubai International at least four hours before departure and reach the gate an hour early. The airline expects more than 1.8 million departing passengers this month, with weekends especially busy.",
+    "instagram": "Flying out of Dubai this December? Plan ahead.\nArrive at DXB at least four hours before departure.\nBe at your gate 60 minutes before take-off.\nCheck in online 48 hours ahead or drop bags 24 hours early.\nFull story: link in bio\n#Dubai #Emirates #DXB #TravelTips #UAE",
+    "linkedin": "Emirates has updated its December travel advisory, asking passengers to arrive at Dubai International at least four hours before departure as it prepares for more than 1.8 million departing passengers this month. The airline is steering travellers towards online, city and home check-in options and early bag drop to ease pressure at Terminal 3. Businesses with staff travelling over the holidays may want to factor in longer airport times, particularly at weekends.",
+    "whatsapp": "Emirates: arrive at DXB four hours early this December. Longer queues expected as 1.8m+ passengers depart."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Headline presented a single operator's booking figure as a market-wide fact ('tour bookings up') and stated the arrivals forecast as fact. Rewritten to attribute the figure to one operator.; Dek and meta description stated 'more passengers fly into DXB than out' as fact. This is a Dubai Airports forecast, so it is now worded as an expectation.; Key point 1 called Tripventura a 'Dubai operator'. The fact sheet does not say where the company is based, so the claim was removed.; What happened paragraph 2 said visitors from China and the CIS were 'escaping freezing weather at home'. Tanrıverdi only cited freezing weather in Europe and Russia, so this was narrowed.; Why it matters said excursions 'risk selling out', framed as 'the message from the trade is to book early'. This was an inference beyond the source. Reworded to what Tanrıverdi said: tourists are booking weeks ahead to avoid sell-outs.; Why it matters said 'no official figure has been published' on residents staying home. The fact sheet only lists this as unknown. Reworded to say the newspaper cited no source or figure.; 'After a difficult period for the airport' is evaluative framing. Replaced with a neutral reference to the fall in traffic.; Meta description implied market-wide growth and ended with a clickbait-style phrase. Rewritten to 150 characters with the figure attributed to one operator.; 'About 262,000' changed to '262,000' to match the fact sheet."
+    "notes": "What happened para 4: 'The 15 December update also highlights a new Business Class lounge' implies we know what the 15 December update changed. The fact sheet lists this as UNKNOWN. Reworded to attribute the lounge to Gulf Business's report only.; What happened para 4: the Beijing drone ban sentence had no source attribution. Added 'according to Gulf Business'.; What happened para 1: 'walking to gates could take more time' adds detail not in the sources, which say getting to gates may take longer. Changed to 'reaching gates'.; What happened para 3: 'roads around the airport will be busier' overstates the source, which says roads are expected to be busier. Softened.; Key point 2: 'longer security and immigration queues expected' overstates 'may be longer' and had no attribution. Reworded and attributed to Emirates; 'take-off' changed to 'departure' to match the source.; Why it matters: the Home Check-in description (agent weighs, tags and collects luggage) and the 24-hour booking rule were unattributed. They come from FTN News and Time Out Dubai, and attribution has been added.; Why it matters: the biometric registration line omitted that registration is for Skywards members. Corrected.; What's next: the 19 December busiest-day claim was attributed to FTN News and Rus Tourism News, which is wrong. It comes from Dubai Airports, as cited in our earlier article. 'Saturday' and 'busiest day of the month' are not in the fact sheet and were removed or adjusted.; What's next: 'which has not yet been reported' is an unverified claim. The fact sheet lists other airlines' and airports' advice as UNKNOWN. Reworded to say this could not be confirmed."
   },
   "breaking": false,
   "status": "published"

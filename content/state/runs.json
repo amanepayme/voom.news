@@ -1,5 +1,32 @@
 [
   {
+    "started_at": "2026-12-15T19:51:11.802Z",
+    "edition": "update",
+    "wire_items": 496,
+    "published": [
+      "saudi-arabia-expected-to-host-2030-g20-summit-sources-say",
+      "sheikh-mansour-launches-plan-to-restore-150-sq-km-of-uae-fishing-grounds",
+      "modon-says-equinox-residences-abu-dhabi-sold-out-in-hours-for-dh1bn",
+      "dubai-logs-dh5-8-billion-in-property-deals-in-a-day-led-by-land-gift",
+      "blackrock-s-tokenised-buidl-fund-launches-on-abu-dhabi-built-adi-chain",
+      "ras-al-khaimah-residents-can-now-apply-to-host-family-and-friends",
+      "mashreq-offers-bitcoin-trading-in-app-signs-hashkey-mena-crypto-mou",
+      "uae-weather-fair-skies-on-wednesday-lows-of-10-c-in-al-wathba",
+      "wrestlemania-43-confirmed-for-riyadh-on-10-and-11-april-2027",
+      "venezuela-s-rodriguez-pardons-about-1-200-people-rubio-welcomes-move"
+    ],
+    "updated": [
+      "russia-and-ukraine-begin-largest-prisoner-swap-of-the-war-in-belarus",
+      "iran-says-five-tankers-hit-mines-in-hormuz-as-us-rejects-the-claim",
+      "trump-and-xi-due-to-meet-at-miami-g20-as-trade-truce-nears-expiry",
+      "india-coal-mine-blast-kills-two-traps-more-than-50-in-west-bengal",
+      "hezbollah-supporters-block-roads-to-lebanon-s-central-bank-in-beirut",
+      "dubai-international-expects-7-million-passengers-in-december"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-15T14:26:46.594Z",
     "edition": "update",
     "wire_items": 569,

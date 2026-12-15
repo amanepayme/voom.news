@@ -17,7 +17,7 @@
     "AE"
   ],
   "published_at": "2026-12-15T02:47:43.246Z",
-  "updated_at": "2026-12-15T14:30:17.628Z",
+  "updated_at": "2026-12-15T19:54:51.266Z",
   "updates": [
     {
       "at": "2026-12-15T10:22:56.455Z",
@@ -26,118 +26,121 @@
     {
       "at": "2026-12-15T14:30:17.628Z",
       "note": "Updated with new information."
+    },
+    {
+      "at": "2026-12-15T19:54:51.266Z",
+      "note": "The story now leads with a confirmed drone strike on the tanker Pure Point at Iraq's Basra port and adds UKMTO's latest Hormuz attack reports, Seatrade's count of five attacks and Iran's disputed mine claims."
     }
   ],
   "sources": [
     {
       "name": "Arab News (Reuters)",
-      "url": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+      "url": "https://www.arabnews.com/middle-east/drone-hits-tanker-near-iraqs-basra-oil-port-officials-say-3016586"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    },
+    {
+      "name": "Seatrade Maritime News",
+      "url": "https://www.seatrade-maritime.com/security/five-ships-attacked-in-hormuz-over-four-days"
+    },
+    {
+      "name": "investingLive",
+      "url": "https://investinglive.com/commodities/another-tanker-hit-in-the-strait-of-hormuz-but-this-one-keeps-sailing/"
+    },
+    {
+      "name": "Japan Today (Reuters)",
+      "url": "https://japantoday.com/category/world/five-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines"
+    },
+    {
+      "name": "Xinhua",
+      "url": "https://english.news.cn/20261215/c4f1f607d9ea40d7bbcb7adbcf84784d/c.html"
+    },
+    {
+      "name": "ThePrint (Reuters)",
+      "url": "https://theprint.in/world/iran-says-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/3125704/"
     },
     {
       "name": "Arab News (Reuters)",
-      "url": "https://www.arabnews.com/energy/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-3016507"
-    },
-    {
-      "name": "Marhaba Qatar",
-      "url": "https://marhaba.qa/nakilat-lng-carrier-al-kharsaah-hit-by-unidentified-object-in-strait-of-hormuz/"
-    },
-    {
-      "name": "Sabq",
-      "url": "https://sabq.org/en/article/qatars-nakilat-lng-tanker-al-kharsaah-struck-by-unidentified-object-in-strait-of"
-    },
-    {
-      "name": "The Edge Consultancy",
-      "url": "https://edgeconsultancykw.com/nakilat-lng-carrier-al-kharsaah-hit-unidentified-object-strait-of-hormuz/"
-    },
-    {
-      "name": "Sabq",
-      "url": "https://sabq.org/en/article/india-two-of-11-indian-sailors-missing-after-ship-attacked-near-oman"
-    },
-    {
-      "name": "Press Insider",
-      "url": "https://pressinsider.com/news/indian-sailors-missing-emirates-5-vessel-fire-khasab-oman/"
-    },
-    {
-      "name": "VOI World",
-      "url": "https://www.voiworld.com/two-indian-sailors-missing-after-oman-vessel-attack/"
+      "url": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"
     }
   ],
   "en": {
-    "headline": "UKMTO says two tankers hit minutes apart in Hormuz as Saudi downs drones",
-    "dek": "The coalition said it intercepted Houthi drones aimed at Riyadh and the kingdom's west on Tuesday, while AP reported Saudi Arabia also shot down a missile.",
+    "headline": "Drone hits tanker near Iraq's Basra oil port amid new Hormuz ship attacks",
+    "dek": "Iraq's Oil Ministry confirmed Tuesday's drone attack, as UKMTO reported several more attacks on tankers in the Strait of Hormuz across Sunday and Monday.",
     "key_points": [
-      "UKMTO says two tankers were hit minutes apart in the Strait of Hormuz on Monday evening, 14 December, according to AP.",
-      "UKMTO said an LNG tanker caught fire in its engine room and the second had no significant damage; Nakilat says Al Kharsaah was damaged.",
-      "The Yemen coalition said it intercepted six Houthi drones on Tuesday; AP said Saudi Arabia also reported downing a missile aimed at Riyadh."
+      "A drone struck the tanker Pure Point while it loaded fuel near Iraq's Basra oil port on Tuesday, causing minor bow damage, officials said.",
+      "UKMTO reported several attacks on ships in the Strait of Hormuz on Sunday and Monday, with verified reports describing projectiles rather than mines.",
+      "Iran says tankers hit mines in the strait; US Central Command says no ships have hit mines in the recognised traffic lanes."
     ],
     "what_happened": [
-      "The UK Maritime Trade Operations centre (UKMTO) said two tankers were struck minutes apart as they passed through the Strait of Hormuz on Monday evening, 14 December, according to AP. Our earlier report treated the second strike as a separate incident. UKMTO said on Tuesday that the security officer of one vessel, an LNG tanker, reported it was hit by an unknown projectile 20.3 km (about 11 nautical miles) west of Khasab, Oman.",
-      "UKMTO said the strike caused a fire in the engine room, all crew were safe and a damage assessment was under way. Qatar Gas Transport Company (Nakilat) said its jointly owned LNG carrier Al Kharsaah was damaged and that it is assessing the extent. UKMTO said the second tanker reported no significant damage, and AP added that it continued its voyage with its crew accounted for; its name, flag and cargo were not given in the reports.",
-      "Iran's state broadcaster IRIB, quoting the Revolutionary Guard, gave a different account on Tuesday. It said both tankers \"suffered severe explosions and caught fire\" after striking naval mines north of Khasab port and east of the Strait of Hormuz. UKMTO and Nakilat referred to an unknown projectile or object and, in the reports available, did not mention mines; ABC News reported that the US is enforcing a naval blockade of Iran's Gulf and Gulf of Oman ports, while Iran claims control over the strait.",
-      "In Saudi Arabia, the coalition said on Tuesday its forces intercepted six drones launched by Yemen's Houthis, three aimed at Riyadh and three at the western region, Arab News reported. Coalition spokesman Turki Al-Malki said on X that air defences intercepted three drones heading for the Riyadh area. AP reported that Saudi Arabia said it destroyed a missile and three drones fired towards Riyadh on Tuesday; the coalition statement carried by Arab News did not mention a missile."
+      "A drone struck a tanker as it loaded fuel near Iraq's Basra oil port on Tuesday, 15 December, three security and port officials told Reuters, according to Arab News. Iraq's Oil Ministry later confirmed the drone attack. It was not immediately clear who launched the drone.",
+      "An Iraqi port official named the tanker as Pure Point and said the drone explosion caused minor damage to its bow, with all crew safe. Two Iraqi port officials said a second drone fell into the sea near the port. According to Reuters, several Iraqi oil ports have faced drone strikes and security threats since the US and Israel began their war on Iran on 28 February.",
+      "In the Strait of Hormuz, UK Maritime Trade Operations (UKMTO) reported several attacks across Sunday and Monday and issued alerts on Tuesday describing two more Monday attacks, ABC News reported. Seatrade Maritime News said UKMTO verified a tanker strike by an unknown projectile at 17:07 UTC (21:07 GST) on 14 December. Maritime security firm Vanguard Tech named that ship as the San Marino-flagged crude tanker Lucia A, which Seatrade said suffered minor bridge-wing damage and continued its voyage with all crew safe. Seatrade also said the Antigua and Barbuda-flagged tanker Acers was on fire and adrift in the Gulf of Oman after an uncrewed surface vehicle hit it on 14 December, and counted five confirmed attacks from 11 to 14 December.",
+      "Iran's navy said through state media that five tankers caught fire in the strait on Monday after hitting mines, Reuters reported. Xinhua attributed the claim to the navy of Iran's Army and said four of the ships had switched off identification or radar systems and entered a \"forbidden\" area. On Sunday, the Revolutionary Guards navy said five tankers had hit mines, and US Central Command replied on X that \"NO ships have ever hit sea mines while transiting internationally recognised traffic lanes in the Strait of Hormuz\". investingLive said the incidents UKMTO has verified involve projectiles, not mines, and that none of the vessels has yet been matched to Iran's claims."
     ],
     "why_it_matters": [
-      "Accounts of what hit the tankers, and how badly, differ between UKMTO and Iran's Revolutionary Guard. No claim of responsibility for the strikes was found in the reports available. No update was found on the two Indian sailors missing from the dhow Emirates 5.",
-      "Arab News says the Houthis have been targeting Saudi Arabia almost daily with missiles and drones, and separately reports attacks on Riyadh, Abha, Dammam and Jeddah since the escalation began in July. According to Arab News, the General Directorate of Civil Defense's National Early Warning Platform sends alerts to mobile phones telling people to shelter indoors away from windows. Riyadh residents quoted by the paper said daily life and businesses continue, though one said some online orders take an extra week. A MarketScreener headline said Abu Dhabi and Dubai stocks diverged amid Iranian threats to break the US blockade; no figures were available."
+      "The Basra strike adds to pressure on Iraq's southern oil terminals. Reuters says their exports have already been disrupted because the Strait of Hormuz is effectively closed. investingLive reports that commercial traffic through the strait is about 80% below pre-conflict levels and that Gulf exports in November were about 28% below pre-war levels.",
+      "Accounts of what is hitting ships, and how many, differ. Iran blames mines, UKMTO describes projectiles and Seatrade reports one strike by an uncrewed surface vehicle. US Central Command denies mine strikes in the shipping lanes and said on 13 December that no ships had been hit, though Seatrade reported a tanker attack at 19:50 UTC that day. No claim of responsibility for the projectile, drone or uncrewed vehicle attacks appears in the reports, and no oil-price or insurance figures were available."
     ],
     "whats_next": [
-      "Nakilat is still assessing the damage to Al Kharsaah, and the second tanker has not been identified in the reports. It is not confirmed whether a missile was among Tuesday's interceptions or whether anyone was hurt. Watch for statements from Saudi authorities, US Central Command, Oman, Qatar and the UAE, and for detail on the Iranian threat to break the US naval blockade, which so far has been reported only in a MarketScreener headline."
+      "Watch for any claim of responsibility for the Basra drones, details of Pure Point's cargo, whether loadings at Basra were delayed, and the condition of Acers and its crew. Statements from US Central Command, Iraq, Oman, Qatar and the UAE on the latest attacks are also awaited, as is any news of the two Indian sailors missing from Emirates 5."
     ],
-    "meta_description": "UKMTO says two tankers were hit minutes apart in the Strait of Hormuz, as the coalition says it intercepted six Houthi drones aimed at Saudi Arabia.",
+    "meta_description": "A drone hit the tanker Pure Point near Iraq's Basra oil port as UKMTO reports more tanker attacks in the Strait of Hormuz. Iran blames naval mines.",
     "keywords": [
+      "Basra tanker drone attack",
       "Strait of Hormuz tanker attack",
       "UKMTO",
-      "Al Kharsaah Nakilat",
-      "Houthi drones Riyadh",
-      "Saudi Arabia missile interception",
-      "Khasab Oman",
-      "US naval blockade Iran",
-      "Abu Dhabi Dubai stocks"
+      "Pure Point tanker",
+      "Iraq oil exports",
+      "Hormuz mines Iran",
+      "Gulf shipping"
     ]
   },
   "ar": {
-    "headline": "UKMTO: إصابة ناقلتين بفارق دقائق في هرمز والسعودية تعترض مسيّرات",
-    "dek": "أعلن التحالف اعتراض مسيّرات حوثية استهدفت الرياض والمنطقة الغربية من المملكة يوم الثلاثاء، فيما أفادت أسوشيتد برس بأن السعودية أسقطت أيضاً صاروخاً.",
+    "headline": "مسيّرة تصيب ناقلة قرب ميناء البصرة وهجمات جديدة على سفن في هرمز",
+    "dek": "أكدت وزارة النفط العراقية الهجوم بطائرة مسيّرة يوم الثلاثاء، فيما أفادت هيئة عمليات التجارة البحرية البريطانية بوقوع هجمات أخرى على ناقلات في مضيق هرمز يومي الأحد والاثنين.",
     "key_points": [
-      "أفادت هيئة UKMTO بإصابة ناقلتين بفارق دقائق في مضيق هرمز مساء الاثنين 14 ديسمبر، بحسب أسوشيتد برس.",
-      "قالت UKMTO إن حريقاً اندلع في غرفة محركات ناقلة غاز مسال ولم تتضرر الثانية كثيراً، فيما أكدت ناقلات تضرر الخرسعة.",
-      "أعلن تحالف دعم الشرعية في اليمن اعتراض ست مسيّرات حوثية الثلاثاء، وذكرت أسوشيتد برس أن السعودية أسقطت أيضاً صاروخاً استهدف الرياض."
+      "أصابت طائرة مسيّرة الناقلة «بيور بوينت» أثناء تحميلها الوقود قرب ميناء البصرة النفطي يوم الثلاثاء، ما ألحق أضراراً طفيفة بمقدمتها، بحسب مسؤولين.",
+      "أفادت هيئة عمليات التجارة البحرية البريطانية بوقوع عدة هجمات على سفن في مضيق هرمز يومي الأحد والاثنين، وتشير البلاغات المؤكدة إلى مقذوفات لا ألغام.",
+      "تقول إيران إن ناقلات اصطدمت بألغام في المضيق، بينما تؤكد القيادة المركزية الأمريكية أن أي سفينة لم تصطدم بألغام في ممرات الملاحة المعترف بها."
     ],
     "what_happened": [
-      "قالت هيئة عمليات التجارة البحرية البريطانية (UKMTO) إن ناقلتين تعرضتا للإصابة بفارق دقائق أثناء عبورهما مضيق هرمز مساء الاثنين 14 ديسمبر، وفقاً لوكالة أسوشيتد برس، علماً بأن تقريرنا السابق تناول الإصابة الثانية باعتبارها حادثاً منفصلاً. وأوضحت الهيئة يوم الثلاثاء أن ضابط الأمن على متن إحدى السفينتين، وهي ناقلة غاز طبيعي مسال، أبلغ عن إصابتها بمقذوف مجهول على بعد 20.3 كيلومتر (نحو 11 ميلاً بحرياً) غرب خصب في سلطنة عُمان.",
-      "وذكرت الهيئة أن الإصابة تسببت في حريق بغرفة المحركات، وأن جميع أفراد الطاقم بخير، وأن تقييم الأضرار جارٍ. من جهتها، قالت شركة قطر لنقل الغاز (ناقلات) إن ناقلة الغاز المسال الخرسعة، المملوكة لها بالشراكة، تعرضت لأضرار وإنها تعمل على تقييم حجمها. وأفادت UKMTO بأن الناقلة الثانية لم تُبلغ عن أضرار كبيرة، وأضافت أسوشيتد برس أنها واصلت رحلتها مع التأكد من سلامة طاقمها، دون أن تكشف التقارير عن اسمها أو علمها أو حمولتها.",
-      "في المقابل، قدّمت هيئة الإذاعة والتلفزيون الإيرانية الرسمية، نقلاً عن الحرس الثوري، رواية مختلفة يوم الثلاثاء، إذ قالت إن الناقلتين \"تعرضتا لانفجارات شديدة واشتعلت فيهما النيران\" إثر اصطدامهما بألغام بحرية شمال ميناء خصب وشرق مضيق هرمز. وتحدثت UKMTO وناقلات عن مقذوف أو جسم مجهول، ولم تشيرا إلى ألغام في التقارير المتاحة، فيما أفادت شبكة ABC News بأن الولايات المتحدة تفرض حصاراً بحرياً على موانئ إيران في الخليج وخليج عُمان، بينما تدّعي إيران السيطرة على المضيق.",
-      "وفي السعودية، أعلن التحالف يوم الثلاثاء أن قواته اعترضت ست طائرات مسيّرة أطلقتها جماعة الحوثي اليمنية، ثلاث منها باتجاه الرياض وثلاث باتجاه المنطقة الغربية، بحسب صحيفة عرب نيوز. وقال المتحدث باسم التحالف تركي المالكي عبر منصة إكس إن الدفاعات الجوية اعترضت ثلاث مسيّرات كانت متجهة نحو منطقة الرياض. وذكرت أسوشيتد برس أن السعودية أعلنت تدمير صاروخ وثلاث مسيّرات أُطلقت نحو الرياض يوم الثلاثاء، في حين لم يتضمن بيان التحالف الذي نقلته عرب نيوز أي إشارة إلى صاروخ."
+      "أصابت طائرة مسيّرة ناقلة أثناء تحميلها الوقود قرب ميناء البصرة النفطي في العراق يوم الثلاثاء 15 ديسمبر، وفقاً لما أبلغه ثلاثة مسؤولين أمنيين ومسؤولين في الميناء لوكالة رويترز، بحسب صحيفة عرب نيوز. وأكدت وزارة النفط العراقية الهجوم لاحقاً، ولم تتضح على الفور الجهة التي أطلقت المسيّرة.",
+      "وذكر مسؤول في الميناء أن الناقلة تحمل اسم «بيور بوينت»، موضحاً أن انفجار المسيّرة تسبب في أضرار طفيفة بمقدمتها وأن جميع أفراد الطاقم بخير. وقال مسؤولان آخران في الميناء إن مسيّرة ثانية سقطت في البحر قرب الميناء. وبحسب رويترز، تعرضت عدة موانئ نفطية عراقية لضربات بطائرات مسيّرة وتهديدات أمنية منذ أن بدأت الولايات المتحدة وإسرائيل حربهما على إيران في 28 فبراير.",
+      "وفي مضيق هرمز، أفادت هيئة عمليات التجارة البحرية البريطانية (UKMTO) بوقوع عدة هجمات يومي الأحد والاثنين، وأصدرت يوم الثلاثاء تنبيهات بشأن هجومين إضافيين يوم الاثنين، بحسب شبكة إيه بي سي نيوز. وذكر موقع سيتريد ماريتايم نيوز أن الهيئة تحققت من إصابة ناقلة بمقذوف مجهول عند الساعة 17:07 بالتوقيت العالمي (21:07 بتوقيت الإمارات) في 14 ديسمبر، وحددتها شركة الأمن البحري فانغارد تك بأنها ناقلة النفط الخام «لوسيا إيه» التي ترفع علم سان مارينو، والتي قال الموقع إنها أصيبت بأضرار طفيفة في جناح غرفة القيادة وواصلت رحلتها وطاقمها بخير. وأضاف الموقع أن الناقلة «أيسرز» التي ترفع علم أنتيغوا وباربودا اشتعلت فيها النيران وباتت تنجرف في خليج عُمان بعد أن أصابها زورق مسيّر في 14 ديسمبر، وأحصى خمس هجمات مؤكدة بين 11 و14 ديسمبر.",
+      "وقالت البحرية الإيرانية عبر وسائل الإعلام الرسمية إن خمس ناقلات اشتعلت فيها النيران في المضيق يوم الاثنين بعد اصطدامها بألغام، بحسب رويترز. ونسبت وكالة شينخوا هذا الادعاء إلى القوات البحرية التابعة للجيش الإيراني، مشيرة إلى أن أربعاً من السفن أطفأت أنظمة التعريف أو الرادار ودخلت منطقة «محظورة». وكانت بحرية الحرس الثوري قد أعلنت يوم الأحد أن خمس ناقلات اصطدمت بألغام، فردّت القيادة المركزية الأمريكية عبر منصة إكس بأنه «لم تصطدم أي سفينة على الإطلاق بألغام بحرية أثناء عبورها ممرات الملاحة المعترف بها دولياً في مضيق هرمز». وذكر موقع إنفستنغ لايف أن الحوادث التي تحققت منها الهيئة البريطانية تتعلق بمقذوفات لا ألغام، وأنه لم تتم حتى الآن مطابقة أي من السفن مع الادعاءات الإيرانية."
     ],
     "why_it_matters": [
-      "تتباين روايتا UKMTO والحرس الثوري الإيراني بشأن ما أصاب الناقلتين وحجم الأضرار، ولم ترد في التقارير المتاحة أي جهة تتبنى الهجومين. كما لم يصدر أي جديد بشأن البحارين الهنديين المفقودين من المركب الشراعي \"إمارات 5\".",
-      "وتقول عرب نيوز إن الحوثيين يستهدفون السعودية بشكل شبه يومي بالصواريخ والمسيّرات، وتشير في تقارير منفصلة إلى هجمات على الرياض وأبها والدمام وجدة منذ بدء التصعيد في يوليو. ووفقاً للصحيفة، ترسل المنصة الوطنية للإنذار المبكر التابعة للمديرية العامة للدفاع المدني تنبيهات إلى الهواتف المحمولة تدعو السكان إلى الاحتماء داخل المباني بعيداً عن النوافذ. وقال سكان في الرياض نقلت عنهم الصحيفة إن الحياة اليومية والأعمال مستمرة، وإن ذكر أحدهم أن بعض الطلبات الإلكترونية تتأخر أسبوعاً إضافياً. وأشار عنوان على موقع MarketScreener إلى تباين أداء أسهم أبوظبي ودبي وسط تهديدات إيرانية بكسر الحصار الأمريكي، دون توفر أرقام."
+      "يزيد هجوم البصرة الضغوط على محطات النفط في جنوب العراق، إذ تقول رويترز إن صادراتها تعطلت بالفعل بسبب الإغلاق الفعلي لمضيق هرمز. ويفيد موقع إنفستنغ لايف بأن حركة الملاحة التجارية عبر المضيق تقل بنحو 80% عن مستويات ما قبل النزاع، وأن صادرات الخليج في نوفمبر جاءت أقل بنحو 28% من مستويات ما قبل الحرب.",
+      "وتتباين الروايات بشأن طبيعة ما يصيب السفن وعدد الحوادث؛ فإيران تتحدث عن ألغام، والهيئة البريطانية عن مقذوفات، فيما أفاد سيتريد بإصابة إحدى الناقلات بزورق مسيّر. وتنفي القيادة المركزية الأمريكية وقوع إصابات بألغام في ممرات الشحن، وكانت قد أعلنت في 13 ديسمبر عدم إصابة أي سفن، رغم أن سيتريد أفاد بهجوم على ناقلة عند الساعة 19:50 بالتوقيت العالمي في اليوم نفسه. ولا تتضمن التقارير أي تبنٍّ لهجمات المقذوفات أو المسيّرات أو الزوارق المسيّرة، كما لم تتوفر أرقام بشأن أسعار النفط أو التأمين."
     ],
     "whats_next": [
-      "لا تزال ناقلات تقيّم الأضرار التي لحقت بالخرسعة، ولم تكشف التقارير هوية الناقلة الثانية، كما لم يتأكد بعد ما إذا كان صاروخ ضمن ما اعتُرض يوم الثلاثاء أو ما إذا كانت هناك إصابات. ويُترقب صدور بيانات عن السلطات السعودية والقيادة المركزية الأمريكية وسلطنة عُمان وقطر والإمارات، إلى جانب تفاصيل حول التهديد الإيراني بكسر الحصار البحري الأمريكي، الذي لم يرد حتى الآن إلا في عنوان على موقع MarketScreener."
+      "يُترقب صدور أي إعلان لتبني هجوم المسيّرتين في البصرة، وتفاصيل حمولة الناقلة «بيور بوينت»، ومعرفة ما إذا كانت عمليات التحميل في البصرة قد تأخرت، إضافة إلى وضع الناقلة «أيسرز» وطاقمها. كما يُنتظر صدور بيانات من القيادة المركزية الأمريكية والعراق وعُمان وقطر والإمارات بشأن الهجمات الأخيرة، وأي مستجدات عن البحّارين الهنديين المفقودين من السفينة «إمارات 5»."
     ],
-    "meta_description": "هيئة UKMTO تعلن إصابة ناقلتين بفارق دقائق في مضيق هرمز قرب خصب، والتحالف يعترض ست مسيّرات حوثية استهدفت الرياض والمنطقة الغربية في السعودية.",
+    "meta_description": "طائرة مسيّرة تصيب ناقلة النفط بيور بوينت قرب ميناء البصرة، وهيئة التجارة البحرية البريطانية تبلّغ عن هجمات جديدة على ناقلات في مضيق هرمز وإيران تتحدث عن ألغام.",
     "keywords": [
-      "استهداف ناقلات مضيق هرمز",
-      "ناقلة الخرسعة ناقلات",
-      "مسيرات حوثية الرياض",
-      "اعتراض صاروخ السعودية",
-      "خصب عمان",
-      "الحصار البحري الأمريكي على إيران",
-      "أسهم أبوظبي ودبي"
+      "هجوم مسيرة ناقلة البصرة",
+      "هجمات ناقلات مضيق هرمز",
+      "ألغام مضيق هرمز إيران",
+      "ميناء البصرة النفطي",
+      "صادرات النفط العراقية",
+      "الملاحة في الخليج",
+      "هيئة عمليات التجارة البحرية البريطانية"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "A drone hit the tanker Pure Point at Iraq's Basra oil port, causing minor damage, as UKMTO reports more tanker attacks in the Strait of Hormuz. Iran blames mines; the US denies it. #Hormuz #Iraq",
+    "telegram": "🚢 Drone hits tanker Pure Point at Iraq's Basra oil port; crew safe, minor bow damage.\nUKMTO reports more tanker attacks in the Strait of Hormuz.\nIran blames mines; US CENTCOM says no mine strikes in shipping lanes.",
+    "facebook": "A drone struck the tanker Pure Point as it loaded fuel near Iraq's Basra oil port on Tuesday, causing minor damage, Iraqi officials said. UKMTO has also reported several more tanker attacks in the Strait of Hormuz, while Iran and the US dispute what is hitting the ships.",
+    "instagram": "Gulf shipping attacks spread to Iraq's oil port.\nA drone hit tanker Pure Point near Basra; crew safe.\nUKMTO reports more tanker strikes in Hormuz.\nTraffic in the strait is about 80% below pre-conflict levels.\nFull story: link in bio\n#Hormuz #Iraq #Basra #Shipping #Oil",
+    "linkedin": "A drone struck the tanker Pure Point at Iraq's Basra oil port on Tuesday, according to Iraqi officials, extending attacks on Gulf energy shipping beyond the Strait of Hormuz. Seatrade counts five confirmed attacks in the strait between 11 and 14 December, and investingLive reports traffic there is about 80% below pre-conflict levels. Iran blames naval mines, while UKMTO's verified reports describe projectiles. Shipping and energy firms will be watching for responsibility claims and statements from regional governments.",
+    "whatsapp": "Drone hits tanker at Iraq's Basra oil port as Hormuz ship attacks continue. Attacks now reach Iraq's oil terminals, adding risk to Gulf oil flows."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Why it matters: 'Dubai-registered dhow Emirates 5' is not in the fact sheet. The fact sheet names only the dhow Emirates 5 and two missing Indian sailors, so the registration was removed.; Why it matters: 'India said' two sailors are missing is not in the fact sheet. That attribution was invented and has been removed.; Why it matters: 'a run of attacks on ships near Khasab' is not supported by the fact sheet and has been removed.; Why it matters: 'The Strait of Hormuz is a key route for Gulf oil and LNG exports' is unsourced background. It has been removed.; Why it matters: 'There has been no new update on those sailors' and 'No group has claimed the latest tanker strikes' state as fact what the fact sheet lists only as unknown or not found. Both were reworded as 'no update or claim was found in the reports available'.; Why it matters: 'targeted the kingdom almost daily since an escalation began in July' merges two separate Arab News reports. 'Almost daily' is from [1]; the July escalation and the list of cities are from [2]. They are now separated.; Why it matters: the Early Warning Platform claim was unattributed. It is now attributed to Arab News, with the agency's full name, General Directorate of Civil Defense.; Dek: 'Saudi air defences intercepted Houthi drones' was unattributed. It is now credited to the coalition, and the missile claim is credited to AP citing Saudi Arabia.; Key point 2 linked Al Kharsaah directly to the engine-room fire without attribution and called it 'Nakilat's' when the fact sheet says 'jointly owned'. It is now attributed to UKMTO and Nakilat separately.; Key point 3: 'Saudi-led coalition' is not the wording in the fact sheet. It is changed to 'Yemen coalition', and the AP missile claim is attributed to Saudi Arabia.; What happened: the IRIB wording closely tracked the source, with 7 consecutive words. It is now a short attributed direct quote.; What happened: the second tanker's 'name, flag and cargo have not been disclosed' was changed to 'were not given in the reports', because the fact sheet lists these as unknown, not as withheld.; What's next: the Iranian threat to break the blockade is known only from a MarketScreener headline. That is now made explicit.; Meta description and keywords were empty, which breaks the Voom format. Both are now added, and the meta description is 148 characters."
+    "score": 8,
+    "notes": "The headline said the tanker was hit 'at' Basra oil port; the fact sheet says 'near'. Changed to 'near' (also in the meta description).; The dek implied Iraq's Oil Ministry named Pure Point. The ministry confirmed the drone attack; the name came from an Iraqi port official. Reworded.; Key point 1 stated the bow damage without attribution. Added 'officials said'.; Key point 3 attributed all mine claims to 'Iran's navy'. Sunday's claim came from the Revolutionary Guards navy and Monday's was attributed differently by Reuters and Xinhua. Reworded to 'Iran says'.; 'Nakilat' and 'LNG carrier' are not in the fact sheet. Al Kharsaah appears only in a note saying no source links it to Lucia A. The sentence was removed.; 'Uncrewed surface vessel' does not match the source wording 'uncrewed surface vehicle (USV)'. Fixed.; The Hormuz paragraph had 4 sentences, breaking the Voom limit of 2 to 3 per paragraph. Restructured.; The article said Xinhua reported that 'the ships' entered a 'forbidden' area. Xinhua said four of the five had switched off identification or radar systems and entered it. Corrected.; The CENTCOM denial was not dated. It was issued on Sunday 13 December in reply to the Revolutionary Guards claim. Dated it and used the exact attributed quote.; A sourced conflict was omitted: CENTCOM said on 13 December that no ships were hit, while Seatrade reported a tanker attack at 19:50 UTC that day. Added to Why it matters.; 'Attacks now reach from the Strait of Hormuz to Iraq's southern oil terminals' implied the Basra strikes are new. The source says Iraqi oil ports have faced drone strikes since 28 February. Reworded.; 'Dhow' as a description of Emirates 5 is not in the fact sheet. Removed.; 'Differ sharply' removed as an evaluative phrase.; Sourcing caveat for the desk: apart from the Arab News/Reuters Basra report, the Hormuz details (ABC, Seatrade, investingLive, Japan Today, Xinhua, ThePrint) come from search-result text only. Verify against the full pages before publishing."
   },
   "breaking": true,
   "status": "published",
