@@ -2,8 +2,8 @@
   "name": "Voom News",
   "shortName": "Voom",
   "nameAr": "فووم نيوز",
-  "tagline": "UAE and world news, fast and clear.",
-  "taglineAr": "أخبار الإمارات والعالم، بسرعة ووضوح.",
+  "tagline": "A UK-based news agency covering world and UAE news.",
+  "taglineAr": "وكالة أنباء مقرها المملكة المتحدة تغطي أخبار العالم والإمارات.",
   "url": "https://voom.news",
   "timezone": "Asia/Dubai",
   "languages": [
@@ -16,7 +16,7 @@
     "advertisingEmail": "ads@voom.news",
     "correctionsEmail": "corrections@voom.news",
     "foundingDate": "2026-12-12",
-    "address": "Dubai, United Arab Emirates",
+    "address": "United Kingdom",
     "mediaLicence": ""
   },
   "editorInChief": {
@@ -24,12 +24,12 @@
     "bio": ""
   },
   "social": {
-    "x": "https://x.com/voomnews",
-    "instagram": "https://instagram.com/voom.news",
-    "facebook": "https://facebook.com/voomnews",
-    "linkedin": "https://linkedin.com/company/voomnews",
-    "tiktok": "https://tiktok.com/@voom.news",
-    "youtube": "https://youtube.com/@voomnews",
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "linkedin": "",
+    "tiktok": "",
+    "youtube": "",
     "telegram": "https://t.me/voomnews",
     "whatsapp": ""
   },
