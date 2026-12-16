@@ -11,107 +11,127 @@
     "RU"
   ],
   "published_at": "2026-12-16T02:42:49.069Z",
-  "updated_at": "2026-12-16T06:10:30.381Z",
+  "updated_at": "2026-12-16T21:29:49.191Z",
   "updates": [
     {
       "at": "2026-12-16T06:10:30.381Z",
       "note": "Updated to lead with Zelensky's Reuters interview offering to step down and to report that Brazil was the only country not to sign the Doral Declaration."
+    },
+    {
+      "at": "2026-12-16T21:29:49.191Z",
+      "note": "The story now leads with Brazil's formal rejection of the Doral Declaration, including its new objection to South Africa's exclusion, Macron's response to Trump on Ukraine and China's account of Trump's chip pledge to Xi."
     }
   ],
   "sources": [
     {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/world/lula-criticizes-trump-for-not-acknowledging-his-election-victory-3016645"
+      "name": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/"
     },
     {
-      "name": "ABC News (Australia)",
-      "url": "https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"
+      "name": "TRT World",
+      "url": "https://www.trtworld.com/article/b604748c237c"
     },
     {
-      "name": "The Standard (Hong Kong)",
-      "url": "https://www.thestandard.com.hk/world/article/351506/Zelensky-says-he-is-ready-to-step-down-if-Russia-stops-the-war"
+      "name": "Africanews",
+      "url": "https://www.africanews.com/2026/12/16/brazil-refuses-to-sign-g20-declaration-that-fails-to-mention-climate-change/"
+    },
+    {
+      "name": "IntelliNews",
+      "url": "https://www.intellinews.com/brazils-lula-refuses-trumps-g20-declaration-as-us-rift-widens/"
     },
     {
       "name": "Latin Times",
-      "url": "https://www.latintimes.com/zelensky-leave-office-if-russia-ends-war-602831"
+      "url": "https://www.latintimes.com/brazil-rejects-g20-doral-declaration-concerns-602847"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2026/12/16/macron-hits-back-at-trump-ukraine-will-not-accept-capitulation-or-loss-of-sovereignty"
+    },
+    {
+      "name": "WBAL (AP)",
+      "url": "https://www.wbaltv.com/article/macron-rebukes-trump-ukraine-remarks/74722221"
+    },
+    {
+      "name": "The Edge Singapore (Bloomberg)",
+      "url": "https://www.theedgesingapore.com/news/us-china-trade-war/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
     }
   ],
   "en": {
-    "headline": "Zelensky says he would step down to end war as G20 text omits Ukraine",
-    "dek": "Brazil was the only country not to sign the US-hosted summit's Doral Declaration, Arab News reported, while DW and The Guardian said the text makes no mention of Ukraine.",
+    "headline": "Brazil rejects G20 text over climate as Macron rebuts Trump on Ukraine",
+    "dek": "China's state media also said Donald Trump told Xi Jinping at a post-summit dinner that the US was willing to export more chips, an account Washington has not confirmed.",
     "key_points": [
-      "Ukrainian President Volodymyr Zelensky told Reuters he would step down and not seek re-election if it would help end the war with Russia.",
-      "Brazil was the only country not to sign the G20 Doral Declaration, citing omitted issues such as climate change, Arab News reported.",
-      "US President Donald Trump said Zelensky \"should do it\" and hold elections, according to Arab News."
+      "Brazil refused to back the US-hosted G20 Doral Declaration, saying it ignored climate change and criticising South Africa's exclusion.",
+      "French President Emmanuel Macron said Ukraine wants peace but not capitulation, after Trump questioned Zelensky's willingness to make a deal.",
+      "China says Trump told Xi at a Miami dinner the US was willing to export more chips; the White House has not confirmed."
     ],
     "what_happened": [
-      "Ukrainian President Volodymyr Zelensky said on Tuesday he would be willing to step down and not seek re-election if it would help end the war with Russia, in a Reuters interview re-reported by ABC News and The Standard. \"If the price is me, I'm ready yesterday,\" he said, adding: \"I will go out and will say that I will never go to elections.\" Accounts of his condition differ: ABC and The Standard describe it as helping to end the war, while Latin Times says he tied it to Russia agreeing to stop the war and provide security guarantees.",
-      "Zelensky accused Russian President Vladimir Putin of questioning his legitimacy as an excuse to avoid peace talks, and said the US team was trying to save Putin's face politically, calling it \"a huge historical mistake\", The Standard reported. He also said he was willing to meet Putin in any neutral country. According to ABC, he said an election would need a ceasefire of at least 60 to 90 days and that he was ready to compromise by freezing the conflict along the current front line.",
-      "At the G20 summit in Florida, US President Donald Trump responded that Zelensky \"should do it\" and should hold elections, according to Arab News. Replying to Trump's remark that \"it takes two to tango\", Zelensky said: \"We are ready for this tango,\" ABC and The Standard reported. Putin addressed the summit by video link on Monday, local time, saying Ukraine needed a legitimate government before any peace treaty could be signed, ABC reported.",
-      "Brazil was the only country that did not sign the Doral Declaration, released on Tuesday, according to Arab News. The Brazilian government said the text left out issues such as climate change and renewable energy, and its foreign ministry said the wording on forced labour aimed to legitimise US tariffs on other countries, including Brazil. DW and The Guardian reported that the declaration does not mention Ukraine. Russian Foreign Minister Sergei Lavrov has said the United States pushed for that, as Voom reported earlier, and no US explanation has been reported."
+      "Brazil's Foreign Ministry said it does not regard the document issued by the US presidency after the G20 summit in Miami as a declaration by G20 leaders, according to a statement published by the state news agency Agência Gov and reported by TRT World. The ministry said the text was \"completely silent\" on climate change, energy transitions, renewable energy and sustainable development, and criticised the \"unprecedented\" exclusion of South Africa, a founding G20 member that was not invited to any G20 work in 2026. Brazil also said it had not been consulted before the text was released without Brazil named as a participant, and that it backs the fight against forced labour but rejects its use to justify unilateral trade penalties, Latin Times reported.",
+      "The so-called Doral Declaration, named after US President Donald Trump's resort that hosted the 14 to 15 December summit, was endorsed by 19 G20 members and 17 guest countries, IntelliNews reported, adding that China signed after an unspecified passage was removed. The Washington Post described Brazil as the sole holdout and said Brazilian President Luiz Inácio Lula da Silva argued the text ignored the global climate crisis. Africanews said it is the first G20 final declaration not to mention climate change, while IntelliNews reported that Lula told leaders it was the first G20 meeting in 18 years to overlook the issue.",
+      "In Paris on Wednesday 16 December, French President Emmanuel Macron responded to Trump's remark at the G20 that Russian President Vladimir Putin wanted \"to make a deal\" but that Trump did not \"believe\" Ukrainian President Volodymyr Zelensky did, AP and Euronews reported. \"If there is one country that wants peace, it is Ukraine,\" Macron said, according to AP's translation, adding that Ukraine and Europeans want a peace that does not amount to \"capitulation, the violation of national sovereignty and long-term insecurity for all Europeans\". He called suggestions that Zelensky is unwilling to negotiate \"incorrect and inappropriate\", AP reported. Zelensky was not invited to the summit, which Putin addressed by video.",
+      "Separately, China's readout of a private dinner between Trump and Chinese President Xi Jinping at Trump National Doral on Tuesday 15 December said Trump told Xi the US was willing to export more chips to China, Bloomberg reported, citing Xinhua. The readout said both sides agreed to cooperate in the chip sector for \"mutual benefit and a win-win outcome\" without saying which chips were involved, and cited Trump as saying the US \"does not support the ideas or actions\" of Taiwan's leader and that US policy on Taiwan had not changed. The White House had not confirmed the Chinese account, Fox News reported."
     ],
     "why_it_matters": [
-      "Putin's call for a legitimate government in Kyiv bears directly on Zelensky's position. His five-year term officially ended in 2024, but Ukraine's martial law bans elections in wartime, and polls have found Ukrainians do not want a vote during the war, according to ABC. The BBC reported that divisions over Ukraine overshadowed the summit, held as the war that began with Russia's invasion in February 2022 continues.",
-      "Strains also surfaced beyond Ukraine. Brazilian President Luiz Inácio Lula da Silva said on the sidelines of the summit that Trump was \"making a political mistake by providing refuge\" to those who lost Brazil's October election, and that Trump had not publicly acknowledged his victory, Arab News reported. Lula said there was no animosity between them, though relations between Brazil and the US have been strained in recent months, according to the same report."
+      "Brazil's refusal leaves the summit's main text without the backing of one G20 member and without climate language, which Africanews said is a first for a G20 final declaration. Trump has taken the US out of the Paris Agreement, IntelliNews noted. Macron's comments, made after he co-chaired a missile defence meeting with Zelensky, put France publicly at odds with Trump's assessment of Ukraine's stance on peace talks.",
+      "The chip and Taiwan remarks, if confirmed, would bear on US export policy and on Taiwan. Nvidia's most advanced chips remain under US curbs, though Trump has eased rules to allow sales of its less powerful H200 chips to approved buyers, Bloomberg reported, while Congress is pushing for new export controls. Bloomberg called the Taiwan wording unusually direct for a US president and quoted a Taiwan-based analyst as saying that, if made as presented, the remark would \"deepen the anxiety about US reliability in Taiwan\"."
     ],
     "whats_next": [
-      "No date has been set for peace talks, a ceasefire or a Putin–Zelensky meeting, and no Kremlin reaction to Zelensky's offer had been reported. Watch for Moscow's response, any White House reply to Zelensky's criticism of the US team, and the full Reuters text clarifying the conditions he attached to stepping down."
+      "Watch for any White House confirmation or denial of China's account of the dinner, a reaction from Taiwan's government, and any US reply to Brazil and to Macron. The US-China trade truce is due to expire on 10 January, according to piQ Markets. In Europe, Macron said the first tests of a pan-European missile defence system should take place in early 2027, with the aim of having it running by the end of next year, Euronews reported."
     ],
-    "meta_description": "Zelensky tells Reuters he would step down if it helped end the war, as the G20 Doral Declaration omits Ukraine and Brazil declines to sign it.",
+    "meta_description": "Brazil rejects G20 Doral Declaration over climate, Macron rebuts Trump on Ukraine, and China says Trump told Xi the US is willing to export more chips.",
     "keywords": [
-      "Zelensky step down",
       "G20 Doral Declaration",
-      "G20 declaration Ukraine",
       "Brazil G20 declaration",
-      "Trump Zelensky elections",
-      "Ukraine war peace talks",
+      "G20 climate change",
+      "Macron Trump Ukraine",
+      "Trump Xi chips",
+      "Nvidia chips China",
       "G20 summit Miami"
     ]
   },
   "ar": {
-    "headline": "زيلينسكي مستعد للتنحي لإنهاء الحرب وإعلان قمة العشرين يغفل أوكرانيا",
-    "dek": "البرازيل وحدها لم توقّع إعلان دورال الصادر عن القمة التي استضافتها الولايات المتحدة، بحسب عرب نيوز، فيما أفادت دويتشه فيله وذا غارديان بأن النص لا يذكر أوكرانيا.",
+    "headline": "البرازيل ترفض نص قمة العشرين بسبب المناخ وماكرون يرد على ترامب",
+    "dek": "وذكرت وسائل الإعلام الرسمية الصينية أن دونالد ترامب أبلغ شي جين بينغ خلال عشاء بعد القمة باستعداد واشنطن لتصدير مزيد من الرقائق، وهي رواية لم تؤكدها الولايات المتحدة.",
     "key_points": [
-      "قال الرئيس الأوكراني فولوديمير زيلينسكي لرويترز إنه مستعد للتنحي وعدم الترشح مجدداً إذا كان ذلك سيساعد في إنهاء الحرب مع روسيا.",
-      "كانت البرازيل الدولة الوحيدة التي لم توقّع إعلان دورال لمجموعة العشرين، مشيرة إلى إغفاله قضايا مثل تغيّر المناخ، وفق عرب نيوز.",
-      "قال الرئيس الأمريكي دونالد ترامب إن على زيلينسكي \"أن يفعل ذلك\" وأن يجري انتخابات، بحسب عرب نيوز."
+      "رفضت البرازيل تأييد إعلان دورال الصادر عن مجموعة العشرين برئاسة أمريكية، معتبرة أنه تجاهل تغير المناخ، ومنتقدة استبعاد جنوب أفريقيا.",
+      "قال الرئيس الفرنسي إيمانويل ماكرون إن أوكرانيا تريد السلام لا الاستسلام، بعدما شكك ترامب في رغبة زيلينسكي في إبرام اتفاق.",
+      "تقول الصين إن ترامب أبلغ شي خلال عشاء في ميامي باستعداد بلاده لتصدير مزيد من الرقائق، ولم يؤكد البيت الأبيض ذلك."
     ],
     "what_happened": [
-      "أعلن الرئيس الأوكراني فولوديمير زيلينسكي، يوم الثلاثاء، استعداده للتنحي وعدم الترشح لولاية جديدة إذا كان ذلك سيسهم في إنهاء الحرب مع روسيا، وذلك في مقابلة مع رويترز نقلتها شبكة ABC News وصحيفة ذا ستاندرد. وقال: \"إذا كان الثمن هو أنا، فأنا مستعد منذ الأمس\"، مضيفاً: \"سأخرج وأقول إنني لن أخوض الانتخابات أبداً\". وتتباين الروايات بشأن شرطه، إذ تصفه ABC وذا ستاندرد بأنه المساعدة في إنهاء الحرب، بينما تقول لاتين تايمز إنه ربطه بموافقة روسيا على وقف الحرب وتقديم ضمانات أمنية.",
-      "واتهم زيلينسكي الرئيس الروسي فلاديمير بوتين بالتشكيك في شرعيته ذريعةً للتهرب من محادثات السلام، وقال إن الفريق الأمريكي يحاول حفظ ماء وجه بوتين سياسياً، واصفاً ذلك بأنه \"خطأ تاريخي كبير\"، بحسب ذا ستاندرد. كما أبدى استعداده للقاء بوتين في أي دولة محايدة. ووفق ABC، قال إن إجراء الانتخابات يتطلب وقفاً لإطلاق النار لمدة 60 إلى 90 يوماً على الأقل، وإنه مستعد لتسوية تقوم على تجميد النزاع على خط المواجهة الحالي.",
-      "وفي قمة مجموعة العشرين بولاية فلوريدا، ردّ الرئيس الأمريكي دونالد ترامب بأن على زيلينسكي \"أن يفعل ذلك\" وأن يجري انتخابات، بحسب عرب نيوز. ورداً على قول ترامب إن \"رقصة التانغو تحتاج إلى اثنين\"، قال زيلينسكي: \"نحن مستعدون لهذا التانغو\"، وفق ABC وذا ستاندرد. وكان بوتين قد خاطب القمة عبر الفيديو يوم الاثنين بالتوقيت المحلي، قائلاً إن أوكرانيا تحتاج إلى حكومة شرعية قبل توقيع أي معاهدة سلام، بحسب ABC.",
-      "وأفادت عرب نيوز بأن البرازيل كانت الدولة الوحيدة التي لم توقّع إعلان دورال الصادر يوم الثلاثاء. وقالت الحكومة البرازيلية إن النص أغفل قضايا مثل تغيّر المناخ والطاقة المتجددة، فيما رأت وزارة خارجيتها أن الصياغة المتعلقة بالعمل القسري تهدف إلى إضفاء الشرعية على الرسوم الجمركية الأمريكية المفروضة على دول أخرى، منها البرازيل. وذكرت دويتشه فيله وذا غارديان أن الإعلان لا يأتي على ذكر أوكرانيا. وكان وزير الخارجية الروسي سيرغي لافروف قد قال إن الولايات المتحدة دفعت نحو ذلك، كما نشرت Voom سابقاً، ولم تُنقل أي توضيحات أمريكية بهذا الشأن."
+      "أعلنت وزارة الخارجية البرازيلية أنها لا تعدّ الوثيقة التي أصدرتها الرئاسة الأمريكية عقب قمة مجموعة العشرين في ميامي إعلاناً صادراً عن قادة المجموعة، وفق بيان نشرته وكالة الأنباء الرسمية Agência Gov ونقلته قناة TRT World. وقالت الوزارة إن النص \"صامت تماماً\" إزاء تغير المناخ وتحولات الطاقة والطاقة المتجددة والتنمية المستدامة، وانتقدت الاستبعاد \"غير المسبوق\" لجنوب أفريقيا، العضو المؤسس في المجموعة الذي لم يُدعَ إلى أي من أعمالها في عام 2026. وأضافت البرازيل، بحسب Latin Times، أنها لم تُستشر قبل نشر النص الذي صدر دون ذكر اسمها بين المشاركين، وأنها تدعم مكافحة العمل القسري لكنها ترفض توظيفها لتبرير عقوبات تجارية أحادية.",
+      "وحظي ما يُعرف بإعلان دورال، الذي سُمّي باسم منتجع الرئيس الأمريكي دونالد ترامب الذي استضاف القمة يومي 14 و15 ديسمبر، بتأييد 19 عضواً في المجموعة و17 دولة ضيفة، بحسب IntelliNews، التي أشارت إلى أن الصين وقّعت عليه بعد حذف فقرة لم تُحدَّد. ووصفت صحيفة واشنطن بوست البرازيل بأنها الدولة الوحيدة الرافضة، مشيرة إلى أن الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا رأى أن النص تجاهل أزمة المناخ العالمية. وذكرت Africanews أنه أول بيان ختامي لمجموعة العشرين لا يتطرق إلى تغير المناخ، فيما أفادت IntelliNews بأن لولا قال للقادة إنه أول اجتماع للمجموعة منذ 18 عاماً يُغفل هذه القضية.",
+      "وفي باريس يوم الأربعاء 16 ديسمبر، رد الرئيس الفرنسي إيمانويل ماكرون على تصريح ترامب خلال القمة بأن الرئيس الروسي فلاديمير بوتين يريد \"إبرام اتفاق\" في حين أنه لا \"يعتقد\" أن الرئيس الأوكراني فولوديمير زيلينسكي يريد ذلك، وفق ما نقلته وكالة أسوشيتد برس ويورونيوز. وقال ماكرون، بحسب ترجمة أسوشيتد برس: \"إذا كان هناك بلد يريد السلام فهو أوكرانيا\"، مضيفاً أن أوكرانيا والأوروبيين يريدون سلاماً لا يرقى إلى \"الاستسلام وانتهاك السيادة الوطنية وانعدام الأمن على المدى الطويل لجميع الأوروبيين\". ووصف الإيحاء بأن زيلينسكي غير راغب في التفاوض بأنه \"غير صحيح وغير لائق\"، بحسب الوكالة. ولم يُدعَ زيلينسكي إلى القمة، التي خاطبها بوتين عبر الفيديو.",
+      "وفي سياق منفصل، أفادت بلومبرغ، نقلاً عن وكالة شينخوا، بأن الرواية الصينية لعشاء خاص جمع ترامب والرئيس الصيني شي جين بينغ في منتجع ترامب ناشيونال دورال يوم الثلاثاء 15 ديسمبر ذكرت أن ترامب أبلغ شي باستعداد الولايات المتحدة لتصدير مزيد من الرقائق إلى الصين. وأشارت الرواية إلى اتفاق الجانبين على التعاون في قطاع الرقائق بما يحقق \"المنفعة المتبادلة والكسب المشترك\" دون تحديد نوع الرقائق، ونقلت عن ترامب قوله إن الولايات المتحدة \"لا تدعم أفكار أو تصرفات\" زعيم تايوان، وإن السياسة الأمريكية تجاه تايوان لم تتغير. وذكرت فوكس نيوز أن البيت الأبيض لم يؤكد الرواية الصينية."
     ],
     "why_it_matters": [
-      "تمسّ دعوة بوتين إلى قيام حكومة شرعية في كييف موقع زيلينسكي مباشرة؛ فولايته الممتدة خمس سنوات انتهت رسمياً عام 2024، غير أن الأحكام العرفية في أوكرانيا تحظر إجراء الانتخابات زمن الحرب، وقد أظهرت استطلاعات أن الأوكرانيين لا يرغبون في التصويت خلال الحرب، بحسب ABC. وأفادت هيئة الإذاعة البريطانية (BBC) بأن الخلافات حول أوكرانيا طغت على القمة، التي انعقدت في ظل استمرار الحرب المندلعة منذ الغزو الروسي في فبراير 2022.",
-      "وظهرت توترات تتجاوز الملف الأوكراني؛ إذ قال الرئيس البرازيلي لويز إيناسيو لولا دا سيلفا على هامش القمة إن ترامب \"يرتكب خطأً سياسياً بتوفير الملاذ\" للخاسرين في انتخابات أكتوبر البرازيلية، وإنه لم يعترف علناً بفوزه، بحسب عرب نيوز. وأكد لولا عدم وجود عداء بينهما، رغم توتر العلاقات بين البرازيل والولايات المتحدة في الأشهر الأخيرة، وفق التقرير ذاته."
+      "يترك الرفض البرازيلي النص الرئيسي للقمة دون تأييد أحد أعضاء مجموعة العشرين ودون أي إشارة إلى المناخ، وهو ما وصفته Africanews بأنه سابقة في البيانات الختامية للمجموعة. وأشارت IntelliNews إلى أن ترامب أخرج الولايات المتحدة من اتفاق باريس. أما تصريحات ماكرون، التي أدلى بها بعد ترؤسه مع زيلينسكي اجتماعاً حول الدفاع الصاروخي، فتضع فرنسا علناً في موقف مخالف لتقييم ترامب لموقف أوكرانيا من محادثات السلام.",
+      "وفي حال تأكيدها، ستكون للتصريحات المتعلقة بالرقائق وتايوان انعكاسات على سياسة التصدير الأمريكية وعلى تايوان. وذكرت بلومبرغ أن أكثر رقائق إنفيديا تطوراً لا تزال خاضعة للقيود الأمريكية، رغم أن ترامب خفف القواعد للسماح ببيع رقائق H200 الأقل قوة لمشترين معتمدين، في وقت يضغط فيه الكونغرس لفرض ضوابط تصدير جديدة. ووصفت بلومبرغ صياغة التصريح بشأن تايوان بأنها مباشرة على نحو غير معتاد من رئيس أمريكي، ونقلت عن محلل مقيم في تايوان قوله إن التصريح، إذا صدر كما عُرض، \"سيعمّق القلق بشأن موثوقية الولايات المتحدة في تايوان\"."
     ],
     "whats_next": [
-      "لم يُحدَّد أي موعد لمحادثات السلام أو لوقف إطلاق النار أو للقاء يجمع بوتين وزيلينسكي، ولم يُنقل أي رد من الكرملين على عرض زيلينسكي. وتتجه الأنظار إلى رد موسكو، وأي تعليق من البيت الأبيض على انتقادات زيلينسكي للفريق الأمريكي، والنص الكامل لمقابلة رويترز الذي قد يوضح الشروط التي ربط بها تنحيه."
+      "تتجه الأنظار إلى أي تأكيد أو نفي من البيت الأبيض للرواية الصينية بشأن العشاء، وإلى رد فعل حكومة تايوان، وأي رد أمريكي على البرازيل وماكرون. ومن المقرر أن تنتهي الهدنة التجارية بين الولايات المتحدة والصين في 10 يناير، بحسب piQ Markets. وفي أوروبا، قال ماكرون إن الاختبارات الأولى لمنظومة دفاع صاروخي أوروبية مشتركة يُتوقع أن تجري مطلع عام 2027، على أن تدخل الخدمة بنهاية العام المقبل، وفق يورونيوز."
     ],
-    "meta_description": "زيلينسكي يبدي لرويترز استعداده للتنحي إذا ساعد ذلك في إنهاء الحرب، فيما يغفل إعلان دورال لقمة مجموعة العشرين أوكرانيا وترفض البرازيل توقيعه دون تردد.",
+    "meta_description": "البرازيل ترفض إعلان دورال لقمة مجموعة العشرين لتجاهله المناخ، وماكرون يرد على ترامب بشأن أوكرانيا، والصين: ترامب أبدى لشي استعداده لتصدير مزيد من الرقائق.",
     "keywords": [
-      "زيلينسكي يتنحى",
       "قمة مجموعة العشرين",
       "إعلان دورال",
-      "قمة العشرين أوكرانيا",
-      "البرازيل ترفض توقيع إعلان العشرين",
-      "ترامب زيلينسكي انتخابات",
-      "محادثات السلام روسيا أوكرانيا",
-      "الحرب الروسية الأوكرانية"
+      "البرازيل مجموعة العشرين",
+      "مجموعة العشرين تغير المناخ",
+      "ماكرون ترامب أوكرانيا",
+      "ترامب شي جين بينغ الرقائق",
+      "رقائق إنفيديا الصين",
+      "قمة العشرين ميامي"
     ]
   },
   "social": {
-    "x": "Zelensky tells Reuters he would step down and never run again if it helps end the war: \"If the price is me, I'm ready yesterday.\" Brazil was the only country not to sign the G20 Doral Declaration, which omits Ukraine. #G20 #Ukraine",
-    "telegram": "🇺🇦 Zelensky says he would step down and not seek re-election if it helps end the war.\nTrump: he \"should do it\" and hold elections.\nBrazil was the only country not to sign the G20 Doral Declaration, which omits Ukraine.",
-    "facebook": "Ukrainian President Volodymyr Zelensky told Reuters he would step down and never stand for election again if it would help end the war with Russia. At the G20 in Florida, Donald Trump said Zelensky \"should do it\". The summit's Doral Declaration made no mention of Ukraine, and Brazil was the only country that did not sign it.",
-    "instagram": "Zelensky says he is ready to go if it ends the war.\n\"If the price is me, I'm ready yesterday,\" he told Reuters.\nTrump says Zelensky \"should do it\" and hold elections.\nBrazil was the only country not to sign the G20 Doral Declaration, which omits Ukraine.\nFull story: link in bio\n#Zelensky #Ukraine #G20 #Trump #WorldNews",
-    "linkedin": "The G20 summit hosted by the US in Florida closed without a shared position on Russia's war in Ukraine: the Doral Declaration does not mention the conflict, and Brazil declined to sign, citing the omission of climate change and objections to wording it linked to US tariffs. Separately, President Zelensky told Reuters he would step down and forgo re-election if it helped end the war, responding to Moscow's challenge to his legitimacy. He said any vote would require a ceasefire of at least 60 to 90 days. The episode highlights how divided the forum remains on both security and trade.",
-    "whatsapp": "Zelensky says he would step down to help end the war; Brazil alone refuses to sign the G20 Doral Declaration.\nWhy it matters: the G20 ended with no shared position on Ukraine as peace talks remain unscheduled."
+    "x": "Brazil rejects the G20 Doral Declaration for ignoring climate change. Macron says Ukraine won't accept capitulation. China says Trump promised Xi more chip exports, unconfirmed by the White House. #G20 #Ukraine",
+    "telegram": "🌍 Brazil says the US-issued G20 text is not a leaders' declaration, citing its silence on climate.\nMacron: Ukraine wants peace, not capitulation.\nChina says Trump told Xi the US would export more chips.",
+    "facebook": "Brazil has refused to back the G20 Doral Declaration, saying it ignored climate change and excluded South Africa. In Paris, Macron pushed back on Trump's claim that Zelensky does not want a deal, while China says Trump pledged more chip exports at a dinner with Xi.",
+    "instagram": "The G20 fallout widens.\nBrazil rejects the Doral Declaration over climate and South Africa's exclusion.\nMacron: Ukraine wants peace, not capitulation.\nChina says Trump offered Xi more chip exports.\nFull story: link in bio\n#G20 #Brazil #Ukraine #China #WorldNews",
+    "linkedin": "The US-hosted G20 ended with Brazil refusing to endorse the Doral Declaration, citing its silence on climate change, energy transitions and sustainable development, and the exclusion of South Africa. China's readout of a Trump–Xi dinner says the US is willing to export more chips to China, an account the White House has not confirmed. With Congress pushing for tighter export controls and the US-China trade truce due to expire on 10 January, semiconductor policy is a key area to watch for technology investors.",
+    "whatsapp": "Brazil rejects G20 text over climate; Macron rebuts Trump on Ukraine. The disputes expose deep splits over climate, the war and US-China chip trade."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Trump quote 'I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal...' is not in the fact sheet. Removed from key point 3 and What happened.; Claim that Britain takes over the G20 presidency next year, attributed to Arab News, is not in the fact sheet. Removed.; Gulf angle about the declaration calling for safe navigation through the Strait of Hormuz and Bab al-Mandab 'as previously reported' is not in the fact sheet. Removed as unsupported.; Dek attributes the Ukraine omission to Arab News. The fact sheet sources the omission to DW and Guardian headlines, not Arab News. Reattributed.; Lavrov's claim that the US pushed for the omission was attributed to 'Arab News reported earlier'. The fact sheet says only that it came from our earlier story. Reattributed.; Why it matters linked Brazil's refusal to sign to the lack of a shared position on Ukraine. Brazil objected over climate change, renewable energy and forced labour wording, not Ukraine, so the link was misleading. Rewritten using the BBC's 'divisions over Ukraine' framing with attribution.; 'Zelensky's offer goes to the centre of Moscow's stated objection' was editorialising. Softened and tied to Putin's attributed statement.; What happened paragraph 2 had five sentences, over the 2 to 3 sentence limit. Restructured.; Key point 1 lacked Zelensky's title and key point 3 lacked Trump's title. Both added.; Meta description wording 'Brazil refuses to sign... which makes no mention of Ukraine' implied Brazil refused over Ukraine. Rewritten at 142 characters.; Caution: the Zelensky interview material rests on search-result excerpts of re-reported Reuters copy. Zelensky's exact condition remains unconfirmed and is flagged as a conflict in the text. The POLITICO 'first time since full-scale war' claim is correctly omitted."
+    "notes": "Key point 3 said the US 'would export more chips'; the Chinese readout says Trump said the US was 'willing to export' more chips. Corrected. The original sentence was also 25 words, over the limit of under 25.; Meta description said Trump 'pledged more chips to Xi', which overstates the readout. Rewritten within 140 to 155 characters (now 151).; Key point 1 said South Africa was 'wrongly' excluded, presenting Brazil's view as fact. Rephrased as Brazil's criticism.; Putin was named without title before his full first-mention title appeared later in the same paragraph. Trump and Zelensky lacked full titles on first mention in the body. Fixed.; Three 'What happened' paragraphs had four sentences; the format allows 2 to 3. Restructured.; 'Why it matters' contained unsupported editorial judgement: 'shows how far the G20 has split', 'marks a sharp break from past summits', 'widening gap between Washington and European capitals'. Removed or reduced to attributed facts.; The Politico.eu claim that Ukraine went unmentioned comes from a headline only and is marked 'summary only' in the fact sheet. Removed pending confirmation.; 'Could matter well beyond the two countries' was speculative. Rephrased neutrally.; Missile defence timeline was unattributed and changed 'next year' to 'that year'. Now attributed to Euronews with the original wording.; The '19 G20 members' figure is unverified (it may count the EU and African Union). Kept, but strictly attributed to IntelliNews; verify before publication.; General caveat: the source material comes from search extracts only, and no full articles were read. The Brazilian minister's identity and any US response remain unknown."
   },
   "breaking": false,
   "status": "published",

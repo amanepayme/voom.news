@@ -1,5 +1,214 @@
 [
   {
+    "at": "2026-12-16T21:37:19.162Z",
+    "slug": "debris-from-unknown-projectiles-causes-minor-damage-to-ships-off-fujairah",
+    "queries": [
+      "Fujairah port",
+      "Gulf of Oman",
+      "oil tanker"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Shipping vessel anchored at Fujairah Port in UAE.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T21:37:09.191Z",
+    "slug": "guggenheim-abu-dhabi-the-network-s-largest-museum-opens-on-saadiyat",
+    "queries": [
+      "Frank Gehry building",
+      "Abu Dhabi skyline",
+      "museum gallery"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T21:36:51.640Z",
+    "slug": "union-fortress-11-military-parade-comes-to-liwa-city-this-weekend",
+    "queries": [
+      "UAE Armed Forces",
+      "Abu Dhabi desert",
+      "military helicopter",
+      "UAE Armed",
+      "Abu Dhabi"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T21:36:39.256Z",
+    "slug": "equinox-debuts-in-uae-as-abu-dhabi-residences-sell-out-for-dh1-billion",
+    "queries": [
+      "Al Maryah Island",
+      "Abu Dhabi",
+      "apartment balcony",
+      "Al Maryah"
+    ],
+    "found": {
+      "openverse": 1,
+      "wikimedia": 4
+    },
+    "errors": [],
+    "previews_ok": 5,
+    "result": "chose wikimedia \"Al Mariah Island- Abudhabi.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T21:36:29.376Z",
+    "slug": "ic-markets-sets-up-dubai-entity-listed-as-active-by-uae-regulator",
+    "queries": [
+      "Securities and Commodities Authority",
+      "Dubai skyline",
+      "trading screen"
+    ],
+    "found": {
+      "wikimedia": 14,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"trading screen\" (CC0)"
+  },
+  {
+    "at": "2026-12-16T21:35:57.042Z",
+    "slug": "topgolf-yas-island-opens-to-the-public-in-abu-dhabi-on-17-december",
+    "queries": [
+      "Yas Island",
+      "Abu Dhabi skyline",
+      "golf driving range"
+    ],
+    "found": {
+      "wikimedia": 13,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Golf club, Yas island, Abu Dhabi city, UAE.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T21:34:58.417Z",
+    "slug": "oman-uae-hafeet-rail-link-passes-60-per-cent-completion",
+    "queries": [
+      "Etihad Rail",
+      "Jebel Hafeet",
+      "freight train"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"FCAB Clyde GL22C Prat - Cumbre pass.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T21:34:20.910Z",
+    "slug": "equinox-debuts-in-uae-as-abu-dhabi-residences-sell-out-for-dh1-billion",
+    "queries": [
+      "Abu Dhabi Global Market",
+      "Abu Dhabi skyline",
+      "luxury residential tower"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "Photo Editor chose none of 8: None of the photos shows Abu Dhabi, ADGM, the Equinox brand or a residential tower; the options are maps, private individuals and unrelated landmarks or landscapes in other countries, all of which would mislead readers."
+  },
+  {
+    "at": "2026-12-16T21:33:49.802Z",
+    "slug": "mashreq-launches-crypto-trading-in-its-uae-mobile-app-with-aquanow",
+    "queries": [
+      "Mashreq bank",
+      "Dubai skyline",
+      "Bitcoin coin"
+    ],
+    "found": {
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 1,
+    "result": "chose openverse \"Dark Bitcoin Coins\" (CC0)"
+  },
+  {
+    "at": "2026-12-16T21:32:35.862Z",
+    "slug": "union-fortress-11-military-parade-comes-to-liwa-city-this-weekend",
+    "queries": [
+      "Liwa Oasis",
+      "Al Dhafra desert",
+      "armoured vehicle",
+      "Al Dhafra"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T21:31:51.871Z",
+    "slug": "google-to-pay-1bn-and-let-schools-switch-off-ai-search-in-ftc-deal",
+    "queries": [
+      "Google headquarters",
+      "Washington DC",
+      "school laptop"
+    ],
+    "found": {
+      "wikimedia": 8,
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Googleplex HQ (cropped).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T21:31:35.380Z",
+    "slug": "guggenheim-abu-dhabi-the-network-s-largest-museum-opens-on-saadiyat",
+    "queries": [
+      "Guggenheim Abu Dhabi",
+      "Saadiyat Island",
+      "art museum",
+      "Guggenheim Abu"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T21:28:35.350Z",
+    "slug": "uae-s-nusseibeh-stays-second-as-un-chief-race-remains-deadlocked",
+    "queries": [
+      "UN Security Council",
+      "New York skyline",
+      "United Nations flag"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Lower Manhattan, New York skyline from Liberty Island 2021.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T21:25:58.946Z",
+    "slug": "debris-from-unknown-projectiles-causes-minor-damage-to-ships-off-fujairah",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-16T17:51:59.074Z",
     "slug": "drones-hit-two-foreign-tankers-near-iraq-s-basra-port-baghdad-says",
     "queries": [
@@ -1880,195 +2089,5 @@
     "errors": [],
     "previews_ok": 8,
     "result": "chose wikimedia \"Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-15T03:04:18.142Z",
-    "slug": "trump-urges-saudi-arabia-to-recognise-israel-as-nuclear-deal-hangs",
-    "queries": [
-      "Trump National Doral",
-      "Riyadh skyline",
-      "nuclear power plant"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Riyadh North Skyline .jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T03:03:48.908Z",
-    "slug": "hezbollah-supporters-block-roads-to-lebanon-s-central-bank-in-beirut",
-    "queries": [
-      "Banque du Liban",
-      "Beirut",
-      "road barricade"
-    ],
-    "found": {
-      "wikimedia": 9
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Had to take this one..jpg\" (CC BY-SA 2.0)"
-  },
-  {
-    "at": "2026-12-15T03:01:34.171Z",
-    "slug": "guterres-leaves-un-with-a-heavy-heart-as-he-warns-of-impunity",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T03:01:20.269Z",
-    "slug": "morocco-names-zineb-bentahila-as-its-first-ambassador-to-israel",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T03:00:15.830Z",
-    "slug": "un-says-ukraine-war-spreading-as-civilian-toll-hits-highest-since-2022",
-    "queries": [
-      "UN Security Council",
-      "Kyiv",
-      "power plant",
-      "UN Security"
-    ],
-    "found": {
-      "wikimedia": 4
-    },
-    "errors": [],
-    "previews_ok": 4,
-    "result": "chose wikimedia \"United Nations Headquarters - Security Council chamber, straight-on view.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-15T02:59:29.510Z",
-    "slug": "prypco-picks-abu-dhabi-s-adi-chain-for-uae-tokenised-property-push",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T02:58:56.688Z",
-    "slug": "meraas-awards-contracts-worth-over-dh1-5bn-for-402-nad-al-sheba-homes",
-    "queries": [
-      "Nad Al Sheba",
-      "Dubai villas",
-      "construction site"
-    ],
-    "found": {
-      "openverse": 1,
-      "wikimedia": 5
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose openverse \"Middle-Eastern holiday resort palm trees\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T02:57:42.197Z",
-    "slug": "main-vaapas-aaunga-leads-iifa-2027-nominations-ahead-of-abu-dhabi-show",
-    "queries": [
-      "Etihad Arena",
-      "Yas Island",
-      "red carpet"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"A cat on the red carpet at the 2025 Red Sea FIlm Festival.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T02:56:53.291Z",
-    "slug": "anirudh-ravichander-to-play-abu-dhabi-s-etihad-arena-on-april-4",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T02:56:53.083Z",
-    "slug": "wio-bank-lets-uae-cardholders-pay-in-instalments-via-apple-pay",
-    "queries": [
-      "Apple Pay",
-      "Abu Dhabi skyline",
-      "credit card"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Apple-payment-square.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-15T02:55:15.365Z",
-    "slug": "kazakhstan-says-first-digital-tenge-settlements-with-uae-completed",
-    "queries": [
-      "First Abu Dhabi Bank",
-      "Abu Dhabi skyline",
-      "digital payment"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T02:54:35.714Z",
-    "slug": "uae-weather-fair-to-partly-cloudy-lows-of-19-c-in-abu-dhabi-and-dubai",
-    "queries": [
-      "Abu Dhabi Corniche",
-      "Dubai skyline",
-      "morning fog",
-      "Abu Dhabi"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T02:52:35.340Z",
-    "slug": "normal-prices-can-still-hide-scams-dubai-consumer-watchdog-warns",
-    "queries": [
-      "Dubai Economy Tourism",
-      "Dubai skyline",
-      "credit card payment"
-    ],
-    "found": {
-      "wikimedia": 14,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Credit card payment, shopping\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T02:52:26.922Z",
-    "slug": "community-groups-back-uae-donations-law-tightening-charity-oversight",
-    "queries": [
-      "Emirates Red Crescent",
-      "Abu Dhabi skyline",
-      "donation box"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
   }
 ]

@@ -1,5 +1,30 @@
 [
   {
+    "started_at": "2026-12-16T21:22:34.196Z",
+    "edition": "update",
+    "wire_items": 449,
+    "published": [
+      "debris-from-unknown-projectiles-causes-minor-damage-to-ships-off-fujairah",
+      "uae-s-nusseibeh-stays-second-as-un-chief-race-remains-deadlocked",
+      "guggenheim-abu-dhabi-the-network-s-largest-museum-opens-on-saadiyat",
+      "google-to-pay-1bn-and-let-schools-switch-off-ai-search-in-ftc-deal",
+      "union-fortress-11-military-parade-comes-to-liwa-city-this-weekend",
+      "mashreq-launches-crypto-trading-in-its-uae-mobile-app-with-aquanow",
+      "equinox-debuts-in-uae-as-abu-dhabi-residences-sell-out-for-dh1-billion",
+      "oman-uae-hafeet-rail-link-passes-60-per-cent-completion",
+      "topgolf-yas-island-opens-to-the-public-in-abu-dhabi-on-17-december",
+      "ic-markets-sets-up-dubai-entity-listed-as-active-by-uae-regulator"
+    ],
+    "updated": [
+      "houthis-claim-six-attacks-on-saudi-targets-including-riyadh-jeddah-port",
+      "israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria",
+      "modi-arrives-in-brussels-for-india-eu-free-trade-deal-signing",
+      "trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-16T17:35:42.796Z",
     "edition": "update",
     "wire_items": 587,

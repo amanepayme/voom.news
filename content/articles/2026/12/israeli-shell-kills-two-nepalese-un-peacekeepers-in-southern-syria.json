@@ -15,9 +15,38 @@
     "NP"
   ],
   "published_at": "2026-12-16T17:40:35.566Z",
-  "updated_at": "2026-12-16T17:40:35.566Z",
-  "updates": [],
+  "updated_at": "2026-12-16T21:26:27.901Z",
+  "updates": [
+    {
+      "at": "2026-12-16T21:26:27.901Z",
+      "note": "The death toll rose from two to four, Israel said the shell missed its target by 1.3km and opened a military inquiry, and the Security Council is due to take up UNDOF on Thursday."
+    }
+  ],
   "sources": [
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/israeli-military-strike-kills-4-peacekeepers-at-un-facility-in-syria-3016715"
+    },
+    {
+      "name": "Al Jazeera (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/world/articles/israeli-strike-kills-four-un-200852098.html"
+    },
+    {
+      "name": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+    },
+    {
+      "name": "Ynetnews",
+      "url": "https://www.ynetnews.com/article/hyej11xez7g"
+    },
+    {
+      "name": "JFeed",
+      "url": "https://www.jfeed.com/news-israel/idf-shell-kills-un-peacekeepers-syria"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
+    },
     {
       "name": "Arab News",
       "url": "https://www.arabnews.com/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-3016715"
@@ -25,105 +54,85 @@
     {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/16/israeli-military-says-artillery-shell-accidentally-hits-un-facility-in-southern-syria/"
-    },
-    {
-      "name": "BBC (via Yahoo News)",
-      "url": "https://www.yahoo.com/news/world/articles/two-un-peacekeepers-killed-israeli-164818196.html"
-    },
-    {
-      "name": "CNN (via ABC17 News)",
-      "url": "https://abc17news.com/news/national-world/cnn-world/2026/12/16/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/"
-    },
-    {
-      "name": "Nation News",
-      "url": "https://nationnews.com/2026/12/16/two-un-peacekeepers-killed-12-others-injured-in-syria"
-    },
-    {
-      "name": "The Bay Area Brief",
-      "url": "https://thebayareabrief.com/articles/israeli-artillery-shell-un-facility-syria-two-nepali-peacekeepers-killed-undof-eisenkot-dec-16-2026"
-    },
-    {
-      "name": "SEE News",
-      "url": "https://see.news/israel-admits-unintentional-strike-on-un-peacekeeping-base-in-syria"
     }
   ],
   "en": {
-    "headline": "Israeli shell kills two Nepalese UN peacekeepers in southern Syria",
-    "dek": "UN chief António Guterres said 12 other Nepalese peacekeepers were wounded, while Israel called the strike on the UN facility inadvertent and ordered an investigation.",
+    "headline": "Israeli shell kills four UN peacekeepers in Syria as inquiries open",
+    "dek": "Israel's military says the shell missed its target by 1.3km before hitting a UN post near Mount Hermon, a day before the Security Council takes up the mission.",
     "key_points": [
-      "An Israeli artillery shell struck a UN Disengagement Observer Force site in southern Syria on Wednesday, killing two Nepalese peacekeepers.",
-      "UN Secretary-General António Guterres said 12 other Nepalese peacekeepers were wounded, though reported injury figures range from 10 to about 15.",
-      "Israel said the shell hit the site inadvertently, expressed regret, apologised to Nepal and ordered an investigation."
+      "Israel's military says four UN peacekeepers, reported to be Nepalese, were killed when an Israeli shell hit a UN post in southern Syria on Wednesday.",
+      "Israel says the shell went 1.3km off course, and both the prime minister and the army chief have ordered separate investigations.",
+      "The UN Security Council is due to take up the UNDOF mission on Thursday, with some outlets reporting a vote on renewing its mandate."
     ],
     "what_happened": [
-      "Two Nepalese peacekeepers serving with the UN Disengagement Observer Force (UNDOF) were killed on Wednesday, 16 December, when an Israeli artillery shell hit a UN facility in southern Syria, according to Arab News, the BBC and CNN. Syria's foreign ministry said the site lies near Mount Hermon.",
-      "Speaking at his year-end press conference, UN Secretary-General António Guterres said the two were killed early in the morning when their position in the Golan was hit by fire from the Israel Defense Forces, CNN reported. He said 12 other Nepalese peacekeepers were wounded. Accounts of the injured differ: The National reported 10 wounded and The Guardian 10 other UN staff, Syria's ministry cited 10 without saying whether they were peacekeepers, and CNN and The Times of Israel, the latter citing early Israeli military information, reported about 15.",
-      "The Israeli military confirmed the incident, saying a shell fired during its operation in what it calls \"the security zone\" struck the UN facility \"inadvertently\", according to Arab News and The National. The military expressed regret and said it would look into the circumstances immediately and thoroughly, Arab News reported. Israel did not say what it had been targeting, The National reported.",
-      "Israel's Prime Minister, Gadi Eisenkot, ordered an investigation, his office said in a statement reported by Arab News, adding that he \"expresses his deep regret over the incident and reiterates Israel's commitment to the safety and security of UN personnel\". Israel's government said it had apologised to Nepal, according to the BBC, and its Foreign Ministry offered condolences and pledged cooperation, SEE News reported. Syria's foreign ministry condemned the attack as a \"flagrant violation of international law\" and warned of \"a continuous Israeli escalation against Syrian territory\", according to Arab News."
+      "Four peacekeepers serving with the UN Disengagement Observer Force (UNDOF) were killed when Israeli fire hit a UN facility in southern Syria on Wednesday, 16 December, an Israeli military spokesperson said, according to Arab News. All four were Nepalese, according to Al Jazeera, the Times of Israel, Ynet and JFeed. UN Secretary-General António Guterres first confirmed two dead, and Al Jazeera reported that a third died during medical evacuation before the toll reached four; a BBC headline said Nepal had put the toll at three, and Voom has not seen Nepal's full statement.",
+      "Ynet and JFeed reported that the site was UNDOF Post 12, also called Position 12, near Mount Hermon. Israel's military said the shell missed its target by 1.3km, according to the Times of Israel, and its initial inquiry found that a reserve artillery battery under the 810th Brigade fired the round, JFeed reported. The military has not said what it was aiming at.",
+      "The chief of staff, Lt Gen Eyal Zamir, set up a commission of inquiry led by a brigadier general to examine the circumstances and \"the failures that led to the strike\", JFeed reported. That is separate from the investigation ordered by Prime Minister Gadi Eisenkot, whose office said on X that an artillery round \"accidentally and unintentionally struck a United Nations facility\", according to Arab News. Eisenkot's office said he \"expresses his deep regret over the incident and reiterates Israel's commitment to the safety and security of UN personnel\".",
+      "Figures for the wounded differ: Guterres said 12, Al Jazeera reported 15, and the Times of Israel, Ynet and JFeed reported about eight. Four wounded peacekeepers, two of them women, were taken to hospitals in Israel, according to Ynet and JFeed, with Reuters photos carried by Arab News showing arrivals at Rambam Hospital in Haifa and Ziv Medical Centre in Safed. Guterres expressed \"profound sorrow\" and said the troops were killed \"when their position in the Golan was struck by fire from the Israeli Defense Forces\", Arab News reported."
     ],
     "why_it_matters": [
-      "UNDOF has monitored the buffer zone between the Israeli-occupied Golan Heights and Syria since 1974, according to the BBC, with troops drawn from Nepal, India, Fiji and Uruguay. The force has more than 1,000 personnel, and Nepal was its largest contributor as of June, with 247, CNN reported. The casualties came from the force's largest national contingent.",
-      "Israel moved into parts of southern Syria after Bashar Al Assad's government fell in December 2024, according to Arab News, sending troops into the buffer zone, nearby areas and the summit of Mount Hermon, the BBC reported. Arab News reported that Israel has since operated a de facto security zone in the area, where its forces patrol, operate checkpoints and carry out raids on villages; Israel says it acts for security reasons. CNN noted the incident came days into Israel's new government, which has promised to reset relations with the international community."
+      "Nepal was UNDOF's largest troop contributor in UN figures published in 2024, Ynet reported; the force was set up in 1974, after the 1973 war, to monitor the Israel–Syria disengagement and buffer zone. Al Jazeera said the strike comes ahead of a Security Council vote on UNDOF's mandate and poses a test for Israel's government. Ynet reported that Israel fears growing pressure to withdraw from Syria ahead of a meeting between Eisenkot and Donald Trump, for which no date has been given.",
+      "Since Bashar Assad fell in December 2024, Israel has operated a de facto security zone in southern Syria, with its forces patrolling, setting up checkpoints and raiding villages, while Israel cites security concerns, Arab News reported. Syria's foreign ministry called the attack a \"flagrant violation of international law\", according to Arab News, and Syria called on Israel to withdraw from the buffer zone, the Times of Israel reported. Tom Barrack, the US special envoy for Syria and Iraq and ambassador to Turkey, said \"We are deeply troubled by reports of the strike on UNDOF personnel\" and urged restraint, Ynet reported. Yair Lapid, identified by the Times of Israel as Israel's foreign minister, phoned his Nepalese counterpart to express sorrow, the paper reported."
     ],
     "whats_next": [
-      "Israel has not said when its investigation will conclude or whether its findings will be published. Watch for a statement from Nepal's government, for the release of the victims' names by officials, for any separate UN inquiry or Security Council discussion, and for whether UNDOF adjusts its deployment. Syria has repeatedly called on Israel to pull its forces back to the buffer zone, according to Arab News."
+      "The Security Council is due to meet on UNDOF on Thursday, 17 December, in a session arranged before the strike, Ynet reported; Al Jazeera describes it as a vote on renewing the mandate, while Ynet says the Council will discuss the force. It is not yet known when Israel's two inquiries will report or whether their findings will be published. Watch for Nepal's confirmation of the toll, any official release of the victims' names, and whether the UN opens its own investigation."
     ],
-    "meta_description": "Two Nepalese UN peacekeepers were killed when an Israeli artillery shell hit a UN site in southern Syria. Israel calls it inadvertent, opens probe.",
+    "meta_description": "Four Nepalese UN peacekeepers were killed when an Israeli shell hit a UNDOF post in Syria. Israel opens inquiries before a Security Council session.",
     "keywords": [
       "UN peacekeepers killed Syria",
       "Nepalese peacekeepers killed",
+      "UNDOF post Mount Hermon",
       "Israeli shell UN facility",
-      "UNDOF Golan Heights",
+      "UNDOF mandate vote",
       "Israel Syria news",
-      "Mount Hermon UN site",
       "Gadi Eisenkot investigation"
     ]
   },
   "ar": {
-    "headline": "قذيفة إسرائيلية تقتل جنديين نيباليين من قوات حفظ السلام جنوب سوريا",
-    "dek": "أعلن الأمين العام للأمم المتحدة أنطونيو غوتيريش إصابة 12 جندياً نيبالياً آخرين، فيما وصفت إسرائيل إصابة المنشأة الأممية بأنها غير مقصودة وأمرت بفتح تحقيق.",
+    "headline": "قذيفة إسرائيلية تقتل 4 من قوات حفظ السلام الأممية في سوريا وفتح تحقيقات",
+    "dek": "الجيش الإسرائيلي يقول إن القذيفة انحرفت عن هدفها مسافة 1.3 كيلومتر قبل أن تصيب موقعاً أممياً قرب جبل الشيخ، عشية بحث مجلس الأمن في مهمة القوة.",
     "key_points": [
-      "أصابت قذيفة مدفعية إسرائيلية موقعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك جنوب سوريا يوم الأربعاء، ما أسفر عن مقتل جنديين نيباليين.",
-      "قال الأمين العام للأمم المتحدة أنطونيو غوتيريش إن 12 جندياً نيبالياً آخرين أصيبوا، بينما تراوحت أعداد المصابين المتداولة بين 10 ونحو 15.",
-      "قالت إسرائيل إن القذيفة أصابت الموقع عن غير قصد، وأعربت عن أسفها واعتذرت لنيبال وأمرت بإجراء تحقيق."
+      "قال الجيش الإسرائيلي إن أربعة من قوات حفظ السلام الأممية، أفادت التقارير بأنهم نيباليون، قُتلوا بقذيفة إسرائيلية أصابت موقعاً أممياً جنوب سوريا يوم الأربعاء.",
+      "تقول إسرائيل إن القذيفة انحرفت 1.3 كيلومتر عن مسارها، وقد أمر كل من رئيس الوزراء ورئيس الأركان بفتح تحقيقين منفصلين.",
+      "يُنتظر أن يبحث مجلس الأمن الدولي مهمة قوة الأندوف يوم الخميس، فيما أفادت وسائل إعلام بأنه سيصوّت على تجديد ولايتها."
     ],
     "what_happened": [
-      "لقي جنديان نيباليان يخدمان في قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) حتفهما يوم الأربعاء 16 ديسمبر، إثر سقوط قذيفة مدفعية إسرائيلية على منشأة أممية جنوب سوريا، بحسب ما أوردته عرب نيوز وهيئة الإذاعة البريطانية (بي بي سي) وشبكة سي إن إن. وأفادت وزارة الخارجية السورية بأن الموقع يقع قرب جبل الشيخ.",
-      "وقال الأمين العام للأمم المتحدة أنطونيو غوتيريش، خلال مؤتمره الصحفي لنهاية العام، إن الجنديين قُتلا في ساعات الصباح الأولى عندما تعرّض موقعهما في الجولان لنيران من جيش الدفاع الإسرائيلي، وفق ما نقلته سي إن إن، مضيفاً أن 12 جندياً نيبالياً آخرين أصيبوا. وتباينت الروايات بشأن عدد المصابين؛ إذ أفادت ذا ناشيونال بإصابة 10، وذكرت الغارديان إصابة 10 آخرين من موظفي الأمم المتحدة، فيما أشارت الخارجية السورية إلى 10 مصابين دون تحديد ما إذا كانوا من قوات حفظ السلام، بينما تحدثت سي إن إن وتايمز أوف إسرائيل، نقلاً عن معلومات أولية للجيش الإسرائيلي، عن نحو 15 مصاباً.",
-      "وأكد الجيش الإسرائيلي وقوع الحادث، موضحاً أن قذيفة أُطلقت خلال عملياته فيما يسميه \"المنطقة الأمنية\" أصابت المنشأة الأممية \"عن غير قصد\"، بحسب عرب نيوز وذا ناشيونال. وأعرب الجيش عن أسفه، مؤكداً أنه سيبحث ملابسات الحادث على نحو فوري وشامل، وفق عرب نيوز، فيما ذكرت ذا ناشيونال أن إسرائيل لم تكشف عن الهدف الذي كانت تستهدفه.",
-      "وأمر رئيس الوزراء الإسرائيلي غادي آيزنكوت بفتح تحقيق، وفق بيان لمكتبه نقلته عرب نيوز، جاء فيه أنه \"يعرب عن أسفه العميق للحادث ويجدد التزام إسرائيل بسلامة وأمن موظفي الأمم المتحدة\". وقالت الحكومة الإسرائيلية إنها قدمت اعتذارها لنيبال، بحسب بي بي سي، فيما قدمت وزارة الخارجية الإسرائيلية التعازي وتعهدت بالتعاون، وفق سي نيوز. من جهتها، دانت وزارة الخارجية السورية الهجوم بوصفه \"انتهاكاً صارخاً للقانون الدولي\"، محذرة من \"تصعيد إسرائيلي متواصل ضد الأراضي السورية\"، بحسب عرب نيوز."
+      "قُتل أربعة من أفراد قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) عندما أصابت نيران إسرائيلية منشأة أممية في جنوب سوريا يوم الأربعاء 16 ديسمبر، وفق ما نقلته صحيفة عرب نيوز عن متحدث باسم الجيش الإسرائيلي. وأفادت الجزيرة وتايمز أوف إسرائيل وموقع واي نت وموقع جيه فيد بأن القتلى الأربعة جميعهم من نيبال. وكان الأمين العام للأمم المتحدة أنطونيو غوتيريش قد أكد في البداية مقتل اثنين، وذكرت الجزيرة أن ثالثاً توفي أثناء إجلائه طبياً قبل أن ترتفع الحصيلة إلى أربعة، فيما جاء في عنوان لهيئة الإذاعة البريطانية (بي بي سي) أن نيبال حددت الحصيلة بثلاثة قتلى، ولم تطّلع فووم على البيان النيبالي كاملاً.",
+      "وذكر موقعا واي نت وجيه فيد أن الموقع المستهدف هو الموقع رقم 12 التابع لقوة الأندوف، ويُعرف أيضاً بالنقطة 12، قرب جبل الشيخ. وبحسب تايمز أوف إسرائيل، قال الجيش الإسرائيلي إن القذيفة أخطأت هدفها بمسافة 1.3 كيلومتر، وأفاد موقع جيه فيد بأن التحقيق الأولي للجيش خلص إلى أن بطارية مدفعية احتياطية تابعة للواء 810 هي التي أطلقت القذيفة. ولم يوضح الجيش ما الذي كان يستهدفه.",
+      "وأفاد موقع جيه فيد بأن رئيس الأركان الفريق إيال زامير شكّل لجنة تحقيق برئاسة ضابط برتبة عميد لفحص الملابسات و\"الإخفاقات التي أدت إلى الضربة\". ويأتي ذلك بمعزل عن التحقيق الذي أمر به رئيس الوزراء غادي آيزنكوت، إذ قال مكتبه عبر منصة إكس إن قذيفة مدفعية \"أصابت منشأة تابعة للأمم المتحدة عن طريق الخطأ ودون قصد\"، وفق عرب نيوز. وأضاف المكتب أن آيزنكوت \"يعرب عن أسفه العميق للحادث ويجدد التزام إسرائيل بسلامة وأمن موظفي الأمم المتحدة\".",
+      "وتتباين الأرقام بشأن المصابين، إذ قال غوتيريش إنهم 12، وأفادت الجزيرة بأنهم 15، فيما ذكرت تايمز أوف إسرائيل وواي نت وجيه فيد أنهم نحو ثمانية. ونُقل أربعة من الجرحى، بينهم امرأتان، إلى مستشفيات في إسرائيل بحسب واي نت وجيه فيد، وأظهرت صور لوكالة رويترز نشرتها عرب نيوز وصولهم إلى مستشفى رمبام في حيفا ومركز زيف الطبي في صفد. وأعرب غوتيريش عن \"حزن عميق\"، وقال إن الجنود قُتلوا \"عندما تعرّض موقعهم في الجولان لنيران من جيش الدفاع الإسرائيلي\"، وفق عرب نيوز."
     ],
     "why_it_matters": [
-      "تتولى قوة أندوف منذ عام 1974 مراقبة المنطقة العازلة بين مرتفعات الجولان المحتلة من قبل إسرائيل وسوريا، بحسب بي بي سي، وتضم قوات من نيبال والهند وفيجي والأوروغواي. ويتجاوز عدد أفرادها 1,000 فرد، وكانت نيبال أكبر المساهمين فيها حتى يونيو بـ247 فرداً، وفق سي إن إن، ما يعني أن الضحايا ينتمون إلى أكبر وحدة وطنية في القوة.",
-      "وتوغلت إسرائيل في أجزاء من جنوب سوريا عقب سقوط حكومة بشار الأسد في ديسمبر 2024، بحسب عرب نيوز، إذ دفعت بقواتها إلى المنطقة العازلة والمناطق المجاورة وقمة جبل الشيخ، وفق بي بي سي. وذكرت عرب نيوز أن إسرائيل تدير منذ ذلك الحين منطقة أمنية بحكم الأمر الواقع، تسيّر فيها قواتها دوريات وتقيم نقاط تفتيش وتنفذ مداهمات للقرى، فيما تقول إسرائيل إنها تتحرك لدواعٍ أمنية. وأشارت سي إن إن إلى أن الحادث وقع بعد أيام من تولي الحكومة الإسرائيلية الجديدة مهامها، والتي تعهدت بإعادة ضبط علاقاتها مع المجتمع الدولي."
+      "أفاد موقع واي نت بأن نيبال كانت أكبر دولة مساهمة بقوات في الأندوف وفق أرقام أممية نُشرت عام 2024، علماً بأن القوة أُنشئت عام 1974 في أعقاب حرب 1973 لمراقبة فض الاشتباك بين إسرائيل وسوريا والمنطقة العازلة. وقالت الجزيرة إن الضربة تأتي قبيل تصويت مجلس الأمن على ولاية القوة، وتمثل اختباراً للحكومة الإسرائيلية. وذكر واي نت أن إسرائيل تخشى تصاعد الضغوط عليها للانسحاب من سوريا قبيل لقاء مرتقب بين آيزنكوت ودونالد ترامب لم يُحدد موعده.",
+      "وأفادت عرب نيوز بأن إسرائيل تدير منذ سقوط بشار الأسد في ديسمبر 2024 منطقة أمنية بحكم الأمر الواقع في جنوب سوريا، حيث تسيّر قواتها دوريات وتقيم حواجز وتداهم قرى، بينما تتذرع إسرائيل بمخاوف أمنية. ووصفت وزارة الخارجية السورية الهجوم بأنه \"انتهاك صارخ للقانون الدولي\"، بحسب عرب نيوز، فيما طالبت سوريا إسرائيل بالانسحاب من المنطقة العازلة، وفق تايمز أوف إسرائيل. وقال توم براك، المبعوث الأمريكي الخاص إلى سوريا والعراق والسفير لدى تركيا: \"نشعر بقلق بالغ إزاء التقارير عن الضربة التي استهدفت أفراد الأندوف\"، ودعا إلى ضبط النفس، بحسب واي نت. وذكرت تايمز أوف إسرائيل أن يائير لابيد، الذي عرّفته بوزير الخارجية الإسرائيلي، اتصل بنظيره النيبالي معرباً عن أسفه."
     ],
     "whats_next": [
-      "لم تحدد إسرائيل موعداً لانتهاء التحقيق، ولم تعلن ما إذا كانت ستنشر نتائجه. ويُترقب صدور بيان عن حكومة نيبال، وإعلان المسؤولين أسماء الضحايا، وأي تحقيق أممي منفصل أو مناقشة في مجلس الأمن، إضافة إلى ما إذا كانت أندوف ستعدّل انتشارها. وكانت سوريا قد طالبت إسرائيل مراراً بسحب قواتها إلى المنطقة العازلة، بحسب عرب نيوز."
+      "من المقرر أن يعقد مجلس الأمن جلسة بشأن الأندوف يوم الخميس 17 ديسمبر، وهي جلسة تقرر موعدها قبل الضربة، بحسب واي نت، إذ تصفها الجزيرة بأنها تصويت على تجديد الولاية، بينما يقول واي نت إن المجلس سيناقش أوضاع القوة. ولم يُعرف بعد موعد صدور نتائج التحقيقين الإسرائيليين أو ما إذا كانت ستُنشر. ويُترقب تأكيد نيبال لحصيلة القتلى، والإعلان الرسمي عن أسماء الضحايا، وما إذا كانت الأمم المتحدة ستفتح تحقيقها الخاص."
     ],
-    "meta_description": "مقتل جنديين نيباليين من قوات حفظ السلام الأممية بقذيفة إسرائيلية أصابت موقعاً للأمم المتحدة جنوب سوريا، وإسرائيل تصفها بغير المقصودة وتفتح تحقيقاً.",
+    "meta_description": "مقتل 4 من قوات حفظ السلام الأممية النيباليين بقذيفة إسرائيلية أصابت موقعاً للأندوف في سوريا قرب جبل الشيخ، وإسرائيل تفتح تحقيقات قبل جلسة مجلس الأمن.",
     "keywords": [
-      "مقتل جنود حفظ السلام في سوريا",
-      "قذيفة إسرائيلية موقع الأمم المتحدة",
-      "قوة أندوف الجولان",
-      "جنود نيباليون",
-      "جبل الشيخ",
-      "إسرائيل سوريا أخبار",
-      "غادي آيزنكوت تحقيق"
+      "مقتل قوات حفظ السلام في سوريا",
+      "قوة الأندوف",
+      "جبل الشيخ قذيفة إسرائيلية",
+      "جنود نيباليون قتلى",
+      "مجلس الأمن تجديد ولاية الأندوف",
+      "أخبار إسرائيل وسوريا",
+      "تحقيق آيزنكوت"
     ]
   },
   "social": {
-    "x": "Two Nepalese UN peacekeepers were killed when an Israeli artillery shell hit a UN site in southern Syria. UN chief Guterres says 12 more were wounded; Israel calls it inadvertent and is investigating. #Syria #UN",
-    "telegram": "🕊️ Two Nepalese UN peacekeepers killed by Israeli shell at UN site in southern Syria\nGuterres says 12 other Nepalese peacekeepers wounded\nIsrael calls it inadvertent, apologises to Nepal and opens probe",
-    "facebook": "Two Nepalese peacekeepers with the UN Disengagement Observer Force were killed on Wednesday when an Israeli artillery shell struck a UN facility in southern Syria. UN Secretary-General António Guterres said 12 other Nepalese peacekeepers were wounded. Israel said the strike was inadvertent and has ordered an investigation.",
-    "instagram": "Two UN peacekeepers killed at a UN site in southern Syria.\nAn Israeli artillery shell hit a UNDOF facility on Wednesday.\nUN chief Guterres says 12 other Nepalese peacekeepers were wounded.\nIsrael says it was inadvertent and has opened an investigation.\nFull story: link in bio\n#Syria #UnitedNations #Peacekeepers #Nepal #WorldNews",
-    "linkedin": "Two Nepalese peacekeepers serving with the UN Disengagement Observer Force were killed when an Israeli artillery shell hit a UN facility in southern Syria, with UN Secretary-General António Guterres reporting 12 more wounded. Israel described the strike as inadvertent, apologised to Nepal and ordered an investigation. The incident comes days into Israel's new government, which has pledged to reset relations with the international community. It also puts renewed focus on peacekeeper safety in the buffer zone Israel has entered since December 2024.",
-    "whatsapp": "Israeli shell kills two Nepalese UN peacekeepers at UN site in southern Syria.\nIsrael says it was inadvertent and is investigating as questions grow over peacekeeper safety."
+    "x": "Death toll rises to four: Nepalese UN peacekeepers killed after an Israeli shell hit a UNDOF post near Mount Hermon. Israel says it missed its target by 1.3km and has opened inquiries. #Syria #UNDOF",
+    "telegram": "🇺🇳 Four Nepalese UN peacekeepers killed after Israeli shell hit a UNDOF post in southern Syria.\nIsrael says the round veered 1.3km off target; PM and army chief order inquiries.\nSecurity Council takes up UNDOF on Thursday.",
+    "facebook": "Four Nepalese UN peacekeepers have died after an Israeli artillery shell struck a UN post near Mount Hermon in southern Syria, Israel's military said. Israel says the shell missed its target by 1.3km and has opened two investigations, as the Security Council prepares to take up the UNDOF mission on Thursday.",
+    "instagram": "Death toll rises to four in strike on UN post in Syria.\nFour Nepalese UNDOF peacekeepers killed, Israel's military says.\nIsrael says the shell veered 1.3km off target.\nUN Security Council takes up UNDOF on Thursday.\nFull story: link in bio\n#UNDOF #Syria #Nepal #Peacekeepers #WorldNews",
+    "linkedin": "Four Nepalese peacekeepers with the UN Disengagement Observer Force were killed after an Israeli shell hit their post in southern Syria, Israel's military said. Israel attributes the strike to a round that missed its target by 1.3km and has opened separate political and military inquiries. The incident comes as the Security Council prepares to take up UNDOF on Thursday, with some outlets reporting a mandate renewal vote. It adds to questions over Israel's security zone in southern Syria and the protection of UN personnel.",
+    "whatsapp": "Israeli shell kills four Nepalese UN peacekeepers in southern Syria.\nIt comes a day before the UN Security Council takes up the UNDOF mission."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Original 'why it matters' included an unattributed editorial judgement ('The deaths raise fresh questions about the safety of peacekeepers'), which is not in the fact sheet. Replaced with a sourced fact: the casualties came from UNDOF's largest national contingent.; 'The National and The Guardian reported 10 wounded UN staff' merged two different wordings. Only The Guardian said 'UN staff'; The National said 10 wounded. Syria's ministry did not say whether the 10 were peacekeepers. Separated and clarified.; The military's regret and pledge to investigate thoroughly come only from Arab News [1], but the sentence inherited attribution to Arab News and The National. Re-attributed to Arab News.; The December 2024 date for Assad's fall comes from Arab News [1], while the BBC only said 'two years ago'. Attribution adjusted.; Eisenkot's first mention lacked the 'Israel's' qualifier; the source of his office's statement (Arab News) was not named. Fixed.; Syria's repeated calls for an Israeli withdrawal in 'What's next' were unattributed. Attributed to Arab News.; Sentence on the de facto security zone closely tracked fact-sheet wording; rephrased to reduce copying risk."
+    "notes": "Key point 1 and the first paragraph credited the Nepalese nationality of the dead to the Israeli military. The Israeli military (via Arab News) gave the toll; the nationality comes from Al Jazeera, the Times of Israel, Ynet and JFeed. Attribution now split.; The 'Post 12 / Position 12' name was credited to the Times of Israel. The fact sheet sources it to Ynet, JFeed and Archyde, not the Times of Israel. Fixed to Ynet and JFeed.; The 'about 1,000 personnel' figure came only from Archyde, a weak aggregator, but read as if Ynet reported it. Removed.; The call for Israel to leave the buffer zone was merged with the Syrian foreign ministry quote and left unattributed. The quote is from Arab News and the withdrawal call from the Times of Israel; now attributed separately.; Tom Barrack's quote was paraphrased as 'Washington was deeply troubled', which goes beyond the source. Replaced with his exact words, attributed, and his full title from the fact sheet added.; The Times of Israel only 'described' Yair Lapid as Israel's foreign minister. The title is now attributed to it.; The second 'What happened' paragraph had four sentences, above the 2 to 3 sentence limit. Condensed to three.; 'Israel has not said when its two inquiries will report' presented an unknown as a statement by Israel. Reworded as not yet known.; The meta description said 'UN Council', which is imprecise. Changed to 'Security Council'; now 148 characters.; 'Nepal's full statement was not available' was vague. Clarified that Voom has not seen the statement."
   },
-  "breaking": true,
+  "breaking": false,
   "status": "published",
   "image": {
     "file": "/images/2026/12/israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria.jpg",

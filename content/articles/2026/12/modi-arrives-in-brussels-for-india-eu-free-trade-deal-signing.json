@@ -14,84 +14,122 @@
     "BE"
   ],
   "published_at": "2026-12-16T12:01:39.613Z",
-  "updated_at": "2026-12-16T12:01:39.613Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-16T21:28:50.728Z",
+  "updates": [
+    {
+      "at": "2026-12-16T21:28:50.728Z",
+      "note": "The India-EU free trade agreement has now been signed in Brussels, replacing our earlier report on Narendra Modi's arrival, and the article adds what the deal covers, leaders' reactions and the 2027 parliament vote."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AP via News4Jax",
+      "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+    },
+    {
+      "name": "Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/12/16/christodoulides-hails-landmark-achievement-as-eu-india-sign-trade-deal"
+    },
+    {
+      "name": "Deccan Herald",
+      "url": "https://www.deccanherald.com/india/india-european-union-ink-historic-free-trade-pact-pm-modi-describes-it-as-blueprint-for-shared-prosperity-4257220"
+    },
+    {
+      "name": "The Tribune (ANI)",
+      "url": "https://www.tribuneindia.com/news/world/india-eu-sign-landmark-fta-in-presence-of-pm-modi-eu-leaders-costa-von-der-leyen"
+    },
+    {
+      "name": "ANI",
+      "url": "https://www.aninews.in/news/world/europe/pm-modi-holds-delegation-level-talks-with-eu-leaders-costa-von-der-leyen-as-india-eu-seal-landmark-fta20261217001751/"
+    },
+    {
+      "name": "Asianet Newsable",
+      "url": "https://newsable.asianetnews.com/world/pm-modi-signs-landmark-india-eu-free-trade-agreement-in-brussels-articleshow-9s1tfw8"
+    },
+    {
+      "name": "Siasat (IANS)",
+      "url": "https://www.siasat.com/mother-of-all-deals-india-eu-sign-landmark-free-trade-agreement-3602710/"
+    }
+  ],
   "en": {
-    "headline": "Modi arrives in Brussels for India-EU free trade deal signing",
-    "dek": "The visit comes two days after India struck an interim trade agreement with the US, part of a wider shift towards deals with Western economies.",
+    "headline": "India and EU sign free trade deal in Brussels after nearly 20 years",
+    "dek": "The agreement, signed by trade chiefs Piyush Goyal and Maroš Šefčovič with Narendra Modi present, will open almost all goods trade but faces a European Parliament vote.",
     "key_points": [
-      "Indian Prime Minister Narendra Modi arrived in Brussels on 16 December for a two-day visit centred on the India-EU free trade deal.",
-      "The deal aims to remove €4 billion in tariffs for European exporters and create a market of two billion people.",
-      "It follows an interim India-US agreement reached at the G20 in Miami, and still needs European Parliament approval."
+      "India and the European Union signed their free trade agreement in Brussels on Wednesday, 16 December, ending nearly two decades of negotiations.",
+      "The deal frees up trade in almost all goods, cuts duties on European wine and cars, and also covers services.",
+      "The European Parliament is expected to vote on the agreement in 2027, and no date for it to take effect has been reported."
     ],
     "what_happened": [
-      "Indian Prime Minister Narendra Modi landed in Brussels on Wednesday, 16 December, at the start of an official two-day visit to Belgium, according to The National and the Deccan Chronicle. The trip centres on the free trade agreement between India and the European Union. The National reported that Modi is there to sign the deal, while the Deccan Chronicle said he is there to witness the signing.",
-      "Modi was greeted on arrival by Belgian Deputy Prime Minister and Foreign Affairs Minister Maxime Prevot, according to the Deccan Herald. He was due to be welcomed later in the day by European Council President Antonio Costa and European Commission President Ursula von der Leyen before dining with the leaders of the 27 EU member states, The National reported. Writing on X, Modi said the visit \"is going to give a strong impetus to India-EU ties across a broad range of sectors\".",
-      "The Council of the EU authorised the signing on 10 December, with the agreement set to be signed at the India-EU leaders' meeting in Brussels and then sent to the European Parliament for consent, according to Business Standard. Negotiations began in 2007 and were suspended in 2013, the Deccan Chronicle and Deccan Herald reported. The deal was announced in New Delhi in January 2026, when von der Leyen called it \"the mother of all trade deals\", according to The National.",
-      "Alongside the trade pact, EU Trade Commissioner Maros Sefcovic and Indian Trade Minister Piyush Goyal are due to sign a €500 million partnership platform on climate solutions involving technology transfers, The National reported. The Indian government said on 16 December that India will join Horizon Europe, the EU's flagship research programme. According to India's Ministry of Information, this allows Indian researchers, institutions and industry to apply for funding through joint projects and gives them access to European research infrastructure."
+      "India and the European Union signed a free trade agreement at EU headquarters in Brussels on Wednesday, 16 December, closing talks that have run for nearly two decades, according to AP and Business Standard. India's Commerce and Industry Minister Piyush Goyal and Maroš Šefčovič, European Commissioner for Trade and Economic Security, put their names to the deal, the Deccan Herald and ANI reported.",
+      "Indian Prime Minister Narendra Modi, European Council President António Costa and European Commission President Ursula von der Leyen attended the signing. Modi wrote on X that the two sides had signed \"the LARGEST EVER FTA in our history\", calling it \"a blueprint for our shared prosperity\". Von der Leyen described it on X as \"a true landmark of global trade. The mother of all deals,\" while Costa said it was \"the largest trade agreement either side has ever concluded\", according to AP.",
+      "AP reported that almost all goods, \"from textiles to medicines\", will move freely between India and the EU's 27 member states, and that high import taxes on European wine and cars will fall. A joint statement from the three leaders, cited by the Cyprus Mail, said the pact \"will liberalise trade for over 96 per cent of EU exports to India and over 99 per cent of Indian exports to the EU\". The statement said the deal also covers services such as ICT, business services, maritime transport and financial services, and includes stronger intellectual property protection and sustainable development commitments.",
+      "After the signing, Modi held delegation-level talks with Costa and von der Leyen on how the deal could support manufacturing and jobs and what it means for farmers, fishermen and small businesses, ANI reported. According to the agency, the two sides also signed three further agreements on research and innovation, climate cooperation and maritime security, and von der Leyen welcomed India's participation in Horizon Europe."
     ],
     "why_it_matters": [
-      "The agreement would create a market of two billion people, about a quarter of the world's population, according to The National. The EU is India's second-largest trading partner, after China and ahead of the US, and accounts for 11.5 per cent of India's goods trade, the European Council said, as cited by The National. Reuters said that within a week Modi had moved India closer to free trade deals with Western economies making up 45 per cent of global GDP, a major change for a country that protected its domestic industries for decades. New Delhi think tank GTRI found that under India's deals with Japan, South Korea and ASEAN, imports grew faster than exports and India's deficits with those partners rose faster than its overall trade deficit, Reuters reported.",
-      "For the Gulf, The National reported that the EU has been looking for new trade partners, including India and the Gulf countries, because of the war in Ukraine and the US-Iran conflict. India also plays a key role in the EU-backed India-Middle East-Europe Economic Corridor (Imec), the newspaper said."
+      "India's Ministry of External Affairs said on X that the deal brings together \"nearly 2 billion people and 25% of the world's GDP\", and AP said it could affect the lives of up to 2 billion people. AP also reported that both sides want to depend less on the US market. Von der Leyen pointed to industrial cooperation in clean technology, chemicals, advanced manufacturing and electronics.",
+      "Reported figures on how much trade is covered differ and may measure different things. Officials cited by the Deccan Herald said tariffs will be cut on 99 per cent of Indian exports and more than 97 per cent of EU shipments, the MEA said 99.5 per cent of Indian exports gain preferential access, and Business Standard said the EU will remove duties on about 93 per cent of Indian exports."
     ],
     "whats_next": [
-      "Once signed, the deal goes to the European Parliament for approval, but no date for that vote has been reported. Readers should watch for which tariff cuts apply to which goods and over what timeline, whether any parts can take effect before the parliament votes, and whether talks on Indian steel under the EU's Carbon Border Adjustment Mechanism, steel scrap and ship recycling are resolved. Garima Mohan, a Brussels-based senior fellow in the German Marshall Fund's Indo-Pacific programme, told The National that those talks are under way. India is negotiating eight to 10 further trade deals and reviewing four others, according to its trade ministry, as cited by Reuters. Reports differ on the status of other deals: The National calls the US deal an interim agreement and says talks with Canada are continuing, while Reuters says talks with both have concluded."
+      "The agreement goes to a vote in the European Parliament next year, according to the Cyprus Mail. It has not been reported when the deal will come into force, whether any part can apply before that vote, or how quickly tariffs on goods such as cars, wine and textiles will be phased out. Watch also for any outcome on the EU's carbon border tax and Indian steel, which was an open issue before the signing."
     ],
-    "meta_description": "Indian Prime Minister Narendra Modi arrives in Brussels for India-EU free trade deal signing, which aims to remove €4 billion in tariffs for EU exporters.",
+    "meta_description": "India and the EU signed their free trade agreement in Brussels, ending nearly two decades of talks. What the India EU trade deal covers and what's next.",
     "keywords": [
-      "India EU free trade deal",
-      "Modi Brussels visit",
-      "India EU trade agreement signing",
-      "India US interim trade deal",
-      "Imec corridor India Middle East Europe",
-      "Horizon Europe India",
-      "India EU tariffs"
+      "India EU trade deal",
+      "India EU free trade agreement signed",
+      "Modi Brussels",
+      "India EU FTA tariffs",
+      "mother of all deals",
+      "India EU wine car tariffs",
+      "Piyush Goyal Sefcovic"
     ]
   },
   "ar": {
-    "headline": "مودي يصل إلى بروكسل لتوقيع اتفاقية التجارة الحرة بين الهند والاتحاد الأوروبي",
-    "dek": "تأتي الزيارة بعد يومين من توصل الهند إلى اتفاق تجاري مؤقت مع الولايات المتحدة، ضمن تحول أوسع نحو إبرام صفقات مع الاقتصادات الغربية.",
+    "headline": "الهند والاتحاد الأوروبي يوقعان اتفاقية تجارة حرة في بروكسل بعد 20 عاماً",
+    "dek": "وقّع الاتفاقية وزير التجارة الهندي بيوش غويال والمفوض الأوروبي ماروش شефتشوفيتش بحضور ناريندرا مودي، وهي تحرر تجارة جميع السلع تقريباً لكنها تنتظر تصويت البرلمان الأوروبي.",
     "key_points": [
-      "وصل رئيس الوزراء الهندي ناريندرا مودي إلى بروكسل في 16 ديسمبر في زيارة تستمر يومين تتمحور حول اتفاقية التجارة الحرة مع الاتحاد الأوروبي.",
-      "تهدف الاتفاقية إلى إلغاء رسوم جمركية بقيمة 4 مليارات يورو عن المصدّرين الأوروبيين وإنشاء سوق تضم ملياري نسمة.",
-      "تأتي بعد اتفاق هندي أمريكي مؤقت جرى التوصل إليه في قمة مجموعة العشرين بميامي، ولا تزال بحاجة إلى موافقة البرلمان الأوروبي."
+      "وقّعت الهند والاتحاد الأوروبي اتفاقية التجارة الحرة في بروكسل يوم الأربعاء 16 ديسمبر، منهيتين مفاوضات استمرت قرابة عقدين.",
+      "تحرر الاتفاقية التجارة في جميع السلع تقريباً، وتخفض الرسوم على النبيذ والسيارات الأوروبية، وتشمل قطاع الخدمات أيضاً.",
+      "يُتوقع أن يصوّت البرلمان الأوروبي على الاتفاقية في 2027، ولم يُعلن بعد موعد دخولها حيز التنفيذ."
     ],
     "what_happened": [
-      "وصل رئيس الوزراء الهندي ناريندرا مودي إلى بروكسل يوم الأربعاء 16 ديسمبر، في مستهل زيارة رسمية إلى بلجيكا تستمر يومين، بحسب صحيفتي ذا ناشيونال وديكان كرونيكل. وتتمحور الزيارة حول اتفاقية التجارة الحرة بين الهند والاتحاد الأوروبي، إذ أفادت ذا ناشيونال بأن مودي سيوقّع الاتفاقية، في حين ذكرت ديكان كرونيكل أنه سيحضر مراسم توقيعها.",
-      "وكان في استقبال مودي لدى وصوله نائب رئيس الوزراء وزير الخارجية البلجيكي ماكسيم بريفو، وفق صحيفة ديكان هيرالد. وأفادت ذا ناشيونال بأنه كان من المقرر أن يستقبله لاحقاً في اليوم نفسه رئيس المجلس الأوروبي أنطونيو كوستا ورئيسة المفوضية الأوروبية أورسولا فون دير لاين، قبل مأدبة عشاء مع قادة الدول الأعضاء الـ27 في الاتحاد. وكتب مودي على منصة إكس أن الزيارة \"ستمنح دفعة قوية للعلاقات بين الهند والاتحاد الأوروبي في طيف واسع من القطاعات\".",
-      "وبحسب بزنس ستاندرد، أجاز مجلس الاتحاد الأوروبي التوقيع في 10 ديسمبر، على أن تُوقَّع الاتفاقية خلال اجتماع قادة الهند والاتحاد الأوروبي في بروكسل، ثم تُحال إلى البرلمان الأوروبي لنيل موافقته. وذكرت ديكان كرونيكل وديكان هيرالد أن المفاوضات انطلقت عام 2007 وعُلّقت عام 2013. وأُعلن عن الاتفاقية في نيودلهي في يناير 2026، حين وصفتها فون دير لاين بأنها \"أم الصفقات التجارية\"، بحسب ذا ناشيونال.",
-      "وإلى جانب الاتفاقية التجارية، من المقرر أن يوقّع مفوض التجارة الأوروبي ماروش شefتشوفيتش ووزير التجارة الهندي بيوش غويال منصة شراكة بقيمة 500 مليون يورو للحلول المناخية تشمل نقل التكنولوجيا، وفق ذا ناشيونال. وأعلنت الحكومة الهندية في 16 ديسمبر انضمام الهند إلى برنامج هورايزن أوروبا، البرنامج الرائد للاتحاد في مجال البحث العلمي. وبحسب وزارة الإعلام الهندية، يتيح ذلك للباحثين والمؤسسات والقطاع الصناعي في الهند التقدم بطلبات تمويل عبر مشاريع مشتركة، والوصول إلى البنية التحتية البحثية الأوروبية."
+      "وقّعت الهند والاتحاد الأوروبي اتفاقية للتجارة الحرة في مقر الاتحاد ببروكسل يوم الأربعاء 16 ديسمبر، لتُختتم بذلك محادثات امتدت نحو عقدين، بحسب وكالة أسوشيتد برس وصحيفة بزنس ستاندرد. ووقّع الاتفاقية وزير التجارة والصناعة الهندي بيوش غويال، والمفوض الأوروبي للتجارة والأمن الاقتصادي ماروش شيفتشوفيتش، وفق ما أوردته صحيفة ديكان هيرالد ووكالة ANI.",
+      "وحضر مراسم التوقيع رئيس الوزراء الهندي ناريندرا مودي، ورئيس المجلس الأوروبي أنطونيو كوستا، ورئيسة المفوضية الأوروبية أورسولا فون دير لاين. وكتب مودي على منصة إكس أن الجانبين وقّعا \"أكبر اتفاقية تجارة حرة على الإطلاق في تاريخنا\"، واصفاً إياها بأنها \"مخطط لازدهارنا المشترك\". فيما وصفتها فون دير لاين على المنصة نفسها بأنها \"علامة فارقة حقيقية في التجارة العالمية، أمّ الاتفاقيات كلها\"، وقال كوستا إنها \"أكبر اتفاقية تجارية أبرمها أي من الجانبين على الإطلاق\"، بحسب أسوشيتد برس.",
+      "وأفادت أسوشيتد برس بأن جميع السلع تقريباً، \"من المنسوجات إلى الأدوية\"، ستتنقل بحرية بين الهند والدول الأعضاء الـ27 في الاتحاد الأوروبي، وأن ضرائب الاستيراد المرتفعة على النبيذ والسيارات الأوروبية ستنخفض. وذكر بيان مشترك للقادة الثلاثة، نقلته صحيفة سايبرس ميل، أن الاتفاق \"سيحرر التجارة لأكثر من 96 في المئة من صادرات الاتحاد الأوروبي إلى الهند وأكثر من 99 في المئة من الصادرات الهندية إلى الاتحاد\". وأوضح البيان أن الاتفاقية تشمل كذلك خدمات مثل تقنية المعلومات والاتصالات وخدمات الأعمال والنقل البحري والخدمات المالية، إلى جانب تعزيز حماية الملكية الفكرية والتزامات التنمية المستدامة.",
+      "وعقب التوقيع، أجرى مودي محادثات على مستوى الوفود مع كوستا وفون دير لاين تناولت سبل دعم الاتفاقية للتصنيع والوظائف، وانعكاساتها على المزارعين والصيادين والشركات الصغيرة، بحسب وكالة ANI. وأضافت الوكالة أن الجانبين وقّعا ثلاث اتفاقيات أخرى في مجالات البحث والابتكار والتعاون المناخي والأمن البحري، ورحبت فون دير لاين بمشاركة الهند في برنامج هورايزون أوروبا."
     ],
     "why_it_matters": [
-      "ستنشئ الاتفاقية سوقاً تضم ملياري نسمة، أي نحو ربع سكان العالم، بحسب ذا ناشيونال. ونقلت الصحيفة عن المجلس الأوروبي أن الاتحاد الأوروبي هو ثاني أكبر شريك تجاري للهند بعد الصين ويتقدم على الولايات المتحدة، ويستحوذ على 11.5 في المئة من تجارة السلع الهندية. وذكرت رويترز أن مودي قرّب الهند خلال أسبوع واحد من اتفاقيات تجارة حرة مع اقتصادات غربية تمثل 45 في المئة من الناتج المحلي الإجمالي العالمي، في تحول كبير لبلد ظل لعقود يحمي صناعاته المحلية. ونقلت رويترز عن مركز الأبحاث GTRI في نيودلهي أن الواردات في إطار اتفاقيات الهند مع اليابان وكوريا الجنوبية ورابطة آسيان نمت بوتيرة أسرع من الصادرات، وأن عجز الهند مع هؤلاء الشركاء ارتفع بوتيرة أسرع من عجزها التجاري الإجمالي.",
-      "وعلى صعيد منطقة الخليج، أفادت ذا ناشيونال بأن الاتحاد الأوروبي يسعى إلى شركاء تجاريين جدد، من بينهم الهند ودول الخليج، بسبب الحرب في أوكرانيا والنزاع الأمريكي الإيراني. وأضافت الصحيفة أن الهند تؤدي دوراً محورياً في الممر الاقتصادي بين الهند والشرق الأوسط وأوروبا (آيمك) الذي يدعمه الاتحاد الأوروبي."
+      "قالت وزارة الشؤون الخارجية الهندية على منصة إكس إن الاتفاقية تجمع \"نحو ملياري نسمة و25% من الناتج المحلي الإجمالي العالمي\"، فيما ذكرت أسوشيتد برس أنها قد تؤثر في حياة ما يصل إلى ملياري شخص. وأشارت الوكالة أيضاً إلى رغبة الجانبين في تقليل اعتمادهما على السوق الأمريكية. ولفتت فون دير لاين إلى التعاون الصناعي في مجالات التكنولوجيا النظيفة والكيماويات والتصنيع المتقدم والإلكترونيات.",
+      "وتتباين الأرقام المعلنة بشأن حجم التجارة المشمولة، وقد تقيس جوانب مختلفة. فقد نقلت ديكان هيرالد عن مسؤولين أن الرسوم الجمركية ستُخفض على 99 في المئة من الصادرات الهندية وأكثر من 97 في المئة من شحنات الاتحاد الأوروبي، بينما قالت وزارة الخارجية الهندية إن 99.5 في المئة من الصادرات الهندية ستحظى بنفاذ تفضيلي، وذكرت بزنس ستاندرد أن الاتحاد الأوروبي سيلغي الرسوم على نحو 93 في المئة من الصادرات الهندية."
     ],
     "whats_next": [
-      "بعد التوقيع، تُحال الاتفاقية إلى البرلمان الأوروبي للمصادقة عليها، من دون الإعلان عن موعد للتصويت. ويُرتقب الكشف عن تفاصيل التخفيضات الجمركية على السلع المختلفة وجداولها الزمنية، ومعرفة ما إذا كان بالإمكان تطبيق أي أجزاء منها قبل تصويت البرلمان، وما إذا كانت ستُحسم المحادثات بشأن الصلب الهندي في إطار آلية تعديل حدود الكربون الأوروبية وخردة الصلب وإعادة تدوير السفن. وقالت غاريما موهان، الزميلة الأولى في برنامج المحيطين الهندي والهادئ لدى صندوق مارشال الألماني ومقرها بروكسل، لذا ناشيونال إن هذه المحادثات جارية. وبحسب وزارة التجارة الهندية، كما نقلت رويترز، تتفاوض الهند على ما بين 8 و10 اتفاقيات تجارية أخرى وتراجع 4 اتفاقيات قائمة. وتتباين التقارير بشأن وضع اتفاقيات أخرى، إذ تصف ذا ناشيونال الاتفاق مع الولايات المتحدة بأنه مؤقت وتقول إن المحادثات مع كندا مستمرة، بينما تفيد رويترز بأن المحادثات مع الطرفين اختُتمت."
+      "تُحال الاتفاقية إلى البرلمان الأوروبي للتصويت عليها العام المقبل، بحسب صحيفة سايبرس ميل. ولم يُعلن بعد موعد دخولها حيز التنفيذ، ولا ما إذا كان يمكن تطبيق أي جزء منها قبل التصويت، ولا مدى سرعة الإلغاء التدريجي للرسوم على سلع مثل السيارات والنبيذ والمنسوجات. كما تتجه الأنظار إلى ما ستؤول إليه مسألة ضريبة الكربون الحدودية الأوروبية على الصلب الهندي، التي ظلت معلقة قبل التوقيع."
     ],
-    "meta_description": "رئيس الوزراء الهندي مودي يصل إلى بروكسل لتوقيع اتفاقية التجارة الحرة بين الهند والاتحاد الأوروبي التي تلغي رسوماً بقيمة 4 مليارات يورو عن المصدّرين الأوروبيين.",
+    "meta_description": "وقّعت الهند والاتحاد الأوروبي اتفاقية التجارة الحرة في بروكسل بعد نحو عقدين من المفاوضات. تعرّف على ما تشمله الاتفاقية والرسوم والخطوات المقبلة.",
     "keywords": [
       "اتفاقية التجارة الحرة بين الهند والاتحاد الأوروبي",
-      "زيارة مودي إلى بروكسل",
-      "توقيع اتفاقية الهند والاتحاد الأوروبي",
-      "الاتفاق التجاري المؤقت بين الهند وأمريكا",
-      "الممر الاقتصادي الهند الشرق الأوسط أوروبا",
-      "الهند وبرنامج هورايزن أوروبا",
-      "الرسوم الجمركية الهند الاتحاد الأوروبي"
+      "الهند والاتحاد الأوروبي",
+      "مودي بروكسل",
+      "توقيع اتفاقية تجارة حرة الهند أوروبا",
+      "أم الاتفاقيات",
+      "الرسوم الجمركية الهند الاتحاد الأوروبي",
+      "بيوش غويال"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "India and the EU have signed their free trade deal in Brussels, ending nearly two decades of talks. Almost all goods will trade freely; duties on European wine and cars will fall. European Parliament vote expected in 2027. #IndiaEU #Trade",
+    "telegram": "🤝 India and the EU signed their free trade agreement in Brussels on 16 December.\nAlmost all goods will trade freely, with lower duties on European wine and cars.\nThe European Parliament is expected to vote on it next year.",
+    "facebook": "India and the European Union have signed a free trade agreement in Brussels, ending nearly two decades of negotiations. The deal covers almost all goods plus services such as ICT and financial services, and still needs European Parliament approval, expected next year.",
+    "instagram": "India and the EU just signed their biggest-ever trade deal 🤝\nSigned in Brussels on 16 December after nearly 20 years of talks\nAlmost all goods to trade freely, from textiles to medicines\nEuropean Parliament vote expected in 2027\nFull story: link in bio\n#India #EU #FreeTrade #Brussels #GlobalTrade",
+    "linkedin": "India and the European Union signed their free trade agreement in Brussels on 16 December, concluding negotiations that ran for nearly two decades. According to a joint leaders' statement, the deal liberalises trade for over 96 per cent of EU exports to India and over 99 per cent of Indian exports to the EU, and extends to services including ICT, maritime transport and financial services. Reported coverage figures vary across sources, and phase-in timelines have not yet been published. The European Parliament is expected to vote on the agreement next year.",
+    "whatsapp": "India and the EU sign free trade deal in Brussels after nearly 20 years of talks. It opens almost all goods trade between economies making up about a quarter of world GDP."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Why it matters: 'a country of more than a billion people' is not in the fact sheet (invented figure). Removed.; Why it matters: Imec 'is planned to run through the region' is not in the fact sheet (invented detail). Removed.; Why it matters: 'Not all past deals have favoured India' is an evaluative judgement the sources do not make. Replaced with the attributed GTRI finding, including the trade-deficit point.; Why it matters: the European Council's 11.5% figure reached us through The National. Attribution now says so.; Why it matters: the 'carbon border levy' is now named correctly as the Carbon Border Adjustment Mechanism. Mohan's full title is added. The steel-friction point is attributed to The National rather than presented as Mohan's words. Steel issues moved to What's next as an item to watch.; What happened: the description of Horizon Europe access came from India's Ministry of Information, not generically 'the Indian government'. Attribution corrected; 'industry' added and wording aligned with the source.; Dek and key points present the US deal as 'interim' (The National's term). Reuters says talks concluded, and this conflict was not flagged anywhere. The conflict is now noted with attribution in What's next.; Why it matters paragraph 1 was overlong (5 sentences, mixing several ideas). Tightened.; Meta description and keywords were empty. Both added; the meta description is 154 characters and includes the main keyword.; Caution for publication: most facts other than The National's come from search-result snippets only (Deccan Chronicle, Deccan Herald, Business Standard, Reuters copies). Business Standard's text mixes 'European Council' and 'Council of the EU'. Whether the signing has taken place, and who signs it, is unconfirmed. The Al Jazeera chocolate and diamonds claim is correctly left out."
+    "notes": "What happened para 3 copied more than 8 consecutive words from the joint statement ('will liberalise trade for over 96 per cent of EU exports to India and over 99 per cent of Indian exports to the EU') without quotation marks. It is now an attributed quote.; What happened para 3: 'high Indian import taxes' adds a detail the AP excerpt does not state. It now reads 'high import taxes on European wine and cars'.; What happened para 3: the second sentence was overlong. It is split into two sentences.; What happened para 4: describing Horizon Europe as 'the EU's research programme' is not in the fact sheet and was removed. A duplicate 'according to ANI' was trimmed.; Why it matters: 'making the pact part of a wider shift in global trade partnerships' is unattributed interpretation and was removed.; Why it matters: 'For exporters, the detail on which goods get immediate relief will matter most' is unsourced opinion and was removed.; Why it matters: 'Indian officials cited by the Deccan Herald' is not supported, because the fact sheet says only 'citing officials'. It now reads 'officials cited by the Deccan Herald'.; What's next: the Gulf trade-route angle is forced and unsupported. The fact sheet says no source gives a UAE or Gulf angle, so it was removed.; Dek: 'still needs European Parliament approval' slightly overstates the source. It now says the deal 'faces a European Parliament vote', matching the Cyprus Mail.; Caution for the desk: all facts come from search excerpts, not full pages. The fact sheet asks for the coverage percentages to be checked against the joint statement or a full AP or Reuters report before publishing."
   },
   "breaking": false,
   "status": "published",

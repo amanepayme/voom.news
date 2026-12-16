@@ -28,7 +28,7 @@
     "YE"
   ],
   "published_at": "2026-12-16T06:10:22.849Z",
-  "updated_at": "2026-12-16T11:59:27.986Z",
+  "updated_at": "2026-12-16T21:26:28.205Z",
   "updates": [
     {
       "at": "2026-12-16T08:54:20.269Z",
@@ -37,117 +37,122 @@
     {
       "at": "2026-12-16T11:59:27.986Z",
       "note": "The story now leads with more than 400,000 people displaced in Yemen, new Houthi claims of strikes on Saudi energy sites and 13 deaths, and EU solidarity with Saudi Arabia."
+    },
+    {
+      "at": "2026-12-16T21:26:28.205Z",
+      "note": "This update leads with the coalition's report of a Houthi projectile targeting a Jazan power plant, the sinking of the tanker LILAC off Djibouti and new US embassy security alerts in three Gulf states."
     }
   ],
   "sources": [
     {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies"
-    },
-    {
-      "name": "The Times of Israel (via Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYVdYVzRGMGdCelBsZ3RtSVU4cUhBYndOS0RJbGgyNHgtQ1ctcmRxZ2N5em5hRHkyTUxDZ20yeW5CcDZaTnZtbmFUNzhYU3NNTWpMTjFFV3VxemVTdUVxVy0wWndSNHZkSjdoenpCSmViYk4yTzN1ZmxSeGl1OXdWdTFFUzRSc2FaWG9NZjg1bm5EXzFXNEdjaUVZV055U0JpWGNwczlwUXgyVFBWZ1FHS2xvQzRFU3UteVVwV3V3TFU3TWM?oc=5"
-    },
-    {
       "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/coalition-air-defenses-intercept-houthi-cruise-missile-headed-towards-riyadh-3016666"
+      "url": "https://www.arabnews.com/saudi-arabia/houthis-fired-projectile-at-jazan-power-plant-coalition-3016765"
     },
     {
-      "name": "Arab News / Asharq Al-Awsat",
-      "url": "https://www.arabnews.com/saudi-arabia/al-alimi-reviews-dawn-of-yemen-developments-with-al-ruwaili-as-saudi-arabia-intercepts-houthi-attacks-3016660"
+      "name": "Arab News (Reuters)",
+      "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
     },
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/16/live-iran-war-houthis-saudi-arabia/"
+      "name": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/us-embassies-in-saudi-arabia-kuwait-bahrain-issue-security-alerts-over-iranian-houthi-threats/4161966"
     },
     {
-      "name": "Asharq Al-Awsat English",
-      "url": "https://english.aawsat.com/gulf/5353277-coalition-houthi-cruise-missile-fired-riyadh-region-intercepted-and-destroyed"
+      "name": "US Embassy Kuwait",
+      "url": "https://kw.usembassy.gov/security-alert-u-s-embassy-kuwait-december-16-2026/"
     },
     {
-      "name": "Saudi Press Agency",
-      "url": "https://www.spa.gov.sa/en/N2746805"
+      "name": "Arab Times (Kuwait alert)",
+      "url": "https://www.arabtimesonline.com/news/us-embassy-in-kuwait-issues-security-alert-warns-of-iranian-attack-threats/"
     },
     {
-      "name": "The New Arab",
-      "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia"
+      "name": "Arab Times (Bahrain alert)",
+      "url": "https://www.arabtimesonline.com/news/us-embassy-in-bahrain-issues-security-alert-warns-of-potential-iranian-attacks/"
+    },
+    {
+      "name": "Saudi Gazette",
+      "url": "https://saudigazette.com.sa/article/667021/saudi-arabia/coalition-warns-of-response-after-houthi-projectile-targets-jazan-power-plant"
+    },
+    {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
     }
   ],
   "en": {
-    "headline": "More than 400,000 displaced as Houthi-Saudi fighting intensifies",
-    "dek": "The Houthis claim new strikes on Saudi energy sites and say a Saudi attack killed 13 people in Yemen, while the EU's ambassador in Riyadh voiced solidarity with Saudi Arabia.",
+    "headline": "Houthi projectile targets Saudi power plant in Jazan, coalition says",
+    "dek": "A tanker sank off Djibouti with four crew reported missing, and US embassies in Saudi Arabia, Kuwait and Bahrain warned Americans of heightened threats from Iran and the Houthis.",
     "key_points": [
-      "Fighting between the Houthis and Saudi Arabia has displaced more than 400,000 people in Yemen, France 24 reported, citing the UN's migration agency.",
-      "The Houthis claim strikes on a Saudi power plant and oil refinery, and say a Saudi attack killed 13 people; neither claim is confirmed.",
-      "Saudi Arabia intercepted a Houthi cruise missile fired at Riyadh on Wednesday, media reported, and the EU ambassador in Riyadh expressed solidarity with the kingdom."
+      "The Saudi-led coalition says a Houthi projectile targeted a power plant in Jazan, and reports differ on whether it struck or was intercepted.",
+      "The Dominica-flagged tanker LILAC sank off Djibouti after a projectile strike; 19 of 23 crew were rescued and four are missing.",
+      "US embassies in Saudi Arabia, Kuwait and Bahrain issued security alerts urging Americans to exercise heightened vigilance amid Iranian and Houthi threats."
     ],
     "what_happened": [
-      "More than 400,000 people in Yemen have been displaced by the fighting, France 24 reported on Wednesday, 16 December, citing the UN's migration agency. The agency warned that growing limits on humanitarian access mean families are finding it ever harder to cover their basic needs. France 24 described the fighting as intensifying and said the Houthis are still advancing on the ground, without saying where.",
-      "The Houthis say they attacked a power plant, an oil refinery and other facilities in Saudi Arabia, according to a Middle East Monitor headline that did not name the sites or give a date. The group also says 13 people were killed in a Saudi attack on Bedouin tents in south-central Yemen, according to The Times of Israel. Neither claim has been confirmed, and no Saudi or coalition response appears in the reports available.",
-      "Saudi Arabia intercepted a Houthi cruise missile fired at Riyadh on Wednesday, IntelliNews and The New Arab reported, while official statements from the Saudi-led coalition attributed the interception to the coalition. Official statements also reported the interception of a ballistic missile and drones on Tuesday. France 24 said the coalition had intercepted \"several missiles\" heading for Riyadh; it was not clear whether that figure covered more than one day.",
-      "Al Arabiya English quoted the EU Ambassador to Riyadh, who was not named, as saying of the Houthi attacks: \"We stand in solidarity with Saudi Arabia.\" Earlier Houthi claims of strikes on sites including the Al Faisaliah tower remain unconfirmed, and no official confirmation of damage has been reported."
+      "A projectile fired by the Houthis targeted a power plant in Saudi Arabia's Jazan region on Wednesday, 16 December, the Coalition to Restore Legitimacy in Yemen said, according to Arab News. Coalition spokesperson Major General Turki Al-Maliki wrote on X that the Houthi militia's \"systematic attacks on civilians and civilian objects will be met with a response.\" No source has given the time of the attack, the plant's name, or any details of damage or casualties.",
+      "Accounts of the outcome differ: Anadolu Agency's headline says the projectile struck the plant and tafs.uz reported that it hit an energy facility in Jazan, while a summary line on the Arab News report said coalition air defences intercepted and destroyed the missile. Separately, Saudi Arabia's civil defence issued a warning of \"potential danger\" in Jazan province on Wednesday through the National Early Warning Platform, then lifted it shortly afterwards, saying on X that the danger had passed, according to Middle East Eye and Gulf News. No source has linked that alert to the power plant attack.",
+      "At sea, the UK Maritime Trade Operations agency (UKMTO) said it had received a report that a tanker sank 33 nautical miles northeast of the coast of Djibouti, after a strike by an unknown projectile caused major damage and multiple casualties, Arab News reported, citing Reuters. The vessel was the Dominica-flagged oil and chemical tanker LILAC, and Ellie Shafik of Vanguard Tech said 23 crew were aboard, 19 were rescued by a sailing yacht whose master saw the attack, and four remain missing. The Djibouti Coast Guard is coordinating search and rescue; an unnamed maritime intelligence firm said the Houthis were \"likely\" responsible, and no Houthi claim has been reported.",
+      "Also on Wednesday, US embassies in Saudi Arabia, Kuwait and Bahrain issued security alerts, according to Anadolu Agency. The Kuwait embassy's alert, dated 16 December, points to a greater risk of armed attacks by Houthis it describes as Iranian-supported, and to Iranian attempts to target US officials and government facilities in the region; Arab Times said the alert also mentions possible flight disruptions. Fighting between the Houthis and the Yemeni government and its Saudi backer resumed after a four-year truce collapsed in July, Arab News reported."
     ],
     "why_it_matters": [
-      "The displacement figure points to a worsening humanitarian situation in Yemen, with aid access narrowing as more people are forced from their homes. Displaced families face growing difficulty obtaining basic necessities, according to the UN agency's warning reported by France 24.",
-      "For residents, workers and travellers in Saudi Arabia, Riyadh was the target of a Houthi cruise missile on Wednesday, and France 24 reported several missiles heading for the capital. The Houthi claims of strikes on energy facilities have not been confirmed. No flight disruption, Civil Defense alert or travel advisory appears in the reports available."
+      "Since the truce collapsed, the Houthis have announced a maritime blockade of Saudi tankers and taken all of Yemen's Red Sea coast from the Saudi-backed government, which puts them overlooking the Bab al-Mandab strait near Djibouti, according to Arab News. The LILAC sank close to that strait, and the nationalities of its 23 crew have not been released.",
+      "For American citizens in the region, the embassy alerts call for heightened vigilance, and Arab Times said the Kuwait alert mentions possible flight disruptions. No actual flight disruption linked to Wednesday's alerts has been reported. The Kuwait embassy listed a 24-hour help line: +1-202-501-4444 from abroad and +1-888-407-4747 from the US and Canada."
     ],
     "whats_next": [
-      "Watch for Saudi or coalition statements confirming or denying the Houthi claims about the power plant, the refinery and the Bedouin tents, and for the full text of the EU ambassador's remarks. Also watch for further updates from the UN's migration agency on where people are being displaced, and for any reaction from the UAE, other GCC states or the Arab League, none of which has been reported so far."
+      "Watch for the coalition's promised response, and for official confirmation of whether the Jazan plant was damaged or the projectile intercepted. Also watch for news of the search for the four missing LILAC crew, and for details of the ship's owner, its cargo and any spill. No Houthi claim for either attack, and no reaction from the UAE, other GCC states or Djibouti, has yet been reported."
     ],
-    "meta_description": "More than 400,000 people have fled fighting in Yemen as Houthi-Saudi clashes intensify, with new Houthi strike claims and EU solidarity with Riyadh.",
+    "meta_description": "A Houthi projectile targeted a Jazan power plant, the Saudi-led coalition says, as a tanker sank off Djibouti and US embassies in the Gulf issued alerts.",
     "keywords": [
-      "Houthi Saudi fighting",
-      "Yemen displaced 400,000",
-      "Houthi missile Riyadh",
-      "Houthi attack Saudi refinery",
-      "EU solidarity Saudi Arabia",
-      "Yemen war news",
-      "Riyadh news today"
+      "Jazan power plant attack",
+      "Houthi attack Saudi Arabia",
+      "tanker sinks Djibouti",
+      "US embassy security alert Kuwait",
+      "US embassy alert Bahrain",
+      "Red Sea shipping Houthis",
+      "Saudi coalition Houthi news"
     ]
   },
   "ar": {
-    "headline": "نزوح أكثر من 400 ألف شخص مع تصاعد القتال بين الحوثيين والسعودية",
-    "dek": "الحوثيون يزعمون شن ضربات جديدة على منشآت طاقة سعودية ومقتل 13 شخصاً في هجوم سعودي باليمن، فيما أعرب سفير الاتحاد الأوروبي في الرياض عن تضامنه مع المملكة.",
+    "headline": "التحالف: مقذوف حوثي يستهدف محطة كهرباء في جازان السعودية",
+    "dek": "غرقت ناقلة قبالة جيبوتي مع فقدان أربعة من طاقمها، فيما حذّرت السفارات الأمريكية في السعودية والكويت والبحرين رعاياها من تصاعد التهديدات الإيرانية والحوثية.",
     "key_points": [
-      "أدى القتال بين الحوثيين والسعودية إلى نزوح أكثر من 400 ألف شخص في اليمن، بحسب فرانس 24 نقلاً عن وكالة الهجرة الأممية.",
-      "يزعم الحوثيون استهداف محطة كهرباء ومصفاة نفط سعوديتين، ويقولون إن هجوماً سعودياً أودى بحياة 13 شخصاً، ولم يتأكد أي من الادعاءين.",
-      "اعترضت السعودية صاروخ كروز حوثياً أُطلق نحو الرياض يوم الأربعاء وفق وسائل إعلام، وأبدى سفير الاتحاد الأوروبي في الرياض تضامنه مع المملكة."
+      "أعلن التحالف بقيادة السعودية أن مقذوفاً حوثياً استهدف محطة كهرباء في جازان، وتتباين الروايات حول إصابته الهدف أو اعتراضه.",
+      "غرقت ناقلة النفط LILAC التي ترفع علم دومينيكا قبالة جيبوتي إثر إصابتها بمقذوف، وأُنقذ 19 من أفراد طاقمها البالغ عددهم 23 فيما فُقد أربعة.",
+      "أصدرت السفارات الأمريكية في السعودية والكويت والبحرين تنبيهات أمنية تدعو الأمريكيين إلى توخي أقصى درجات الحذر وسط تهديدات إيرانية وحوثية."
     ],
     "what_happened": [
-      "أفادت قناة فرانس 24 يوم الأربعاء 16 ديسمبر بأن أكثر من 400 ألف شخص في اليمن نزحوا جراء القتال، نقلاً عن وكالة الأمم المتحدة للهجرة. وحذرت الوكالة من أن تزايد القيود على وصول المساعدات الإنسانية يجعل تلبية الأسر لاحتياجاتها الأساسية أصعب فأصعب. ووصفت فرانس 24 القتال بأنه يتصاعد، مشيرة إلى أن الحوثيين ما زالوا يتقدمون ميدانياً، دون أن تحدد المواقع.",
-      "ويقول الحوثيون إنهم هاجموا محطة كهرباء ومصفاة نفط ومنشآت أخرى في السعودية، وفق عنوان نشره موقع ميدل إيست مونيتور دون تسمية المواقع أو ذكر تاريخ. كما تقول الجماعة إن 13 شخصاً قُتلوا في هجوم سعودي على خيام للبدو في جنوب وسط اليمن، بحسب صحيفة تايمز أوف إسرائيل. ولم يتأكد أي من الادعاءين، ولا يظهر في التقارير المتاحة أي رد سعودي أو من التحالف.",
-      "وذكر موقعا إنتلي نيوز والعربي الجديد أن السعودية اعترضت صاروخ كروز حوثياً أُطلق باتجاه الرياض يوم الأربعاء، في حين نسبت بيانات رسمية صادرة عن التحالف بقيادة السعودية عملية الاعتراض إلى التحالف. وأفادت البيانات الرسمية كذلك باعتراض صاروخ باليستي وطائرات مسيّرة يوم الثلاثاء. وقالت فرانس 24 إن التحالف اعترض \"عدة صواريخ\" كانت متجهة نحو الرياض، دون أن يتضح ما إذا كان هذا الرقم يشمل أكثر من يوم.",
-      "ونقلت قناة العربية الإنجليزية عن سفير الاتحاد الأوروبي لدى الرياض، الذي لم تذكر اسمه، قوله بشأن الهجمات الحوثية: \"نقف متضامنين مع المملكة العربية السعودية\". وما زالت ادعاءات حوثية سابقة باستهداف مواقع من بينها برج الفيصلية غير مؤكدة، ولم يصدر أي تأكيد رسمي لوقوع أضرار."
+      "استهدف مقذوف أطلقته جماعة الحوثي محطة لتوليد الكهرباء في منطقة جازان بالمملكة العربية السعودية يوم الأربعاء 16 ديسمبر، وفق ما أعلنه تحالف دعم الشرعية في اليمن، بحسب صحيفة عرب نيوز. وكتب المتحدث باسم التحالف اللواء الركن تركي المالكي على منصة إكس أن \"الهجمات الممنهجة\" لميليشيا الحوثي على المدنيين والأعيان المدنية \"سيُرد عليها\". ولم يكشف أي مصدر عن توقيت الهجوم أو اسم المحطة أو أي تفاصيل عن الأضرار أو الإصابات.",
+      "وتباينت الروايات بشأن نتيجة الهجوم؛ إذ أشار عنوان وكالة الأناضول إلى أن المقذوف أصاب المحطة، وأفاد موقع tafs.uz بأنه أصاب منشأة للطاقة في جازان، في حين ذكر سطر ملخص في تقرير عرب نيوز أن الدفاعات الجوية للتحالف اعترضت الصاروخ ودمرته. وفي سياق منفصل، أصدر الدفاع المدني السعودي يوم الأربعاء تحذيراً من \"خطر محتمل\" في منطقة جازان عبر المنصة الوطنية للإنذار المبكر، ثم رفعه بعد وقت قصير معلناً على إكس زوال الخطر، بحسب موقع ميدل إيست آي وصحيفة غلف نيوز. ولم يربط أي مصدر بين هذا التنبيه والهجوم على المحطة.",
+      "وفي البحر، قالت هيئة عمليات التجارة البحرية البريطانية (UKMTO) إنها تلقت بلاغاً عن غرق ناقلة على بعد 33 ميلاً بحرياً شمال شرقي ساحل جيبوتي، بعد أن أصابها مقذوف مجهول ألحق بها أضراراً جسيمة وأوقع إصابات متعددة، وفق ما نقلته عرب نيوز عن رويترز. والسفينة هي ناقلة النفط والمواد الكيميائية LILAC التي ترفع علم دومينيكا، وأوضحت إيلي شفيق من شركة فانغارد تك أن 23 بحاراً كانوا على متنها، أنقذ 19 منهم يخت شراعي شهد ربانه الهجوم، فيما لا يزال أربعة في عداد المفقودين. ويتولى خفر السواحل في جيبوتي تنسيق عمليات البحث والإنقاذ، وقالت شركة استخبارات بحرية لم يُكشف اسمها إن الحوثيين \"على الأرجح\" مسؤولون، ولم تُسجَّل أي جهة تبنٍّ من الحوثيين.",
+      "وفي اليوم نفسه، أصدرت السفارات الأمريكية في السعودية والكويت والبحرين تنبيهات أمنية، بحسب وكالة الأناضول. ويشير تنبيه السفارة في الكويت، المؤرخ في 16 ديسمبر، إلى تزايد خطر الهجمات المسلحة من جانب الحوثيين الذين وصفهم بالمدعومين من إيران، وإلى محاولات إيرانية لاستهداف مسؤولين ومنشآت حكومية أمريكية في المنطقة، وذكرت صحيفة عرب تايمز أن التنبيه أشار أيضاً إلى احتمال حدوث اضطرابات في الرحلات الجوية. وكان القتال بين الحوثيين والحكومة اليمنية وداعمتها السعودية قد تجدد بعد انهيار هدنة استمرت أربع سنوات في يوليو، وفق عرب نيوز."
     ],
     "why_it_matters": [
-      "يشير رقم النازحين إلى تدهور الوضع الإنساني في اليمن، مع تضييق نطاق وصول المساعدات في وقت يُجبر فيه مزيد من الناس على مغادرة منازلهم. ويواجه النازحون صعوبة متزايدة في الحصول على الضروريات الأساسية، وفق تحذير الوكالة الأممية الذي نقلته فرانس 24.",
-      "وبالنسبة للمقيمين والعاملين والمسافرين في السعودية، كانت الرياض هدفاً لصاروخ كروز حوثي يوم الأربعاء، فيما أفادت فرانس 24 بأن عدة صواريخ كانت متجهة نحو العاصمة. ولم تتأكد الادعاءات الحوثية بضرب منشآت طاقة. ولا تتضمن التقارير المتاحة أي تعطل للرحلات الجوية أو تنبيه من الدفاع المدني أو تحذير من السفر."
+      "منذ انهيار الهدنة، أعلن الحوثيون فرض حصار بحري على الناقلات السعودية، وسيطروا على كامل الساحل اليمني المطل على البحر الأحمر بعد انتزاعه من الحكومة المدعومة سعودياً، ما يجعلهم مشرفين على مضيق باب المندب قرب جيبوتي، بحسب عرب نيوز. وقد غرقت الناقلة LILAC على مقربة من هذا المضيق، ولم تُعلن بعد جنسيات أفراد طاقمها الثلاثة والعشرين.",
+      "وبالنسبة للمواطنين الأمريكيين في المنطقة، تدعو تنبيهات السفارات إلى رفع مستوى الحذر، وذكرت عرب تايمز أن تنبيه الكويت أشار إلى احتمال اضطراب الرحلات الجوية، غير أنه لم يُبلَّغ عن أي اضطراب فعلي مرتبط بتنبيهات الأربعاء. وأعلنت السفارة في الكويت خطاً للمساعدة على مدار 24 ساعة: +1-202-501-4444 من خارج الولايات المتحدة، و+1-888-407-4747 من الولايات المتحدة وكندا."
     ],
     "whats_next": [
-      "يُترقب صدور بيانات سعودية أو من التحالف تؤكد أو تنفي ادعاءات الحوثيين بشأن محطة الكهرباء والمصفاة وخيام البدو، إلى جانب النص الكامل لتصريحات سفير الاتحاد الأوروبي. كما تُنتظر تحديثات إضافية من وكالة الأمم المتحدة للهجرة حول مناطق النزوح، وأي رد فعل من دولة الإمارات أو دول مجلس التعاون الأخرى أو جامعة الدول العربية، إذ لم يُرصد أي منها حتى الآن."
+      "تتجه الأنظار إلى الرد الذي توعد به التحالف، وإلى تأكيد رسمي بشأن ما إذا كانت محطة جازان قد تضررت أو أن المقذوف اعتُرض، فضلاً عن مستجدات البحث عن المفقودين الأربعة من طاقم LILAC، وتفاصيل مالك السفينة وحمولتها وأي تسرب محتمل. ولم يُسجَّل حتى الآن أي تبنٍّ حوثي للهجومين، ولا أي رد فعل من الإمارات أو دول مجلس التعاون الأخرى أو جيبوتي."
     ],
-    "meta_description": "نزوح أكثر من 400 ألف شخص في اليمن مع تصاعد القتال بين الحوثيين والسعودية، وسط ادعاءات حوثية بضربات جديدة وتضامن أوروبي مع الرياض واعتراض صاروخ.",
+    "meta_description": "التحالف بقيادة السعودية يعلن استهداف مقذوف حوثي محطة كهرباء في جازان، مع غرق ناقلة قبالة جيبوتي وتنبيهات أمنية من السفارات الأمريكية في الخليج.",
     "keywords": [
-      "الحوثيين والسعودية",
-      "نازحين اليمن 400 ألف",
-      "صاروخ حوثي على الرياض",
-      "هجوم حوثي على مصفاة سعودية",
-      "اعتراض صاروخ كروز الرياض",
-      "أخبار اليمن اليوم",
-      "أخبار الرياض اليوم"
+      "هجوم حوثي على جازان",
+      "محطة كهرباء جازان",
+      "الحوثيون السعودية",
+      "غرق ناقلة جيبوتي",
+      "تنبيه السفارة الأمريكية الكويت",
+      "السفارة الأمريكية البحرين",
+      "باب المندب الحوثيين",
+      "تحالف دعم الشرعية"
     ]
   },
   "social": {
-    "x": "More than 400,000 people displaced in Yemen as Houthi-Saudi fighting intensifies, France 24 reports. Houthis claim strikes on Saudi energy sites; EU envoy in Riyadh voices solidarity. #Yemen #SaudiArabia",
-    "telegram": "⚠️ More than 400,000 displaced in Yemen as Houthi-Saudi fighting intensifies\nHouthis claim strikes on a Saudi power plant and refinery, unconfirmed\nSaudi air defences intercept another missile aimed at Riyadh",
-    "facebook": "Fighting between the Houthis and Saudi Arabia has displaced more than 400,000 people in Yemen, France 24 reported, citing the UN's migration agency. The Houthis claim new strikes on Saudi energy facilities, while Saudi air defences intercepted a cruise missile aimed at Riyadh on Wednesday.",
-    "instagram": "Yemen's displacement crisis is growing.\nMore than 400,000 people displaced, per the UN's migration agency.\nHouthis claim strikes on a Saudi power plant and refinery, unconfirmed.\nEU ambassador in Riyadh: \"We stand in solidarity with Saudi Arabia.\"\nFull story: link in bio\n#Yemen #SaudiArabia #Riyadh #Houthis #GulfNews",
-    "linkedin": "Fighting between the Houthis and Saudi Arabia has displaced more than 400,000 people in Yemen, according to the UN's migration agency as reported by France 24. The Houthis now claim attacks on a Saudi power plant and oil refinery, claims not confirmed by Saudi authorities. Riyadh has been the stated target of missiles or drones on several days in about a week, and the EU ambassador to Riyadh has expressed solidarity with the kingdom. Businesses with Saudi operations will be watching for official confirmation of any impact on energy infrastructure.",
-    "whatsapp": "More than 400,000 displaced as Houthi-Saudi fighting intensifies.\nNew unconfirmed Houthi claims target Saudi energy sites as Riyadh faces repeated missile attempts."
+    "x": "Saudi-led coalition says a Houthi projectile targeted a power plant in Jazan. Tanker LILAC sank off Djibouti with 4 crew missing, and US embassies in Saudi Arabia, Kuwait and Bahrain issued security alerts. #Houthis #SaudiArabia",
+    "telegram": "⚠️ Coalition: Houthi projectile targeted a Jazan power plant; reports differ on whether it hit.\nTanker LILAC sank off Djibouti, 4 of 23 crew missing.\nUS embassies in Saudi Arabia, Kuwait and Bahrain issue security alerts.",
+    "facebook": "The Saudi-led coalition says a Houthi projectile targeted a power plant in Saudi Arabia's Jazan region on Wednesday, warning of a response. Off Djibouti, the tanker LILAC sank after a projectile strike, with four of its 23 crew still missing. US embassies in Saudi Arabia, Kuwait and Bahrain also urged Americans to stay vigilant.",
+    "instagram": "Houthi projectile targets Saudi power plant, coalition says.\nJazan: reports differ on whether it struck or was intercepted.\nOff Djibouti: tanker LILAC sank, 4 of 23 crew missing.\nUS embassies in Saudi Arabia, Kuwait and Bahrain issue alerts.\nFull story: link in bio\n#Houthis #SaudiArabia #Jazan #RedSea #GulfNews",
+    "linkedin": "The Saudi-led coalition says a Houthi projectile targeted a power plant in Jazan on Wednesday, while the Dominica-flagged tanker LILAC sank 33 nautical miles off Djibouti after a projectile strike. With the Houthis now controlling Yemen's Red Sea coast above the Bab al-Mandab strait, the risks to regional energy infrastructure and shipping are rising. US embassies in Saudi Arabia, Kuwait and Bahrain have issued security alerts, with Kuwait's flagging possible flight disruptions. Businesses with staff, cargo or travel in the region should monitor official advisories closely.",
+    "whatsapp": "Houthi projectile targets Jazan power plant; tanker sinks off Djibouti with 4 crew missing.\nUS embassies in Saudi Arabia, Kuwait and Bahrain have issued security alerts warning of possible flight disruptions."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "'Six drones' and 'the western region' (Tuesday's interceptions) are not in the fact sheet, which says only 'one ballistic missile plus drones on Tuesday'. The specifics were removed and Tuesday's targets left unstated.; The full title 'Coalition to Restore Legitimacy in Yemen' and the direct attribution of Wednesday's interception statement to Turki Al-Malki are not explicitly supported by the fact sheet. Replaced with 'official statements from the Saudi-led coalition'.; 'Intercepted and destroyed' is not in the fact sheet. Changed to 'intercepted'.; 'Jeddah port and Sadara in Jubail' are not in the fact sheet. Only the Al Faisaliah tower is given as an example of earlier Houthi claims. Removed.; 'Riyadh has been the stated target ... on several days within about a week' is not supported. The fact sheet gives only Wednesday's cruise missile aimed at Riyadh and France 24's 'several missiles'. Rewritten.; 'Add to concern for businesses across the kingdom' is unsourced speculation. Removed.; 'Possibly counting several days together' presented our own inference as fact. Reframed as unclear.; Key point 3 said 'Saudi air defences intercepted', but sources say 'Saudi Arabia intercepts'. Reworded and attributed.; 'No coalition response has been reported' was stated as absolute. It is now limited to the available material, and the absence of a Saudi response to the energy-site claim is noted separately.; The UN agency's warning was reworded to reduce closeness to the source phrasing.; Note for desk: every new claim rests on headlines and summaries only, because no source page could be opened. Before publishing, verify against the full Al Arabiya, Middle East Monitor and Times of Israel articles and IOM updates, and confirm the EU ambassador's name."
+    "score": 9,
+    "notes": "What happened, para 3: UKMTO said it had 'received a report' that a tanker sank. The draft presented the sinking as UKMTO's own confirmed statement. Fixed.; What happened, para 4: the Kuwait embassy wording ('increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target US government officials and facilities in the region') was copied at well over 8 consecutive words without quotation marks. Paraphrased.; Why it matters: 'one of the world's busiest shipping routes' is not in the fact sheet. 'The incidents bring the conflict closer to civilian infrastructure' is unsourced analysis. Both removed.; Why it matters: the claim that seafaring families in South Asian and Filipino communities 'will be watching for' the crew nationalities is unsourced speculation. Cut to the plain fact that nationalities have not been released.; Why it matters: the help line was attributed to 'the State Department', which is not in the fact sheet. Only the Kuwait embassy is cited as giving the numbers. Fixed.; Why it matters: 'the Kuwait alert flags possible flight disruptions' was stated without attribution. That detail comes only from Arab Times. Attributed.; Why it matters: 'Travellers in the region should note' is advice, not reporting. Replaced with a neutral statement that no actual disruption has been reported.; What happened, paras 2 and 3 each had 4 sentences, above the Voom limit of 2 to 3. Restructured.; What happened, para 3: 'off Djibouti' changed to 'off the coast of Djibouti' to match UKMTO's wording as given in the fact sheet.; What's next: 'Further updates are expected from the Djibouti Coast Guard' is an unsourced prediction. Reworded as something to watch for.; Sourcing caveat, not fixable in copy: the Anadolu, US Embassy Kuwait, Arab Times, Saudi Gazette, Gulf News, Middle East Eye and tafs.uz material is from search extracts only, and the Anadolu headline was taken from the brief. The Arab News 'intercepted' summary line does not appear in the body text. All are attributed, but a desk check before publishing is advised."
   },
   "breaking": true,
   "status": "published"
