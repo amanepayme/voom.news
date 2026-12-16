@@ -7,7 +7,7 @@ const eic = site.editorInChief.name ? `<p><strong>Editor-in-chief:</strong> ${es
 /** Trust pages. Google News and readers both look for these (ownership, standards, corrections, contact). */
 export const staticPages: { slug: string; title: string; description: string; html: string }[] = [
   { slug: "about", title: "About Voom News", description: "Who we are, how the Voom newsroom works, and how to reach us.", html: `
-<p>Voom News is a digital news publication for the United Arab Emirates and the Gulf. We publish the stories that matter to people who live, work, invest and travel in the region, in English and Arabic, in a format you can read in 30 seconds or in full.</p>
+<p>Voom News is a UK-based news agency covering world and UAE news. We publish the stories that matter to people who live, work, invest and travel in the region, in English and Arabic, in a format you can read in 30 seconds or in full.</p>
 <h2>How we work</h2>
 <p>Our newsroom combines editors with AI tools. Every edition starts at 5 AM Gulf time and is refreshed every six hours. AI agents monitor official news agencies and established publications, research each story from its original sources, draft it in the Voom format, and check every claim against those sources before publication. Each article lists the sources it relies on.</p>
 ${eic}
