@@ -28,14 +28,26 @@
     "YE"
   ],
   "published_at": "2026-12-16T06:10:22.849Z",
-  "updated_at": "2026-12-16T08:54:20.269Z",
+  "updated_at": "2026-12-16T11:59:27.986Z",
   "updates": [
     {
       "at": "2026-12-16T08:54:20.269Z",
       "note": "The coalition announced the interception of a Houthi cruise missile aimed at the Riyadh region on 16 December, and Tuesday's interceptions are now broken down as one ballistic missile and six drones."
+    },
+    {
+      "at": "2026-12-16T11:59:27.986Z",
+      "note": "The story now leads with more than 400,000 people displaced in Yemen, new Houthi claims of strikes on Saudi energy sites and 13 deaths, and EU solidarity with Saudi Arabia."
     }
   ],
   "sources": [
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies"
+    },
+    {
+      "name": "The Times of Israel (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYVdYVzRGMGdCelBsZ3RtSVU4cUhBYndOS0RJbGgyNHgtQ1ctcmRxZ2N5em5hRHkyTUxDZ20yeW5CcDZaTnZtbmFUNzhYU3NNTWpMTjFFV3VxemVTdUVxVy0wWndSNHZkSjdoenpCSmViYk4yTzN1ZmxSeGl1OXdWdTFFUzRSc2FaWG9NZjg1bm5EXzFXNEdjaUVZV055U0JpWGNwczlwUXgyVFBWZ1FHS2xvQzRFU3UteVVwV3V3TFU3TWM?oc=5"
+    },
     {
       "name": "Arab News",
       "url": "https://www.arabnews.com/middle-east/coalition-air-defenses-intercept-houthi-cruise-missile-headed-towards-riyadh-3016666"
@@ -59,91 +71,83 @@
     {
       "name": "The New Arab",
       "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia"
-    },
-    {
-      "name": "This is Beirut",
-      "url": "https://thisisbeirut.com.lb/news/politics/houthis-claim-6-attacks-within-saudi-arabia"
-    },
-    {
-      "name": "China Daily (Xinhua)",
-      "url": "https://global.chinadaily.com.cn/a/202612/16/WS6b21f1e4e4b03ebf851a28e0.html"
     }
   ],
   "en": {
-    "headline": "Coalition says Houthi cruise missile aimed at Riyadh intercepted",
-    "dek": "The interception announced on Wednesday came a day after air defences downed a ballistic missile and six drones, while Houthi claims of hits on Saudi sites remain unconfirmed.",
+    "headline": "More than 400,000 displaced as Houthi-Saudi fighting intensifies",
+    "dek": "The Houthis claim new strikes on Saudi energy sites and say a Saudi attack killed 13 people in Yemen, while the EU's ambassador in Riyadh voiced solidarity with Saudi Arabia.",
     "key_points": [
-      "The Saudi-led coalition said on Wednesday, 16 December, that air defences intercepted and destroyed a Houthi cruise missile fired at the Riyadh region.",
-      "On Tuesday, the coalition reported downing a ballistic missile and three drones aimed at the Riyadh region, plus three drones aimed at the western region.",
-      "Official statements gave no details of damage, casualties, debris or flight disruption, and no official response to Houthi claims has been reported."
+      "Fighting between the Houthis and Saudi Arabia has displaced more than 400,000 people in Yemen, France 24 reported, citing the UN's migration agency.",
+      "The Houthis claim strikes on a Saudi power plant and oil refinery, and say a Saudi attack killed 13 people; neither claim is confirmed.",
+      "Saudi Arabia intercepted a Houthi cruise missile fired at Riyadh on Wednesday, media reported, and the EU ambassador in Riyadh expressed solidarity with the kingdom."
     ],
     "what_happened": [
-      "Turki Al-Malki, official spokesman of the Coalition to Restore Legitimacy in Yemen, said on Wednesday, 16 December, that air defences had intercepted and destroyed a cruise missile launched by the Houthis towards the Riyadh region, according to Arab News and Asharq Al-Awsat. Arab News spells his name Al-Maliki. The statement did not say when the interception took place or where in the region it happened.",
-      "The news was out by Wednesday morning: The National's live blog carried a headline on the interception at 09:07 GST (05:07 GMT). Some outlets, including Al Arabiya English, described it as a Saudi air defence interception, while Arab News and Anadolu Agency attributed it to the coalition. No information on debris, casualties or damage has been released.",
-      "Arab News reported that Wednesday's interception came a day after air defences destroyed a ballistic missile and six drones. In a fuller breakdown of Tuesday, 15 December, the coalition said it intercepted one ballistic missile and three drones aimed at the Riyadh region and three further drones aimed at the kingdom's western region, according to Arab News. Asharq Al-Awsat also reported that, the day before that, the coalition said it had foiled a drone attack on an unnamed civilian facility in the capital; no other source reviewed mentions that incident.",
-      "The interceptions follow Houthi claims on 15 December of strikes on sites including the Al Faisaliah tower in Riyadh, Jeddah port and Sadara in Jubail. No official confirmation or denial of damage at those sites has been reported. On 9 December, the Saudi Press Agency quoted Al-Malki as saying air defences intercepted and destroyed two Houthi cruise missiles aimed at the Riyadh region."
+      "More than 400,000 people in Yemen have been displaced by the fighting, France 24 reported on Wednesday, 16 December, citing the UN's migration agency. The agency warned that growing limits on humanitarian access mean families are finding it ever harder to cover their basic needs. France 24 described the fighting as intensifying and said the Houthis are still advancing on the ground, without saying where.",
+      "The Houthis say they attacked a power plant, an oil refinery and other facilities in Saudi Arabia, according to a Middle East Monitor headline that did not name the sites or give a date. The group also says 13 people were killed in a Saudi attack on Bedouin tents in south-central Yemen, according to The Times of Israel. Neither claim has been confirmed, and no Saudi or coalition response appears in the reports available.",
+      "Saudi Arabia intercepted a Houthi cruise missile fired at Riyadh on Wednesday, IntelliNews and The New Arab reported, while official statements from the Saudi-led coalition attributed the interception to the coalition. Official statements also reported the interception of a ballistic missile and drones on Tuesday. France 24 said the coalition had intercepted \"several missiles\" heading for Riyadh; it was not clear whether that figure covered more than one day.",
+      "Al Arabiya English quoted the EU Ambassador to Riyadh, who was not named, as saying of the Houthi attacks: \"We stand in solidarity with Saudi Arabia.\" Earlier Houthi claims of strikes on sites including the Al Faisaliah tower remain unconfirmed, and no official confirmation of damage has been reported."
     ],
     "why_it_matters": [
-      "According to coalition statements, Riyadh has now been the stated target of Houthi missiles or drones on several days within about a week. This matters for residents, workers and travellers in the Saudi capital, and for businesses with operations across the kingdom. The sources do not report any effect on flights at King Khalid International Airport or any Civil Defense alert in Riyadh on Wednesday.",
-      "Pressure on the Houthis is also building over the conflict inside Yemen. Germany warned that attempting to besiege Taiz could amount to war crimes, and the UK called for an end to Houthi attacks on Yemenis and condemned attacks on Coast Guard forces in Aden, Arab News reported, citing Asharq Al-Awsat."
+      "The displacement figure points to a worsening humanitarian situation in Yemen, with aid access narrowing as more people are forced from their homes. Displaced families face growing difficulty obtaining basic necessities, according to the UN agency's warning reported by France 24.",
+      "For residents, workers and travellers in Saudi Arabia, Riyadh was the target of a Houthi cruise missile on Wednesday, and France 24 reported several missiles heading for the capital. The Houthi claims of strikes on energy facilities have not been confirmed. No flight disruption, Civil Defense alert or travel advisory appears in the reports available."
     ],
     "whats_next": [
-      "Watch for further statements from the coalition spokesman or the Saudi Press Agency on whether debris fell or any damage occurred, and for any official response to the Houthis' claims about Al Faisaliah tower, Jeddah port and Sadara. It is not yet known whether the Houthis will claim Wednesday's launch. No reaction from the UAE, other GCC states or the Arab League has been reported."
+      "Watch for Saudi or coalition statements confirming or denying the Houthi claims about the power plant, the refinery and the Bedouin tents, and for the full text of the EU ambassador's remarks. Also watch for further updates from the UN's migration agency on where people are being displaced, and for any reaction from the UAE, other GCC states or the Arab League, none of which has been reported so far."
     ],
-    "meta_description": "The coalition says air defences intercepted a Houthi cruise missile aimed at the Riyadh region on Wednesday, a day after downing a missile and six drones.",
+    "meta_description": "More than 400,000 people have fled fighting in Yemen as Houthi-Saudi clashes intensify, with new Houthi strike claims and EU solidarity with Riyadh.",
     "keywords": [
+      "Houthi Saudi fighting",
+      "Yemen displaced 400,000",
       "Houthi missile Riyadh",
-      "Riyadh missile intercepted",
-      "Saudi air defence",
-      "Houthi attack Saudi Arabia",
-      "Turki Al-Malki coalition",
-      "Yemen Saudi war",
+      "Houthi attack Saudi refinery",
+      "EU solidarity Saudi Arabia",
+      "Yemen war news",
       "Riyadh news today"
     ]
   },
   "ar": {
-    "headline": "التحالف: اعتراض صاروخ كروز حوثي أُطلق باتجاه الرياض",
-    "dek": "جاء الإعلان يوم الأربعاء بعد يوم من إسقاط الدفاعات الجوية صاروخاً باليستياً وست طائرات مسيّرة، فيما لم تتأكد مزاعم الحوثيين بإصابة مواقع سعودية.",
+    "headline": "نزوح أكثر من 400 ألف شخص مع تصاعد القتال بين الحوثيين والسعودية",
+    "dek": "الحوثيون يزعمون شن ضربات جديدة على منشآت طاقة سعودية ومقتل 13 شخصاً في هجوم سعودي باليمن، فيما أعرب سفير الاتحاد الأوروبي في الرياض عن تضامنه مع المملكة.",
     "key_points": [
-      "أعلن التحالف بقيادة السعودية يوم الأربعاء 16 ديسمبر أن الدفاعات الجوية اعترضت ودمّرت صاروخ كروز أطلقه الحوثيون باتجاه منطقة الرياض.",
-      "أفاد التحالف يوم الثلاثاء بإسقاط صاروخ باليستي وثلاث مسيّرات استهدفت منطقة الرياض، إضافة إلى ثلاث مسيّرات استهدفت المنطقة الغربية.",
-      "لم تتضمن البيانات الرسمية تفاصيل عن أضرار أو إصابات أو شظايا أو تعطل للرحلات، ولم يُسجَّل أي رد رسمي على مزاعم الحوثيين."
+      "أدى القتال بين الحوثيين والسعودية إلى نزوح أكثر من 400 ألف شخص في اليمن، بحسب فرانس 24 نقلاً عن وكالة الهجرة الأممية.",
+      "يزعم الحوثيون استهداف محطة كهرباء ومصفاة نفط سعوديتين، ويقولون إن هجوماً سعودياً أودى بحياة 13 شخصاً، ولم يتأكد أي من الادعاءين.",
+      "اعترضت السعودية صاروخ كروز حوثياً أُطلق نحو الرياض يوم الأربعاء وفق وسائل إعلام، وأبدى سفير الاتحاد الأوروبي في الرياض تضامنه مع المملكة."
     ],
     "what_happened": [
-      "قال العقيد الركن تركي المالكي، المتحدث الرسمي باسم قوات تحالف دعم الشرعية في اليمن، يوم الأربعاء 16 ديسمبر، إن الدفاعات الجوية اعترضت ودمّرت صاروخ كروز أطلقه الحوثيون نحو منطقة الرياض، وفقاً لصحيفتي «عرب نيوز» و«الشرق الأوسط». وتكتب «عرب نيوز» اسمه بصيغة «Al-Maliki». ولم يحدد البيان توقيت الاعتراض ولا موقعه داخل المنطقة.",
-      "وانتشر الخبر صباح الأربعاء، إذ نشرت المدونة الحية لصحيفة «ذا ناشيونال» عنواناً عن عملية الاعتراض عند الساعة 09:07 بتوقيت الإمارات (05:07 بتوقيت غرينتش). ووصفت بعض الوسائل، ومنها «العربية» الإنجليزية، العملية بأنها اعتراض نفذته الدفاعات الجوية السعودية، بينما نسبتها «عرب نيوز» ووكالة الأناضول إلى التحالف. ولم تصدر أي معلومات عن شظايا أو إصابات أو أضرار.",
-      "وذكرت «عرب نيوز» أن اعتراض الأربعاء جاء بعد يوم من تدمير الدفاعات الجوية صاروخاً باليستياً وست طائرات مسيّرة. وبحسب تفصيل أوفى أوردته الصحيفة ليوم الثلاثاء 15 ديسمبر، قال التحالف إنه اعترض صاروخاً باليستياً وثلاث مسيّرات استهدفت منطقة الرياض، وثلاث مسيّرات أخرى استهدفت المنطقة الغربية من المملكة. كما أفادت «الشرق الأوسط» بأن التحالف أعلن في اليوم السابق لذلك إحباط هجوم بطائرة مسيّرة على منشأة مدنية لم يُكشف عنها في العاصمة، ولم يرد ذكر لهذه الحادثة في أي مصدر آخر جرت مراجعته.",
-      "وتأتي عمليات الاعتراض عقب مزاعم أطلقها الحوثيون في 15 ديسمبر عن استهداف مواقع منها برج الفيصلية في الرياض وميناء جدة وشركة صدارة في الجبيل، ولم يُسجَّل أي تأكيد أو نفي رسمي لوقوع أضرار في تلك المواقع. وكانت وكالة الأنباء السعودية قد نقلت في 9 ديسمبر عن المالكي قوله إن الدفاعات الجوية اعترضت ودمّرت صاروخَي كروز حوثيين استهدفا منطقة الرياض."
+      "أفادت قناة فرانس 24 يوم الأربعاء 16 ديسمبر بأن أكثر من 400 ألف شخص في اليمن نزحوا جراء القتال، نقلاً عن وكالة الأمم المتحدة للهجرة. وحذرت الوكالة من أن تزايد القيود على وصول المساعدات الإنسانية يجعل تلبية الأسر لاحتياجاتها الأساسية أصعب فأصعب. ووصفت فرانس 24 القتال بأنه يتصاعد، مشيرة إلى أن الحوثيين ما زالوا يتقدمون ميدانياً، دون أن تحدد المواقع.",
+      "ويقول الحوثيون إنهم هاجموا محطة كهرباء ومصفاة نفط ومنشآت أخرى في السعودية، وفق عنوان نشره موقع ميدل إيست مونيتور دون تسمية المواقع أو ذكر تاريخ. كما تقول الجماعة إن 13 شخصاً قُتلوا في هجوم سعودي على خيام للبدو في جنوب وسط اليمن، بحسب صحيفة تايمز أوف إسرائيل. ولم يتأكد أي من الادعاءين، ولا يظهر في التقارير المتاحة أي رد سعودي أو من التحالف.",
+      "وذكر موقعا إنتلي نيوز والعربي الجديد أن السعودية اعترضت صاروخ كروز حوثياً أُطلق باتجاه الرياض يوم الأربعاء، في حين نسبت بيانات رسمية صادرة عن التحالف بقيادة السعودية عملية الاعتراض إلى التحالف. وأفادت البيانات الرسمية كذلك باعتراض صاروخ باليستي وطائرات مسيّرة يوم الثلاثاء. وقالت فرانس 24 إن التحالف اعترض \"عدة صواريخ\" كانت متجهة نحو الرياض، دون أن يتضح ما إذا كان هذا الرقم يشمل أكثر من يوم.",
+      "ونقلت قناة العربية الإنجليزية عن سفير الاتحاد الأوروبي لدى الرياض، الذي لم تذكر اسمه، قوله بشأن الهجمات الحوثية: \"نقف متضامنين مع المملكة العربية السعودية\". وما زالت ادعاءات حوثية سابقة باستهداف مواقع من بينها برج الفيصلية غير مؤكدة، ولم يصدر أي تأكيد رسمي لوقوع أضرار."
     ],
     "why_it_matters": [
-      "وفقاً لبيانات التحالف، باتت الرياض هدفاً معلناً لصواريخ أو مسيّرات حوثية في عدة أيام خلال نحو أسبوع، وهو ما يهم المقيمين والعاملين والمسافرين في العاصمة السعودية، والشركات العاملة في أنحاء المملكة. ولم تُشر المصادر إلى أي تأثير على الرحلات في مطار الملك خالد الدولي أو إلى أي تنبيه من الدفاع المدني في الرياض يوم الأربعاء.",
-      "وتتزايد الضغوط على الحوثيين كذلك بشأن النزاع داخل اليمن، إذ حذّرت ألمانيا من أن محاولة حصار تعز قد ترقى إلى جرائم حرب، فيما دعت المملكة المتحدة إلى وقف هجمات الحوثيين على اليمنيين ودانت الهجمات على قوات خفر السواحل في عدن، بحسب ما أوردته «عرب نيوز» نقلاً عن «الشرق الأوسط»."
+      "يشير رقم النازحين إلى تدهور الوضع الإنساني في اليمن، مع تضييق نطاق وصول المساعدات في وقت يُجبر فيه مزيد من الناس على مغادرة منازلهم. ويواجه النازحون صعوبة متزايدة في الحصول على الضروريات الأساسية، وفق تحذير الوكالة الأممية الذي نقلته فرانس 24.",
+      "وبالنسبة للمقيمين والعاملين والمسافرين في السعودية، كانت الرياض هدفاً لصاروخ كروز حوثي يوم الأربعاء، فيما أفادت فرانس 24 بأن عدة صواريخ كانت متجهة نحو العاصمة. ولم تتأكد الادعاءات الحوثية بضرب منشآت طاقة. ولا تتضمن التقارير المتاحة أي تعطل للرحلات الجوية أو تنبيه من الدفاع المدني أو تحذير من السفر."
     ],
     "whats_next": [
-      "تُترقّب بيانات إضافية من المتحدث باسم التحالف أو وكالة الأنباء السعودية بشأن سقوط شظايا أو وقوع أضرار، وأي رد رسمي على مزاعم الحوثيين المتعلقة ببرج الفيصلية وميناء جدة وصدارة. ولم يُعرف بعد ما إذا كان الحوثيون سيتبنّون عملية إطلاق الأربعاء، كما لم يُسجَّل أي رد فعل من الإمارات أو دول مجلس التعاون الأخرى أو جامعة الدول العربية."
+      "يُترقب صدور بيانات سعودية أو من التحالف تؤكد أو تنفي ادعاءات الحوثيين بشأن محطة الكهرباء والمصفاة وخيام البدو، إلى جانب النص الكامل لتصريحات سفير الاتحاد الأوروبي. كما تُنتظر تحديثات إضافية من وكالة الأمم المتحدة للهجرة حول مناطق النزوح، وأي رد فعل من دولة الإمارات أو دول مجلس التعاون الأخرى أو جامعة الدول العربية، إذ لم يُرصد أي منها حتى الآن."
     ],
-    "meta_description": "التحالف يعلن اعتراض صاروخ كروز حوثي أُطلق باتجاه الرياض يوم الأربعاء، بعد يوم من إسقاط صاروخ باليستي وست مسيّرات. تفاصيل الاعتراض ومزاعم الحوثيين.",
+    "meta_description": "نزوح أكثر من 400 ألف شخص في اليمن مع تصاعد القتال بين الحوثيين والسعودية، وسط ادعاءات حوثية بضربات جديدة وتضامن أوروبي مع الرياض واعتراض صاروخ.",
     "keywords": [
-      "صاروخ حوثي الرياض",
-      "اعتراض صاروخ الرياض",
-      "الدفاعات الجوية السعودية",
-      "هجوم الحوثيين على السعودية",
-      "تركي المالكي التحالف",
-      "أخبار الرياض اليوم",
-      "تحالف دعم الشرعية في اليمن"
+      "الحوثيين والسعودية",
+      "نازحين اليمن 400 ألف",
+      "صاروخ حوثي على الرياض",
+      "هجوم حوثي على مصفاة سعودية",
+      "اعتراض صاروخ كروز الرياض",
+      "أخبار اليمن اليوم",
+      "أخبار الرياض اليوم"
     ]
   },
   "social": {
-    "x": "Coalition says air defences intercepted and destroyed a Houthi cruise missile fired at the Riyadh region on Wednesday, a day after a ballistic missile and six drones were downed. No damage details released. #Riyadh #SaudiArabia",
-    "telegram": "🚀 Coalition: Houthi cruise missile aimed at Riyadh region intercepted and destroyed on Wednesday.\nIt follows Tuesday's interception of a ballistic missile and six drones.\nNo details yet on debris, damage or flights.",
-    "facebook": "The Saudi-led coalition says air defences intercepted and destroyed a Houthi cruise missile fired towards the Riyadh region on Wednesday. It comes a day after a ballistic missile and six drones were downed, and officials have released no details on damage or casualties.",
-    "instagram": "Another Houthi missile aimed at Riyadh, coalition says.\nA cruise missile was intercepted and destroyed on Wednesday, 16 December.\nOn Tuesday, a ballistic missile and six drones were downed.\nNo details yet on damage, debris or flights.\nFull story: link in bio\n#Riyadh #SaudiArabia #Houthis #Yemen #GulfNews",
-    "linkedin": "The Saudi-led coalition said on Wednesday that air defences intercepted a Houthi cruise missile aimed at the Riyadh region, following the interception of a ballistic missile and six drones on Tuesday. The Houthis have claimed strikes on energy, petrochemical and port sites including Jeddah port and Sadara in Jubail, which Saudi Arabia has not confirmed. Official statements have not addressed damage or disruption to operations. Businesses with exposure to Saudi infrastructure will be watching for further official updates.",
-    "whatsapp": "Coalition says Houthi cruise missile aimed at Riyadh intercepted on Wednesday.\nIt is the latest in a run of attacks targeting the Saudi capital within a week."
+    "x": "More than 400,000 people displaced in Yemen as Houthi-Saudi fighting intensifies, France 24 reports. Houthis claim strikes on Saudi energy sites; EU envoy in Riyadh voices solidarity. #Yemen #SaudiArabia",
+    "telegram": "⚠️ More than 400,000 displaced in Yemen as Houthi-Saudi fighting intensifies\nHouthis claim strikes on a Saudi power plant and refinery, unconfirmed\nSaudi air defences intercept another missile aimed at Riyadh",
+    "facebook": "Fighting between the Houthis and Saudi Arabia has displaced more than 400,000 people in Yemen, France 24 reported, citing the UN's migration agency. The Houthis claim new strikes on Saudi energy facilities, while Saudi air defences intercepted a cruise missile aimed at Riyadh on Wednesday.",
+    "instagram": "Yemen's displacement crisis is growing.\nMore than 400,000 people displaced, per the UN's migration agency.\nHouthis claim strikes on a Saudi power plant and refinery, unconfirmed.\nEU ambassador in Riyadh: \"We stand in solidarity with Saudi Arabia.\"\nFull story: link in bio\n#Yemen #SaudiArabia #Riyadh #Houthis #GulfNews",
+    "linkedin": "Fighting between the Houthis and Saudi Arabia has displaced more than 400,000 people in Yemen, according to the UN's migration agency as reported by France 24. The Houthis now claim attacks on a Saudi power plant and oil refinery, claims not confirmed by Saudi authorities. Riyadh has been the stated target of missiles or drones on several days in about a week, and the EU ambassador to Riyadh has expressed solidarity with the kingdom. Businesses with Saudi operations will be watching for official confirmation of any impact on energy infrastructure.",
+    "whatsapp": "More than 400,000 displaced as Houthi-Saudi fighting intensifies.\nNew unconfirmed Houthi claims target Saudi energy sites as Riyadh faces repeated missile attempts."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Paragraph 4 names Houthi military spokesman Yahya Saree, which is not in the fact sheet. Removed.; Paragraph 4 says the Houthis claimed 'six attacks', which is not in the fact sheet. Removed.; Paragraph 4 lists 'a military base in Jazan' among the claimed targets, which is not in the fact sheet. Removed.; Paragraph 4 attributes 'Saudi Arabia had not confirmed any of the claimed hits' to Reuters, which is not a source. Rewritten as no official response having been reported.; Paragraph 4 uses the full name 'Sadara Petrochemical Company'; the fact sheet only says 'Sadara in Jubail'. Shortened to match.; Why it matters says earlier Houthi strikes reduced flights at Riyadh airport, citing Türkiye Today. This is not in the fact sheet, which says flight effects are unknown. Removed.; On 9 December, SPA said the two cruise missiles were 'intercepted and destroyed'. Restored 'and destroyed' for accuracy.; Key point 2 said 'aimed at Riyadh'; the sources say 'the Riyadh region'. Fixed.; Key point 3 said 'Saudi Arabia has not confirmed the hits'. The sources only say no official response has been reported. Reworded.; Meta description stated the interception as fact without attribution, and 'a day after a ballistic missile and six drones' was ungrammatical. Rewritten to 154 characters with attribution.; Al-Malki's rank (Brig. Gen. or Major General) is disputed and still to be checked with SPA. The article correctly omits the rank and uses only the spokesman title.; Facts attributed to Asharq Al-Awsat and SPA come from search snippets only, not full articles. Attribution is kept, but the desk should verify before publishing."
+    "notes": "'Six drones' and 'the western region' (Tuesday's interceptions) are not in the fact sheet, which says only 'one ballistic missile plus drones on Tuesday'. The specifics were removed and Tuesday's targets left unstated.; The full title 'Coalition to Restore Legitimacy in Yemen' and the direct attribution of Wednesday's interception statement to Turki Al-Malki are not explicitly supported by the fact sheet. Replaced with 'official statements from the Saudi-led coalition'.; 'Intercepted and destroyed' is not in the fact sheet. Changed to 'intercepted'.; 'Jeddah port and Sadara in Jubail' are not in the fact sheet. Only the Al Faisaliah tower is given as an example of earlier Houthi claims. Removed.; 'Riyadh has been the stated target ... on several days within about a week' is not supported. The fact sheet gives only Wednesday's cruise missile aimed at Riyadh and France 24's 'several missiles'. Rewritten.; 'Add to concern for businesses across the kingdom' is unsourced speculation. Removed.; 'Possibly counting several days together' presented our own inference as fact. Reframed as unclear.; Key point 3 said 'Saudi air defences intercepted', but sources say 'Saudi Arabia intercepts'. Reworded and attributed.; 'No coalition response has been reported' was stated as absolute. It is now limited to the available material, and the absence of a Saudi response to the energy-site claim is noted separately.; The UN agency's warning was reworded to reduce closeness to the source phrasing.; Note for desk: every new claim rests on headlines and summaries only, because no source page could be opened. Before publishing, verify against the full Al Arabiya, Middle East Monitor and Times of Israel articles and IOM updates, and confirm the EU ambassador's name."
   },
   "breaking": true,
   "status": "published"

@@ -13,122 +13,128 @@
     "US"
   ],
   "published_at": "2026-12-16T02:47:46.892Z",
-  "updated_at": "2026-12-16T06:12:36.366Z",
+  "updated_at": "2026-12-16T12:02:57.873Z",
   "updates": [
     {
       "at": "2026-12-16T06:12:36.366Z",
       "note": "Adds Nvidia's Tuesday close of $119.18, down 3.6% and half its October record, plus details on the 10-Q filing, Asian markets and Thursday's Lutnick hearing."
+    },
+    {
+      "at": "2026-12-16T12:02:57.873Z",
+      "note": "This update leads with the Dow erasing its 2026 gains and Wednesday's Asian market falls, adds the Fed's 2027 rate outlook and Lutnick's defence, and notes differing figures for Nvidia's close."
     }
   ],
   "sources": [
     {
-      "name": "The National (Bloomberg)",
-      "url": "https://www.thenationalnews.com/business/markets/2026/12/16/nvidia-sinks-50-from-peak-as-questions-on-jensen-huangs-future-spooks-investors/"
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/16/manus-on-markets-nvidia-tumbles-50-from-peak-amid-fresh-claims-about-huangs-affairs/"
     },
     {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+      "name": "CNN via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-just-wiped-2026-gains-211950146.html"
     },
     {
-      "name": "Washington Post",
-      "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/"
+      "name": "Gotrade News",
+      "url": "https://heygotrade.com/en/news/sp-500-falls-yearly-gain-shrinks-dow-erases-gains"
     },
     {
-      "name": "Washington Post",
-      "url": "https://www.washingtonpost.com/politics/2026/12/02/lutnick-will-testify-senators-private-hearing-dec-17/"
+      "name": "Orient Ink",
+      "url": "https://orientink.substack.com/p/hot-core-ppi-sinks-wall-street-as"
     },
     {
-      "name": "Fox News",
-      "url": "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat"
+      "name": "Unbiased Headlines",
+      "url": "https://unbiasedheadlines.com/article/dow-falls-786-points-to-erase-2026-gains-as-nvidia-closes-at-lowest-level-since"
     },
     {
-      "name": "Investing.com (Reuters)",
-      "url": "https://au.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-4836742"
+      "name": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html"
     },
     {
-      "name": "Investing.com",
-      "url": "https://investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818"
+      "name": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-sharply-worries-020653606.html"
     },
     {
-      "name": "piQ Markets (Reuters)",
-      "url": "https://piqmarkets.com/story/msci-asia-pacific-index-falls-1-9-as-ai-spending-doubts-hit-chip-stocks"
+      "name": "piQ Markets",
+      "url": "https://piqmarkets.com/story/asian-stocks-fall-as-ai-spending-doubts-and-fed-rate-outlook-weigh"
     }
   ],
   "en": {
-    "headline": "Nvidia shares close at $119.18, half their October record high",
-    "dek": "The 3.6% drop on Tuesday leaves Nvidia worth $2.86 trillion as US Commerce Secretary Howard Lutnick prepares to face Senate questions over the chipmaker's China sales.",
+    "headline": "Dow erases 2026 gains as Nvidia falls to lowest close since May 2025",
+    "dek": "The Dow fell 786.04 points to 47,713.51 on Tuesday as every S&P 500 sector closed lower, and Asian stocks mostly slipped on Wednesday over AI and Fed worries.",
     "key_points": [
-      "Nvidia shares fell 3.6% on Tuesday to close at $119.18, half their record of $239.24 set on 6 October.",
-      "The slide has erased about $2.9 trillion in market value amid investigations into chief executive Jensen Huang and questions over export compliance.",
-      "US Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Thursday, 17 December, as Asian stocks come under pressure."
+      "The Dow Jones Industrial Average fell 786.04 points, or 1.62%, on Tuesday and is now lower for 2026.",
+      "Nvidia was the biggest drag on the S&P 500 and closed at its lowest level since May 2025.",
+      "Most Asian markets fell on Wednesday amid doubts over AI valuations and expectations of further US rate rises."
     ],
     "what_happened": [
-      "Nvidia shares fell 3.6% on Tuesday, 15 December, to close at $119.18, half their 6 October record of $239.24, according to Bloomberg data published by The National; Reuters put the day's fall at 3.5%. The stock lost about 1% more in after-hours trading after the New York Times reported that chief executive Jensen Huang had admitted further affairs with foreign nationals at a closed-door hearing last week, The National said.",
-      "On Monday, 14 December, the shares rose 1.7% in the first half-hour before reversing to close 3.1% lower at $123.62, wiping out the entire 31% gain of 23 November, the day the board reinstated Huang, The National reported. Nvidia is now valued at $2.86 trillion, its lowest since May 2025, after losing about $2.9 trillion from its peak. Bloomberg data show its 30-day realised volatility is the highest in 20 years apart from the 2008 financial crisis and the 2020 Covid pandemic.",
-      "Nvidia delayed its quarterly 10-Q filing last week, partly because of what emerged at the hearings, according to The National. When it filed on 9 December, it reported weaknesses in internal controls and possible \"material\" fines linked to one unnamed customer. Huang and former sales chief Jay Puri are the subjects of independent investigations that began last month, and lawmakers from both parties questioned Huang and general counsel Tim Teter this month about compliance with US export rules, the newspaper said.",
-      "Asian markets also fell on Wednesday, 16 December, when MSCI's broadest Asia-Pacific index dropped 1.9% to its lowest since April amid doubts about debt-funded AI spending and the path of US interest rates, according to Reuters as summarised by piQ Markets. Intraday figures from Investing.com, which may reflect a different point in the day, showed Japan's Nikkei 225 flat after falling nearly 2%, South Korea's KOSPI up 0.6% after early losses of about 3%, and Taiwan's index down 0.2% after a 3% slump at the open."
+      "The Dow Jones Industrial Average fell 786.04 points, or 1.62%, to close at 47,713.51 on Tuesday, 15 December, wiping out all its gains for 2026, according to Gotrade News, Orient Ink and Unbiased Headlines. investingLive, as cited by Gotrade, said the Dow is now down 0.72% for the year. The index had peaked in August just under 54,350, when it was up almost 11% for 2026, Unbiased Headlines said.",
+      "The S&P 500 fell 1.3% to 6,893.46, its second straight decline, and AP, as cited by Gotrade, said it is up only 0.7% for the year; Orient Ink said it was the index's lowest close since 13 April and 11.84% below its 6 October record. The Nasdaq fell 0.87% to 23,106.43, according to Orient Ink, and CNN said the index is in the red for 2026, having already given up its yearly gains almost a month earlier. Every S&P 500 sector closed lower, although Oracle rose 9.9% after strong earnings, Unbiased Headlines and Gotrade reported.",
+      "Nvidia was the largest drag on the S&P 500, taking 12.4 points off the index, according to Orient Ink, and sources agree its shares closed at their lowest level since May 2025. Reports differ on the details: Unbiased Headlines put the close at $119.22, down 3.56%, The National cited Bloomberg at $119.18, AP via Gotrade put the fall at 3.6% and Reuters via piQ Markets at 3.5%. Last week Nvidia said in a regulatory filing that its data centre partners were struggling to secure financing, land and power, and Nscale, which Nvidia backs, then suspended construction of a data centre in West Virginia while it seeks financing, according to Unbiased Headlines.",
+      "Asian stocks mostly fell on Wednesday, 16 December, with Australia's S&P/ASX 200 down 1.4% and Singapore's Straits Times Index down 0.4%, while futures for India's Nifty 50 were largely flat, Investing.com reported. Figures for South Korea's KOSPI differed between sources. Investing.com reported a 0.6% rise after early losses of about 3%, while piQ Markets carried headlines reporting falls of 4.34% and 2.36%, although their timing is unclear."
     ],
     "why_it_matters": [
-      "Nvidia's board removed Huang last month, and US President Donald Trump pressured it to reinstate him 11 days later, The National reported. Since then, investors have been weighing a series of revelations. \"Each probe has contributed to the sense of a rolling disclosure,\" said Peter Andersen, chief investment officer at Andersen Capital Management. The shares are down 36% this year and trail the Philadelphia Semiconductor Index by nearly 60 percentage points, a gap not seen this century, according to The National.",
-      "Analysts' forecasts point the other way: they expect revenue to rise 73% and profit 61% in the fiscal year ending 31 January 2028, and have raised both estimates over the past month, The National reported. The stock trades at under eight times expected 12-month earnings, its lowest multiple since at least 2008. Reuters said Nvidia remains central to worries about the AI trade, while traders see an 81% chance of a Federal Reserve rate rise in January, according to the CME FedWatch tool, after the Fed raised rates last week and projected two more increases."
+      "Reuters reported that producer price data on Tuesday showed prices eased in November but services costs rebounded, suggesting inflation could stay high and strengthening bets on another Federal Reserve rate rise next month; Orient Ink and Unbiased Headlines described the core reading as hot. The Fed raised rates last week and projected at least two more increases in 2027, Reuters said. James Knightley, chief international economist at ING, said Fed officials had lost patience after missing their 2% inflation target for most of six years and that he expects a rise in January, according to Reuters.",
+      "Reuters said global stocks have been hit by bouts of selling in recent months over doubts about debt-funded AI spending, and that a \"meaningful downturn in the AI boom\" could spread to the wider economy. Nvidia also faces political scrutiny in Washington: its chief executive, Jensen Huang, testified at three congressional hearings in December, and Investing.com reported that he admitted an extramarital affair with a former executive of Megaspeed, a company linked to chip smuggling allegations. At a 3 December Senate Banking Committee hearing, Huang denied knowing Megaspeed was involved in smuggling, the Christian Science Monitor reported, while a Yahoo Finance headline said the matter had raised blackmail fears in Congress and that Nvidia was defending his testimony."
     ],
     "whats_next": [
-      "Lutnick is due to testify publicly before the Senate Banking Committee on Thursday, 17 December, and is expected to be pressed on Nvidia's chips and China, the BBC reported. He had initially agreed only to a closed-door interview and had pulled out of a 10 December hearing on chip export controls. Committee chairman Tim Scott said Lutnick had agreed to testify and then withdrew, and Republicans on the panel threatened a subpoena before the White House confirmed his appearance, Fox News reported. On Monday, a bipartisan group of senators led by Elizabeth Warren, the committee's top Democrat, asked Lutnick to revoke Nvidia's licences to sell chips to China and Southeast Asia and to investigate smuggling, the Washington Post reported. The hearing's start time, and any comment from Nvidia, its board or the White House on the latest reports, had not been reported in available sources."
+      "US Commerce Secretary Howard Lutnick is due to appear at a hearing on Thursday, 17 December, on Nvidia chip exports to China. On Tuesday he defended his department's export control enforcement, saying \"we have increased the enforcement staff 50% over the last two years\", and called allegations in recent media reports \"false and bogus\", Investing.com reported. CBS News reported earlier in December, citing several sources, that Lutnick had personally interfered with investigations, which he denies. Investors will also watch the Bank of Japan's decision, upcoming US inflation data, signals on a possible Fed rate rise in January, and whether Nvidia holds the $110 to $120 support zone that strategists flagged after it broke below $125, according to Unbiased Headlines."
     ],
-    "meta_description": "Nvidia shares closed at $119.18 on Tuesday, half their October record, as Commerce Secretary Howard Lutnick prepares for Senate questions over chips.",
+    "meta_description": "The Dow Jones fell 786 points to erase its 2026 gains as Nvidia hit its lowest close since May 2025, while Asian stocks dipped on AI and Fed worries.",
     "keywords": [
+      "Dow Jones today",
       "Nvidia shares",
       "Nvidia stock price",
-      "Jensen Huang",
-      "Howard Lutnick Senate hearing",
-      "Nvidia China chips",
+      "stock market news",
       "Asian markets today",
-      "AI stocks"
+      "Fed rate hike",
+      "AI stocks",
+      "Lutnick Nvidia"
     ]
   },
   "ar": {
-    "headline": "سهم إنفيديا يغلق عند 119.18 دولار، نصف ذروته القياسية في أكتوبر",
-    "dek": "تراجع السهم 3.6% يوم الثلاثاء لتنخفض القيمة السوقية لإنفيديا إلى 2.86 تريليون دولار، فيما يستعد وزير التجارة الأمريكي هوارد لوتنيك للمثول أمام مجلس الشيوخ بشأن مبيعاتها للصين.",
+    "headline": "داو جونز يمحو مكاسب 2026 وإنفيديا عند أدنى إغلاق منذ مايو 2025",
+    "dek": "تراجع مؤشر داو جونز 786.04 نقطة إلى 47,713.51 نقطة الثلاثاء مع إغلاق جميع قطاعات ستاندرد آند بورز 500 على انخفاض، فيما هبطت معظم الأسهم الآسيوية الأربعاء وسط مخاوف الذكاء الاصطناعي والفيدرالي.",
     "key_points": [
-      "تراجع سهم إنفيديا 3.6% يوم الثلاثاء ليغلق عند 119.18 دولار، أي نصف مستواه القياسي البالغ 239.24 دولار في 6 أكتوبر.",
-      "محا التراجع نحو 2.9 تريليون دولار من القيمة السوقية وسط تحقيقات تطال الرئيس التنفيذي جنسن هوانغ وتساؤلات حول الالتزام بقواعد التصدير.",
-      "يدلي وزير التجارة الأمريكي هوارد لوتنيك بشهادته أمام لجنة البنوك في مجلس الشيوخ يوم الخميس 17 ديسمبر، بينما تتعرض الأسهم الآسيوية لضغوط."
+      "هبط مؤشر داو جونز الصناعي 786.04 نقطة أو 1.62% يوم الثلاثاء، وبات منخفضاً منذ بداية عام 2026.",
+      "شكّلت إنفيديا أكبر ضغط على مؤشر ستاندرد آند بورز 500، وأغلق سهمها عند أدنى مستوى منذ مايو 2025.",
+      "تراجعت معظم الأسواق الآسيوية الأربعاء وسط شكوك حول تقييمات الذكاء الاصطناعي وتوقعات بمزيد من رفع الفائدة الأمريكية."
     ],
     "what_happened": [
-      "انخفض سهم إنفيديا بنسبة 3.6% يوم الثلاثاء 15 ديسمبر ليغلق عند 119.18 دولار، وهو نصف مستواه القياسي المسجل في 6 أكتوبر عند 239.24 دولار، بحسب بيانات بلومبرغ التي نشرتها صحيفة ذا ناشونال، في حين قدّرت رويترز تراجع اليوم بنسبة 3.5%. وأضافت ذا ناشونال أن السهم خسر نحو 1% إضافية في التداولات اللاحقة لإغلاق السوق، بعدما أفادت صحيفة نيويورك تايمز بأن الرئيس التنفيذي جنسن هوانغ أقرّ خلال جلسة استماع مغلقة الأسبوع الماضي بعلاقات إضافية مع رعايا أجانب.",
-      "وأوضحت ذا ناشونال أن السهم ارتفع يوم الاثنين 14 ديسمبر بنسبة 1.7% في أول نصف ساعة من التداول، قبل أن ينعكس مساره ويغلق منخفضاً 3.1% عند 123.62 دولار، ماحياً كامل مكاسب 23 نوفمبر البالغة 31%، وهو اليوم الذي أعاد فيه مجلس الإدارة هوانغ إلى منصبه. وتبلغ قيمة إنفيديا حالياً 2.86 تريليون دولار، وهو أدنى مستوى لها منذ مايو 2025، بعد أن فقدت نحو 2.9 تريليون دولار من ذروتها. وتُظهر بيانات بلومبرغ أن التقلب المحقق للسهم على مدى 30 يوماً هو الأعلى منذ 20 عاماً، باستثناء فترتي الأزمة المالية عام 2008 وجائحة كوفيد عام 2020.",
-      "وبحسب ذا ناشونال، أرجأت إنفيديا الأسبوع الماضي تقديم تقريرها الفصلي 10-Q، ويعود ذلك جزئياً إلى ما تكشّف خلال جلسات الاستماع. وعندما قدّمته في 9 ديسمبر، أشارت إلى مواطن ضعف في الضوابط الداخلية واحتمال فرض غرامات \"جوهرية\" مرتبطة بعميل واحد لم تكشف عن اسمه. وأضافت الصحيفة أن هوانغ والرئيس السابق للمبيعات جاي بوري يخضعان لتحقيقات مستقلة بدأت الشهر الماضي، كما استجوب مشرّعون من الحزبين هذا الشهر هوانغ والمستشار العام تيم تيتر بشأن الامتثال لقواعد التصدير الأمريكية.",
-      "وتراجعت الأسواق الآسيوية بدورها يوم الأربعاء 16 ديسمبر، إذ هبط أوسع مؤشرات MSCI لمنطقة آسيا والمحيط الهادئ بنسبة 1.9% إلى أدنى مستوى له منذ أبريل، وسط شكوك حول الإنفاق على الذكاء الاصطناعي الممول بالديون ومسار أسعار الفائدة الأمريكية، وفق ملخص piQ Markets لتقرير رويترز. وأظهرت بيانات خلال الجلسة من موقع Investing.com، قد تعكس توقيتاً مختلفاً من اليوم، استقرار مؤشر نيكاي 225 الياباني بعد تراجعه بنحو 2%، وارتفاع مؤشر كوسبي الكوري الجنوبي 0.6% بعد خسائر مبكرة بلغت نحو 3%، وانخفاض المؤشر التايواني 0.2% بعد هبوط بنسبة 3% عند الافتتاح."
+      "أغلق مؤشر داو جونز الصناعي يوم الثلاثاء 15 ديسمبر منخفضاً 786.04 نقطة، أو 1.62%، عند 47,713.51 نقطة، ليمحو كامل مكاسبه لعام 2026، بحسب Gotrade News وOrient Ink وUnbiased Headlines. ونقلت Gotrade عن investingLive أن المؤشر بات متراجعاً بنسبة 0.72% منذ بداية العام، بينما ذكرت Unbiased Headlines أنه بلغ ذروته في أغسطس دون 54,350 نقطة بقليل، حين كانت مكاسبه السنوية تقارب 11%.",
+      "وتراجع مؤشر ستاندرد آند بورز 500 بنسبة 1.3% إلى 6,893.46 نقطة في ثاني انخفاض متتالٍ، ونقلت Gotrade عن وكالة أسوشيتد برس أن مكاسبه السنوية لا تتجاوز 0.7%، فيما أفادت Orient Ink بأنه أدنى إغلاق له منذ 13 أبريل، وأقل بنسبة 11.84% من مستواه القياسي المسجل في 6 أكتوبر. وانخفض مؤشر ناسداك 0.87% إلى 23,106.43 نقطة وفق Orient Ink، وذكرت CNN أنه في المنطقة الحمراء لعام 2026 بعدما فقد مكاسبه السنوية قبل نحو شهر. وأغلقت جميع قطاعات ستاندرد آند بورز 500 على انخفاض، رغم صعود سهم أوراكل 9.9% عقب نتائج أعمال قوية، بحسب Unbiased Headlines وGotrade.",
+      "وكانت إنفيديا أكبر عامل ضاغط على مؤشر ستاندرد آند بورز 500، إذ اقتطعت منه 12.4 نقطة وفق Orient Ink، وتتفق المصادر على أن سهمها أغلق عند أدنى مستوى منذ مايو 2025، مع تباين في التفاصيل: فقد حددت Unbiased Headlines سعر الإغلاق عند 119.22 دولاراً بتراجع 3.56%، ونقلت The National عن بلومبرغ سعر 119.18 دولاراً، بينما قدّرت أسوشيتد برس عبر Gotrade الهبوط بنسبة 3.6%، ورويترز عبر piQ Markets بنسبة 3.5%. وكانت إنفيديا قد أفادت الأسبوع الماضي في إفصاح تنظيمي بأن شركاءها في مراكز البيانات يواجهون صعوبات في تأمين التمويل والأراضي والطاقة، ثم علّقت شركة Nscale المدعومة من إنفيديا بناء مركز بيانات في ولاية فرجينيا الغربية ريثما تحصل على تمويل، بحسب Unbiased Headlines.",
+      "وتراجعت معظم الأسهم الآسيوية يوم الأربعاء 16 ديسمبر، إذ انخفض مؤشر S&P/ASX 200 الأسترالي 1.4% ومؤشر ستريتس تايمز في سنغافورة 0.4%، فيما استقرت تقريباً العقود الآجلة لمؤشر نيفتي 50 الهندي، وفق Investing.com. وتباينت أرقام مؤشر كوسبي الكوري الجنوبي بين المصادر، إذ أفاد Investing.com بارتفاعه 0.6% بعد خسائر مبكرة بنحو 3%، بينما نشرت piQ Markets عناوين تشير إلى تراجعه 4.34% و2.36%، من دون وضوح توقيتها."
     ],
     "why_it_matters": [
-      "أفادت ذا ناشونال بأن مجلس إدارة إنفيديا أقال هوانغ الشهر الماضي، قبل أن يضغط الرئيس الأمريكي دونالد ترامب لإعادته بعد 11 يوماً، ومنذ ذلك الحين يقيّم المستثمرون سلسلة من المعلومات المتكشفة. وقال بيتر أندرسن، كبير مسؤولي الاستثمار في أندرسن كابيتال مانجمنت: \"أسهم كل تحقيق في تعزيز الشعور بإفصاحات متلاحقة\". وبحسب الصحيفة، تراجع السهم 36% منذ بداية العام، ويتأخر عن مؤشر فيلادلفيا لأشباه الموصلات بنحو 60 نقطة مئوية، وهي فجوة لم تُسجّل منذ بداية هذا القرن.",
-      "في المقابل، تشير توقعات المحللين إلى اتجاه معاكس، إذ يتوقعون نمو الإيرادات 73% والأرباح 61% في السنة المالية المنتهية في 31 يناير 2028، وقد رفعوا التقديرين خلال الشهر الماضي، وفق ذا ناشونال. ويُتداول السهم بأقل من ثمانية أضعاف الأرباح المتوقعة خلال 12 شهراً، وهو أدنى مضاعف له منذ عام 2008 على الأقل. وذكرت رويترز أن إنفيديا لا تزال في صلب المخاوف المتعلقة بتداولات الذكاء الاصطناعي، فيما يرى المتداولون احتمالاً بنسبة 81% لرفع الاحتياطي الفيدرالي أسعار الفائدة في يناير، بحسب أداة CME FedWatch، بعدما رفع الفيدرالي الفائدة الأسبوع الماضي وتوقّع زيادتين إضافيتين."
+      "أفادت رويترز بأن بيانات أسعار المنتجين الصادرة الثلاثاء أظهرت تراجع الأسعار في نوفمبر مع عودة تكاليف الخدمات إلى الارتفاع، ما يشير إلى احتمال بقاء التضخم مرتفعاً ويعزز الرهانات على رفع جديد لأسعار الفائدة من قبل الاحتياطي الفيدرالي الشهر المقبل، فيما وصفت Orient Ink وUnbiased Headlines القراءة الأساسية بأنها مرتفعة. وذكرت رويترز أن الفيدرالي رفع الفائدة الأسبوع الماضي وتوقع زيادتين على الأقل في عام 2027. ونقلت عن جيمس نايتلي، كبير الاقتصاديين الدوليين في ING، قوله إن مسؤولي الفيدرالي نفد صبرهم بعد إخفاقهم في بلوغ مستهدف التضخم البالغ 2% معظم السنوات الست الماضية، وإنه يتوقع رفع الفائدة في يناير.",
+      "وقالت رويترز إن الأسهم العالمية تعرضت لموجات بيع في الأشهر الأخيرة بسبب الشكوك حول الإنفاق على الذكاء الاصطناعي الممول بالديون، وإن \"تراجعاً ملموساً في طفرة الذكاء الاصطناعي\" قد يمتد إلى الاقتصاد الأوسع. وتواجه إنفيديا كذلك تدقيقاً سياسياً في واشنطن، إذ أدلى رئيسها التنفيذي جنسن هوانغ بشهادته في ثلاث جلسات استماع بالكونغرس خلال ديسمبر، وأفاد Investing.com بأنه أقرّ بعلاقة خارج إطار الزواج مع مسؤولة تنفيذية سابقة في شركة Megaspeed المرتبطة بادعاءات تهريب رقائق. وذكرت صحيفة كريستيان ساينس مونيتور أن هوانغ نفى، خلال جلسة للجنة المصرفية في مجلس الشيوخ في 3 ديسمبر، علمه بتورط Megaspeed في التهريب، بينما أشار عنوان على موقع Yahoo Finance إلى أن القضية أثارت مخاوف من الابتزاز في الكونغرس، وأن إنفيديا تدافع عن شهادته."
     ],
     "whats_next": [
-      "من المقرر أن يدلي لوتنيك بشهادة علنية أمام لجنة البنوك في مجلس الشيوخ يوم الخميس 17 ديسمبر، ويُتوقع أن يواجه أسئلة حول رقائق إنفيديا والصين، بحسب هيئة الإذاعة البريطانية (بي بي سي). وكان لوتنيك قد وافق في البداية على مقابلة مغلقة فقط، وانسحب من جلسة استماع في 10 ديسمبر بشأن ضوابط تصدير الرقائق. ونقلت فوكس نيوز عن رئيس اللجنة تيم سكوت قوله إن لوتنيك وافق على الإدلاء بشهادته ثم انسحب، وإن الأعضاء الجمهوريين في اللجنة لوّحوا بإصدار أمر استدعاء قبل أن يؤكد البيت الأبيض حضوره. ويوم الاثنين، طالبت مجموعة من أعضاء مجلس الشيوخ من الحزبين بقيادة إليزابيث وارن، كبيرة الديمقراطيين في اللجنة، لوتنيك بإلغاء تراخيص إنفيديا لبيع الرقائق إلى الصين وجنوب شرق آسيا والتحقيق في عمليات التهريب، وفق واشنطن بوست. ولم تُشر المصادر المتاحة إلى موعد بدء الجلسة، ولا إلى أي تعليق من إنفيديا أو مجلس إدارتها أو البيت الأبيض على التقارير الأخيرة."
+      "من المقرر أن يمثل وزير التجارة الأمريكي هوارد لوتنيك في جلسة استماع يوم الخميس 17 ديسمبر بشأن صادرات رقائق إنفيديا إلى الصين. ودافع لوتنيك الثلاثاء عن إنفاذ وزارته لضوابط التصدير، قائلاً \"زدنا موظفي الإنفاذ بنسبة 50% خلال العامين الماضيين\"، ووصف الادعاءات الواردة في تقارير إعلامية حديثة بأنها \"كاذبة وملفقة\"، بحسب Investing.com. وكانت شبكة CBS News قد أفادت في وقت سابق من ديسمبر، نقلاً عن عدة مصادر، بأن لوتنيك تدخل شخصياً في تحقيقات، وهو ما ينفيه. كما يترقب المستثمرون قرار بنك اليابان، وبيانات التضخم الأمريكية المقبلة، وأي إشارات إلى رفع محتمل للفائدة في يناير، ومدى صمود سهم إنفيديا في نطاق الدعم بين 110 و120 دولاراً الذي حدده المحللون بعد كسره مستوى 125 دولاراً، وفق Unbiased Headlines."
     ],
-    "meta_description": "سهم إنفيديا يغلق عند 119.18 دولار يوم الثلاثاء، نصف ذروته القياسية في أكتوبر، فيما يستعد وزير التجارة هوارد لوتنيك لاستجواب مجلس الشيوخ بشأن الرقائق.",
+    "meta_description": "داو جونز يتراجع 786 نقطة ويمحو مكاسب 2026، وسهم إنفيديا عند أدنى إغلاق منذ مايو 2025، والأسهم الآسيوية تنخفض وسط مخاوف الذكاء الاصطناعي والفيدرالي.",
     "keywords": [
+      "داو جونز اليوم",
       "سهم إنفيديا",
-      "سعر سهم انفيديا اليوم",
-      "جنسن هوانغ",
-      "هوارد لوتنيك مجلس الشيوخ",
-      "إنفيديا الصين الرقائق",
+      "سعر سهم انفيديا",
+      "أخبار البورصة الأمريكية",
       "الأسواق الآسيوية اليوم",
-      "أسهم الذكاء الاصطناعي"
+      "رفع الفائدة الفيدرالي",
+      "أسهم الذكاء الاصطناعي",
+      "لوتنيك إنفيديا"
     ]
   },
   "social": {
-    "x": "Nvidia shares closed at $119.18 on Tuesday, half their 6 October record of $239.24, wiping out about $2.9 trillion in value. Commerce Secretary Howard Lutnick faces the Senate on Thursday. #Nvidia #Stocks",
-    "telegram": "📉 Nvidia shares closed 3.6% lower at $119.18, half their October record.\nAbout $2.9 trillion in value has been erased amid probes into Jensen Huang.\nHoward Lutnick testifies to the Senate on Thursday.",
-    "facebook": "Nvidia shares fell 3.6% on Tuesday to $119.18, half their record high from 6 October. The slide follows investigations into chief executive Jensen Huang and questions over US export compliance. Commerce Secretary Howard Lutnick faces the Senate Banking Committee on Thursday.",
-    "instagram": "Nvidia has lost half its value since October.\n📉 Shares closed at $119.18 on Tuesday, down 3.6%\n💰 About $2.9 trillion in market value erased\n🏛️ Howard Lutnick faces Senate questions on Thursday\nFull story: link in bio\n#Nvidia #StockMarket #AI #WallStreet #Tech",
-    "linkedin": "Nvidia shares closed at $119.18 on Tuesday, half their 6 October peak, leaving the chipmaker valued at $2.86 trillion. The company's latest 10-Q disclosed internal control weaknesses and possible material fines, while Jensen Huang and former sales chief Jay Puri face independent investigations. Analysts still expect strong revenue and profit growth, and the stock trades below eight times expected earnings. Thursday's Senate Banking Committee hearing with Commerce Secretary Howard Lutnick will focus on Nvidia's chip exports to China.",
-    "whatsapp": "Nvidia shares close at $119.18, half their October record. The slide has erased about $2.9 trillion and is weighing on Asian markets."
+    "x": "The Dow fell 786 points on Tuesday to wipe out its 2026 gains, with Nvidia, now near half its October peak, the biggest drag on the S&P 500. Asian stocks also slipped on AI and Fed worries. #Nvidia #StockMarket",
+    "telegram": "📉 The Dow dropped 786 points to 47,713.51, erasing its 2026 gains.\nNvidia closed near $119, its lowest since May 2025 and about half its record.\nAsian stocks mostly fell on AI doubts and Fed rate fears.",
+    "facebook": "Wall Street's Dow Jones index has erased all its gains for 2026 after a 786-point fall on Tuesday. Nvidia, now trading at about half its October record, was the biggest drag on the S&P 500, and most Asian markets followed lower on Wednesday.",
+    "instagram": "The Dow just wiped out its 2026 gains.\nDow down 786 points to 47,713.51\nNvidia near $119, about half its October record\nAustralia's ASX 200 down 1.4% on AI and Fed worries\nFull story: link in bio\n#Nvidia #DowJones #StockMarket #AIstocks #WallStreet",
+    "linkedin": "The Dow Jones Industrial Average has erased its 2026 gains after falling 1.62% on Tuesday, with Nvidia the largest drag on the S&P 500. Producer price data showing a rebound in services costs strengthened expectations of another Federal Reserve rate rise, after the Fed projected at least two more increases in 2027. Reuters notes recurring market concern over debt-funded AI spending, while Nvidia's own filing flagged partners struggling to secure financing, land and power for data centres.",
+    "whatsapp": "Dow erases 2026 gains as Nvidia slides to half its peak. AI spending doubts and Fed rate fears are now weighing on markets from New York to Sydney."
   },
   "factcheck": {
     "score": 8,
-    "notes": "'Exactly half' in What happened is wrong: half of $239.24 is $119.62, and the fact sheet says only 'half'. 'Exactly' removed.; Huang's first mention in the body ('Huang had admitted...') lacked his full name and title. Changed to 'chief executive Jensen Huang'.; The sensitive after-hours claim about Huang's admitted affairs needed clearer attribution. It now rests on the New York Times report as relayed by The National, without elaboration.; 'The pressure spread to Asia' implies Nvidia caused the Asian sell-off. The sources give the drivers as doubts over debt-funded AI spending and the US rate path, with Reuters saying Nvidia is central to AI-trade worries. Rewritten without the causal claim.; The Investing.com intraday figures (Nikkei, KOSPI, Taiwan) may come from a different point in the day than the Reuters 1.9% figure, as the fact sheet's conflicts section notes. The timing difference is now flagged.; 'The company's underlying business outlook has not weakened on paper' is editorial interpretation. Replaced with the attributed analyst forecasts and the fact that estimates were raised over the past month.; 'Under eight times expected earnings' left out '12-month', as stated in the source. Fixed.; 'Weighing on global markets' overstates the sourced scope: the AI-spending and rate drivers are tied to the Asia-Pacific index fall. Narrowed to Asian markets, and the Fed's rate rise last week and projected two more increases are added for context.; What's next misattributed the subpoena threat to Tim Scott. Per Fox News, Scott said Lutnick had agreed to testify and then withdrew. Republicans on the panel threatened a subpoena. Attribution corrected.; 'Expected to be pressed on Nvidia's chips and China' was unattributed. It is now attributed to the BBC. Warren is identified with her party, state and committee role.; 'Have not been announced' asserts more than the fact sheet supports, which lists the start time and comments only as unknown. Reworded to 'had not been reported in available sources'.; Dek: added 'US' to the official title on first use for consistency. Monday given its date (14 December) for clarity."
+    "notes": "Invented fact: 'about half its 6 October record of $239.24, The National reported'. The National page had no usable text, and neither a Nvidia record date nor a $239.24 figure appears in the fact sheet. Removed.; Headline and meta description say Nvidia slid to 'half its peak'. This rests only on The National's URL slug, not on any read text. Replaced with the sourced 'lowest close since May 2025'.; Key point 2 says Nvidia closed 'about half its October record'. No Nvidia record date or price is in the fact sheet; 6 October is the S&P 500's record. Rewritten.; What's next places Lutnick's Thursday testimony before the Senate Banking Committee. The fact sheet does not name the committee for his hearing; that committee is linked to Huang's 3 December appearance. Removed.; 'The Fed raised rates last week and projected at least two more increases in 2027' was a standalone unattributed sentence. Attributed to Reuters.; 'Every S&P 500 sector closed lower, though Oracle rose 9.9%' was unattributed. Attributed to Unbiased Headlines and Gotrade.; The Nvidia percentage fall ('between 3.5% and 3.6%') was unattributed. Each figure is now attributed to its source; $119.18 (The National/Bloomberg) and $119.22 (Unbiased Headlines) are still unconfirmed and should be checked against an exchange or Bloomberg figure before publication.; The conflict over the producer price data was not shown. Orient Ink and Unbiased Headlines describe a 'hot' core reading, while Reuters reports easing prices with a services rebound. Both versions are now attributed.; The CBS allegation was softened and loosely sourced. Restored to the fact-sheet wording ('earlier in December', 'several sources', 'personally interfered') and kept clearly as an allegation Lutnick denies.; Lutnick's staffing claim was paraphrased and dropped 'enforcement'. Now quoted exactly.; Reuters phrase 'meaningful downturn in the AI boom' was used without quotation marks. Now quoted.; The Huang paragraph lacked balance on Megaspeed. Added his sourced denial (Christian Science Monitor) that he knew Megaspeed was involved in smuggling. The woman is still not named, and the privacy-sensitive detail is kept to the minimum tied to the smuggling inquiry.; The Nscale data centre suspension in the fact sheet was omitted. Added with attribution.; piQ Markets KOSPI figures (4.34%, 2.36%) were vague. They are now stated with a caveat about unclear timing.; Format: What happened paragraphs 2 and 3 had four sentences each; the Voom limit is three. Restructured.; Meta description depended on the unsupported 'half its peak' claim. Rewritten at 149 characters with the keyword 'Dow Jones'.; Needs confirmation: the first names 'Jensen' and 'Howard' and Huang's title 'chief executive' do not appear explicitly in the fact sheet. They are well established but should be confirmed by the desk."
   },
   "breaking": false,
   "status": "published",

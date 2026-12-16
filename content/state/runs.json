@@ -1,5 +1,39 @@
 [
   {
+    "started_at": "2026-12-16T11:55:43.848Z",
+    "edition": "update",
+    "wire_items": 390,
+    "published": [
+      "uae-federal-staff-get-year-long-maternity-hours-and-new-marriage-leave",
+      "uae-cuts-prices-of-97-medicines-by-up-to-67-per-cent",
+      "modi-arrives-in-brussels-for-india-eu-free-trade-deal-signing",
+      "dubai-police-arrest-promoters-of-unlicensed-weight-loss-pills-online",
+      "uae-approves-first-locally-made-car-t-cell-therapy-for-blood-cancer",
+      "tourists-at-abu-dhabi-s-zayed-airport-to-get-free-fazaa-package-esim",
+      "zand-partners-with-pyypl-and-vaultspay-on-uae-payment-services",
+      "ethereum-institutional-and-3iq-set-up-in-abu-dhabi-binance-signs-mou",
+      "dubai-shared-housing-law-what-changes-for-room-renters-by-2027"
+    ],
+    "updated": [
+      "houthis-claim-six-attacks-on-saudi-targets-including-riyadh-jeddah-port",
+      "nvidia-s-huang-reportedly-admitted-more-affairs-in-closed-hearing",
+      "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
+      "critics-get-first-look-inside-guggenheim-abu-dhabi-on-saadiyat-island",
+      "shah-rukh-khan-to-visit-dubai-on-19-and-20-december-before-king-opens"
+    ],
+    "held": [
+      {
+        "story": "beirut-clashes-hezbollah-disarmament",
+        "reason": "fact-check score 7: Fact sheet warning: both BBC sources were not fetched and every other source is an excerpt only. Key facts (the 1 December start, 780kg of explosives, court name, injury figures) must be checked against the full articles before publication. The score reflects this unresolved verification gap, not the copy itself.; Headline verb 'paralyse' goes beyond the sources, which say parts of Lebanon were brought to a standstill and roads were blocked. Changed to 'block Beirut roads'.; Dek said 'one newspaper' without naming it. It is now attributed to The Washington Post.; Dek paraphrase 'sharpest state-Hezbollah confrontation' drifted from the source, which says 'most intense power struggle'. Restored to the source's meaning.; The exact 1 December start date rests only on Wikipedia, a crowd-edited source. Dek and key points now say 'early December', and the body attributes the date explicitly to Wikipedia's timeline.; Key point 2 implied that demonstrators closed businesses. The source [8] says only that businesses near the clashes have closed. Removed from that key point.; Key point 3 asserted that no official casualty figure 'has been published'. The fact sheet lists this only as unknown, not confirmed absent. Reworded to say no official toll appears in available reports.; 'Judicial Council' comes only from an aggregator headline that was not read; it is not a usable source. Removed. The court is now attributed to Wikipedia's description as the Supreme Council.; The 5 December grenade attack is sourced only to Wikipedia, and it is an unverified claim of violence. Removed until confirmed by a reliable outlet.; America Mornings is flagged as a low-confidence minor outlet. Its '29 injured' figure was removed. The Financial News figure is kept and attributed.; The Washington Post's framing of the government's move towards prosecuting Hezbollah members was missing. Added as better-sourced context for the trigger.; 'Stockpile of heavy weapons' altered the source wording ('high-grade weapons'). Corrected.; 'Testing whether the state can assert authority over Hezbollah' was unsourced editorial analysis. Removed.; Business closures were wrongly attributed to The Washington Post; the source is The Spokesman-Review [8]. Attribution fixed.; 'Adds to existing hardship' was unsourced inference. Rephrased to stay within the 'economy in tatters' description.; Yassin quote: 'told The Washington Post' changed to 'quoted by The Washington Post', since the fact sheet does not show he spoke to the paper directly. The quote now includes 'The most likely scenario' for accuracy."
+      },
+      {
+        "story": "uae-branded-residences-pipeline-2031",
+        "reason": "fact-check score 6: The fact sheet's researcher recommends not publishing an update until someone reads the Al Khaleej article. The 53,000 figure comes from an unread headline, with no known author, start date or emirate split. The corrected copy hedges this, but it should be held until the article is read.; The headline links the 53,000 figure to Abu Dhabi's 6,850 units, implying they are consistent. The fact sheet says it cannot tell whether they are, and warns against combining figures from different reports. The headline has been rewritten.; The dek calls the figure 'a new national estimate', which is unverified. It also attributes 6,850 units for 2027–2031 to CBRE, but the fact sheet gives neither the period nor the firm for the 6,850 figure.; The key point saying supply is 'mostly on Al Reem, Al Maryah and Saadiyat islands' is not in the fact sheet.; The report name 'UAE Branded Residence Report 2026' and the attribution 'as reported by Khaleej Times' for the Abu Dhabi figures are not in the fact sheet.; The figures 316% value growth, 195% deal growth and 97% off-plan are not in the fact sheet.; The island supply shares (Al Reem 36%, Al Maryah 22%, Saadiyat 13%) are not in the fact sheet.; The Dubai sales figures (down 42% in number and 55% in value, 4,109 deals, Dh21.7 billion) are not in the fact sheet.; The 83% average premium for branded over standard off-plan homes in Abu Dhabi, and CBRE's explanation for the gap, are not in the fact sheet.; The DARI platform reference and the buyer advice are not in the fact sheet.; CBRE's 5% UAE GDP growth forecast for 2027 is not in the fact sheet.; The 2027 opening of Wynn Al Marjan Island is not in the fact sheet.; The Knight Frank Dubai project counts were not attributed to a source; Al Bayan and Al Eqaria have been added.; The Bertville project details were attributed to 'the developer', but the source is Al Bayan coverage. Reattributed.; The keyword 'Saadiyat Island homes' relied on unsupported content; it has been replaced.; Relevant fact-sheet items have been added in place of the removed material: non-hotel brand shares, hotel operator shares, the global project count, CBRE's Dubai completions and its Abu Dhabi annual supply outlook."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-16T08:50:21.211Z",
     "edition": "update",
     "wire_items": 314,

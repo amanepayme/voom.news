@@ -13,84 +13,116 @@
     "AE"
   ],
   "published_at": "2026-12-15T14:38:02.960Z",
-  "updated_at": "2026-12-15T14:38:02.960Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-16T12:07:18.244Z",
+  "updates": [
+    {
+      "at": "2026-12-16T12:07:18.244Z",
+      "note": "Adds the Dh70 ticket price and free entry for under-18s, Valerie Hillings as first director, the 8 December inauguration date and the museum's size, gallery and collection figures, and removes the unconfirmed $1bn cost."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Time Out Abu Dhabi",
+      "url": "https://www.timeoutabudhabi.com/attractions/guggenheim-abu-dhabi-december-2026"
+    },
+    {
+      "name": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/arts/guggenheim-abu-dhabi-opens-its-doors-after-a-nearly-two-decade-wait"
+    },
+    {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/lifestyle/arts/article/3377930/guggenheim-abu-dhabi-opens-after-20-years-special-historical-moment-emirate"
+    },
+    {
+      "name": "Parade",
+      "url": "https://parade.com/news/guggenheim-abu-dhabi-frank-gehry-opens"
+    },
+    {
+      "name": "Particle",
+      "url": "https://particle.news/story/guggenheim-abu-dhabi-opens-as-massive-gehry-museum-centering-wanasa-art"
+    },
+    {
+      "name": "The Traveler",
+      "url": "https://www.thetraveler.org/guggenheim-abu-dhabi-opens-anchoring-saadiyat-cultural-cluster/"
+    }
+  ],
   "en": {
-    "headline": "Critics get first look inside Guggenheim Abu Dhabi on Saadiyat Island",
-    "dek": "The Frank Gehry-designed museum, now the largest in the Guggenheim network according to AP, opened to the public on 11 December after a wait of nearly two decades.",
+    "headline": "Guggenheim Abu Dhabi tickets cost Dh70, with free entry for under-18s",
+    "dek": "The Frank Gehry-designed museum on Saadiyat Island, the largest in the Guggenheim network, opened to the public on 11 December with Valerie Hillings as its first director.",
     "key_points": [
-      "Guggenheim Abu Dhabi opened to the public on Friday, 11 December, with guided tours in Arabic and English, according to AP.",
-      "The Financial Times and Architectural Record published first-look pieces on 15 December, with the FT's headline describing a $1bn museum.",
-      "The Saadiyat Island museum focuses on art from the 1960s onwards, including artists from West Asia, North Africa and South Asia."
+      "General admission to Guggenheim Abu Dhabi costs Dh70, under-18s enter free, and tickets are sold at guggenheimabudhabi.ae, according to Time Out Abu Dhabi.",
+      "Abu Dhabi's Crown Prince inaugurated the museum on 8 December, SCMP reported, and Time Out says Valerie Hillings is its first director.",
+      "The museum covers about 84,000 square metres, with 28 themed galleries and about 1,400 works, according to Parade and Particle."
     ],
     "what_happened": [
-      "Guggenheim Abu Dhabi has opened on Saadiyat Island, and the first critics' pieces on the museum have now appeared. On 15 December the Financial Times ran a review headlined \"$1bn museum is part Gothic cathedral, part nuclear reactor\", while Architectural Record published \"A First Look Inside the Long-Awaited Guggenheim Abu Dhabi\". The full text of neither piece was available to Voom.",
-      "The museum opened its doors to the public on the morning of Friday, 11 December, with guided tours in Arabic and English, according to AP. An opening weekend of live performances and other events ran from Friday to Sunday. Before the public opening, on Tuesday, His Highness Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi, inaugurated the museum, AP reported.",
-      "Designed by the late architect Frank Gehry, the building is a cluster of cones in stainless steel, onyx and glass, set alongside sandstone-coloured blocks overlooking the Arabian Gulf, AP said. According to AP, it is now the biggest museum in the Guggenheim Foundation's network, whose other institutions include ones in New York and Venice. Dr Mariët Westermann, Director and CEO of the Solomon R. Guggenheim Foundation, said light is a deliberate feature of the museum, according to NPR.",
-      "According to the official release, the museum's focus is art made from the 1960s onwards. Works on show during the opening days included an installation by South Korean artist Lee Bul, Anish Kapoor's \"My Red Homeland\", Yinka Shonibare's \"Scramble for Africa\", works by Howardena Pindell and Malala Andrialavidrazana's \"Rolling Figures 9.0\", according to AP and NPR."
+      "Visitors to Guggenheim Abu Dhabi pay Dh70 for general admission, while under-18s go in free, Time Out Abu Dhabi reported. Tickets can be booked online at guggenheimabudhabi.ae, according to the same report. The museum opened to the public on Friday, 11 December, a date confirmed by the Department of Culture and Tourism – Abu Dhabi (DCT Abu Dhabi), according to Time Out Abu Dhabi.",
+      "His Highness Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi, inaugurated the museum on Tuesday, 8 December, the South China Morning Post reported. Valerie Hillings has been named its first director, according to Time Out Abu Dhabi. Opening-weekend events ran from 10.30am to 10pm each day from Friday to Sunday and came at no extra cost with a museum ticket, though some had to be booked ahead, Time Out Abu Dhabi reported.",
+      "The building covers about 84,000 square metres, according to Parade and Particle, although The Traveler gave a figure of about 80,000 square metres built-up; none of the sources explains the difference. Particle reported that the museum holds 28 themed galleries and about 1,400 works. Ten large cones, inspired by the region's barjeel wind towers, shade and cool the outdoor courtyards, according to Particle.",
+      "Designed by Frank Gehry, who died in December 2025, the museum is the largest in the Guggenheim network, which also includes museums in New York and Venice, according to AP. Parade described it as the last major museum completed to his design. The opening programme includes Lee Bul's first solo museum exhibition in West Asia, centred on a new commission, \"Bells From the Deep II\", which reflects on Abu Dhabi's modernist landmarks and rapid urban change, Particle reported."
     ],
     "why_it_matters": [
-      "The Guggenheim joins the Louvre Abu Dhabi, which opened to the public in 2017, and the Zayed National Museum, which opened last year, in the Department of Culture and Tourism – Abu Dhabi's museum portfolio, according to NPR. AP noted that Abu Dhabi has spent two decades trying to repeat the effect of the Guggenheim in Bilbao, Spain, which helped turn a struggling industrial city into a tourist destination. According to ArchDaily, the project was announced in 2006, and as of 2019 it had been expected to open in 2022 or 2023.",
-      "His Excellency Mohamed Khalifa Al Mubarak, Chairman of the Department of Culture and Tourism – Abu Dhabi, called the museum \"a defining moment in our cultural journey\" in the official release. AP reported that he said it highlights \"the contributions of artists from West Asia, North Africa, South Asia and around the world\". Emirati artist Afra Al Dhaheri, whose work is in the collection, has long shown her students at Zayed University in Dubai pictures of Guggenheim works, AP reported. \"Today, however, I can bring them to the museum so that they can see the works in person,\" she said."
+      "The opening ends a wait that began when the project was announced in 2006, according to the South China Morning Post. \"We have been waiting almost 20 years for the day when the doors of the Guggenheim Abu Dhabi would open,\" Emirati artist Afra Al Dhaheri said, as quoted by AP and the South China Morning Post. Mohamed Khalifa Al Mubarak, Chairman of DCT Abu Dhabi and President of Guggenheim Abu Dhabi, said in the opening announcement that the museum \"was conceived for everyone: for those who call this emirate home, and for audiences across the world\", Parade reported.",
+      "For residents and tourists, the Guggenheim joins the Louvre Abu Dhabi, which opened in 2017, and the Natural History Museum Abu Dhabi and Zayed National Museum, both opened in late 2025. Together they anchor the emirate's tourism push, according to the South China Morning Post. Parade noted that the walkable Saadiyat Cultural District also includes teamLab Phenomena Abu Dhabi. Because under-18s are admitted free, the Dh70 general admission fee reported by Time Out Abu Dhabi applies to adult visitors."
     ],
     "whats_next": [
-      "Ticket sales opened on 18 September, according to the museum's official website. However, prices in Dh, opening hours and transport details were not in the reports available to Voom, so visitors should check the official Guggenheim Abu Dhabi website before going. Watch for the full critical reviews, opening-weekend visitor figures and announcements of the museum's first exhibitions beyond the launch programme."
+      "Opening hours, closing days, resident and concession prices, and transport and parking details were not confirmed in the reports available to Voom, so visitors should check guggenheimabudhabi.ae before going. Watch for opening-weekend visitor figures, the dates of the current exhibitions and announcements of the museum's next programme."
     ],
-    "meta_description": "Guggenheim Abu Dhabi, the Frank Gehry-designed museum on Saadiyat Island, opened on 11 December. Here is what we know about the building and its art.",
+    "meta_description": "Guggenheim Abu Dhabi tickets cost Dh70, with free entry for under-18s. Here is what to know about the new Frank Gehry museum on Saadiyat Island.",
     "keywords": [
       "Guggenheim Abu Dhabi",
-      "Guggenheim Abu Dhabi opening",
       "Guggenheim Abu Dhabi tickets",
+      "Guggenheim Abu Dhabi ticket price",
       "Saadiyat Island museums",
       "Frank Gehry Abu Dhabi",
       "Abu Dhabi museums",
-      "Saadiyat Cultural District"
+      "Saadiyat Cultural District",
+      "things to do in Abu Dhabi"
     ]
   },
   "ar": {
-    "headline": "النقاد يلقون النظرة الأولى على متحف جوجنهايم أبوظبي في جزيرة السعديات",
-    "dek": "افتُتح المتحف الذي صممه فرانك جيري للجمهور في 11 ديسمبر بعد انتظار دام قرابة عقدين، وبات وفق وكالة أسوشيتد برس الأكبر ضمن شبكة متاحف جوجنهايم.",
+    "headline": "تذاكر غوغنهايم أبوظبي بـ70 درهماً والدخول مجاني لمن دون 18 عاماً",
+    "dek": "فتح المتحف الذي صممه فرانك غيري في جزيرة السعديات، وهو الأكبر ضمن شبكة غوغنهايم، أبوابه للجمهور في 11 ديسمبر، وتتولى فاليري هيلينغز إدارته كأول مديرة له.",
     "key_points": [
-      "فتح متحف جوجنهايم أبوظبي أبوابه للجمهور يوم الجمعة 11 ديسمبر مع جولات إرشادية بالعربية والإنجليزية، بحسب وكالة أسوشيتد برس.",
-      "نشرت صحيفة فايننشال تايمز ومجلة آركيتكتشرال ريكورد في 15 ديسمبر مقالات النظرة الأولى، ووصف عنوان الصحيفة المتحف بأنه بقيمة مليار دولار.",
-      "يركز متحف جزيرة السعديات على الفن المنتج منذ ستينيات القرن الماضي، ومن ضمنه أعمال فنانين من غرب آسيا وشمال أفريقيا وجنوب آسيا."
+      "تبلغ رسوم الدخول العام إلى غوغنهايم أبوظبي 70 درهماً، والدخول مجاني لمن دون 18 عاماً، وتُباع التذاكر عبر guggenheimabudhabi.ae، بحسب تايم آوت أبوظبي.",
+      "افتتح ولي عهد أبوظبي المتحف في 8 ديسمبر وفق ساوث تشاينا مورنينغ بوست، فيما ذكرت تايم آوت أن فاليري هيلينغز أول مديرة له.",
+      "تبلغ مساحة المتحف نحو 84 ألف متر مربع، ويضم 28 صالة عرض موضوعية ونحو 1400 عمل فني، بحسب باريد وبارتيكل."
     ],
     "what_happened": [
-      "بعد افتتاح متحف جوجنهايم أبوظبي في جزيرة السعديات، بدأت أولى مقالات النقاد عنه بالظهور. ففي 15 ديسمبر نشرت صحيفة فايننشال تايمز مراجعة بعنوان \"متحف بمليار دولار: جزء منه كاتدرائية قوطية وجزء مفاعل نووي\"، فيما نشرت مجلة آركيتكتشرال ريكورد مقالاً بعنوان \"نظرة أولى إلى داخل متحف جوجنهايم أبوظبي الذي طال انتظاره\". ولم يتسنَّ لـ\"فووم\" الاطلاع على النص الكامل لأي من المقالين.",
-      "وبحسب وكالة أسوشيتد برس، استقبل المتحف الجمهور صباح الجمعة 11 ديسمبر، مع جولات إرشادية باللغتين العربية والإنجليزية، فيما امتدت عطلة الافتتاح من الجمعة إلى الأحد وتضمنت عروضاً حية وفعاليات أخرى. وأفادت الوكالة بأن سمو الشيخ خالد بن محمد بن زايد آل نهيان، ولي عهد أبوظبي، افتتح المتحف يوم الثلاثاء الذي سبق الافتتاح للجمهور.",
-      "وأوضحت أسوشيتد برس أن المبنى، الذي صممه المعماري الراحل فرانك جيري، يتألف من مجموعة مخاريط من الفولاذ المقاوم للصدأ والجزع والزجاج، إلى جانب كتل بلون الحجر الرملي تطل على الخليج العربي. وذكرت الوكالة أنه أصبح أكبر متحف في شبكة مؤسسة جوجنهايم التي تضم مؤسسات أخرى منها في نيويورك والبندقية. ونقلت إذاعة NPR عن الدكتورة ماريت ويسترمان، مديرة مؤسسة سولومون آر. جوجنهايم ورئيستها التنفيذية، قولها إن الضوء عنصر مقصود في تصميم المتحف.",
-      "ووفقاً للبيان الرسمي، يركز المتحف على الفن المنتج منذ ستينيات القرن الماضي. وشملت الأعمال المعروضة خلال أيام الافتتاح، بحسب أسوشيتد برس وNPR، عملاً تركيبياً للفنانة الكورية الجنوبية لي بول، وعمل \"وطني الأحمر\" لأنيش كابور، و\"التدافع على أفريقيا\" لينكا شونيباري، وأعمالاً لهواردينا بينديل، و\"Rolling Figures 9.0\" لمالالا أندريالافيدرازانا."
+      "أفادت مجلة تايم آوت أبوظبي بأن رسوم الدخول العام إلى متحف غوغنهايم أبوظبي تبلغ 70 درهماً، في حين يُعفى من هم دون 18 عاماً من الرسوم، ويمكن حجز التذاكر إلكترونياً عبر الموقع guggenheimabudhabi.ae. وبحسب المجلة، فتح المتحف أبوابه للجمهور يوم الجمعة 11 ديسمبر، وهو موعد أكدته دائرة الثقافة والسياحة – أبوظبي.",
+      "وذكرت صحيفة ساوث تشاينا مورنينغ بوست أن سمو الشيخ خالد بن محمد بن زايد آل نهيان، ولي عهد أبوظبي، افتتح المتحف يوم الثلاثاء 8 ديسمبر. وأشارت تايم آوت أبوظبي إلى تعيين فاليري هيلينغز أول مديرة للمتحف، موضحة أن فعاليات عطلة الافتتاح أُقيمت يومياً من الساعة 10:30 صباحاً حتى 10 مساءً من الجمعة إلى الأحد دون تكلفة إضافية على تذكرة المتحف، مع اشتراط الحجز المسبق لبعضها.",
+      "وتبلغ مساحة المبنى نحو 84 ألف متر مربع وفق باريد وبارتيكل، بينما قدّرت ذا ترافلر المساحة المبنية بنحو 80 ألف متر مربع، من دون أن يوضح أي من المصادر سبب هذا الفارق. وأفاد بارتيكل بأن المتحف يضم 28 صالة عرض موضوعية ونحو 1400 عمل فني، وأن عشرة مخاريط ضخمة مستوحاة من أبراج البراجيل التقليدية في المنطقة توفر الظل والتبريد للساحات الخارجية.",
+      "وبحسب وكالة أسوشيتد برس، يُعد المتحف الذي صممه المعماري فرانك غيري، المتوفى في ديسمبر 2025، الأكبر ضمن شبكة غوغنهايم التي تشمل أيضاً متحفين في نيويورك والبندقية، ووصفته باريد بأنه آخر متحف كبير يُنجز وفق تصاميمه. ويتضمن برنامج الافتتاح أول معرض فردي للفنانة لي بول في متحف بغرب آسيا، يتمحور حول عمل جديد بتكليف خاص بعنوان «أجراس من الأعماق 2»، يتأمل معالم أبوظبي الحداثية وتحولاتها العمرانية المتسارعة، بحسب بارتيكل."
     ],
     "why_it_matters": [
-      "ينضم جوجنهايم، بحسب NPR، إلى متحف اللوفر أبوظبي الذي افتُتح للجمهور عام 2017، ومتحف زايد الوطني الذي افتُتح العام الماضي، ضمن محفظة متاحف دائرة الثقافة والسياحة – أبوظبي. وأشارت أسوشيتد برس إلى أن أبوظبي سعت على مدى عقدين إلى تكرار الأثر الذي أحدثه متحف جوجنهايم في بلباو الإسبانية، الذي أسهم في تحويل مدينة صناعية متعثرة إلى وجهة سياحية. ووفقاً لموقع ArchDaily، أُعلن عن المشروع عام 2006، وكان من المتوقع حتى عام 2019 أن يُفتتح في 2022 أو 2023.",
-      "ووصف معالي محمد خليفة المبارك، رئيس دائرة الثقافة والسياحة – أبوظبي، المتحف في البيان الرسمي بأنه \"لحظة فارقة في مسيرتنا الثقافية\"، ونقلت عنه أسوشيتد برس قوله إنه يسلط الضوء على \"إسهامات الفنانين من غرب آسيا وشمال أفريقيا وجنوب آسيا ومن مختلف أنحاء العالم\". وذكرت الوكالة أن الفنانة الإماراتية عفراء الظاهري، التي تضم مقتنيات المتحف أحد أعمالها، دأبت طويلاً على عرض صور أعمال جوجنهايم على طلابها في جامعة زايد بدبي، وقالت: \"أما اليوم، فبإمكاني أن أصطحبهم إلى المتحف ليشاهدوا الأعمال بأنفسهم\"."
+      "يطوي الافتتاح فترة انتظار بدأت مع الإعلان عن المشروع عام 2006، وفق ساوث تشاينا مورنينغ بوست. وقالت الفنانة الإماراتية عفراء الظاهري، بحسب ما نقلته أسوشيتد برس وساوث تشاينا مورنينغ بوست: «انتظرنا قرابة 20 عاماً اليوم الذي تُفتح فيه أبواب غوغنهايم أبوظبي». ونقلت باريد عن محمد خليفة المبارك، رئيس دائرة الثقافة والسياحة – أبوظبي ورئيس غوغنهايم أبوظبي، قوله في إعلان الافتتاح إن المتحف «صُمّم للجميع: لمن يعتبرون هذه الإمارة وطناً لهم، وللجمهور في أنحاء العالم».",
+      "وبالنسبة إلى المقيمين والسياح، ينضم غوغنهايم إلى متحف اللوفر أبوظبي الذي افتُتح عام 2017، ومتحف التاريخ الطبيعي أبوظبي ومتحف زايد الوطني اللذين افتُتحا أواخر عام 2025، لتشكل معاً ركيزة لتوجه الإمارة السياحي، بحسب ساوث تشاينا مورنينغ بوست. وأشارت باريد إلى أن المنطقة الثقافية في السعديات، المهيأة للتنقل سيراً، تضم كذلك تيم لاب فينومينا أبوظبي. ونظراً لإعفاء من هم دون 18 عاماً، فإن رسوم الدخول العام البالغة 70 درهماً التي أوردتها تايم آوت أبوظبي تنطبق على الزوار البالغين."
     ],
     "whats_next": [
-      "بدأ بيع التذاكر في 18 سبتمبر، وفقاً للموقع الرسمي للمتحف، غير أن أسعارها بالدرهم ومواعيد العمل وتفاصيل المواصلات لم ترد في التقارير المتاحة لـ\"فووم\"، لذا يُنصح الزوار بمراجعة الموقع الرسمي لمتحف جوجنهايم أبوظبي قبل الزيارة. ويُرتقب صدور المراجعات النقدية الكاملة، وأعداد زوار عطلة الافتتاح، والإعلان عن أول معارض المتحف بعد برنامج الانطلاق."
+      "لم تؤكد التقارير المتاحة لـ«ڤوم» مواعيد العمل وأيام الإغلاق وأسعار المقيمين والفئات المخفّضة وتفاصيل المواصلات والمواقف، لذا يُنصح الزوار بمراجعة الموقع guggenheimabudhabi.ae قبل الزيارة. ويُرتقب الإعلان عن أعداد زوار عطلة الافتتاح، ومواعيد المعارض الحالية، والبرنامج المقبل للمتحف."
     ],
-    "meta_description": "افتُتح متحف جوجنهايم أبوظبي في جزيرة السعديات، من تصميم فرانك جيري، للجمهور في 11 ديسمبر. إليكم أبرز ما نعرفه عن مبنى المتحف وأعماله الفنية ومقتنياته وجولاته.",
+    "meta_description": "أسعار تذاكر غوغنهايم أبوظبي 70 درهماً والدخول مجاني لمن دون 18 عاماً. كل ما تحتاج معرفته عن متحف فرانك غيري الجديد في جزيرة السعديات بأبوظبي.",
     "keywords": [
-      "متحف جوجنهايم أبوظبي",
-      "افتتاح جوجنهايم أبوظبي",
-      "تذاكر جوجنهايم أبوظبي",
+      "غوغنهايم أبوظبي",
+      "تذاكر غوغنهايم أبوظبي",
+      "سعر تذكرة غوغنهايم أبوظبي",
       "متاحف جزيرة السعديات",
-      "فرانك جيري أبوظبي",
       "متاحف أبوظبي",
-      "المنطقة الثقافية في السعديات"
+      "المنطقة الثقافية في السعديات",
+      "فرانك غيري أبوظبي",
+      "أماكن سياحية في أبوظبي"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "Guggenheim Abu Dhabi is open on Saadiyat Island: general admission is Dh70 and under-18s go free. The Frank Gehry museum has 28 galleries and about 1,400 works. #GuggenheimAbuDhabi #AbuDhabi",
+    "telegram": "🎨 Guggenheim Abu Dhabi is now open on Saadiyat Island.\nTickets cost Dh70, and under-18s enter free.\nValerie Hillings is the museum's first director.",
+    "facebook": "Guggenheim Abu Dhabi, the Frank Gehry-designed museum on Saadiyat Island, is now open to the public, with general admission at Dh70 and free entry for under-18s. It is the largest museum in the Guggenheim network, with 28 themed galleries and about 1,400 works.",
+    "instagram": "Guggenheim Abu Dhabi is finally open 🎨\nTickets: Dh70, under-18s free.\n28 themed galleries and about 1,400 works.\nThe largest museum in the Guggenheim network, designed by Frank Gehry.\nFull story: link in bio\n#GuggenheimAbuDhabi #AbuDhabi #SaadiyatIsland #MyAbuDhabi #UAE",
+    "linkedin": "Guggenheim Abu Dhabi opened to the public on 11 December, nearly two decades after the project was announced in 2006. The Frank Gehry-designed museum, the largest in the Guggenheim network, joins the Louvre Abu Dhabi, Natural History Museum Abu Dhabi and Zayed National Museum in anchoring the emirate's cultural tourism strategy. General admission is priced at Dh70, with free entry for under-18s, and Valerie Hillings has been named founding director.",
+    "whatsapp": "Guggenheim Abu Dhabi is open: Dh70 tickets, free for under-18s. Saadiyat Island now has the Guggenheim network's largest museum."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Meta description and keywords were empty; both are required by the Voom format.; Copied text: 'which also includes institutions in New York and Venice' is 9 consecutive words from AP. It has been reworded.; Copied text: 'the museum will celebrate art from the 1960s to the present' is 11 consecutive words from the official release. It has been reworded.; 'Architecture and art critics have now had their first look inside' presents an inference as fact. Only the FT and Architectural Record headlines are known; neither text was read. It is reworded, and readers are told the full text was not available.; Westermann 'told NPR' implies an interview. The fact sheet only says that, according to NPR, she said light is intentional. Changed to 'according to NPR'.; 'Completes a long-planned trio of major museums on Saadiyat Island' is unsupported. NPR only says all three museums belong to the Department of Culture and Tourism portfolio. 'Long-planned', 'trio' and the Saadiyat location of the other two are not in the fact sheet.; 'Was delayed several times' is not in the fact sheet. It is replaced with the sourced ArchDaily detail that in 2019 the museum was expected to open in 2022 or 2023.; Missing attribution for 'largest museum in the Guggenheim network' (AP) and for the Zayed National Museum opening date (NPR, 'last year').; Al Mubarak's two quotes come from different sources (the official release and AP) but were merged into one sentence without separate attribution. They are now attributed separately.; The ticket sales date was not attributed. It is now attributed to the museum's official website (a press release title).; The FT '$1bn' figure appears only in a headline. The key point now makes clear it is the FT headline's description, not an official cost."
+    "notes": "Lee Bul is described as 'South Korean', but her nationality is not in the fact sheet. Removed.; The article says Afra Al Dhaheri 'told AP'. The fact sheet only shows the quote appearing in AP [2] and SCMP [3], not that she spoke to AP directly. Re-attributed to both outlets.; The opening-weekend events sentence (10.30am to 10pm, free with admission, some needing booking) had no attribution. Added Time Out Abu Dhabi.; 'Saadiyat Island now offers a dense cluster of cultural attractions' was an unattributed editorial judgement. It also implied that the Natural History Museum and Zayed National Museum are on Saadiyat, which the fact sheet does not say. Rewritten.; 'Free entry for under-18s makes it an accessible day out for families' was opinion, not sourced fact. Replaced with a factual line on how the prices apply.; Key point 2 had no attribution. Added SCMP for the inauguration and Time Out for the director.; The dek said 'opened on 11 December', which blurs the 8 December inauguration and the 11 December public opening. Changed to 'opened to the public'.; Sourcing caution: every fact comes from search-result snippets, not full page reads. The 28 galleries, 1,400 works, the wind-tower cones and the Lee Bul details rest only on Particle, a summary site. These are attributed, but should be checked on guggenheimabudhabi.ae before any further update.; Checked and correct: the headline is 69 characters and the meta description 144. The weekday opening hours and the indoor/outdoor size breakdown from The Traveler, the weaker source, were rightly left out. The unconfirmed $1bn cost and the 'labour controversies' claim are rightly absent."
   },
   "breaking": false,
   "status": "published",

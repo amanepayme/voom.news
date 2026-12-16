@@ -10,7 +10,7 @@
     "RU"
   ],
   "published_at": "2026-12-16T02:43:01.375Z",
-  "updated_at": "2026-12-16T08:56:48.296Z",
+  "updated_at": "2026-12-16T12:04:24.555Z",
   "updates": [
     {
       "at": "2026-12-16T06:13:11.638Z",
@@ -19,117 +19,121 @@
     {
       "at": "2026-12-16T08:56:48.296Z",
       "note": "Updated with Zelensky's full reaction to the Kyiv strike, US envoys' plans to oversee the swap in Belarus, deaths in Kirovograd, Trump's G20 remarks and confirmed holiday ceasefire details."
+    },
+    {
+      "at": "2026-12-16T12:04:24.555Z",
+      "note": "Updated with Zelensky's Paris talks with Macron, the US envoys' arrival in Belarus and Kushner's comments on day two of the swap, and new Russian strikes on Zaporizhzhia."
     }
   ],
   "sources": [
     {
-      "name": "Arab News (AFP)",
-      "url": "https://www.arabnews.com/world/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap-3016655"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
     },
     {
-      "name": "ABC News (AP)",
-      "url": "https://abcnews.com/Business/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138884239"
+      "name": "France 24",
+      "url": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway"
     },
     {
-      "name": "WAFB (AP)",
-      "url": "https://www.wafb.com/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-trump-presses-him-make-deal/"
+      "name": "Reuters via ThePrint",
+      "url": "https://theprint.in/world/in-belarus-us-envoys-hail-ukraine-russia-prisoner-swap-as-progress-toward-peace/3128241/"
     },
     {
-      "name": "WPBF (AP)",
-      "url": "https://www.wpbf.com/article/zelenskyy-warns-welcoming-russia-trump-presses-deal/74686831"
+      "name": "Asharq Al-Awsat",
+      "url": "https://english.aawsat.com/world/5353300-kushner-hails-%E2%80%98breakthrough%E2%80%99-3404-russian-and-ukrainian-pows-head-home"
     },
     {
-      "name": "Stuff",
-      "url": "https://www.stuff.co.nz/world-news/361070602/zelenskyy-warns-against-welcoming-russia-back-trump-presses-him-make-deal"
+      "name": "Reuters via Yahoo News UK",
+      "url": "https://uk.news.yahoo.com/us-envoys-arrive-belarus-second-085742366.html"
     },
     {
-      "name": "NBC News",
-      "url": "https://nbcnews.com/world/ukraine/russian-missile-attack-kills-seven-kyiv-zelenskyy-says-moscow-hurting-rcna614830"
+      "name": "Yahoo News UK",
+      "url": "https://uk.news.yahoo.com/ukraine-us-hails-record-prisoner-112600839.html"
     },
     {
-      "name": "Gulf News",
-      "url": "https://gulfnews.com/world/europe/russian-missile-attack-on-kyiv-kills-seven-mayor-1.500785249"
+      "name": "The Manila Times",
+      "url": "https://www.manilatimes.net/2026/12/16/world/zelenskyy-set-for-paris-talks-on-bolstering-ukraine-air-defenses/2490931"
     },
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/15/uae-and-us-mediation-secures-release-of-1000-prisoners-in-russia-ukraine-swap/"
+      "name": "Particle",
+      "url": "https://particle.news/story/zelenskyy-and-macron-push-freyja-air-defence-plan-in-paris"
     }
   ],
   "en": {
-    "headline": "Zelensky says Russia trying to block peace after Kyiv strike kills seven",
-    "dek": "US envoys Steve Witkoff and Jared Kushner said they would travel to Belarus on Wednesday to oversee a prisoner exchange that began there on Tuesday, AFP reported.",
+    "headline": "Zelensky in Paris for air defence talks as Kushner hails prisoner swap",
+    "dek": "US envoys reached Belarus for day two of a 3,404-prisoner exchange, while fresh Russian strikes hit Zaporizhzhia a day after an attack killed at least seven people in Kyiv.",
     "key_points": [
-      "A Russian ballistic missile barrage on Kyiv on Tuesday night killed at least seven people and cut heating in two districts, officials said.",
-      "Ukrainian President Volodymyr Zelensky said Russia was trying to stop peace coming closer, as US envoys headed to oversee a prisoner swap.",
-      "Russia and Ukraine each handed over 500 prisoners of war in Belarus on Tuesday, Russia's Defence Ministry said."
+      "Ukrainian President Volodymyr Zelensky held talks with French President Emmanuel Macron in Paris on Wednesday on a European anti-ballistic missile defence project.",
+      "US envoy Jared Kushner called the Russia-Ukraine prisoner exchange in Belarus a breakthrough as its second day got under way on Wednesday.",
+      "Russian strikes hit Zaporizhzhia on Wednesday, killing at least one person and injuring 18 in the city, The Guardian reported."
     ],
     "what_happened": [
-      "A Russian ballistic missile barrage on Kyiv on Tuesday night, 15 December, killed at least seven people, Mayor Vitali Klitschko said, according to AFP. Reports of the number injured differ: AFP put it at 12, NBC News earlier reported 10 including four children, and a Kyiv Independent headline said 20 including four children. Klitschko reported \"damage to essential infrastructure\" and heating cuts in two districts as temperatures fell below zero, AFP said.",
-      "Ukrainian President Volodymyr Zelensky said on social media that Russia was launching ballistic missiles \"at a time when American representatives Steve Witkoff and Jared Kushner are heading toward our borders to support a prisoner exchange\". He added that \"the Russians are trying to do everything they can to ensure that peace does NOT come closer,\" AFP reported. Separately, authorities said two people were killed in an attack on the central Kirovograd region, and the regional governor said one person was killed in Dnipro.",
-      "The exchange began in Belarus on Tuesday, with each side handing over 500 prisoners of war, according to Russia's Defence Ministry, and Zelensky said it included Ukrainian personnel held in Russian detention since 2022. US envoys Witkoff and Kushner said they would travel to Belarus on Wednesday to oversee the swap, and Kushner told CNN they hoped to secure the release of 3,400 prisoners in total, AFP reported. US President Donald Trump said on Saturday that his call with Russian President Vladimir Putin had finalised an exchange of 1,702 people from each side, according to AP, a total of 3,404.",
-      "Ukraine's prisoner-of-war coordination centre called the agreed exchanges the \"largest ever\", AFP reported. AFP's account gives the US envoys the oversight role and does not mention the UAE, while earlier reports described the swap as jointly mediated by the UAE and the US, and a Gulf Today headline said the GCC Secretary-General praised the successful UAE-US mediation. At the G20 summit in Miami on Tuesday, Trump said he believed Zelensky did not want a peace deal and should hold elections, AFP reported."
+      "Ukrainian President Volodymyr Zelensky arrived in Paris on Wednesday 16 December for talks with French President Emmanuel Macron, The Guardian reported. According to Particle, a news summary site, he met Macron, attended a coalition meeting of defence companies and officials, and joined a follow-up video call with coalition leaders. The Élysée said the goal was \"to assist Ukraine in designing and producing a European missile defence system capable of countering the Russian ballistic threat\", according to wire copy carried by The Manila Times.",
+      "The talks were scheduled to start at 10am Paris time, with funding on the agenda and a joint press appearance at 1.15pm, the same report said; no account of what the two leaders told reporters was available at the time of writing. An unnamed adviser to Macron said the first test of the missile is planned for late 2026 or early 2027. Particle, which names the interceptor Freyja, reported that interception trials are planned for mid-2027 and limited production by the end of 2027, and that Belgium has been announced as a new contributor.",
+      "In Belarus, US envoys Jared Kushner and Steve Witkoff landed at Gomel airport on Wednesday for the second day of the prisoner exchange, which Reuters said began that day in Novaya Guta. \"Today's a great breakthrough,\" Kushner said, adding that returning \"3,404 prisoners of war... to their families before the holidays is something that we can all celebrate\", Asharq Al-Awsat reported. Witkoff thanked Zelensky and Russian President Vladimir Putin for agreeing to the swap, and Kushner, asked about a CNN interview on Tuesday in which the envoys would not say whether Russia had illegally invaded Ukraine, said US President Donald Trump had instructed them \"to engage respectfully with both sides\", Reuters reported.",
+      "In Zaporizhzhia, a new wave of strikes on Wednesday killed at least one person and injured 18 in the city, The Guardian reported, while Mykhailo Semikin of the regional military administration said on Telegram that an early-morning attack on the Oleksandrivskyi district injured three people, one seriously. Separately, Ivan Fedorov said Russian forces carried out 615 strikes on 43 settlements across the region over the previous day, killing one person and injuring 23, including two children, according to LB.ua and h.ua; the figures cover different areas and time periods. The strikes follow a Russian attack on Kyiv on Tuesday night that killed at least seven people and knocked out some heating as temperatures fell below zero, according to the city's mayor, France 24 reported."
     ],
     "why_it_matters": [
-      "The strike comes as US-led peace efforts remain deadlocked over several issues, including territory, according to AFP. Zelensky also said the US has deliberately delayed deliveries of Patriot and NASAMS interceptors for several months; no US response to that claim appears in the reporting. On Sunday 13 December, two days before the strike, he had warned partners against welcoming Russia back onto the international stage \"while it is trying to cause a blackout in Ukraine during the freezing winter\", AP reported.",
-      "For Kyiv residents, the attack meant heating cuts in sub-zero temperatures after months of repeated strikes on the city's energy infrastructure and its bridges over the Dnipro River, AFP said. For the Gulf, a Gulf Today headline linked the exchange to UAE-US mediation praised by the GCC Secretary-General, although AFP's latest account does not mention a UAE role."
+      "The exchange covers 3,404 prisoners, half from each side, and is the largest since Russia's full-scale invasion in 2022, according to Yahoo News UK, which described the deal as US-brokered; 1,000 prisoners were swapped on Tuesday. Official figures from both sides show more than 18,000 soldiers and civilians have returned from captivity since February 2022, though neither country discloses how many prisoners it still holds, Reuters said. Asharq Al-Awsat noted that the swaps remain the only concrete outcome of the three-way talks, with little progress towards a wider peace.",
+      "The Élysée said Macron would stress that allies must give Ukraine \"all the means necessary to defend its skies, its civilians and its infrastructure.\" Particle reports that Freyja is meant to be cheaper, mass-produced and to reduce reliance on US Patriot missiles, though it also reports disputes over which firms will lead development and rival projects, including one called Bliksem/EXO, that could slow progress. Zelensky has said Patriot and NASAMS deliveries were held back; no US response to that claim has been reported."
     ],
     "whats_next": [
-      "Zelensky was due in Paris on Wednesday 16 December to discuss a European-backed air defence project, AFP reported. Watch for confirmation that Witkoff and Kushner reached Belarus, the timing of the remaining prisoner releases, and the Christmas and New Year ceasefire that both sides confirmed on Monday. That ceasefire covers both the Catholic and Orthodox Christmas dates, though exact days have not been given. Officials have not said how long Kyiv's heating cuts will last, and no Russian statement on the strike has been reported."
+      "Watch for confirmation that all 3,404 prisoners have been exchanged and how many were released on Wednesday, as well as any comment from the Kremlin on the swap or the latest strikes. Details of funding or further contributors to the Freyja project, and what Macron and Zelensky told reporters in Paris, are still to come, and Kyiv officials have not said when heating will be fully restored."
     ],
-    "meta_description": "Zelensky says Russia is trying to stop peace after a Kyiv strike killed seven people, as US envoys head to Belarus to oversee a prisoner swap.",
+    "meta_description": "Zelensky meets Macron in Paris on air defence as Kushner calls the Russia-Ukraine prisoner swap a breakthrough and new strikes hit Zaporizhzhia.",
     "keywords": [
-      "Kyiv strike",
-      "Zelensky peace",
+      "Zelensky Macron Paris",
       "Russia Ukraine prisoner swap",
-      "UAE mediation Ukraine",
-      "Witkoff Kushner Belarus",
-      "Christmas ceasefire Ukraine",
+      "Kushner Belarus prisoner exchange",
+      "Zaporizhzhia strikes",
+      "Freyja air defence",
+      "Kyiv attack",
       "Ukraine news today"
     ]
   },
   "ar": {
-    "headline": "زيلينسكي: روسيا تسعى لعرقلة السلام بعد ضربة على كييف أودت بسبعة",
-    "dek": "أعلن المبعوثان الأمريكيان ستيف ويتكوف وجاريد كوشنر أنهما سيتوجهان إلى بيلاروس يوم الأربعاء للإشراف على تبادل أسرى بدأ هناك يوم الثلاثاء، بحسب وكالة فرانس برس.",
+    "headline": "زيلينسكي في باريس لبحث الدفاع الجوي وكوشنر يشيد بتبادل الأسرى",
+    "dek": "وصل مبعوثان أمريكيان إلى بيلاروس في اليوم الثاني لتبادل يشمل 3,404 أسرى، فيما طالت ضربات روسية جديدة زابوريجيا غداة هجوم أودى بسبعة أشخاص على الأقل في كييف.",
     "key_points": [
-      "أسفر وابل من الصواريخ الباليستية الروسية على كييف ليل الثلاثاء عن مقتل 7 أشخاص على الأقل وانقطاع التدفئة في حيّين، وفق مسؤولين.",
-      "قال الرئيس الأوكراني فولوديمير زيلينسكي إن روسيا تحاول منع اقتراب السلام، فيما يتوجه مبعوثان أمريكيان للإشراف على تبادل أسرى.",
-      "سلّمت كل من روسيا وأوكرانيا 500 أسير حرب في بيلاروس يوم الثلاثاء، بحسب وزارة الدفاع الروسية."
+      "أجرى الرئيس الأوكراني فولوديمير زيلينسكي محادثات مع الرئيس الفرنسي إيمانويل ماكرون في باريس يوم الأربعاء بشأن مشروع أوروبي للدفاع ضد الصواريخ الباليستية.",
+      "وصف المبعوث الأمريكي جاريد كوشنر تبادل الأسرى بين روسيا وأوكرانيا في بيلاروس بأنه اختراق مع انطلاق يومه الثاني الأربعاء.",
+      "أسفرت ضربات روسية على زابوريجيا يوم الأربعاء عن مقتل شخص واحد على الأقل وإصابة 18 في المدينة، بحسب صحيفة الغارديان."
     ],
     "what_happened": [
-      "قُتل 7 أشخاص على الأقل جراء وابل من الصواريخ الباليستية الروسية استهدف كييف ليل الثلاثاء 15 ديسمبر، وفق ما أعلنه رئيس بلدية المدينة فيتالي كليتشكو، بحسب وكالة فرانس برس. وتباينت التقارير بشأن عدد المصابين؛ إذ ذكرت فرانس برس أنهم 12، فيما أفادت شبكة إن بي سي نيوز في وقت سابق بإصابة 10 بينهم 4 أطفال، وأشار عنوان في صحيفة كييف إندبندنت إلى 20 مصاباً بينهم 4 أطفال. وتحدث كليتشكو عن \"أضرار في البنية التحتية الحيوية\" وانقطاع التدفئة في حيّين مع انخفاض درجات الحرارة إلى ما دون الصفر، وفق فرانس برس.",
-      "وقال الرئيس الأوكراني فولوديمير زيلينسكي عبر وسائل التواصل الاجتماعي إن روسيا تطلق صواريخ باليستية \"في وقت يتوجه فيه الممثلان الأمريكيان ستيف ويتكوف وجاريد كوشنر نحو حدودنا لدعم عملية تبادل الأسرى\"، مضيفاً أن \"الروس يحاولون فعل كل ما بوسعهم لضمان ألا يقترب السلام\"، بحسب فرانس برس. وفي سياق منفصل، أعلنت السلطات مقتل شخصين في هجوم على منطقة كيروفوغراد وسط البلاد، فيما أعلن حاكم المنطقة مقتل شخص في دنيبرو.",
-      "وبدأت عملية التبادل في بيلاروس يوم الثلاثاء، إذ سلّم كل طرف 500 أسير حرب، وفق وزارة الدفاع الروسية، وقال زيلينسكي إنها شملت عسكريين أوكرانيين محتجزين لدى روسيا منذ عام 2022. وأعلن المبعوثان ويتكوف وكوشنر أنهما سيتوجهان إلى بيلاروس يوم الأربعاء للإشراف على التبادل، وقال كوشنر لشبكة سي إن إن إنهما يأملان في تأمين الإفراج عن 3400 أسير إجمالاً، بحسب فرانس برس. وكان الرئيس الأمريكي دونالد ترامب قد قال يوم السبت إن اتصاله بالرئيس الروسي فلاديمير بوتين أفضى إلى إتمام اتفاق لتبادل 1702 شخص من كل جانب، أي ما مجموعه 3404، وفق وكالة أسوشيتد برس.",
-      "ووصف مركز تنسيق شؤون أسرى الحرب في أوكرانيا عمليات التبادل المتفق عليها بأنها \"الأكبر على الإطلاق\"، بحسب فرانس برس. وتنسب رواية فرانس برس دور الإشراف إلى المبعوثين الأمريكيين ولا تذكر دولة الإمارات، في حين وصفت تقارير سابقة عملية التبادل بأنها جرت بوساطة مشتركة بين الإمارات والولايات المتحدة، وأشار عنوان في صحيفة غلف توداي إلى إشادة الأمين العام لمجلس التعاون لدول الخليج العربية بنجاح الوساطة الإماراتية الأمريكية. وفي قمة مجموعة العشرين في ميامي يوم الثلاثاء، قال ترامب إنه يعتقد أن زيلينسكي لا يريد اتفاق سلام وعليه إجراء انتخابات، وفق فرانس برس."
+      "وصل الرئيس الأوكراني فولوديمير زيلينسكي إلى باريس يوم الأربعاء 16 ديسمبر لإجراء محادثات مع الرئيس الفرنسي إيمانويل ماكرون، وفق ما أوردته صحيفة الغارديان. وبحسب موقع Particle لملخصات الأخبار، التقى زيلينسكي ماكرون، وحضر اجتماعاً لتحالف يضم شركات ومسؤولين في قطاع الدفاع، ثم شارك في اتصال مرئي لاحق مع قادة التحالف. وقال قصر الإليزيه إن الهدف هو \"مساعدة أوكرانيا على تصميم وإنتاج منظومة أوروبية للدفاع الصاروخي قادرة على التصدي للتهديد الباليستي الروسي\"، بحسب برقيات وكالات نشرتها صحيفة مانيلا تايمز.",
+      "وكان من المقرر أن تبدأ المحادثات في الساعة 10 صباحاً بتوقيت باريس، على أن يكون التمويل ضمن جدول الأعمال، مع ظهور مشترك أمام الصحافة في الساعة 1:15 ظهراً، وفق التقرير نفسه، ولم تتوافر حتى وقت كتابة الخبر أي رواية لما أدلى به الزعيمان للصحفيين. وقال مستشار لماكرون، لم يُكشف عن اسمه، إن أول اختبار للصاروخ مقرر في أواخر 2026 أو مطلع 2027. أما موقع Particle، الذي يطلق على الصاروخ الاعتراضي اسم \"فريا\"، فأفاد بأن تجارب الاعتراض مقررة في منتصف 2027 والإنتاج المحدود بحلول نهاية 2027، وأن بلجيكا أُعلنت مساهماً جديداً في المشروع.",
+      "وفي بيلاروس، هبط المبعوثان الأمريكيان جاريد كوشنر وستيف ويتكوف في مطار غوميل يوم الأربعاء لمتابعة اليوم الثاني من تبادل الأسرى، الذي قالت وكالة رويترز إنه بدأ ذلك اليوم في نوفايا غوتا. وقال كوشنر: \"اليوم اختراق كبير\"، مضيفاً أن إعادة \"3,404 أسرى حرب... إلى عائلاتهم قبل العطلات أمر يمكننا جميعاً الاحتفاء به\"، بحسب صحيفة الشرق الأوسط. وشكر ويتكوف كلاً من زيلينسكي والرئيس الروسي فلاديمير بوتين على الموافقة على التبادل، فيما قال كوشنر، رداً على سؤال عن مقابلة مع شبكة CNN يوم الثلاثاء امتنع فيها المبعوثان عن القول إن كانت روسيا قد غزت أوكرانيا بشكل غير قانوني، إن الرئيس الأمريكي دونالد ترامب وجّههما إلى \"التعامل باحترام مع الطرفين\"، وفق رويترز.",
+      "وفي زابوريجيا، أدت موجة ضربات جديدة يوم الأربعاء إلى مقتل شخص واحد على الأقل وإصابة 18 في المدينة، بحسب الغارديان، فيما قال ميخايلو سيميكين من الإدارة العسكرية الإقليمية عبر تيليغرام إن هجوماً فجر اليوم على حي أوليكساندريفسكي أصاب ثلاثة أشخاص، أحدهم بجروح خطيرة. وفي سياق منفصل، قال إيفان فيدوروف إن القوات الروسية نفذت 615 ضربة على 43 بلدة في أنحاء المنطقة خلال اليوم السابق، ما أسفر عن مقتل شخص وإصابة 23 بينهم طفلان، بحسب موقعي LB.ua وh.ua، علماً بأن هذه الأرقام تغطي مناطق وفترات زمنية مختلفة. وتأتي هذه الضربات بعد هجوم روسي على كييف ليل الثلاثاء أودى بحياة سبعة أشخاص على الأقل وقطع التدفئة عن بعض المناطق مع انخفاض درجات الحرارة دون الصفر، وفقاً لرئيس بلدية المدينة، بحسب ما نقلته قناة فرانس 24."
     ],
     "why_it_matters": [
-      "تأتي الضربة في وقت لا تزال فيه جهود السلام التي تقودها الولايات المتحدة متعثرة بسبب عدة قضايا من بينها الأراضي، بحسب فرانس برس. كما قال زيلينسكي إن الولايات المتحدة أخّرت عمداً لعدة أشهر تسليم صواريخ اعتراضية من طرازي باتريوت وناسامز، ولم يرد في التقارير أي رد أمريكي على ذلك. وكان زيلينسكي قد حذّر الشركاء يوم الأحد 13 ديسمبر، قبل الضربة بيومين، من الترحيب بعودة روسيا إلى الساحة الدولية \"بينما تحاول التسبب في انقطاع الكهرباء في أوكرانيا خلال الشتاء القارس\"، وفق أسوشيتد برس.",
-      "وبالنسبة لسكان كييف، عنى الهجوم انقطاع التدفئة في ظل درجات حرارة تحت الصفر، بعد أشهر من الضربات المتكررة على منشآت الطاقة في المدينة وجسورها فوق نهر دنيبرو، بحسب فرانس برس. وعلى الصعيد الخليجي، ربط عنوان في صحيفة غلف توداي عملية التبادل بالوساطة الإماراتية الأمريكية التي أشاد بها الأمين العام لمجلس التعاون، رغم أن أحدث رواية لفرانس برس لا تشير إلى دور إماراتي."
+      "يشمل التبادل 3,404 أسرى، مناصفة بين الجانبين، وهو الأكبر منذ بدء الغزو الروسي الشامل عام 2022، وفق موقع ياهو نيوز البريطاني الذي وصف الاتفاق بأنه تم بوساطة أمريكية، وقد جرى تبادل 1,000 أسير يوم الثلاثاء. وتُظهر الأرقام الرسمية لدى الطرفين أن أكثر من 18,000 جندي ومدني عادوا من الأسر منذ فبراير 2022، رغم أن أياً من البلدين لا يكشف عدد الأسرى الذين لا يزال يحتجزهم، بحسب رويترز. وأشارت صحيفة الشرق الأوسط إلى أن عمليات التبادل تبقى النتيجة الملموسة الوحيدة للمحادثات الثلاثية، مع تقدم محدود نحو سلام أشمل.",
+      "وقال الإليزيه إن ماكرون سيؤكد ضرورة أن يمنح الحلفاء أوكرانيا \"كل الوسائل اللازمة للدفاع عن سمائها ومدنييها وبنيتها التحتية\". ويفيد موقع Particle بأن منظومة \"فريا\" يُراد لها أن تكون أقل كلفة وتُنتج على نطاق واسع وتقلل الاعتماد على صواريخ باتريوت الأمريكية، لكنه يشير أيضاً إلى خلافات حول الشركات التي ستقود التطوير، ومشاريع منافسة من بينها مشروع يحمل اسم Bliksem/EXO، قد تبطئ التقدم. وكان زيلينسكي قد قال إن شحنات باتريوت وناسامز تأخرت، ولم يُرصد أي رد أمريكي على ذلك."
     ],
     "whats_next": [
-      "كان من المقرر أن يزور زيلينسكي باريس يوم الأربعاء 16 ديسمبر لبحث مشروع للدفاع الجوي بدعم أوروبي، بحسب فرانس برس. وتتجه الأنظار إلى تأكيد وصول ويتكوف وكوشنر إلى بيلاروس، وتوقيت الإفراج عن بقية الأسرى، والهدنة الخاصة بعيدي الميلاد ورأس السنة التي أكدها الطرفان يوم الاثنين، والتي تشمل موعدي عيد الميلاد لدى الكاثوليك والأرثوذكس، من دون تحديد الأيام بدقة. ولم يحدد المسؤولون مدة انقطاع التدفئة في كييف، ولم تُسجَّل أي تصريحات روسية بشأن الضربة."
+      "تتجه الأنظار إلى تأكيد إتمام تبادل جميع الأسرى البالغ عددهم 3,404 وعدد من أُفرج عنهم يوم الأربعاء، وإلى أي تعليق من الكرملين على التبادل أو على الضربات الأخيرة. ولا تزال تفاصيل تمويل مشروع \"فريا\" أو انضمام مساهمين جدد إليه، وما أدلى به ماكرون وزيلينسكي للصحفيين في باريس، منتظرة، كما لم يحدد مسؤولو كييف موعد استعادة التدفئة بالكامل."
     ],
-    "meta_description": "زيلينسكي يتهم روسيا بعرقلة السلام بعد ضربة صاروخية على كييف أودت بسبعة أشخاص، فيما يتوجه ويتكوف وكوشنر إلى بيلاروس للإشراف على تبادل الأسرى.",
+    "meta_description": "زيلينسكي يلتقي ماكرون في باريس لبحث الدفاع الجوي، وكوشنر يصف تبادل الأسرى بين روسيا وأوكرانيا في بيلاروس بالاختراق، وضربات روسية جديدة على زابوريجيا.",
     "keywords": [
-      "ضربة كييف",
-      "زيلينسكي السلام",
+      "زيلينسكي ماكرون باريس",
       "تبادل الأسرى روسيا أوكرانيا",
-      "الوساطة الإماراتية أوكرانيا",
-      "ويتكوف كوشنر بيلاروس",
-      "هدنة عيد الميلاد أوكرانيا",
+      "كوشنر بيلاروس",
+      "قصف زابوريجيا",
+      "منظومة فريا للدفاع الجوي",
+      "هجوم كييف",
       "أخبار أوكرانيا اليوم"
     ]
   },
   "social": {
-    "x": "Zelensky says Russia's ballistic missile strike on Kyiv, which killed at least seven, shows it is trying to keep peace from coming closer, as US envoys head to Belarus to oversee a prisoner swap. #Ukraine #Kyiv",
-    "telegram": "🚨 Russian missile strike on Kyiv kills at least seven and cuts heating in two districts.\nZelensky says Russia is trying to stop peace coming closer.\nUS envoys Witkoff and Kushner head to Belarus to oversee the prisoner swap.",
-    "facebook": "A Russian ballistic missile attack on Kyiv on Tuesday night killed at least seven people and cut heating in two districts, the city's mayor said. President Zelensky said the strike came as US envoys headed to Belarus to oversee a prisoner exchange, and accused Russia of working to keep peace away.",
-    "instagram": "Kyiv hit as a prisoner swap gets under way.\nAt least seven killed in a Russian ballistic missile attack on Tuesday night.\nZelensky says Russia is trying to keep peace from coming closer.\n500 prisoners handed over by each side in Belarus.\nFull story: link in bio\n#Ukraine #Kyiv #Russia #PrisonerExchange #WorldNews",
-    "linkedin": "Russia's missile strike on Kyiv, which killed at least seven people, came hours after the first stage of a large prisoner exchange began in Belarus. Zelensky said the attack showed Russia was working against peace, while US envoys Steve Witkoff and Jared Kushner prepared to oversee the swap. The GCC Secretary-General praised the UAE-US mediation of the exchange, underlining the Gulf's role in humanitarian diplomacy. Peace talks remain deadlocked over territory.",
-    "whatsapp": "Zelensky says Kyiv strike that killed seven pushes peace further away.\nIt hit as a prisoner swap the GCC credits to UAE-US mediation got under way."
+    "x": "Zelensky met Macron in Paris on a European anti-ballistic missile project as US envoy Kushner called the 3,404-prisoner Russia-Ukraine swap in Belarus \"a great breakthrough\". New strikes hit Zaporizhzhia. #Ukraine #Russia",
+    "telegram": "🇺🇦 Zelensky in Paris for talks with Macron on the Freyja anti-ballistic missile project.\nKushner calls the 3,404-prisoner swap in Belarus \"a great breakthrough\".\nNew Russian strikes hit Zaporizhzhia, a day after seven were killed in Kyiv.",
+    "facebook": "Ukrainian President Volodymyr Zelensky met French President Emmanuel Macron in Paris on Wednesday to push a European missile defence project. In Belarus, US envoy Jared Kushner called the largest prisoner exchange of the war a breakthrough as its second day began, while new Russian strikes hit Zaporizhzhia.",
+    "instagram": "Diplomacy and strikes on the same day in Ukraine's war.\nZelensky met Macron in Paris on a European anti-ballistic missile plan.\nKushner called the 3,404-prisoner swap in Belarus \"a great breakthrough\".\nNew Russian strikes hit Zaporizhzhia after seven were killed in Kyiv.\nFull story: link in bio\n#Ukraine #Russia #Zelensky #Macron #WorldNews",
+    "linkedin": "France is hosting Ukraine and a coalition of defence firms and officials to develop Freyja, a European interceptor meant to counter Russian ballistic missiles and reduce reliance on US Patriot systems. A Macron adviser said the first test is planned for late 2026 or early 2027, with limited production targeted by the end of 2027. Meanwhile, US envoys are overseeing a 3,404-prisoner exchange in Belarus, which Jared Kushner called a breakthrough, though reports say the swaps remain the only concrete result of peace talks so far.",
+    "whatsapp": "Zelensky meets Macron in Paris as Kushner hails Russia-Ukraine prisoner swap. Why it matters: it is the war's largest exchange, but new strikes hit Zaporizhzhia."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Headline: 'pushes peace further away' overstates Zelensky's quote, which says Russia is trying to ensure peace 'does NOT come closer'. Reworded closer to the quote.; Dek: 'began hours before Russia's missile barrage' is not in the fact sheet, which says only that the swap began on Tuesday and the strike was on Tuesday night. Changed to 'began there on Tuesday'.; Key point 2: Zelensky's official title was incomplete. It now reads 'Ukrainian President Volodymyr Zelensky' and stays under 25 words.; Key point 3: 'first stage' is not established in the fact sheet. The key point also presented the GCC's credit to UAE-US mediation without the conflict with AFP, which does not mention the UAE. Rewritten to the attributed Defence Ministry fact only; the mediation conflict is now explained in the body.; What happened para 3: the 'largest ever' quote came from Ukraine's prisoner-of-war coordination centre via AFP but was attached to Trump's AP-sourced figure. Separated and attributed correctly.; What happened para 3: Trump lacked his title on first mention. Changed to 'US President Donald Trump'. Also noted that 1,702 per side makes 3,404, against Kushner's 3,400.; What happened para 4 and Why it matters: 'The National and Khaleej Times' are not named in the fact sheet, which says only 'earlier sources'. Names removed.; GCC Secretary-General's praise attributed to 'a Gulf Today report'. Only the headline was read, so it is now attributed to 'a Gulf Today headline'.; Why it matters: 'Washington stepped up its push for a deal' is not in the fact sheet. Removed.; Why it matters: the claim that this was the '28th exchange the UAE has mediated since the war began' is not in the fact sheet. Removed.; Meta description: 'the war's largest prisoner swap' was an unattributed claim, since 'largest ever' is the coordination centre's description. It also lacked the exact keyword 'Kyiv strike'. Rewritten at 142 characters.; Dnipro death: 'died' changed to 'killed' to match the source wording."
+    "notes": "What's next invents a fact: the Christmas and New Year ceasefire covering Catholic and Orthodox dates is not in the fact sheet. Removed.; Why it matters says earlier reports described the swap as jointly mediated by the UAE and the US. The fact sheet only notes that the new reports call it US-brokered and do not mention the UAE. Removed; Yahoo News UK's 'US-brokered' description kept with attribution.; Zelensky's claim is overstated. 'Deliberately' and 'for months' are not in the fact sheet, which only says Patriot and NASAMS deliveries were 'held back'. Softened to the fact-sheet wording.; Why it matters asserted, unattributed, that the Kyiv and Zaporizhzhia strikes showed the need for anti-ballistic defence. The weapons used are not stated in the sources. Replaced with the attributed Élysée statement on defending Ukraine's skies, civilians and infrastructure.; Dek said the Kyiv attack 'killed seven people'. The source says 'at least seven'. Fixed.; Kushner's reply on the CNN interview was not attributed. Added Reuters and the Tuesday date of the interview.; The Freyja name was attached to the unnamed Macron adviser's statement. The name comes from Particle and h.ua, so it is now attributed to Particle.; Format: three What happened paragraphs and the first Why it matters paragraph ran to 4 sentences, above the 2 to 3 limit. Restructured.; Zaporizhzhia casualty figures from The Guardian, Semikin and Fedorov cover different areas and periods. Added an explicit note so readers do not conflate them.; Source caveat: every new fact comes from search extracts and summaries, not full articles. The Guardian and France 24 pages could not be opened, and the Bliksem/EXO and Belgium details rest on Particle alone. Verify before publishing."
   },
   "breaking": false,
   "status": "published",

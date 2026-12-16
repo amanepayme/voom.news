@@ -1,0 +1,138 @@
+{
+  "id": "b26926f71fac",
+  "slug": "zand-partners-with-pyypl-and-vaultspay-on-uae-payment-services",
+  "image": {
+    "file": "/images/2026/12/zand-partners-with-pyypl-and-vaultspay-on-uae-payment-services.jpg",
+    "thumb": "/images/2026/12/zand-partners-with-pyypl-and-vaultspay-on-uae-payment-services-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Abu Dhabi skyline of high-rise towers seen across blue water on a clear day, with small sailing boats",
+    "alt_ar": "أفق أبوظبي بأبراجه الشاهقة مطلاً على مياه زرقاء في يوم صافٍ مع قوارب شراعية صغيرة",
+    "caption": "File photo: Abu Dhabi's skyline, seen from the water in December 2014.",
+    "caption_ar": "صورة أرشيفية: أفق أبوظبي كما يبدو من البحر في ديسمبر 2014.",
+    "credit": "Wadiia / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Abu Dhabi Global Market",
+    "Abu Dhabi skyline",
+    "payment terminal"
+  ],
+  "photo_tries": 1,
+  "story_key": "zand-payments-partnerships-pyypl-vaultspay",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-16T12:08:05.154Z",
+  "updated_at": "2026-12-16T12:08:05.154Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/zand-and-pyypl-partner-on-cross-border-payments-infrastructure"
+    },
+    {
+      "name": "TechAfrica News",
+      "url": "https://techafricanews.com/2026/12/10/zand-pyypl-cross-border-payments-uae/"
+    },
+    {
+      "name": "Unlock Blockchain",
+      "url": "https://www.unlock-bc.com/en/zand-and-pyypl-partner-to-strengthen-next-generation-cross-border-payments-infrastructure"
+    },
+    {
+      "name": "TechAfrica News",
+      "url": "https://techafricanews.com/2026/12/15/zand-vaultspay-merchant-payment-services-uae/"
+    },
+    {
+      "name": "Africa Fintech Network",
+      "url": "https://africafintechnetwork.com/zand-partners-vaultspay-to-strengthen-merchant-payment-services-in-uae/"
+    },
+    {
+      "name": "Zand on X",
+      "url": "https://x.com/Official_Zand?lang=en"
+    }
+  ],
+  "en": {
+    "headline": "Zand partners with Pyypl and VaultsPay on UAE payment services",
+    "dek": "The UAE digital bank will provide banking services for Pyypl's cross-border transactions and VaultsPay's merchant settlement, though no fees or launch dates have been disclosed for either.",
+    "key_points": [
+      "UAE digital bank Zand has partnered with ADGM-regulated Pyypl to support cross-border collections, payouts and multi-currency payments.",
+      "Zand will also provide banking services for VaultsPay's merchant acquiring business and wallets, including automated settlement to UAE merchants.",
+      "No financial terms, rollout dates, fees or currency corridors have been disclosed for either partnership."
+    ],
+    "what_happened": [
+      "Zand, a UAE digital bank, has partnered with Pyypl, a money services provider regulated by the Financial Services Regulatory Authority (FSRA) of Abu Dhabi Global Market (ADGM), according to The Paypers and TechAfrica News. The reports said Zand's banking services will back international collections, payouts and cross-border transactions made through Pyypl's platform by \"eligible individuals, businesses and financial institutions\".",
+      "Both outlets reported that the deal was formalised during Abu Dhabi Finance Week (ADFW). TechAfrica News said it was signed at a two-day café takeover event Zand held alongside the main conference, and Zand said on its X account on 14 December that it had met clients and partners away from the ADFW venue the previous week. TechAfrica's article is dated 10 December, while The Paypers published on 16 December, and no exact signing date has been given.",
+      "Zand separately announced on its official X account a collaboration with VaultsPay, which Africa Fintech Network describes as a UAE-based payment solutions company licensed by the Central Bank of the UAE (CBUAE). According to Africa Fintech Network, Zand will provide banking services tailored to VaultsPay's merchant acquiring business and its wallets for consumers and small businesses. TechAfrica News said the arrangement will support automated settlement of payment proceeds to merchants across VaultsPay's network, and that Zand shaped the services around the fintech's operational and regulatory requirements.",
+      "Michael Chan, chief executive of Zand, said in comments reported by TechAfrica News that \"our partnership with Pyypl represents an exciting step forward\". On the VaultsPay deal, he said, according to Africa Fintech Network: \"Merchants need payment services that support the way they do business, and fintechs need banking partners that understand those needs.\""
+    ],
+    "why_it_matters": [
+      "In both deals, a UAE bank will provide the banking services behind payment products run by licensed fintechs. For merchants using VaultsPay, TechAfrica News said Zand aims to make the flow of funds efficient and secure from payment acceptance through to settlement. For Pyypl users, Unlock Blockchain reported that the platform will use Zand's infrastructure to handle payments across currencies and jurisdictions. Unlock Blockchain also said compliance is built into the partnership because both firms are regulated.",
+      "For residents who send or receive money abroad, the practical effect is not yet clear. None of the coverage describes the Pyypl deal as a remittance service, specifies which currencies or countries are covered, or states whether retail customers in the UAE can use it directly. Fees, exchange rates and transfer times have also not been published."
+    ],
+    "whats_next": [
+      "The coverage gives no launch date or rollout timeline for either partnership. Watch for Zand or Pyypl to confirm which currencies, countries and customer groups qualify and whether pricing will be published. Watch also for VaultsPay to say how many of its merchants will use Zand-backed settlement."
+    ],
+    "meta_description": "UAE digital bank Zand partners with Pyypl on cross-border payments and with VaultsPay on merchant settlement; no fees or launch dates disclosed.",
+    "keywords": [
+      "Zand bank UAE",
+      "Zand Pyypl partnership",
+      "VaultsPay Zand",
+      "cross-border payments UAE",
+      "Pyypl ADGM",
+      "UAE merchant payments",
+      "Abu Dhabi Finance Week fintech",
+      "UAE digital bank"
+    ]
+  },
+  "ar": {
+    "headline": "زند تتعاون مع Pyypl وVaultsPay لتقديم خدمات الدفع في الإمارات",
+    "dek": "يوفر البنك الرقمي الإماراتي خدمات مصرفية لمعاملات Pyypl العابرة للحدود ولتسويات تجار VaultsPay، من دون الإفصاح عن أي رسوم أو مواعيد إطلاق للشراكتين.",
+    "key_points": [
+      "عقد بنك زند الرقمي الإماراتي شراكة مع Pyypl الخاضعة لرقابة سوق أبوظبي العالمي لدعم التحصيل والمدفوعات العابرة للحدود ومتعددة العملات.",
+      "سيقدم زند أيضاً خدمات مصرفية لنشاط VaultsPay في قبول مدفوعات التجار ولمحافظها، بما يشمل التسوية الآلية لمستحقات التجار في الدولة.",
+      "لم يُكشف عن أي شروط مالية أو مواعيد إطلاق أو رسوم أو ممرات عملات لأي من الشراكتين."
+    ],
+    "what_happened": [
+      "أبرم بنك زند، وهو بنك رقمي إماراتي، شراكة مع Pyypl، مزوّد خدمات مالية خاضع لرقابة سلطة تنظيم الخدمات المالية في سوق أبوظبي العالمي، وفقاً لموقعي The Paypers وTechAfrica News. وذكر الموقعان أن الخدمات المصرفية التي يقدمها زند ستدعم عمليات التحصيل والدفع الدولية والمعاملات العابرة للحدود التي ينفذها \"الأفراد والشركات والمؤسسات المالية المؤهلون\" عبر منصة Pyypl.",
+      "وأفاد الموقعان بأن الاتفاقية أُبرمت رسمياً خلال أسبوع أبوظبي المالي. وقال TechAfrica News إن التوقيع جرى في فعالية استمرت يومين نظّمها زند في أحد المقاهي بالتوازي مع المؤتمر الرئيسي، فيما ذكر زند عبر حسابه على منصة X في 14 ديسمبر أنه التقى عملاءه وشركاءه بعيداً عن مقر الأسبوع خلال الأسبوع السابق. ويحمل مقال TechAfrica تاريخ 10 ديسمبر، بينما نشر The Paypers في 16 ديسمبر، ولم يُعلن تاريخ محدد للتوقيع.",
+      "وفي إعلان منفصل عبر حسابه الرسمي على X، كشف زند عن تعاون مع VaultsPay، التي تصفها شبكة Africa Fintech Network بأنها شركة حلول دفع مقرها الإمارات ومرخصة من مصرف الإمارات العربية المتحدة المركزي. ووفقاً للشبكة، سيقدم زند خدمات مصرفية مصممة لنشاط VaultsPay في قبول مدفوعات التجار ولمحافظها الموجهة إلى المستهلكين والشركات الصغيرة. وذكر TechAfrica News أن الترتيب سيدعم التسوية الآلية لعائدات المدفوعات لصالح التجار عبر شبكة VaultsPay، وأن زند صاغ هذه الخدمات وفق المتطلبات التشغيلية والتنظيمية لشركة التكنولوجيا المالية.",
+      "وقال مايكل تشان، الرئيس التنفيذي لزند، في تصريحات نقلها TechAfrica News، إن \"شراكتنا مع Pyypl تمثل خطوة مثيرة إلى الأمام\". وبشأن اتفاقية VaultsPay، قال وفقاً لـ Africa Fintech Network: \"يحتاج التجار إلى خدمات دفع تدعم طريقة عملهم، وتحتاج شركات التكنولوجيا المالية إلى شركاء مصرفيين يفهمون هذه الاحتياجات\"."
+    ],
+    "why_it_matters": [
+      "في الاتفاقيتين، يتولى بنك إماراتي تقديم الخدمات المصرفية التي تستند إليها منتجات دفع تديرها شركات تكنولوجيا مالية مرخصة. وبالنسبة إلى التجار المستخدمين لـ VaultsPay، قال TechAfrica News إن زند يسعى إلى جعل تدفق الأموال فعالاً وآمناً من لحظة قبول الدفع حتى التسوية. أما بالنسبة إلى مستخدمي Pyypl، فأفاد موقع Unlock Blockchain بأن المنصة ستعتمد على البنية التحتية لزند في معالجة المدفوعات عبر عملات وولايات قضائية مختلفة، مضيفاً أن الامتثال جزء أساسي من الشراكة لكون الشركتين خاضعتين للرقابة.",
+      "أما بالنسبة إلى المقيمين الذين يرسلون الأموال إلى الخارج أو يتلقونها منه، فلا يزال الأثر العملي غير واضح. إذ لم تصف أي من التغطيات اتفاقية Pyypl بأنها خدمة تحويلات مالية، ولم تحدد العملات أو الدول المشمولة، ولم توضح ما إذا كان بإمكان عملاء التجزئة في الإمارات استخدامها مباشرة. كما لم تُنشر الرسوم وأسعار الصرف ومدة التحويل."
+    ],
+    "whats_next": [
+      "لم تتضمن التغطيات أي موعد إطلاق أو جدول زمني لتطبيق أي من الشراكتين. ويُنتظر أن يؤكد زند أو Pyypl العملات والدول وفئات العملاء المؤهلة، وما إذا كانت الأسعار ستُعلن، كما يُترقب أن تكشف VaultsPay عن عدد تجارها الذين سيستخدمون التسويات المدعومة من زند."
+    ],
+    "meta_description": "بنك زند الرقمي في الإمارات يعقد شراكة مع Pyypl للمدفوعات العابرة للحدود ومع VaultsPay لتسويات التجار، دون الإعلان عن رسوم أو مواعيد إطلاق الخدمات.",
+    "keywords": [
+      "بنك زند",
+      "زند Pyypl",
+      "زند VaultsPay",
+      "المدفوعات العابرة للحدود الإمارات",
+      "بنك رقمي في الإمارات",
+      "أسبوع أبوظبي المالي",
+      "مدفوعات التجار الإمارات",
+      "سوق أبوظبي العالمي التكنولوجيا المالية"
+    ]
+  },
+  "social": {
+    "x": "UAE digital bank Zand signs two fintech deals: cross-border collections and payouts with ADGM-regulated Pyypl, and merchant settlement with VaultsPay. Fees and launch dates not yet disclosed. #UAEfintech #Payments",
+    "telegram": "🏦 Zand partners with Pyypl on cross-border payments and VaultsPay on merchant settlement.\nDeals were announced around Abu Dhabi Finance Week.\nNo fees, corridors or launch dates disclosed yet.",
+    "facebook": "UAE digital bank Zand has signed partnerships with Pyypl on cross-border payments and with VaultsPay on merchant payment settlement. Zand will provide the banking services behind both fintechs' platforms. Pricing, currencies covered and rollout dates have not been announced.",
+    "instagram": "Zand teams up with two UAE fintechs 🏦\n• Pyypl: cross-border collections, payouts and multi-currency payments\n• VaultsPay: automated settlement for UAE merchants\n• No fees or launch dates disclosed yet\nFull story: link in bio\n#UAE #Fintech #AbuDhabi #Payments #DigitalBanking",
+    "linkedin": "Zand is positioning itself as a banking partner for regulated UAE fintechs, signing deals with ADGM-regulated Pyypl and CBUAE-licensed VaultsPay. The Pyypl agreement covers international collections, payouts and cross-border transactions, while the VaultsPay deal supports merchant acquiring, wallets and automated settlement. The partnerships were linked to Abu Dhabi Finance Week, though financial terms and rollout timelines have not been disclosed.",
+    "whatsapp": "Zand signs payment deals with Pyypl and VaultsPay.\nIt could change how some fintech users and UAE merchants move money, but fees and dates are not yet known."
+  },
+  "factcheck": {
+    "score": 8,
+    "notes": "Headline says Zand 'signs' both deals, but the VaultsPay arrangement is described only as a 'collaboration' announced on X, with no signing reported. Reworded to 'partners with'.; Meta description says both deals were 'announced around Abu Dhabi Finance Week'. Only the Pyypl deal is linked to ADFW in the fact sheet. Rewritten (144 characters).; What happened, paragraph 1: the second sentence closely tracks source wording and leaves the source phrase 'eligible individuals, businesses and financial institutions' unquoted. Paraphrased, and the source phrase is now in quotation marks.; What happened, paragraph 2: 'The deal was formalised during ADFW' was unattributed. Now attributed to The Paypers and TechAfrica News.; What happened, paragraph 3: the VaultsPay announcement via Zand's X account and the CBUAE licensing description were not clearly attributed. Now attributed to the X account and to Africa Fintech Network.; Why it matters: the opening claim that fintechs are 'turning to a local bank for the underlying accounts' is unattributed analysis, and 'accounts' is not in the fact sheet. Rewritten to stay within sourced facts.; Why it matters: 'with both firms operating under regulators' is vague. Clarified to match Unlock Blockchain's point that compliance is built into the partnership.; What's next: 'Neither company' is wrong because three companies are involved, and the sources only show no date was given, not that none was announced. Rewritten.; What's next: 'how many merchants will move to Zand-backed settlement' implies merchants are switching, which is not sourced. Reworded.; Dek: 'neither deal has disclosed' is awkward phrasing. Reworded.; Caution: the fact sheet says the quotes come from search extracts only. Michael Chan's quotes should be checked against the full articles or Zand's own statements before publication.; Correctly left out: the unattributed VaultsPay quotes and Pyypl CEO Muhamad Masri's missing quote."
+  },
+  "breaking": false,
+  "status": "published"
+}
