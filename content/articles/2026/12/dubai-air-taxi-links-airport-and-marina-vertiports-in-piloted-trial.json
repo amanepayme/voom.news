@@ -27,21 +27,29 @@
     "AE"
   ],
   "published_at": "2026-12-14T14:57:17.754Z",
-  "updated_at": "2026-12-15T02:54:47.786Z",
+  "updated_at": "2026-12-16T02:57:57.755Z",
   "updates": [
     {
       "at": "2026-12-15T02:54:47.786Z",
       "note": "Updated with the RTA's first on-record comments on air taxi pricing, a revised launch target of later in 2027, booking details and current road fares for the same route."
+    },
+    {
+      "at": "2026-12-16T02:57:57.755Z",
+      "note": "This update leads with test pilot James Denham's account of boarding, flying and the view, plus new details on certification and the vertiport network, replacing the fare-focused version."
     }
   ],
   "sources": [
     {
       "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-fare-how-much-could-dxb-to-marina-flight-cost"
+      "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-pilot-what-will-ride-feel-like"
     },
     {
       "name": "Khaleej Times",
       "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2"
+    },
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-fare-how-much-could-dxb-to-marina-flight-cost"
     },
     {
       "name": "The National",
@@ -62,87 +70,83 @@
     {
       "name": "TipRanks / The Fly",
       "url": "https://tipranks.com/news/the-fly/joby-aviation-announces-flights-between-vdx-marina-vertiports-thefly-news"
-    },
-    {
-      "name": "Gulf News",
-      "url": "https://gulfnews.com/uae/transport/sheikh-hamdan-shares-video-of-dubais-first-air-taxi-trial-flight-from-airport-to-marina-1.500782916"
     }
   ],
   "en": {
-    "headline": "Dubai air taxi fare not set yet, RTA says early trips may cost more",
-    "dek": "The RTA's public transport chief says fares should eventually be similar to an Uber trip, while Khaleej Times puts the same 32km road journey at about Dh104 to Dh380.",
+    "headline": "Dubai air taxi pilot says ride will be quiet, with wide city views",
+    "dek": "James Denham, set to be Joby Aviation's first commercial pilot in Dubai, describes boarding without spinning rotors and a quiet flight at about 1,500 feet over the city.",
     "key_points": [
-      "No fare has been set for the DXB to Dubai Marina air taxi, the RTA said, and prices will be decided closer to launch.",
-      "RTA public transport chief Ahmed Bahrozyan said fares could be higher at first but should eventually be similar to an Uber trip.",
-      "By Khaleej Times' calculations, the 32km road trip costs about Dh120 by metered taxi including Salik, or Dh248 by Uber Black."
+      "Joby test pilot James Denham says passengers will board a quiet aircraft and buckle up before he starts the motors.",
+      "Joby says the air taxi flies at about 1,500 feet, with a top speed of 300 kilometres an hour.",
+      "The RTA is targeting commercial passenger service later in 2027, subject to certification and final approvals from the GCAA and the US FAA."
     ],
     "what_happened": [
-      "Dubai's Roads and Transport Authority (RTA) has not set a fare for the air taxi service between Dubai International Airport (DXB) and Dubai Marina, and says it will fix prices nearer to launch, according to Khaleej Times. Asked for a price at the DXB vertiport, Ahmed Bahrozyan, CEO of the RTA's Public Transport Agency, said: \"I don't know how much yet, honestly.\" The RTA said it aims to start commercial passenger flights \"later in 2027\".",
-      "Bahrozyan said fares \"might be a little bit more on the expensive side\" at first, and expected the first users to be mainly tourists, business travellers and people wanting to try the service. He said prices should fall as more aircraft are built and the network expands, much as electric cars became far cheaper after their early years. \"So we believe that eventually, it will be similar to an Uber trip, which means everyone can afford it,\" he said, adding: \"We are not doing this just to be a service for tourists and for rich people.\"",
-      "Flights must be booked in advance through Uber, which will arrange a car to the vertiport and another to meet passengers when they land, Bahrozyan said. \"So it will be a complete end-to-end trip with one single payment,\" he said. Asked whether the RTA's own app would also take bookings, he said: \"Most probably, yes. Joby will also have its own app.\"",
-      "Mattar Al Tayer, Director General and Chairman of the Board of Executive Directors of the RTA, has said the flight takes \"approximately 10 minutes\", after which passengers can \"continue by metro, tram or taxi\". According to Khaleej Times, the DXB vertiport links to Emirates Metro Station on the Red Line, while the Marina vertiport is within walking distance of Al Fardan Exchange Metro Station."
+      "James Denham, the pilot expected to fly Dubai's first commercial air taxi passengers, has described what the ride will feel like, according to Khaleej Times. A former military pilot with about 40 years of flight-testing experience, he is one of seven test pilots at Joby Aviation. Bonny Simi, Joby's president of operations, said he will be the company's first commercial pilot in Dubai and will train those who follow, adding: \"If you ultimately are going to be in one of our first aircraft, he's going to be your pilot.\"",
+      "On Monday 14 December, Denham flew from Joby's Margham test base along a helicopter route over Dubai Creek. He landed at 9.13am on the rooftop pad of the vertiport near Dubai International Airport (DXB), which one Khaleej Times report calls the ADCB vertiport. Around midday the aircraft left for the Dubai Marina vertiport beside the American University in Dubai, though the reports do not say whether Denham flew that leg; the RTA called it the first piloted operational test flight between two certified air taxi vertiports.",
+      "Denham said passengers may first notice the quiet: unlike many helicopter flights, where people board with rotors turning, they will buckle up before he switches on the motors with a push of a button. \"It's quiet, nothing is spinning,\" he said. Once the aircraft is flying on its wings the propellers slow and the noise drops, though passengers could still feel turbulence much as on a regular plane, he said, adding: \"You hardly hear anything except the wind noise around the cockpit.\"",
+      "Flying at about 1,500 feet on Monday, Denham could make out the Burj Khalifa through the aircraft's wide windows, and he said passengers \"would have large windows of their own to look down and just absorb the city\". He likened the controls to those of a small drone, with a flight computer adjusting the motors, and called the aircraft \"intuitive, simple, and easy to learn\". The aircraft has six propulsion units and can hover on four, Khaleej Times reported."
     ],
     "why_it_matters": [
-      "For residents and visitors, the flight will compete with a 32km drive that Khaleej Times said can last as long as 45 minutes in peak traffic. The newspaper's checks on 14 December found an Uber in an everyday electric car cost Dh125 to Dh185 and an Uber Black Dh248. It estimated Uber Lux, which was unavailable at the time, at about Dh320 to Dh380 using Uber's published rates. A metered RTA taxi came out cheapest, at roughly Dh104 excluding tolls and waiting time, or about Dh120 with Salik, by the newspaper's calculation.",
-      "It is also unclear how passengers will be charged. Each aircraft seats four passengers plus a pilot, but the RTA has not said whether fares will be per seat or per trip. Anthony El-Khoury, general manager of Joby Aviation UAE, told Khaleej Times in a separate interview that the company was aiming for per-mile pricing. Earlier estimates differ: Skyports has put the cost at around Dh734 ($200), while Khaleej Times reported a Dh350 per-passenger fare for a DXB to Palm Jumeirah flight in May 2024. None of these figures is an official price."
+      "For residents and visitors, the service aims to cut the 32km trip between DXB and Dubai Marina to about 10 minutes, against up to 45 minutes by road at peak times, according to Khaleej Times. The airport vertiport connects to Emirates Metro Station on the Red Line, and the Marina vertiport is a short walk from Al Fardan Exchange Metro Station. Fares have not been announced.",
+      "The test also matters for how air taxis share busy airspace. Mattar Al Tayer said the DXB link lets the RTA test how air taxi movements fit in with commercial traffic around the airport, and Anthony El-Khoury, general manager of Joby Aviation UAE, said the aircraft flew through the airport's airspace in coordination with Dubai Tower. Denham said the aircraft is being certified for visual flight rules, which need sufficient visibility, with instrument certification to follow later."
     ],
     "whats_next": [
-      "The RTA says fares will be set closer to launch, which it now targets for \"later in 2027\". The National previously reported that two aircraft would be operating in the second quarter of 2027. Readers should watch for an official fare announcement and whether it is charged per seat, per trip or per mile. They should also watch whether the single Uber payment covers the car rides at both ends."
+      "The RTA says commercial passenger service is targeted for later in 2027, once certification is complete and the GCAA and FAA give final approval. Ahmed Bahrozyan, described by Khaleej Times as chair of the RTA's Autonomous Transport and Aerial Taxi Committee, said it was \"difficult to say exactly when\" but hoped for next year. Simi said Joby expects to receive the passenger version of the aircraft next year. El-Khoury said a third vertiport, on the Zabeel car park at Dubai Mall, is about half built, and a fourth is planned on Palm Jumeirah. Readers should watch for a fare announcement and a firm launch date."
     ],
-    "meta_description": "Dubai air taxi fare for the DXB to Dubai Marina flight is not set yet. The RTA says early trips may cost more but should eventually match an Uber ride.",
+    "meta_description": "Dubai air taxi pilot James Denham describes a quiet ride at about 1,500 feet with wide city views, ahead of RTA commercial service targeted for 2027.",
     "keywords": [
-      "Dubai air taxi fare",
-      "Dubai air taxi price",
+      "Dubai air taxi",
+      "Dubai air taxi pilot",
+      "Joby Aviation Dubai",
       "DXB to Dubai Marina air taxi",
-      "air taxi Dubai launch date",
-      "RTA air taxi",
-      "Joby Dubai",
-      "Dubai air taxi Uber booking"
+      "Dubai air taxi launch date",
+      "RTA air taxi 2027",
+      "Dubai vertiport"
     ]
   },
   "ar": {
-    "headline": "أجرة التاكسي الجوي في دبي لم تحدد بعد والرحلات الأولى قد تكلف أكثر",
-    "dek": "مدير النقل العام في هيئة الطرق والمواصلات يتوقع أن تقترب الأجرة مستقبلاً من رحلة أوبر، فيما تقدّر خليج تايمز كلفة الرحلة البرية ذاتها (32 كم) بين 104 و380 درهماً.",
+    "headline": "طيار التاكسي الجوي في دبي: رحلة هادئة بإطلالات واسعة على المدينة",
+    "dek": "جيمس دينهام، المرتقب أن يكون أول طيار تجاري لشركة جوبي للطيران في دبي، يصف الصعود إلى الطائرة دون مراوح دائرة ورحلة هادئة على ارتفاع نحو 1,500 قدم فوق المدينة.",
     "key_points": [
-      "أعلنت هيئة الطرق والمواصلات أنها لم تحدد بعد أجرة التاكسي الجوي بين مطار دبي الدولي ودبي مارينا، وستعلنها قرب موعد التشغيل.",
-      "قال أحمد بهروزيان إن الأجرة قد تكون أعلى في البداية، لكنها ستصبح في النهاية مماثلة لرحلة أوبر.",
-      "وفق حسابات خليج تايمز، تكلف الرحلة البرية البالغة 32 كم نحو 120 درهماً بالتاكسي شاملة سالك، أو 248 درهماً عبر أوبر بلاك."
+      "يقول طيار الاختبار في جوبي جيمس دينهام إن الركاب سيصعدون إلى طائرة هادئة ويربطون أحزمتهم قبل تشغيل المحركات.",
+      "تقول جوبي إن التاكسي الجوي يحلّق على ارتفاع نحو 1,500 قدم، بسرعة قصوى تبلغ 300 كيلومتر في الساعة.",
+      "تستهدف هيئة الطرق والمواصلات إطلاق الخدمة التجارية للركاب في وقت لاحق من عام 2027، رهناً بالترخيص والموافقات النهائية من الهيئة العامة للطيران المدني وإدارة الطيران الفيدرالية الأمريكية."
     ],
     "what_happened": [
-      "لم تحدد هيئة الطرق والمواصلات في دبي حتى الآن أجرة خدمة التاكسي الجوي بين مطار دبي الدولي ودبي مارينا، وأوضحت أنها ستحدد الأسعار في وقت أقرب إلى موعد الإطلاق، بحسب صحيفة خليج تايمز. وعند سؤاله عن السعر في محطة الإقلاع والهبوط العمودي بالمطار، قال أحمد بهروزيان، المدير التنفيذي لمؤسسة المواصلات العامة في الهيئة: \"لا أعرف كم ستكون حتى الآن، بصراحة\". وأشارت الهيئة إلى أنها تستهدف بدء الرحلات التجارية للركاب \"في وقت لاحق من عام 2027\".",
-      "وذكر بهروزيان أن الأسعار \"قد تميل قليلاً إلى الارتفاع\" في البداية، متوقعاً أن يكون أوائل المستخدمين في الغالب من السياح ورجال الأعمال المسافرين والراغبين في تجربة الخدمة. وأضاف أن الأسعار ستنخفض مع زيادة إنتاج الطائرات وتوسع الشبكة، على غرار ما حدث مع السيارات الكهربائية التي أصبحت أرخص بكثير بعد سنواتها الأولى. وقال: \"لذلك نعتقد أنها ستصبح في النهاية مماثلة لرحلة أوبر، ما يعني أن الجميع سيكون قادراً على تحمل تكلفتها\"، مضيفاً: \"لا نقدم هذه الخدمة لتكون مخصصة للسياح والأثرياء فقط\".",
-      "وبيّن بهروزيان أن الرحلات يجب حجزها مسبقاً عبر أوبر، التي ستوفر سيارة لنقل الراكب إلى المحطة وأخرى لاستقباله عند الهبوط، وقال: \"ستكون رحلة متكاملة من البداية إلى النهاية بدفعة واحدة\". وعند سؤاله عما إذا كان تطبيق الهيئة سيتيح الحجز أيضاً، أجاب: \"على الأرجح نعم. وسيكون لشركة جوبي تطبيقها الخاص أيضاً\".",
-      "وكان مطر الطاير، المدير العام ورئيس مجلس المديرين في هيئة الطرق والمواصلات، قد أوضح أن الرحلة تستغرق \"نحو 10 دقائق\"، يمكن للركاب بعدها \"مواصلة رحلتهم بالمترو أو الترام أو التاكسي\". ووفق خليج تايمز، ترتبط محطة المطار بمحطة مترو طيران الإمارات على الخط الأحمر، بينما تقع محطة مارينا على مسافة قريبة سيراً من محطة مترو الفردان للصرافة."
+      "وصف جيمس دينهام، الطيار المتوقع أن يقود أولى رحلات التاكسي الجوي التجارية للركاب في دبي، ما ستكون عليه تجربة الرحلة، وفقاً لصحيفة خليج تايمز. ودينهام طيار عسكري سابق يملك نحو 40 عاماً من الخبرة في اختبارات الطيران، وهو واحد من سبعة طيارين اختبار في شركة جوبي للطيران. وقالت بوني سيمي، رئيسة العمليات في جوبي، إنه سيكون أول طيار تجاري للشركة في دبي وسيتولى تدريب من يليه، مضيفةً: \"إذا كنت ستستقل في النهاية إحدى طائراتنا الأولى، فسيكون هو طيارك\".",
+      "ويوم الإثنين 14 ديسمبر، أقلع دينهام من قاعدة الاختبار التابعة لجوبي في المرقب، وسلك مسار المروحيات فوق خور دبي، ثم هبط عند الساعة 9:13 صباحاً على منصة سطح محطة التاكسي الجوي قرب مطار دبي الدولي، التي يسميها أحد تقارير خليج تايمز محطة بنك أبوظبي التجاري. ونحو منتصف النهار، انطلقت الطائرة نحو محطة دبي مارينا المجاورة للجامعة الأمريكية في دبي، من دون أن توضح التقارير ما إذا كان دينهام قد قاد تلك المرحلة، فيما وصفتها هيئة الطرق والمواصلات بأنها أول رحلة تشغيلية تجريبية بطيار بين محطتين معتمدتين للتاكسي الجوي.",
+      "وقال دينهام إن أول ما قد يلاحظه الركاب هو الهدوء، إذ إنهم، خلافاً لكثير من رحلات المروحيات التي يصعد فيها الركاب والمراوح تدور، سيربطون أحزمتهم قبل أن يشغّل المحركات بضغطة زر. وقال: \"إنها هادئة، لا شيء يدور\". وأوضح أنه عندما تطير الطائرة معتمدة على أجنحتها تتباطأ المراوح وينخفض الضجيج، وإن كان الركاب قد يشعرون بالمطبات الهوائية كما في الطائرات العادية، مضيفاً: \"بالكاد تسمع شيئاً سوى صوت الرياح حول قمرة القيادة\".",
+      "وخلال تحليقه يوم الإثنين على ارتفاع نحو 1,500 قدم، تمكّن دينهام من رؤية برج خليفة عبر نوافذ الطائرة الواسعة، وقال إن الركاب \"ستكون لهم نوافذهم الكبيرة الخاصة للنظر إلى الأسفل والاستمتاع بالمدينة\". وشبّه أدوات التحكم بتلك الخاصة بطائرة مسيّرة صغيرة، حيث يتولى حاسوب الطيران ضبط المحركات، واصفاً الطائرة بأنها \"بديهية وبسيطة وسهلة التعلم\". وأفادت خليج تايمز بأن الطائرة مزودة بست وحدات دفع ويمكنها التحليق الثابت بأربع منها."
     ],
     "why_it_matters": [
-      "بالنسبة إلى السكان والزوار، ستنافس الرحلة الجوية مسافة برية تبلغ 32 كم قالت خليج تايمز إنها قد تستغرق ما يصل إلى 45 دقيقة في أوقات الذروة. وأظهرت عمليات التحقق التي أجرتها الصحيفة في 14 ديسمبر أن رحلة أوبر بسيارة كهربائية عادية تكلف بين 125 و185 درهماً، وأوبر بلاك 248 درهماً. وقدّرت الصحيفة كلفة أوبر لوكس، التي لم تكن متاحة حينها، بنحو 320 إلى 380 درهماً استناداً إلى الأسعار المعلنة لأوبر. أما تاكسي الهيئة بالعداد فكان الأرخص، بنحو 104 دراهم من دون رسوم الطرق ووقت الانتظار، أو قرابة 120 درهماً مع سالك، وفق حسابات الصحيفة.",
-      "ولا تزال طريقة احتساب الأجرة غير واضحة؛ إذ تتسع كل طائرة لأربعة ركاب إضافة إلى الطيار، لكن الهيئة لم توضح ما إذا كانت الأجرة ستُحتسب لكل مقعد أو لكل رحلة. وقال أنتوني الخوري، المدير العام لشركة جوبي للطيران في الإمارات، لخليج تايمز في مقابلة منفصلة إن الشركة تتجه إلى التسعير حسب الميل. وتتباين التقديرات السابقة؛ فقد قدّرت شركة سكاي بورتس الكلفة بنحو 734 درهماً (200 دولار)، في حين أوردت خليج تايمز في مايو 2024 أجرة قدرها 350 درهماً للراكب لرحلة من مطار دبي الدولي إلى نخلة جميرا. ولا يمثل أي من هذه الأرقام سعراً رسمياً."
+      "بالنسبة إلى السكان والزوار، تهدف الخدمة إلى تقليص الرحلة البالغة 32 كيلومتراً بين مطار دبي الدولي ودبي مارينا إلى نحو 10 دقائق، مقارنة بما يصل إلى 45 دقيقة براً في أوقات الذروة، بحسب خليج تايمز. وترتبط محطة المطار بمحطة مترو طيران الإمارات على الخط الأحمر، فيما تقع محطة مارينا على مسافة قصيرة سيراً من محطة مترو الفردان للصرافة. ولم يُعلن عن الأسعار بعد.",
+      "كما تكتسب التجربة أهمية في ما يتعلق بكيفية مشاركة التاكسي الجوي لمجال جوي مزدحم. فقد قال معالي مطر الطاير إن الربط مع مطار دبي الدولي يتيح للهيئة اختبار مدى توافق حركة التاكسي الجوي مع الحركة الجوية التجارية حول المطار، فيما قال أنتوني الخوري، المدير العام لشركة جوبي للطيران في الإمارات، إن الطائرة عبرت المجال الجوي للمطار بالتنسيق مع برج مراقبة دبي. وأوضح دينهام أن الطائرة تخضع للترخيص وفق قواعد الطيران المرئي التي تتطلب رؤية كافية، على أن يليه لاحقاً الترخيص للطيران بالأجهزة."
     ],
     "whats_next": [
-      "تقول هيئة الطرق والمواصلات إن الأجرة ستُحدد قرب موعد الإطلاق، الذي تستهدفه الآن \"في وقت لاحق من عام 2027\"، وكانت صحيفة ذا ناشونال قد أفادت سابقاً بأن طائرتين ستعملان في الربع الثاني من 2027. ويُرتقب صدور إعلان رسمي عن الأجرة وتوضيح ما إذا كانت ستُحتسب لكل مقعد أو لكل رحلة أو حسب الميل، وما إذا كانت الدفعة الواحدة عبر أوبر ستشمل رحلتي السيارة عند طرفي الرحلة."
+      "تقول هيئة الطرق والمواصلات إن إطلاق الخدمة التجارية للركاب مستهدف في وقت لاحق من عام 2027، بعد استكمال الترخيص وحصولها على الموافقة النهائية من الهيئة العامة للطيران المدني وإدارة الطيران الفيدرالية الأمريكية. وقال أحمد بهروزيان، الذي وصفته خليج تايمز بأنه رئيس لجنة النقل ذاتي القيادة والتاكسي الجوي في الهيئة، إنه \"من الصعب تحديد الموعد بدقة\"، معرباً عن أمله في أن يكون ذلك العام المقبل. وقالت سيمي إن جوبي تتوقع تسلّم النسخة المخصصة للركاب من الطائرة العام المقبل. وأشار الخوري إلى أن محطة ثالثة فوق مواقف زعبيل في دبي مول أُنجز نحو نصفها، مع خطة لمحطة رابعة في نخلة جميرا. ويترقب المتابعون الإعلان عن الأسعار وتحديد موعد نهائي للإطلاق."
     ],
-    "meta_description": "أجرة التاكسي الجوي في دبي بين المطار ودبي مارينا لم تحدد بعد، وهيئة الطرق والمواصلات تتوقع أسعاراً أعلى في البداية ثم تقترب لاحقاً من كلفة رحلة أوبر.",
+    "meta_description": "طيار التاكسي الجوي في دبي جيمس دينهام يصف رحلة هادئة على ارتفاع 1,500 قدم بإطلالات واسعة، قبل خدمة تجارية تستهدفها هيئة الطرق والمواصلات في 2027.",
     "keywords": [
-      "سعر التاكسي الجوي دبي",
-      "أجرة التاكسي الجوي دبي",
-      "التاكسي الجوي من مطار دبي إلى دبي مارينا",
+      "التاكسي الجوي دبي",
       "موعد إطلاق التاكسي الجوي في دبي",
-      "هيئة الطرق والمواصلات التاكسي الجوي",
-      "جوبي دبي",
-      "حجز التاكسي الجوي عبر أوبر"
+      "جوبي للطيران دبي",
+      "تاكسي جوي من مطار دبي إلى دبي مارينا",
+      "هيئة الطرق والمواصلات التاكسي الجوي 2027",
+      "محطات التاكسي الجوي دبي",
+      "سعر التاكسي الجوي دبي"
     ]
   },
   "social": {
-    "x": "How much will Dubai's 10-minute DXB to Marina air taxi cost? No fare yet, says the RTA. Early trips may be pricey, but officials expect it to eventually cost about the same as an Uber. #Dubai #AirTaxi",
-    "telegram": "🚁 Dubai air taxi fare: no price set yet, the RTA says.\nEarly flights may cost more, but officials expect Uber-level fares eventually.\nThe same DXB to Marina trip by road costs about Dh120 to Dh380 today.",
-    "facebook": "The RTA says it has not yet set a fare for the DXB to Dubai Marina air taxi, with prices to be decided closer to a launch targeted for later in 2027. Its public transport chief says early trips may be on the expensive side but should eventually cost about as much as an Uber ride.",
-    "instagram": "What will Dubai's air taxi cost? 🚁\nNo official fare yet, the RTA says.\nEarly trips may be pricier, then fall to Uber-like levels.\nBooking will be through Uber, with one payment end to end.\nFull story: link in bio\n#Dubai #AirTaxi #DubaiMarina #RTA #UAE",
-    "linkedin": "Dubai's RTA has confirmed it has not yet priced the DXB to Dubai Marina air taxi, with fares to be set closer to a commercial launch targeted for later in 2027. Ahmed Bahrozyan, CEO of the RTA's Public Transport Agency, said early fares may be higher, with prices expected to fall towards Uber levels as the network and fleet grow. Bookings will run through Uber as a single end-to-end payment, while Joby says it is aiming for per-mile pricing. The pricing model will shape whether the service reaches beyond tourists and business travellers.",
-    "whatsapp": "Dubai air taxi fare not set yet, RTA says early trips may cost more. Officials expect prices to eventually match an Uber ride for the DXB to Marina route."
+    "x": "Dubai's first air taxi pilot says passengers will board in silence: \"It's quiet, nothing is spinning.\" Joby says it flies at about 1,500ft and up to 300km/h. Service targeted for later in 2027. #Dubai #AirTaxi",
+    "telegram": "🚁 Dubai air taxi pilot James Denham describes the ride: quiet boarding, wide windows, Burj Khalifa views at about 1,500 feet.\nThe RTA targets commercial service later in 2027, subject to approvals.\nFares are still not set.",
+    "facebook": "What will Dubai's air taxi feel like? Joby pilot James Denham, set to fly the first commercial passengers, says boarding is quiet and passengers get large windows to take in the city. The RTA is targeting commercial service later in 2027.",
+    "instagram": "Your first Dubai air taxi pilot has spoken ✈️\nBoarding is quiet, with no spinning rotors.\nIt flies at about 1,500 feet, up to 300km/h.\nDXB to Dubai Marina in about 10 minutes.\nFull story: link in bio\n#Dubai #AirTaxi #RTA #JobyAviation #UAE",
+    "linkedin": "Dubai's air taxi programme has moved into operational testing, with a piloted flight between two GCAA-certified vertiports and through DXB airspace in coordination with Dubai Tower. Joby Aviation says pilot James Denham will be its first commercial pilot in Dubai and will train those who follow. The RTA targets passenger service later in 2027, subject to certification and final GCAA and FAA approvals. A third vertiport at Dubai Mall is about half built, with a fourth planned on Palm Jumeirah.",
+    "whatsapp": "Dubai air taxi pilot says the ride will be quiet, with wide city views. Service is targeted for later in 2027, cutting DXB to Marina to about 10 minutes."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Skyports chief executive's name 'Duncan Walker' is not in the fact sheet. Removed the name and kept the attributed Skyports estimate of about Dh734 ($200), which the fact sheet confirms is already in our story.; The 14 December 'piloted trial' and 'Joby S4 electric aircraft' are not in the fact sheet. Removed.; Al Tayer's statement that operations had 'entered their final phase of development' is not in the fact sheet. Removed; only his 'approximately 10 minutes… then continue by metro, tram or taxi' quote is supported.; Joby's regulatory steps with the General Civil Aviation Authority and the US Federal Aviation Administration are not in the fact sheet. Removed.; The National's report of a third vertiport in Downtown Dubai and a fourth planned for Palm Jumeirah is not in the fact sheet. Removed.; Key point 2 used the vague 'An RTA official' when the fact sheet names him. It now names Ahmed Bahrozyan, the RTA's public transport chief.; Key point 3 gave road prices without attribution. Added 'by Khaleej Times' calculations'.; Key point 2 said fares 'could be on the expensive side', which overstates his hedged 'a little bit more on the expensive side'. Changed to 'could be higher at first'.; Several passages copied 8 or more consecutive words from the source wording. These include 'likely to be tourists, business travellers and people curious to', 'prices would come down as the network, the number of aircraft and production grow', 'can take up to 45 minutes at peak times', 'An RTA metered taxi is the cheapest road option' and 'is a short walk from Al Fardan Exchange Metro Station'. All rewritten.; The 'Why it matters' first paragraph was overloaded. Metro connection details moved to 'What happened' alongside the Al Tayer quote.; Anthony El-Khoury spelling is kept as in the Khaleej Times source, per the conflict note, and used consistently."
+    "notes": "Dek implies Denham gave the 300km/h top speed; the fact sheet attributes that figure to Bonny Simi. Dek reworded.; Key point 2 calls the aircraft 'electric'. The fact sheet does not say this, so the word was removed.; Mattar Al Tayer's title ('Director General and Chairman of the Board of Executive Directors of the RTA') is not in the fact sheet. It was removed; his quote is still tied to the RTA as the sources give it.; 'Fares have still not been set' was taken from the fact sheet's UNKNOWN section and stated as fact. Softened to 'have not been announced'.; Every What happened paragraph ran to 4 or 5 sentences, against the Voom limit of 2 to 3. All four were restructured.; The Burj Khalifa and seat-belt sentences closely tracked the source paraphrase. They were reworded to avoid near-copying.; Checked and correct: headline (66 characters), meta description (149 characters), 3 key points under 25 words each. Bahrozyan's title is attributed to Khaleej Times, and the ADCB naming conflict and the unclear Marina leg are both flagged. No legal concerns."
   },
   "breaking": false,
   "status": "published"

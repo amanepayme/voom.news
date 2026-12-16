@@ -1,5 +1,345 @@
 [
   {
+    "at": "2026-12-16T02:59:33.868Z",
+    "slug": "nvidia-s-huang-reportedly-admitted-more-affairs-in-closed-hearing",
+    "queries": [
+      "Nvidia headquarters",
+      "Wall Street",
+      "computer chip"
+    ],
+    "found": {
+      "wikimedia": 15,
+      "openverse": 5
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"NVIDIA Headquarters.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T02:59:26.730Z",
+    "slug": "thousands-face-freezing-cold-after-gansu-earthquake-kills-at-least-62",
+    "queries": [
+      "Gansu province",
+      "Gansu mountains snow",
+      "emergency tents"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Canvas Tents.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T02:59:20.521Z",
+    "slug": "uae-new-year-2027-fireworks-al-wathba-plans-70-minute-midnight-show",
+    "queries": [
+      "Burj Khalifa fireworks",
+      "Abu Dhabi skyline",
+      "fireworks"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T02:59:12.771Z",
+    "slug": "sharjah-s-shees-named-among-un-tourism-s-best-villages-of-2026",
+    "queries": [
+      "Shees Sharjah",
+      "Hajar Mountains",
+      "mountain village"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Wadi Shees, Sharjah Emirate.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T02:59:06.312Z",
+    "slug": "botim-says-annualised-uae-transactions-top-dh50bn-eyes-tokenised-loans",
+    "queries": [
+      "smartphone app",
+      "Dubai skyline",
+      "digital banking"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T02:58:59.823Z",
+    "slug": "kuwait-bans-cash-for-online-purchases-and-eight-business-activities",
+    "queries": [
+      "Kuwaiti dinar",
+      "Kuwait City",
+      "card payment"
+    ],
+    "found": {
+      "wikimedia": 5,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose openverse \"Credit card payment, shopping\" (CC0)"
+  },
+  {
+    "at": "2026-12-16T02:58:51.965Z",
+    "slug": "nearly-300-killed-in-haiti-anti-gang-operation-in-carrefour-un-says",
+    "queries": [
+      "Carrefour Haiti",
+      "Port-au-Prince",
+      "UN flag"
+    ],
+    "found": {
+      "wikimedia": 19,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Carrefour, Haiti.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-16T02:58:44.636Z",
+    "slug": "woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice",
+    "queries": [
+      "Woolworths supermarket",
+      "Auckland",
+      "empty supermarket shelves",
+      "empty supermarket"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"2020-03-15 Empty supermarket shelves in Australian supermarket 05.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T02:57:42.370Z",
+    "slug": "woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:56:12.160Z",
+    "slug": "nearly-300-killed-in-haiti-anti-gang-operation-in-carrefour-un-says",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:55:52.259Z",
+    "slug": "emirates-nbd-signs-loanbook-mou-as-adio-teams-up-with-finstreet-on-smes",
+    "queries": [
+      "Emirates NBD",
+      "Dubai skyline",
+      "bank documents"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"بنك الإمارات دبي الوطني، الرياض، الدائري.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T02:54:56.987Z",
+    "slug": "kuwait-bans-cash-for-online-purchases-and-eight-business-activities",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:53:59.103Z",
+    "slug": "botim-says-annualised-uae-transactions-top-dh50bn-eyes-tokenised-loans",
+    "queries": [
+      "Botim",
+      "Abu Dhabi skyline",
+      "mobile payment",
+      "Abu Dhabi"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:53:29.642Z",
+    "slug": "dubai-asking-rents-fall-7-9-while-abu-dhabi-edges-up-heading-into-2027",
+    "queries": [
+      "Jumeirah Village Circle",
+      "Business Bay Dubai",
+      "apartment building",
+      "Jumeirah Village",
+      "Business Bay"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Dxbmetrostation.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T02:52:59.158Z",
+    "slug": "emaar-properties-gets-over-16-83-acceptances-in-emaar-development-bid",
+    "queries": [
+      "Burj Khalifa",
+      "Dubai skyline",
+      "residential towers"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Front view from Burj Khalifa Metro Station.jpg\" (CC0)"
+  },
+  {
+    "at": "2026-12-16T02:51:31.244Z",
+    "slug": "sharjah-s-shees-named-among-un-tourism-s-best-villages-of-2026",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:50:44.298Z",
+    "slug": "abu-dhabi-hosts-dune-part-three-premiere-marking-liwa-s-role-as-arrakis",
+    "queries": [
+      "Yas Mall",
+      "Liwa Desert",
+      "sand dunes"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Tilal Liwa Desert Reclamation.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T02:50:41.657Z",
+    "slug": "uae-backed-cairo-heart-hospital-opens-first-phase-with-free-treatment",
+    "queries": [
+      "Cairo hospital",
+      "Cairo skyline",
+      "operating theatre"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Cairo skyline, Panoramic view, Egypt.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-16T02:49:24.250Z",
+    "slug": "uae-new-year-2027-fireworks-al-wathba-plans-70-minute-midnight-show",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:48:13.940Z",
+    "slug": "thousands-face-freezing-cold-after-gansu-earthquake-kills-at-least-62",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:48:09.230Z",
+    "slug": "nvidia-s-huang-reportedly-admitted-more-affairs-in-closed-hearing",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:45:53.785Z",
+    "slug": "dubai-nol-plus-members-to-get-national-bonds-savings-rewards",
+    "queries": [
+      "Dubai Metro",
+      "Dubai skyline",
+      "metro train"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:45:41.553Z",
+    "slug": "uae-non-oil-trade-nears-dh3-trillion-as-cepa-tally-passes-40",
+    "queries": [
+      "Jebel Ali Port",
+      "Dubai skyline",
+      "cargo containers"
+    ],
+    "found": {
+      "wikimedia": 9,
+      "openverse": 3
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Jebel Ali Port 2 Imresolt.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T02:43:35.420Z",
+    "slug": "israel-strikes-hezbollah-sites-in-bekaa-first-raid-under-eisenkot",
+    "queries": [
+      "Bekaa Valley",
+      "Lebanon",
+      "fighter jet"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [],
+    "previews_ok": 5,
+    "result": "Photo Editor chose none of 5: None of the photos shows Israeli aircraft, the Bekaa Valley or Hezbollah sites; the options are a 1943 crash scene, a map, an apparently artificial formation image and Polish and Bangladeshi MiG-29s, any of which would mislead readers about the forces involved."
+  },
+  {
+    "at": "2026-12-16T02:43:20.414Z",
+    "slug": "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T02:43:10.497Z",
+    "slug": "trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-15T20:07:30.434Z",
     "slug": "saudi-arabia-expected-to-host-2030-g20-summit-sources-say",
     "queries": [
@@ -1763,258 +2103,5 @@
     "errors": [],
     "previews_ok": 0,
     "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-13T19:15:38.500Z",
-    "slug": "abu-dhabi-and-sharjah-to-dip-to-16-c-as-geminids-peak-over-uae-skies",
-    "queries": [
-      "Abu Dhabi Corniche",
-      "Sharjah",
-      "night sky"
-    ],
-    "found": {
-      "wikimedia": 19,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Sharjah city skyline in 2015.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T19:12:50.016Z",
-    "slug": "uae-and-seven-nations-condemn-latest-israeli-airstrike-in-gaza",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-13T16:06:41.836Z",
-    "slug": "uae-confirms-january-1-2027-holiday-for-government-and-private-sector",
-    "queries": [
-      "Dubai New Year fireworks",
-      "Dubai skyline",
-      "calendar"
-    ],
-    "found": {
-      "wikimedia": 19
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Burj Al Arab Fireworks 2020 New Year 01.jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-13T16:06:32.689Z",
-    "slug": "uae-tightens-donation-law-with-new-rules-on-overseas-fundraising",
-    "queries": [
-      "UAE Red Crescent",
-      "Abu Dhabi skyline",
-      "charity donation box"
-    ],
-    "found": {
-      "wikimedia": 17,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"temporary soft sided processing facility\" (CC0)"
-  },
-  {
-    "at": "2026-12-13T16:06:23.759Z",
-    "slug": "iran-s-guards-say-three-tankers-hit-mines-in-strait-of-hormuz",
-    "queries": [
-      "Strait of Hormuz",
-      "Musandam",
-      "oil tanker"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"تابش آفتاب از بین ابرها - panoramio.jpg\" (CC BY 3.0)"
-  },
-  {
-    "at": "2026-12-13T16:06:14.671Z",
-    "slug": "flydubai-and-air-arabia-cancel-saudi-flights-amid-houthi-attacks",
-    "queries": [
-      "flydubai aircraft",
-      "Riyadh airport",
-      "airport departures board"
-    ],
-    "found": {
-      "wikimedia": 15,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Boeing 737-800, flydubai, PRG.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T16:06:05.042Z",
-    "slug": "netanyahu-vows-struggle-against-new-government-after-tel-aviv-violence",
-    "queries": [
-      "Ayalon Highway",
-      "Tel Aviv skyline",
-      "Israeli police"
-    ],
-    "found": {
-      "wikimedia": 21
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Ayalon railway 4.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T16:05:56.204Z",
-    "slug": "serbia-blast-death-toll-rises-to-13-as-three-days-of-mourning-begin",
-    "queries": [
-      "Barič Serbia",
-      "Belgrade",
-      "emergency rescue workers"
-    ],
-    "found": {
-      "wikimedia": 22
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Barič, Ulica, 01.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-13T16:05:48.287Z",
-    "slug": "israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures",
-    "queries": [
-      "Knesset Jerusalem",
-      "Jerusalem",
-      "government meeting table"
-    ],
-    "found": {
-      "wikimedia": 11,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "Photo Editor chose none of 8: None of the photos fits: photo 1 is watermarked and appears to show a US cabinet room, the Menorah close-ups are religious inscriptions that would be used carelessly, the Dome of the Rock and the ruins are religious and archaeological sites unrelated to the inquiry vote, and the Damascus Gate shot shows private individuals and does not depict Israel's cabinet or government."
-  },
-  {
-    "at": "2026-12-13T16:05:38.499Z",
-    "slug": "trump-hosts-g20-leaders-in-miami-as-putin-set-to-join-by-video",
-    "queries": [
-      "Trump Doral Miami",
-      "Miami skyline",
-      "world flags"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"DoralGolfResortNovember2010.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-13T16:05:30.384Z",
-    "slug": "abu-dhabi-police-freeze-19-7m-stolen-from-paris-firm-within-three-hours",
-    "queries": [
-      "Abu Dhabi Police",
-      "Abu Dhabi skyline",
-      "euro banknotes"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"An Abu Dhabi Police vehicle.JPG\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-13T16:05:21.639Z",
-    "slug": "sending-money-from-uae-to-india-could-get-cheaper-fintech-ceo-says",
-    "queries": [
-      "Indian rupee notes",
-      "Dubai currency exchange",
-      "mobile banking app"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Indian 100 and 2000 rupee notes (32190943222).jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-13T16:05:10.746Z",
-    "slug": "abu-dhabi-property-sales-hit-dh12-5bn-in-november-homes-up-51",
-    "queries": [
-      "Hudayriyat Island",
-      "Abu Dhabi skyline",
-      "residential towers"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T16:05:00.903Z",
-    "slug": "kingdom-holding-signs-non-binding-mou-for-17-riyad-bank-stake-from-pif",
-    "queries": [
-      "Kingdom Centre Riyadh",
-      "Riyadh skyline",
-      "Saudi riyal banknotes"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Riyadh North Skyline .jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T16:04:50.526Z",
-    "slug": "vriitya-aravind-s-unbeaten-87-leads-uae-past-italy-in-world-cup-play-off",
-    "queries": [
-      "Kathmandu cricket stadium",
-      "Nepal Kathmandu",
-      "cricket bat"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Tribhuvan University International Cricket Stadium (10549).jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T16:04:42.192Z",
-    "slug": "shah-rukh-khan-meets-overseas-distributors-in-dubai-ahead-of-king",
-    "queries": [
-      "Dubai Mall",
-      "Dubai skyline",
-      "cinema screen"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Water Fountain at The Dubai Mall (Ank Kumar, Infosys) 08.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T16:04:30.780Z",
-    "slug": "hatta-winter-festival-how-to-get-there-from-dubai-by-bus-for-dh25",
-    "queries": [
-      "Hatta Dam",
-      "Hatta mountains",
-      "Dubai bus"
-    ],
-    "found": {
-      "wikimedia": 20
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Picturesque view in Hatta Dam.jpg\" (CC BY-SA 4.0)"
   }
 ]

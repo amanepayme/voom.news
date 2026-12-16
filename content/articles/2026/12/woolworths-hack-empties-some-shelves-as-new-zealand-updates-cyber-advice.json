@@ -1,0 +1,112 @@
+{
+  "id": "dad53e1e8f7f",
+  "slug": "woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice",
+  "image_queries": [
+    "Woolworths supermarket",
+    "Auckland",
+    "empty supermarket shelves"
+  ],
+  "photo_tries": 2,
+  "story_key": "australia-nz-cyberattacks-woolworths",
+  "category": "world",
+  "countries": [
+    "AU",
+    "NZ"
+  ],
+  "published_at": "2026-12-16T02:57:19.296Z",
+  "updated_at": "2026-12-16T02:57:19.296Z",
+  "updates": [],
+  "sources": [],
+  "en": {
+    "headline": "Woolworths hack empties some shelves as New Zealand updates cyber advice",
+    "dek": "Australia's biggest grocery chain said it had lost AU$180 million since the breach, while New Zealand's emergency agency advises keeping at least three days of supplies.",
+    "key_points": [
+      "Shoppers at some Woolworths stores in Australia are facing empty shelves after cyberattacks disrupted logistics and halted online shopping.",
+      "Woolworths told the Australian Securities Exchange it had lost AU$180 million since the breach and expects losses to continue until systems are restored.",
+      "New Zealand's emergency agency advises households to keep at least three days of food, water and cash in case of a major cyberattack."
+    ],
+    "what_happened": [
+      "Shoppers at some stores of Woolworths, Australia's biggest grocery chain, are finding empty shelves a week after cyberattacks that exposed customer data and disrupted the company's logistics, AP reported on 15 December. Fruit, vegetables, milk and meat are the scarcest items, and online shopping has stopped, according to AP.",
+      "On Monday, 14 December, Woolworths told the Australian Securities Exchange (ASX) it had lost AU$180 million (US$116 million) since the breach, and said the losses would keep mounting until online shopping and logistics were running again, according to AP. The company said it had \"made the difficult but necessary decision to shut down a number of systems to protect our customers\", which had caused \"gaps in supply of groceries\". It added that customers should expect \"an inconsistent experience\" over the next few days.",
+      "Australia's ABC reported on 16 December that key Woolworths systems remained offline in the ninth day of the outage, and that the company had not released details of the incident or a recovery timeline, which the broadcaster said is not unusual at this stage. Inghams, Australia's biggest chicken supplier, withdrew its profit outlook on Tuesday and told the ASX it could lose as much as AU$20 million, largely as a result of the Woolworths attack, AP reported. AP also said other large Australian retailers had been breached this month, and that food producers say they are being affected too.",
+      "In New Zealand, the National Emergency Management Agency (NEMA) has updated its advice, urging people to keep supplies for at least three days in case of a major cyberattack, including at least 9 litres of drinking water per person, long-lasting food that needs no cooking and some cash, according to reports citing RNZ and the New Zealand Herald. The Guardian described it as the government's first-ever advisory on cyber threats, while NEMA was reported as saying it has always offered cyber guidance and updated it as public interest grew. The Guardian also reported that New Zealand's central bank urged people to open a second account with a different bank in case a cyberattack knocks banks offline."
+    ],
+    "why_it_matters": [
+      "The disruption shows how a cyberattack on a single company can reach something as basic as food on supermarket shelves, with losses flowing on to suppliers such as Inghams. Government MP Matt Thistlethwaite told the Australian Broadcasting Corporation that companies should rethink the amount of customer information they gather, asking: \"Is there a need to have someone's date of birth, for a retail outlet?\"",
+      "New Zealand's advice asks households to prepare for digital services, banking and even sewerage systems failing. NEMA suggests keeping smaller notes and coins at home, printing key contacts and medical details, charging power banks and keeping a battery-powered radio. According to RNZ, the update comes after a week in which retailers, government agencies and media outlets were hit by prominent attacks, and the country's National Cyber Security Centre is reported to be handling one AI-driven attack a day."
+    ],
+    "whats_next": [
+      "Woolworths has given no timeline for restoring online shopping and logistics, and has not released details of the incident, including who was responsible or what data was taken. Watch for further ASX updates on losses, any statements from Australian cyber security authorities, and whether more retailers or suppliers report disruption in the coming days."
+    ],
+    "meta_description": "Woolworths cyberattack leaves gaps on Australian shelves and AU$180m in losses, as New Zealand urges three days of food, water and cash for cyber outages.",
+    "keywords": [
+      "Woolworths cyberattack",
+      "Woolworths hack",
+      "Woolworths empty shelves",
+      "Australia supermarket cyber attack",
+      "New Zealand cyber attack advice",
+      "NEMA cyber preparedness",
+      "Inghams Woolworths losses"
+    ]
+  },
+  "ar": {
+    "headline": "هجوم سيبراني على وولورثس يُفرغ رفوفاً ونيوزيلندا تحدّث إرشاداتها",
+    "dek": "أعلنت أكبر سلسلة بقالة في أستراليا خسارة 180 مليون دولار أسترالي منذ الاختراق، فيما توصي وكالة الطوارئ النيوزيلندية بتخزين مؤن تكفي ثلاثة أيام على الأقل.",
+    "key_points": [
+      "يواجه المتسوقون رفوفاً فارغة في بعض متاجر وولورثس بأستراليا بعد هجمات سيبرانية عطّلت الخدمات اللوجستية وأوقفت التسوق الإلكتروني.",
+      "أبلغت وولورثس بورصة الأوراق المالية الأسترالية بخسارة 180 مليون دولار أسترالي منذ الاختراق، متوقعةً استمرار الخسائر حتى استعادة أنظمتها.",
+      "توصي وكالة الطوارئ النيوزيلندية الأسر بتخزين طعام وماء ونقود تكفي ثلاثة أيام على الأقل تحسباً لهجوم سيبراني كبير."
+    ],
+    "what_happened": [
+      "يجد المتسوقون في بعض متاجر وولورثس، أكبر سلسلة بقالة في أستراليا، رفوفاً فارغة بعد أسبوع من هجمات سيبرانية كشفت بيانات العملاء وعطّلت الخدمات اللوجستية للشركة، وفق ما أفادت وكالة أسوشيتد برس في 15 ديسمبر. وذكرت الوكالة أن الفواكه والخضراوات والحليب واللحوم هي الأكثر نقصاً، وأن التسوق الإلكتروني توقف.",
+      "وأبلغت وولورثس بورصة الأوراق المالية الأسترالية يوم الاثنين 14 ديسمبر بأنها خسرت 180 مليون دولار أسترالي (116 مليون دولار أمريكي) منذ الاختراق، مؤكدةً أن الخسائر ستتواصل إلى أن يعود التسوق الإلكتروني والعمليات اللوجستية إلى العمل، بحسب أسوشيتد برس. وقالت الشركة إنها \"اتخذت القرار الصعب لكن الضروري بإيقاف عدد من الأنظمة لحماية عملائنا\"، ما أدى إلى \"فجوات في إمدادات البقالة\"، مضيفةً أن على العملاء توقّع \"تجربة غير منتظمة\" خلال الأيام القليلة المقبلة.",
+      "وأفادت هيئة الإذاعة الأسترالية (ABC) في 16 ديسمبر بأن أنظمة رئيسية لدى وولورثس ظلت خارج الخدمة في اليوم التاسع من الانقطاع، وأن الشركة لم تكشف تفاصيل الحادث أو جدولاً زمنياً للتعافي، وهو أمر قالت الهيئة إنه ليس غريباً في هذه المرحلة. وذكرت أسوشيتد برس أن شركة إنغامز، أكبر مورّد للدجاج في أستراليا، سحبت توقعات أرباحها يوم الثلاثاء وأبلغت البورصة بأنها قد تخسر ما يصل إلى 20 مليون دولار أسترالي، ويعود ذلك أساساً إلى الهجوم على وولورثس. كما أشارت الوكالة إلى أن متاجر تجزئة أسترالية كبرى أخرى تعرضت لاختراقات هذا الشهر، وأن منتجي الأغذية يقولون إنهم يتأثرون أيضاً.",
+      "وفي نيوزيلندا، حدّثت الوكالة الوطنية لإدارة الطوارئ (NEMA) إرشاداتها، داعيةً السكان إلى الاحتفاظ بمؤن تكفي ثلاثة أيام على الأقل تحسباً لهجوم سيبراني كبير، تشمل 9 لترات على الأقل من مياه الشرب للفرد، وأطعمة طويلة الصلاحية لا تحتاج إلى طهي، وبعض النقود، وفق تقارير نقلت عن إذاعة RNZ وصحيفة نيوزيلند هيرالد. ووصفت صحيفة الغارديان ذلك بأنه أول تحذير حكومي على الإطلاق بشأن التهديدات السيبرانية، في حين نُقل عن الوكالة قولها إنها قدّمت دائماً إرشادات سيبرانية وحدّثتها مع تزايد اهتمام الجمهور. وأفادت الغارديان أيضاً بأن البنك المركزي النيوزيلندي حثّ السكان على فتح حساب ثانٍ لدى بنك مختلف تحسباً لتعطّل البنوك جراء هجوم سيبراني."
+    ],
+    "why_it_matters": [
+      "يكشف هذا الاضطراب كيف يمكن لهجوم سيبراني على شركة واحدة أن يطال أمراً أساسياً كالغذاء على رفوف المتاجر، مع امتداد الخسائر إلى موردين مثل إنغامز. وقال النائب الحكومي مات ثيسلثويت لهيئة الإذاعة الأسترالية إن على الشركات إعادة النظر في حجم بيانات العملاء التي تجمعها، متسائلاً: \"هل هناك حاجة لمعرفة تاريخ ميلاد الشخص بالنسبة لمتجر تجزئة؟\"",
+      "وتطلب إرشادات نيوزيلندا من الأسر الاستعداد لتعطّل الخدمات الرقمية والمصرفية وحتى أنظمة الصرف الصحي. وتقترح الوكالة الاحتفاظ بأوراق نقدية صغيرة وعملات معدنية في المنزل، وطباعة جهات الاتصال المهمة والبيانات الطبية، وشحن بطاريات الطاقة المحمولة، واقتناء جهاز راديو يعمل بالبطاريات. وبحسب إذاعة RNZ، يأتي التحديث بعد أسبوع تعرّضت فيه متاجر تجزئة وجهات حكومية ووسائل إعلام لهجمات بارزة، فيما يُفاد بأن المركز الوطني للأمن السيبراني في البلاد يتعامل مع هجوم واحد مدعوم بالذكاء الاصطناعي يومياً."
+    ],
+    "whats_next": [
+      "لم تحدد وولورثس موعداً لاستعادة التسوق الإلكتروني والعمليات اللوجستية، ولم تكشف تفاصيل الحادث، بما في ذلك الجهة المسؤولة أو البيانات التي سُرقت. ويُنتظر صدور تحديثات جديدة للبورصة الأسترالية بشأن الخسائر، وأي بيانات من سلطات الأمن السيبراني الأسترالية، ومعرفة ما إذا كانت متاجر تجزئة أو موردون آخرون سيعلنون عن اضطرابات في الأيام المقبلة."
+    ],
+    "meta_description": "هجوم سيبراني على وولورثس يُفرغ رفوف متاجر في أستراليا ويكبّدها 180 مليون دولار أسترالي، ونيوزيلندا توصي بتخزين طعام وماء ونقود لثلاثة أيام تحسباً للهجمات.",
+    "keywords": [
+      "هجوم سيبراني وولورثس",
+      "اختراق وولورثس",
+      "رفوف فارغة أستراليا",
+      "هجوم إلكتروني سوبرماركت أستراليا",
+      "نيوزيلندا تحذير هجوم سيبراني",
+      "الاستعداد للهجمات السيبرانية",
+      "خسائر إنغامز وولورثس"
+    ]
+  },
+  "social": {
+    "x": "",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "whatsapp": ""
+  },
+  "factcheck": {
+    "score": 8,
+    "notes": "Headline 'empties Woolworths shelves' implies all stores are empty; the fact sheet says shelves are emptying only 'in some stores'. 'Urges stockpiling' characterises NEMA's advice more strongly than the sources do.; Key point 3 was 26 words, over the 25-word limit.; Meta description was empty; it must be 140 to 155 characters.; Keywords array was empty; 5 to 8 are required.; 'Fresh produce' paraphrases the AP subheading, which names fruit and vegetables. Changed to the sourced wording.; What happened para 1 copied 9 consecutive source words ('cyberattacks on the company exposed customer data and disrupted'). Rewritten.; What happened para 2 copied 10+ consecutive words ('losses would continue until its e-commerce and logistics operations are'). Rewritten and attributed to AP.; What happened para 3 copied 13 consecutive words on the Inghams loss ('expected to lose up to AU$20 million, mostly because of the Woolworths attack'). Rewritten.; 'Without naming them in the available extract' leaks an internal sourcing note into published copy. Removed.; Why it matters: 'treats a cyber outage like a natural disaster' is editorial interpretation not in the fact sheet. Removed.; 'Days without card payments' is not stated in the sources. Replaced with the sourced failures of digital services, banking and sewerage.; Why it matters copied long strings ('businesses should reconsider how much customer data they collect'; 'a week of high-profile attacks on retailers, government agencies and media outlets'). Rewritten.; NEMA advice is sourced only via secondary aggregators. Added attribution to reports citing RNZ and the New Zealand Herald.; National Cyber Security Centre figure was stated as fact. Now attributed as reported.; Residual risk: all facts come from search-result extracts, not full articles. Key figures (AU$180m, AU$20m, quotes) should be checked against the full AP and ABC texts before publishing."
+  },
+  "breaking": false,
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice.jpg",
+    "thumb": "/images/2026/12/woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice-thumb.jpg",
+    "kind": "illustrative",
+    "alt": "A long row of empty supermarket shelves along an aisle in an Australian store",
+    "alt_ar": "صف طويل من الرفوف الفارغة على امتداد ممر في متجر أسترالي",
+    "caption": "Illustrative image: Empty shelves in an Australian supermarket in March 2020, during the coronavirus pandemic.",
+    "caption_ar": "صورة تعبيرية: رفوف فارغة في متجر أسترالي في مارس 2020 خلال جائحة فيروس كورونا.",
+    "credit": "Maksym Kozlenko / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_05.jpg",
+    "provider": "wikimedia"
+  }
+}

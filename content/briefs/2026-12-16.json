@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-16",
+  "created_at": "2026-12-16T02:58:43.017Z",
+  "en": {
+    "title": "Voom Morning Brief: Wednesday 16 December",
+    "intro": "The UAE wakes to fair skies, cooler nights and fresh figures showing non-oil trade nearing Dh3 trillion. Across the Gulf, Kuwait tightens cash rules while abroad, a deadly strike on Kyiv and a Chinese earthquake dominate.",
+    "items": [
+      {
+        "slug": "uae-non-oil-trade-nears-dh3-trillion-as-cepa-tally-passes-40",
+        "line": "UAE non-oil exports hit a record Dh706 billion in the first nine months of 2026, with over 40 Cepas concluded."
+      },
+      {
+        "slug": "dubai-asking-rents-fall-7-9-while-abu-dhabi-edges-up-heading-into-2027",
+        "line": "Bayut data shows Dubai asking rents down 7.9% and Abu Dhabi edging up, as the Central Bank lifts its base rate to 4.15%."
+      },
+      {
+        "slug": "kuwait-bans-cash-for-online-purchases-and-eight-business-activities",
+        "line": "Kuwait bans cash for online purchases and eight business activities, capping cash elsewhere at KD10 to KD200 per transaction."
+      },
+      {
+        "slug": "emaar-properties-gets-over-16-83-acceptances-in-emaar-development-bid",
+        "line": "Emaar Properties will own over 97% of Emaar Development after settlement on December 22, paving the way for delisting."
+      },
+      {
+        "slug": "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
+        "line": "A Russian missile strike killed seven people in Kyiv and injured at least 12, including four children."
+      },
+      {
+        "slug": "thousands-face-freezing-cold-after-gansu-earthquake-kills-at-least-62",
+        "line": "An earthquake in China's Gansu killed at least 62 and displaced over 7,000 people facing lows near minus 15°C."
+      },
+      {
+        "slug": "nearly-300-killed-in-haiti-anti-gang-operation-in-carrefour-un-says",
+        "line": "The UN says nearly 300 people were killed in a Haiti anti-gang operation and called for an investigation."
+      },
+      {
+        "slug": "uae-new-year-2027-fireworks-al-wathba-plans-70-minute-midnight-show",
+        "line": "Al Wathba plans a 70-minute New Year show, with free Burj Khalifa viewing areas and ticketed events from Dh35."
+      },
+      {
+        "slug": "wrestlemania-43-confirmed-for-riyadh-on-10-and-11-april-2027",
+        "line": "WrestleMania 43 will be held in Riyadh on 10 and 11 April 2027, its first staging outside North America."
+      },
+      {
+        "slug": "uae-weather-fair-skies-on-wednesday-lows-of-10-c-in-al-wathba",
+        "line": "Expect fair skies on Wednesday, lows of 10°C in Al Wathba and possible mist overnight into Thursday."
+      }
+    ]
+  },
+  "ar": {
+    "title": "موجز فووم الصباحي: الأربعاء 16 ديسمبر",
+    "intro": "تستيقظ الإمارات على أجواء صحوة وليالٍ أبرد، وأرقام جديدة تظهر اقتراب التجارة غير النفطية من 3 تريليونات درهم. وخليجياً تشدد الكويت قواعد الدفع النقدي، بينما يتصدر المشهد العالمي هجوم دامٍ على كييف وزلزال في الصين.",
+    "items": [
+      {
+        "slug": "uae-non-oil-trade-nears-dh3-trillion-as-cepa-tally-passes-40",
+        "line": "بلغت الصادرات الإماراتية غير النفطية مستوى قياسياً عند 706 مليارات درهم في تسعة أشهر، مع إبرام أكثر من 40 اتفاقية شراكة شاملة."
+      },
+      {
+        "slug": "dubai-asking-rents-fall-7-9-while-abu-dhabi-edges-up-heading-into-2027",
+        "line": "تظهر بيانات بيوت تراجع الإيجارات المطلوبة في دبي 7.9% وارتفاعاً طفيفاً في أبوظبي، مع رفع المصرف المركزي سعر الأساس إلى 4.15%."
+      },
+      {
+        "slug": "kuwait-bans-cash-for-online-purchases-and-eight-business-activities",
+        "line": "الكويت تحظر الدفع نقداً للمشتريات الإلكترونية وثمانية أنشطة تجارية، وتحدد سقفاً نقدياً بين 10 و200 دينار للمعاملة في القطاعات الأخرى."
+      },
+      {
+        "slug": "emaar-properties-gets-over-16-83-acceptances-in-emaar-development-bid",
+        "line": "ستمتلك إعمار العقارية أكثر من 97% من إعمار للتطوير بعد التسوية في 22 ديسمبر، تمهيداً لشطب السهم من الإدراج."
+      },
+      {
+        "slug": "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
+        "line": "أودت ضربة صاروخية روسية بحياة سبعة أشخاص في كييف وأصابت 12 على الأقل بينهم أربعة أطفال."
+      },
+      {
+        "slug": "thousands-face-freezing-cold-after-gansu-earthquake-kills-at-least-62",
+        "line": "زلزال في مقاطعة قانسو الصينية يقتل 62 شخصاً على الأقل ويشرد أكثر من 7 آلاف وسط برد قد يبلغ 15 تحت الصفر."
+      },
+      {
+        "slug": "nearly-300-killed-in-haiti-anti-gang-operation-in-carrefour-un-says",
+        "line": "الأمم المتحدة تقول إن نحو 300 شخص قتلوا في عملية ضد العصابات في هايتي، وتدعو إلى التحقيق."
+      },
+      {
+        "slug": "uae-new-year-2027-fireworks-al-wathba-plans-70-minute-midnight-show",
+        "line": "الوثبة تعد عرض ألعاب نارية لمدة 70 دقيقة ليلة رأس السنة، مع مناطق مشاهدة مجانية قرب برج خليفة."
+      },
+      {
+        "slug": "wrestlemania-43-confirmed-for-riyadh-on-10-and-11-april-2027",
+        "line": "تأكيد إقامة رسلمانيا 43 في الرياض يومي 10 و11 أبريل 2027، لأول مرة خارج أمريكا الشمالية."
+      },
+      {
+        "slug": "uae-weather-fair-skies-on-wednesday-lows-of-10-c-in-al-wathba",
+        "line": "طقس صحو الأربعاء مع صغرى 10 درجات في الوثبة واحتمال تكون الضباب ليلاً وصباح الخميس."
+      }
+    ]
+  }
+}
