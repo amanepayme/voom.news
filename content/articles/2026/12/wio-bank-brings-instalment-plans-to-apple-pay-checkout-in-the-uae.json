@@ -1,0 +1,132 @@
+{
+  "id": "455935a82ba4",
+  "slug": "wio-bank-brings-instalment-plans-to-apple-pay-checkout-in-the-uae",
+  "image": {
+    "file": "/images/2026/12/wio-bank-brings-instalment-plans-to-apple-pay-checkout-in-the-uae.jpg",
+    "thumb": "/images/2026/12/wio-bank-brings-instalment-plans-to-apple-pay-checkout-in-the-uae-thumb.jpg",
+    "kind": "illustrative",
+    "alt": "A customer holds a smartphone over a card reader to pay for a coffee at a shop counter",
+    "alt_ar": "زبون يقرّب هاتفه الذكي من جهاز قراءة البطاقات لدفع ثمن قهوة عند منضدة متجر",
+    "caption": "Illustrative image: A customer pays for coffee with Apple Pay on a smartphone at a card reader.",
+    "caption_ar": "صورة تعبيرية: زبون يدفع ثمن قهوة عبر خدمة Apple Pay باستخدام هاتفه الذكي على جهاز قراءة البطاقات.",
+    "credit": "Mybloodtypeiscoffee / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Apple-payment-square.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Apple Pay",
+    "Dubai skyline",
+    "credit card"
+  ],
+  "photo_tries": 1,
+  "story_key": "wio-bank-apple-pay-instalments",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-16T08:58:03.607Z",
+  "updated_at": "2026-12-16T08:58:03.607Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Fintech News Middle East",
+      "url": "https://fintechnews.ae/35903/digital-banking/wio-bank-apple-pay-instalments-uae/"
+    },
+    {
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/wio-bank-adds-instalment-payments-to-apple-pay-checkout-in-the-uae"
+    },
+    {
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/wio-bank-adds-apple-pay-instalments-to-wio-personal-credit-card"
+    },
+    {
+      "name": "The Core: Apple TLDR",
+      "url": "https://thecorenews.substack.com/p/the-core-apple-tldr-dec-11"
+    },
+    {
+      "name": "Wio Bank",
+      "url": "https://wio.io/personal-credit"
+    }
+  ],
+  "en": {
+    "headline": "Wio Bank brings instalment plans to Apple Pay checkout in the UAE",
+    "dek": "The digital bank says it is the first in the UAE to offer instalment plans at Apple Pay checkout, though reports differ on whether all plans are interest-free.",
+    "key_points": [
+      "Eligible Wio Personal credit card holders can now split Apple Pay purchases into instalments before payment completes, according to Fintech News Middle East.",
+      "The feature works wherever Apple Pay is accepted, in shops and online, with plans then tracked in the Wio Bank app.",
+      "Wio Bank says no other UAE bank offered this before, a claim no independent source has yet confirmed."
+    ],
+    "what_happened": [
+      "Wio Bank, which The Paypers describes as a UAE-based digital bank, has added instalment payments to the Apple Pay checkout for holders of its Wio Personal credit card. Fintech News Middle East reported this on 16 December 2026, citing Economy Middle East. According to Fintech News, the bank said no other bank in the country had offered the option before.",
+      "Eligible cardholders can use the feature from 14 December 2026 anywhere Apple Pay is accepted, according to The Paypers, which said it covers both physical stores and online purchases. Voom has not been able to confirm the launch date independently, and other coverage suggests the feature may have been reported before that date.",
+      "To use it, a cardholder saves an eligible Wio Personal card in Apple Wallet and pays with it through Apple Pay, Fintech News said. The available plans then appear and can be selected before the payment goes through. Each plan and its upcoming payments are shown afterwards in the Wio Bank app.",
+      "Wio Bank sets and manages each plan, decides who qualifies and handles servicing, according to Fintech News. The Paypers said the integration brings Wio's existing instalment plans directly into the Apple Pay checkout flow, rather than creating a new product."
+    ],
+    "why_it_matters": [
+      "For UAE residents who already hold a Wio Personal credit card, the change means they can choose to spread a purchase over several payments at the moment they pay. Prateek Vahie, Chief Commercial Officer of Wio Bank, said the plans carry no interest or fees and need no extra steps, as paraphrased by Fintech News, and The Paypers also described them as interest-free.",
+      "However, the terms are not consistent across sources. Apple-focused newsletter The Core said users can choose three or six monthly payments, or plans of up to 48 months with interest, and Wio's own product page lists instalment terms of 3 to 48 months. Until Wio clarifies, cardholders may want to confirm the rate and any fees for a specific plan before choosing it. Fintech News also said Apple does not store purchase data linked to the user when a Wio plan is used, in line with how it handles all Apple Pay transactions."
+    ],
+    "whats_next": [
+      "Details still to be clarified include the interest rate on longer plans, any minimum or maximum purchase amount in Dh, which cardholders qualify, and whether Apple Watch and in-app purchases are covered. Also worth watching is whether Wio extends the feature to other cards or wallets, and whether other UAE banks introduce similar checkout instalments, which would test the bank's claim to be first in the UAE."
+    ],
+    "meta_description": "Wio Bank adds Apple Pay instalments for Wio Personal credit card holders in the UAE, splitting purchases at checkout. Reports differ on interest.",
+    "keywords": [
+      "Wio Bank Apple Pay instalments",
+      "Wio Personal credit card",
+      "Apple Pay instalments UAE",
+      "buy now pay later UAE",
+      "Wio Bank",
+      "interest-free instalments UAE",
+      "Apple Pay UAE"
+    ]
+  },
+  "ar": {
+    "headline": "«ويو بنك» يتيح التقسيط عند الدفع عبر Apple Pay في الإمارات",
+    "dek": "يقول البنك الرقمي إنه الأول في الإمارات الذي يوفر خطط التقسيط عند الدفع عبر Apple Pay، فيما تتباين التقارير حول ما إذا كانت جميع الخطط بلا فوائد.",
+    "key_points": [
+      "بات بإمكان حاملي بطاقة «ويو برسونال» الائتمانية المؤهلين تقسيط مشترياتهم عبر Apple Pay قبل إتمام الدفع، بحسب موقع «فنتك نيوز ميدل إيست».",
+      "تعمل الخدمة في المتاجر وعبر الإنترنت أينما يُقبل Apple Pay، مع متابعة الخطط لاحقاً عبر تطبيق «ويو بنك».",
+      "يقول «ويو بنك» إن أي بنك إماراتي لم يقدّم هذه الخدمة من قبل، وهو ما لم يؤكده أي مصدر مستقل حتى الآن."
+    ],
+    "what_happened": [
+      "أضاف «ويو بنك»، الذي يصفه موقع «ذا بايبرز» بأنه بنك رقمي مقره الإمارات، خاصية الدفع بالتقسيط إلى خطوة الدفع عبر Apple Pay لحاملي بطاقته الائتمانية «ويو برسونال». وأورد موقع «فنتك نيوز ميدل إيست» النبأ في 16 ديسمبر 2026 نقلاً عن «إيكونومي ميدل إيست»، مشيراً إلى أن البنك أكد عدم تقديم أي بنك آخر في الدولة لهذا الخيار سابقاً.",
+      "وبحسب «ذا بايبرز»، يمكن لحاملي البطاقات المؤهلين استخدام الخدمة اعتباراً من 14 ديسمبر 2026 في أي مكان يُقبل فيه Apple Pay، سواء في المتاجر الفعلية أو عند الشراء عبر الإنترنت. ولم يتسنَّ لـ«ڤووم» التحقق بشكل مستقل من تاريخ الإطلاق، إذ تشير تغطيات أخرى إلى احتمال الإعلان عن الخدمة قبل ذلك التاريخ.",
+      "ولاستخدام الخدمة، يحفظ حامل البطاقة بطاقة «ويو برسونال» مؤهلة في محفظة Apple Wallet ويدفع بها عبر Apple Pay، وفق «فنتك نيوز»، لتظهر له الخطط المتاحة ويختار منها قبل إتمام العملية. وتُعرض لاحقاً كل خطة ودفعاتها القادمة في تطبيق «ويو بنك».",
+      "ووفقاً لـ«فنتك نيوز»، يتولى «ويو بنك» تحديد كل خطة وإدارتها وتقرير أهلية العملاء وتقديم خدمات المتابعة. فيما ذكر «ذا بايبرز» أن هذا الربط يُدخل خطط التقسيط القائمة لدى «ويو» مباشرة في مسار الدفع عبر Apple Pay، دون استحداث منتج جديد."
+    ],
+    "why_it_matters": [
+      "بالنسبة للمقيمين في الإمارات ممن يحملون بطاقة «ويو برسونال» الائتمانية، يعني هذا التغيير إمكانية توزيع قيمة المشتريات على عدة دفعات لحظة الدفع. وقال براتيك فاهي، الرئيس التنفيذي التجاري في «ويو بنك»، إن الخطط بلا فوائد أو رسوم ولا تتطلب خطوات إضافية، بحسب ما نقلته «فنتك نيوز» بتصرف، كما وصفها «ذا بايبرز» بأنها بلا فوائد.",
+      "غير أن الشروط لا تبدو متطابقة بين المصادر؛ إذ ذكرت النشرة المتخصصة بشؤون Apple «ذا كور» أن المستخدمين يمكنهم اختيار ثلاث أو ست دفعات شهرية، أو خطط تصل إلى 48 شهراً بفوائد، فيما تُدرج صفحة المنتج الخاصة بـ«ويو» مدد تقسيط تتراوح بين 3 و48 شهراً. وإلى حين توضيح «ويو» للأمر، قد يرغب حاملو البطاقات في التحقق من نسبة الفائدة وأي رسوم على الخطة المحددة قبل اختيارها. وأفادت «فنتك نيوز» كذلك بأن Apple لا تحتفظ ببيانات المشتريات المرتبطة بالمستخدم عند استخدام خطة «ويو»، على غرار تعاملها مع جميع معاملات Apple Pay."
+    ],
+    "whats_next": [
+      "لا تزال تفاصيل عدة بحاجة إلى توضيح، من بينها نسبة الفائدة على الخطط الأطول، والحد الأدنى أو الأقصى لقيمة المشتريات بالدرهم، والفئات المؤهلة من حاملي البطاقات، ومدى شمول الخدمة لساعة Apple Watch والمشتريات داخل التطبيقات. كما يُترقب ما إذا كان «ويو» سيوسّع الخدمة لتشمل بطاقات أو محافظ أخرى، وما إذا كانت بنوك إماراتية أخرى ستطرح خدمات تقسيط مماثلة عند الدفع، وهو ما سيختبر تأكيد البنك بأنه الأول في الإمارات."
+    ],
+    "meta_description": "«ويو بنك» يتيح تقسيط المشتريات عبر Apple Pay لحاملي بطاقة «ويو برسونال» الائتمانية في الإمارات عند الدفع، وسط تباين التقارير حول الفوائد ومدد التقسيط.",
+    "keywords": [
+      "ويو بنك أبل باي تقسيط",
+      "تقسيط أبل باي الإمارات",
+      "بطاقة ويو برسونال الائتمانية",
+      "اشتر الآن وادفع لاحقا الإمارات",
+      "ويو بنك",
+      "تقسيط بدون فوائد الإمارات",
+      "أبل باي الإمارات"
+    ]
+  },
+  "social": {
+    "x": "Wio Personal credit card holders in the UAE can now split Apple Pay purchases into instalments at checkout. Wio Bank says it is the first UAE bank to offer this. Plans run 3 to 48 months; longer ones may carry interest. #UAE #Fintech",
+    "telegram": "💳 Wio Bank adds instalment plans to Apple Pay checkout for Wio Personal credit card holders.\nWorks in shops and online wherever Apple Pay is accepted.\nBank says it is a UAE first; reports differ on interest for longer plans.",
+    "facebook": "Wio Personal credit card holders in the UAE can now choose to pay in instalments right at the Apple Pay checkout, in stores and online. Wio Bank says no other UAE bank offered this before, though that claim has not been independently confirmed. Short plans are described as interest-free, but some reports say longer plans of up to 48 months carry interest.",
+    "instagram": "Pay now or split it? Wio cardholders can now decide at checkout.\nWio Personal credit card holders can split Apple Pay purchases into instalments.\nIt works in shops and online wherever Apple Pay is accepted.\nPlans run 3 to 48 months; longer ones may carry interest.\nFull story: link in bio\n#UAE #Dubai #ApplePay #Fintech #WioBank",
+    "linkedin": "Wio Bank has integrated its existing instalment plans directly into the Apple Pay checkout for Wio Personal credit card holders in the UAE, according to Fintech News Middle East and The Paypers. The bank sets the plans, decides eligibility and services them itself, and says it is the first UAE bank to offer the option at checkout. Reports differ on pricing: short plans are described as interest-free, while longer plans of up to 48 months reportedly carry interest. The move brings bank-run instalments into direct competition with checkout-based buy now, pay later options.",
+    "whatsapp": "Wio Bank lets UAE credit card holders split Apple Pay purchases into instalments at checkout.\nWhy it matters: you can choose to pay over months at the till, but check the interest on longer plans."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Meta description was empty; the format requires 140 to 155 characters including the main keyword.; Headline 'for UAE credit card holders' could be read as covering all UAE credit cards; the feature is limited to eligible Wio Personal cardholders.; Why it matters: 'instead of converting it afterwards' is not in the fact sheet. No source describes how the existing plans were used before, so the phrase was removed.; Why it matters: 'spread a purchase over several months' was changed to 'several payments', the wording supported by Fintech News; monthly terms come only from The Core and Wio's page.; What happened: 'some coverage of the feature appeared earlier in December' states an inference as fact. The year of The Core's 11 December issue is not shown, so this was softened and attributed as uncertain.; Why it matters: 'check the rate and any fees ... in the Wio app' assumes the app displays rates before selection, which the fact sheet does not say. The sentence was reworded without that assumption.; Key point 1 omitted that only eligible cardholders qualify; 'eligible' was added."
+  },
+  "breaking": false,
+  "status": "published"
+}

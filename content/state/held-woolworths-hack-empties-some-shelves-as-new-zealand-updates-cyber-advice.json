@@ -1,0 +1,138 @@
+{
+  "id": "dad53e1e8f7f",
+  "slug": "woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice",
+  "image_queries": [
+    "Woolworths supermarket",
+    "Auckland",
+    "empty supermarket shelves"
+  ],
+  "photo_tries": 2,
+  "story_key": "australia-nz-cyberattacks-woolworths",
+  "category": "world",
+  "countries": [
+    "AU",
+    "NZ"
+  ],
+  "published_at": "2026-12-16T02:57:19.296Z",
+  "updated_at": "2026-12-16T08:58:08.864Z",
+  "updates": [
+    {
+      "at": "2026-12-16T08:58:08.864Z",
+      "note": "Woolworths has now told the ASX that online shopping will not return until 2027, reports say 14 million customer records were exposed, and Albanese has called a leaders' meeting on the attacks."
+    }
+  ],
+  "sources": [
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+    },
+    {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+    }
+  ],
+  "en": {
+    "headline": "Woolworths says online shopping will not return until 2027 after hack",
+    "dek": "The Australian retailer reportedly had a database of 14 million customer records exposed, as Prime Minister Anthony Albanese calls state and federal leaders together on a wave of cyberattacks.",
+    "key_points": [
+      "Woolworths told the Australian Securities Exchange that its online shopping services will not return until 2027, according to The Guardian.",
+      "France 24 reported that the breach exposed a Woolworths database holding 14 million customer records.",
+      "Prime Minister Anthony Albanese has called a virtual meeting of state and federal leaders next week to discuss the breaches."
+    ],
+    "what_happened": [
+      "Woolworths said on Wednesday, 16 December, that its online shopping services would not come back until the new year, France 24 reported. The Guardian said the announcement was made in a statement to the Australian Securities Exchange (ASX), and that the services would stay offline until 2027. None of the reports gives a month or date for their return.",
+      "In the ASX statement, Woolworths suggested customers use DoorDash in the meantime, according to The Guardian. France 24 reported that the breach, which it said took place in early December, exposed a company database containing 14 million customer records. The Guardian referred to two cyber-attacks on the retailer, while France 24 described a single attack.",
+      "The hack has disrupted supplies of fresh produce in the run-up to the holiday season, France 24 said. The Nationals want the Woolworths chief executive called before an inquiry to explain why regional producers are paying for what the party called the chain's \"stuff-ups\", The Guardian reported.",
+      "Albanese has called a virtual meeting of state and federal leaders for next week to discuss the breaches, Al Jazeera reported, adding that Australia is investigating the wave of attacks and that the prime minister is urging safeguards on artificial intelligence. Dozens of Australian organisations have had cyber-security incidents in recent weeks, according to the BBC, and The Guardian said those targeted include Bunnings and several government agencies."
+    ],
+    "why_it_matters": [
+      "With online ordering offline until 2027, Woolworths customers who shop through its websites will need alternatives over the holiday period, and the company has pointed them to DoorDash, according to The Guardian. The reported exposure of 14 million customer records, the disruption to fresh produce supplies and the Nationals' complaints about costs to regional producers show the effects reaching beyond online shoppers.",
+      "The BBC said dozens of Australian organisations have had cyber-security incidents in recent weeks, and Albanese's meeting takes the issue to state and federal governments. The sources have not said who is responsible, and no link between the incidents has been confirmed."
+    ],
+    "whats_next": [
+      "Albanese's virtual meeting with state and federal leaders is due next week, though no exact date or agenda has been published. Watch for further Woolworths filings to the ASX on a restoration date and any updated loss figure. Also watch for details of what data the 14 million records contained, whether the Woolworths chief executive is called before an inquiry as the Nationals want, and what AI safeguards the prime minister proposes. Who carried out the attacks, and whether the Woolworths, Bunnings and government incidents are linked, has not been disclosed."
+    ],
+    "meta_description": "Woolworths says online shopping will not return until 2027 after a hack reportedly exposed 14 million records; Albanese calls leaders to discuss breaches.",
+    "keywords": [
+      "Woolworths cyberattack",
+      "Woolworths online shopping 2027",
+      "Woolworths data breach 14 million",
+      "Australia cyberattacks",
+      "Albanese cyber meeting",
+      "Bunnings cyberattack",
+      "Woolworths hack"
+    ]
+  },
+  "ar": {
+    "headline": "هجوم سيبراني على وولورثس يُفرغ رفوفاً ونيوزيلندا تحدّث إرشاداتها",
+    "dek": "أعلنت أكبر سلسلة بقالة في أستراليا خسارة 180 مليون دولار أسترالي منذ الاختراق، فيما توصي وكالة الطوارئ النيوزيلندية بتخزين مؤن تكفي ثلاثة أيام على الأقل.",
+    "key_points": [
+      "يواجه المتسوقون رفوفاً فارغة في بعض متاجر وولورثس بأستراليا بعد هجمات سيبرانية عطّلت الخدمات اللوجستية وأوقفت التسوق الإلكتروني.",
+      "أبلغت وولورثس بورصة الأوراق المالية الأسترالية بخسارة 180 مليون دولار أسترالي منذ الاختراق، متوقعةً استمرار الخسائر حتى استعادة أنظمتها.",
+      "توصي وكالة الطوارئ النيوزيلندية الأسر بتخزين طعام وماء ونقود تكفي ثلاثة أيام على الأقل تحسباً لهجوم سيبراني كبير."
+    ],
+    "what_happened": [
+      "يجد المتسوقون في بعض متاجر وولورثس، أكبر سلسلة بقالة في أستراليا، رفوفاً فارغة بعد أسبوع من هجمات سيبرانية كشفت بيانات العملاء وعطّلت الخدمات اللوجستية للشركة، وفق ما أفادت وكالة أسوشيتد برس في 15 ديسمبر. وذكرت الوكالة أن الفواكه والخضراوات والحليب واللحوم هي الأكثر نقصاً، وأن التسوق الإلكتروني توقف.",
+      "وأبلغت وولورثس بورصة الأوراق المالية الأسترالية يوم الاثنين 14 ديسمبر بأنها خسرت 180 مليون دولار أسترالي (116 مليون دولار أمريكي) منذ الاختراق، مؤكدةً أن الخسائر ستتواصل إلى أن يعود التسوق الإلكتروني والعمليات اللوجستية إلى العمل، بحسب أسوشيتد برس. وقالت الشركة إنها \"اتخذت القرار الصعب لكن الضروري بإيقاف عدد من الأنظمة لحماية عملائنا\"، ما أدى إلى \"فجوات في إمدادات البقالة\"، مضيفةً أن على العملاء توقّع \"تجربة غير منتظمة\" خلال الأيام القليلة المقبلة.",
+      "وأفادت هيئة الإذاعة الأسترالية (ABC) في 16 ديسمبر بأن أنظمة رئيسية لدى وولورثس ظلت خارج الخدمة في اليوم التاسع من الانقطاع، وأن الشركة لم تكشف تفاصيل الحادث أو جدولاً زمنياً للتعافي، وهو أمر قالت الهيئة إنه ليس غريباً في هذه المرحلة. وذكرت أسوشيتد برس أن شركة إنغامز، أكبر مورّد للدجاج في أستراليا، سحبت توقعات أرباحها يوم الثلاثاء وأبلغت البورصة بأنها قد تخسر ما يصل إلى 20 مليون دولار أسترالي، ويعود ذلك أساساً إلى الهجوم على وولورثس. كما أشارت الوكالة إلى أن متاجر تجزئة أسترالية كبرى أخرى تعرضت لاختراقات هذا الشهر، وأن منتجي الأغذية يقولون إنهم يتأثرون أيضاً.",
+      "وفي نيوزيلندا، حدّثت الوكالة الوطنية لإدارة الطوارئ (NEMA) إرشاداتها، داعيةً السكان إلى الاحتفاظ بمؤن تكفي ثلاثة أيام على الأقل تحسباً لهجوم سيبراني كبير، تشمل 9 لترات على الأقل من مياه الشرب للفرد، وأطعمة طويلة الصلاحية لا تحتاج إلى طهي، وبعض النقود، وفق تقارير نقلت عن إذاعة RNZ وصحيفة نيوزيلند هيرالد. ووصفت صحيفة الغارديان ذلك بأنه أول تحذير حكومي على الإطلاق بشأن التهديدات السيبرانية، في حين نُقل عن الوكالة قولها إنها قدّمت دائماً إرشادات سيبرانية وحدّثتها مع تزايد اهتمام الجمهور. وأفادت الغارديان أيضاً بأن البنك المركزي النيوزيلندي حثّ السكان على فتح حساب ثانٍ لدى بنك مختلف تحسباً لتعطّل البنوك جراء هجوم سيبراني."
+    ],
+    "why_it_matters": [
+      "يكشف هذا الاضطراب كيف يمكن لهجوم سيبراني على شركة واحدة أن يطال أمراً أساسياً كالغذاء على رفوف المتاجر، مع امتداد الخسائر إلى موردين مثل إنغامز. وقال النائب الحكومي مات ثيسلثويت لهيئة الإذاعة الأسترالية إن على الشركات إعادة النظر في حجم بيانات العملاء التي تجمعها، متسائلاً: \"هل هناك حاجة لمعرفة تاريخ ميلاد الشخص بالنسبة لمتجر تجزئة؟\"",
+      "وتطلب إرشادات نيوزيلندا من الأسر الاستعداد لتعطّل الخدمات الرقمية والمصرفية وحتى أنظمة الصرف الصحي. وتقترح الوكالة الاحتفاظ بأوراق نقدية صغيرة وعملات معدنية في المنزل، وطباعة جهات الاتصال المهمة والبيانات الطبية، وشحن بطاريات الطاقة المحمولة، واقتناء جهاز راديو يعمل بالبطاريات. وبحسب إذاعة RNZ، يأتي التحديث بعد أسبوع تعرّضت فيه متاجر تجزئة وجهات حكومية ووسائل إعلام لهجمات بارزة، فيما يُفاد بأن المركز الوطني للأمن السيبراني في البلاد يتعامل مع هجوم واحد مدعوم بالذكاء الاصطناعي يومياً."
+    ],
+    "whats_next": [
+      "لم تحدد وولورثس موعداً لاستعادة التسوق الإلكتروني والعمليات اللوجستية، ولم تكشف تفاصيل الحادث، بما في ذلك الجهة المسؤولة أو البيانات التي سُرقت. ويُنتظر صدور تحديثات جديدة للبورصة الأسترالية بشأن الخسائر، وأي بيانات من سلطات الأمن السيبراني الأسترالية، ومعرفة ما إذا كانت متاجر تجزئة أو موردون آخرون سيعلنون عن اضطرابات في الأيام المقبلة."
+    ],
+    "meta_description": "هجوم سيبراني على وولورثس يُفرغ رفوف متاجر في أستراليا ويكبّدها 180 مليون دولار أسترالي، ونيوزيلندا توصي بتخزين طعام وماء ونقود لثلاثة أيام تحسباً للهجمات.",
+    "keywords": [
+      "هجوم سيبراني وولورثس",
+      "اختراق وولورثس",
+      "رفوف فارغة أستراليا",
+      "هجوم إلكتروني سوبرماركت أستراليا",
+      "نيوزيلندا تحذير هجوم سيبراني",
+      "الاستعداد للهجمات السيبرانية",
+      "خسائر إنغامز وولورثس"
+    ]
+  },
+  "social": {
+    "x": "Woolworths says online shopping won't return until 2027 after a cyberattack reportedly exposed 14 million customer records. PM Albanese calls state and federal leaders together next week. #Woolworths #CyberSecurity",
+    "telegram": "🛒 Woolworths online shopping will stay offline until 2027, the retailer told the ASX.\nA database of 14 million customer records was exposed, France 24 reports.\nAlbanese calls a leaders' meeting on the wave of attacks.",
+    "facebook": "Australia's biggest grocery chain, Woolworths, says its online shopping will not return until 2027 after a cyberattack that reportedly exposed 14 million customer records. Prime Minister Anthony Albanese has called state and federal leaders to a virtual meeting next week as dozens of organisations report cyber incidents.",
+    "instagram": "Woolworths online shopping is down until 2027.\n🔒 A database of 14 million customer records was exposed, reports say.\n🥦 Fresh produce supplies disrupted ahead of the holidays.\n🏛️ PM Albanese calls leaders together on the attack wave.\nFull story: link in bio\n#Woolworths #Australia #CyberSecurity #DataBreach #WorldNews",
+    "linkedin": "Woolworths has told the ASX that its online shopping services will not return until 2027 after a cyberattack that reportedly exposed 14 million customer records. The outage has disrupted fresh produce supply, and the Nationals want the chief executive to explain the impact on regional producers. With dozens of Australian organisations, including Bunnings and government agencies, reporting incidents, Prime Minister Anthony Albanese is convening state and federal leaders next week. The episode is a case study in operational resilience and supply-chain exposure to cyber risk.",
+    "whatsapp": "Woolworths online shopping offline until 2027 after hack exposing 14 million records. Australia's PM is calling leaders together as cyberattacks hit dozens of organisations."
+  },
+  "factcheck": {
+    "score": 7,
+    "notes": "Sourcing caveat: every fact comes from search summaries, not the articles. None of the five pages was read, and the fact sheet says the 14 million figure and the 2027 timeline must be checked against Woolworths' 16 December ASX filing before publication. The score stays below 8 until that check is done.; 'Australia's biggest grocery chain' (dek and Why it matters) is not in the fact sheet; removed.; 'Woolworths had earlier told the ASX, on 14 December, that it had lost AU$180 million since the breach' adds facts the fact sheet does not support. The fact sheet only says our last version reported AU$180m in losses as of 14 December. It does not say this came from an ASX statement or that the losses ran 'since the breach'. Removed; Whats next now mentions watching for an updated loss figure.; 'millions of customers who rely on home delivery' is an invented claim; removed.; 'signals that governments are treating the attacks as a coordinated challenge' is editorial speculation; replaced with neutral wording that notes no link between the incidents has been confirmed.; 'hardware chain' describing Bunnings and 'delivery platform' describing DoorDash are not in the fact sheet; trimmed.; 'have reported cyber-security incidents' changed to 'have had', matching the BBC summary.; Whats next said 'parliamentary inquiry ... as the Nationals have demanded'. The Nationals only asked for the CEO to be called before an inquiry, and whether an inquiry is planned is unknown; reworded.; Meta description adjusted to say the records were 'reportedly' exposed, keeping the length within 140 to 155 characters."
+  },
+  "breaking": false,
+  "status": "held",
+  "image": {
+    "file": "/images/2026/12/woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice.jpg",
+    "thumb": "/images/2026/12/woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice-thumb.jpg",
+    "kind": "illustrative",
+    "alt": "A long row of empty supermarket shelves along an aisle in an Australian store",
+    "alt_ar": "صف طويل من الرفوف الفارغة على امتداد ممر في متجر أسترالي",
+    "caption": "Illustrative image: Empty shelves in an Australian supermarket in March 2020, during the coronavirus pandemic.",
+    "caption_ar": "صورة تعبيرية: رفوف فارغة في متجر أسترالي في مارس 2020 خلال جائحة فيروس كورونا.",
+    "credit": "Maksym Kozlenko / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_05.jpg",
+    "provider": "wikimedia"
+  }
+}

@@ -1,5 +1,34 @@
 [
   {
+    "started_at": "2026-12-16T08:50:21.211Z",
+    "edition": "update",
+    "wire_items": 314,
+    "published": [
+      "uae-stays-in-global-top-five-capital-exporters-for-second-year",
+      "uk-inflation-holds-at-3-6-in-november-as-fuel-prices-fall",
+      "abu-dhabi-to-add-6-850-branded-homes-as-sales-value-jumps-316",
+      "wio-bank-brings-instalment-plans-to-apple-pay-checkout-in-the-uae",
+      "saudi-worker-housing-firm-mnzil-raises-61-4m-in-series-b-reports-say",
+      "emirates-islamic-and-dubai-land-department-sign-cash-management-deal",
+      "abu-dhabi-factory-to-make-lipitor-and-celebrex-locally-under-viatris-deal",
+      "uae-leaders-congratulate-bahrain-s-king-hamad-on-national-day",
+      "new-york-s-the-carlyle-hotel-to-open-in-dubai-s-difc-in-2029",
+      "gaza-documentary-naza-and-four-arab-directed-films-make-oscars-shortlists"
+    ],
+    "updated": [
+      "uae-weather-fair-skies-on-wednesday-lows-of-10-c-in-al-wathba",
+      "houthis-claim-six-attacks-on-saudi-targets-including-riyadh-jeddah-port",
+      "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull"
+    ],
+    "held": [
+      {
+        "story": "woolworths-online-shopping-down-until-2027",
+        "reason": "fact-check score 7: Sourcing caveat: every fact comes from search summaries, not the articles. None of the five pages was read, and the fact sheet says the 14 million figure and the 2027 timeline must be checked against Woolworths' 16 December ASX filing before publication. The score stays below 8 until that check is done.; 'Australia's biggest grocery chain' (dek and Why it matters) is not in the fact sheet; removed.; 'Woolworths had earlier told the ASX, on 14 December, that it had lost AU$180 million since the breach' adds facts the fact sheet does not support. The fact sheet only says our last version reported AU$180m in losses as of 14 December. It does not say this came from an ASX statement or that the losses ran 'since the breach'. Removed; Whats next now mentions watching for an updated loss figure.; 'millions of customers who rely on home delivery' is an invented claim; removed.; 'signals that governments are treating the attacks as a coordinated challenge' is editorial speculation; replaced with neutral wording that notes no link between the incidents has been confirmed.; 'hardware chain' describing Bunnings and 'delivery platform' describing DoorDash are not in the fact sheet; trimmed.; 'have reported cyber-security incidents' changed to 'have had', matching the BBC summary.; Whats next said 'parliamentary inquiry ... as the Nationals have demanded'. The Nationals only asked for the CEO to be called before an inquiry, and whether an inquiry is planned is unknown; reworded.; Meta description adjusted to say the records were 'reportedly' exposed, keeping the length within 140 to 155 characters."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-16T06:06:30.679Z",
     "edition": "update",
     "wire_items": 290,

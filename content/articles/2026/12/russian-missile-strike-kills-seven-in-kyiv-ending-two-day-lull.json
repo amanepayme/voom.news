@@ -10,14 +10,38 @@
     "RU"
   ],
   "published_at": "2026-12-16T02:43:01.375Z",
-  "updated_at": "2026-12-16T06:13:11.638Z",
+  "updated_at": "2026-12-16T08:56:48.296Z",
   "updates": [
     {
       "at": "2026-12-16T06:13:11.638Z",
       "note": "Updated with the UAE's joint role in mediating the 1,000-prisoner exchange, GCC and UAE statements, the planned Christmas truce, a hospital death within the Kyiv toll and the official who reported the Dnipro death."
+    },
+    {
+      "at": "2026-12-16T08:56:48.296Z",
+      "note": "Updated with Zelensky's full reaction to the Kyiv strike, US envoys' plans to oversee the swap in Belarus, deaths in Kirovograd, Trump's G20 remarks and confirmed holiday ceasefire details."
     }
   ],
   "sources": [
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap-3016655"
+    },
+    {
+      "name": "ABC News (AP)",
+      "url": "https://abcnews.com/Business/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138884239"
+    },
+    {
+      "name": "WAFB (AP)",
+      "url": "https://www.wafb.com/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-trump-presses-him-make-deal/"
+    },
+    {
+      "name": "WPBF (AP)",
+      "url": "https://www.wpbf.com/article/zelenskyy-warns-welcoming-russia-trump-presses-deal/74686831"
+    },
+    {
+      "name": "Stuff",
+      "url": "https://www.stuff.co.nz/world-news/361070602/zelenskyy-warns-against-welcoming-russia-back-trump-presses-him-make-deal"
+    },
     {
       "name": "NBC News",
       "url": "https://nbcnews.com/world/ukraine/russian-missile-attack-kills-seven-kyiv-zelenskyy-says-moscow-hurting-rcna614830"
@@ -29,103 +53,83 @@
     {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/15/uae-and-us-mediation-secures-release-of-1000-prisoners-in-russia-ukraine-swap/"
-    },
-    {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war"
-    },
-    {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange"
-    },
-    {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/"
-    },
-    {
-      "name": "WAM",
-      "url": "https://www.wam.ae/en/article/17kt8n1-gcc-secretary-general-hails-successful-uae-us"
-    },
-    {
-      "name": "MENAFN / Khaleej Times",
-      "url": "https://menafn.com/1112121133/UAE-US-Mediation-Leads-To-1000-Prisoner-Exchange-Between-Russia-And-Ukraine"
     }
   ],
   "en": {
-    "headline": "Kyiv strike kills seven as UAE-US-mediated swap frees 1,000 prisoners",
-    "dek": "Russia and Ukraine each freed 500 prisoners in the first stage of the war's largest exchange, while Kyiv's mayor said the strike cut heating in two districts.",
+    "headline": "Zelensky says Russia trying to block peace after Kyiv strike kills seven",
+    "dek": "US envoys Steve Witkoff and Jared Kushner said they would travel to Belarus on Wednesday to oversee a prisoner exchange that began there on Tuesday, AFP reported.",
     "key_points": [
-      "A Russian missile strike on Kyiv on Tuesday evening killed seven people, according to Mayor Vitali Klitschko.",
-      "A UAE-US-mediated exchange freed 500 prisoners from each side, the first stage of the war's largest swap, according to The National.",
-      "GCC Secretary-General Jasem Mohamed Albudaiwi praised the joint UAE-US mediation, WAM reported, and the two sides have agreed a Christmas truce."
+      "A Russian ballistic missile barrage on Kyiv on Tuesday night killed at least seven people and cut heating in two districts, officials said.",
+      "Ukrainian President Volodymyr Zelensky said Russia was trying to stop peace coming closer, as US envoys headed to oversee a prisoner swap.",
+      "Russia and Ukraine each handed over 500 prisoners of war in Belarus on Tuesday, Russia's Defence Ministry said."
     ],
     "what_happened": [
-      "Russia attacked Kyiv with missiles on the evening of Tuesday 15 December, killing seven people, including one who died in hospital, according to Kyiv Mayor Vitali Klitschko, as reported by NBC News. Klitschko's updated toll put the number injured at 12, AFP reported via Gulf News, while NBC News said 10 were injured, four of them children. An Al Jazeera summary gave a higher death toll, which Voom News has not been able to verify against official figures.",
-      "Klitschko wrote on Telegram that explosions were ringing out across the city and that the capital was \"the target of ballistic missile attacks\". He reported damage to essential infrastructure and heating cuts in two districts, Gulf News said. In a separate strike on Dnipro, one person was killed, according to regional governor Oleksandr Ganja, Gulf News reported.",
-      "The attack came as Russia and Ukraine each freed 500 prisoners, 1,000 in total, in an exchange jointly mediated by the UAE and the US, according to The National and Khaleej Times. Russia's Defence Ministry said both countries mediated, The Japan Times reported, although the newspaper itself described the deal as US-brokered. Al Jazeera said the swap took place in Belarus and was the first stage of an exchange expected to free 3,404 prisoners over two days.",
-      "President Volodymyr Zelensky said Russia's actions showed it was doing everything to hurt moves towards peace, NBC News reported. The UAE Ministry of Foreign Affairs thanked Russia and Ukraine for cooperating with the mediation, according to Khaleej Times."
+      "A Russian ballistic missile barrage on Kyiv on Tuesday night, 15 December, killed at least seven people, Mayor Vitali Klitschko said, according to AFP. Reports of the number injured differ: AFP put it at 12, NBC News earlier reported 10 including four children, and a Kyiv Independent headline said 20 including four children. Klitschko reported \"damage to essential infrastructure\" and heating cuts in two districts as temperatures fell below zero, AFP said.",
+      "Ukrainian President Volodymyr Zelensky said on social media that Russia was launching ballistic missiles \"at a time when American representatives Steve Witkoff and Jared Kushner are heading toward our borders to support a prisoner exchange\". He added that \"the Russians are trying to do everything they can to ensure that peace does NOT come closer,\" AFP reported. Separately, authorities said two people were killed in an attack on the central Kirovograd region, and the regional governor said one person was killed in Dnipro.",
+      "The exchange began in Belarus on Tuesday, with each side handing over 500 prisoners of war, according to Russia's Defence Ministry, and Zelensky said it included Ukrainian personnel held in Russian detention since 2022. US envoys Witkoff and Kushner said they would travel to Belarus on Wednesday to oversee the swap, and Kushner told CNN they hoped to secure the release of 3,400 prisoners in total, AFP reported. US President Donald Trump said on Saturday that his call with Russian President Vladimir Putin had finalised an exchange of 1,702 people from each side, according to AP, a total of 3,404.",
+      "Ukraine's prisoner-of-war coordination centre called the agreed exchanges the \"largest ever\", AFP reported. AFP's account gives the US envoys the oversight role and does not mention the UAE, while earlier reports described the swap as jointly mediated by the UAE and the US, and a Gulf Today headline said the GCC Secretary-General praised the successful UAE-US mediation. At the G20 summit in Miami on Tuesday, Trump said he believed Zelensky did not want a peace deal and should hold elections, AFP reported."
     ],
     "why_it_matters": [
-      "The exchange is the 28th the UAE has mediated since the conflict began, bringing the number of prisoners freed through UAE-US mediation to 9,537, according to The National and Khaleej Times. The same outlets said the UAE has also hosted three rounds of trilateral Russia-Ukraine-US talks in Abu Dhabi. GCC Secretary-General Jasem Mohamed Albudaiwi said the exchange reflected the \"prominent international role\" of the UAE and the US and restated GCC support for a peaceful solution, WAM reported from Riyadh on 16 December.",
-      "For Kyiv residents, the strike brought damage to essential infrastructure and heating cuts in two districts in the middle of winter, according to Klitschko. NBC News said Russia has attacked Kyiv and other Ukrainian cities almost constantly since September."
+      "The strike comes as US-led peace efforts remain deadlocked over several issues, including territory, according to AFP. Zelensky also said the US has deliberately delayed deliveries of Patriot and NASAMS interceptors for several months; no US response to that claim appears in the reporting. On Sunday 13 December, two days before the strike, he had warned partners against welcoming Russia back onto the international stage \"while it is trying to cause a blackout in Ukraine during the freezing winter\", AP reported.",
+      "For Kyiv residents, the attack meant heating cuts in sub-zero temperatures after months of repeated strikes on the city's energy infrastructure and its bridges over the Dnipro River, AFP said. For the Gulf, a Gulf Today headline linked the exchange to UAE-US mediation praised by the GCC Secretary-General, although AFP's latest account does not mention a UAE role."
     ],
     "whats_next": [
-      "The remaining prisoners in the two-day exchange are due to be freed, though the date of the second stage has not been confirmed. Russia and Ukraine have agreed a coming Christmas truce, The Japan Times reported, but its exact dates are not known and the two sides remain far apart on key issues, including territory. Watch for any updated casualty figures from Kyiv officials, any Russian statement on the strike, details of the missiles used and how long the heating cuts will last."
+      "Zelensky was due in Paris on Wednesday 16 December to discuss a European-backed air defence project, AFP reported. Watch for confirmation that Witkoff and Kushner reached Belarus, the timing of the remaining prisoner releases, and the Christmas and New Year ceasefire that both sides confirmed on Monday. That ceasefire covers both the Catholic and Orthodox Christmas dates, though exact days have not been given. Officials have not said how long Kyiv's heating cuts will last, and no Russian statement on the strike has been reported."
     ],
-    "meta_description": "Russian missile strike on Kyiv kills seven, mayor says, as a UAE-US-mediated prisoner exchange frees 1,000 in the first stage of the war's largest swap.",
+    "meta_description": "Zelensky says Russia is trying to stop peace after a Kyiv strike killed seven people, as US envoys head to Belarus to oversee a prisoner swap.",
     "keywords": [
-      "Kyiv missile attack",
-      "UAE prisoner exchange Russia Ukraine",
+      "Kyiv strike",
+      "Zelensky peace",
+      "Russia Ukraine prisoner swap",
       "UAE mediation Ukraine",
-      "Russia Ukraine war",
-      "Ukraine prisoner swap",
-      "Christmas truce Ukraine",
+      "Witkoff Kushner Belarus",
+      "Christmas ceasefire Ukraine",
       "Ukraine news today"
     ]
   },
   "ar": {
-    "headline": "مقتل 7 بقصف على كييف وتبادل بوساطة إماراتية أمريكية يحرر 1000 أسير",
-    "dek": "أفرجت روسيا وأوكرانيا عن 500 أسير لكل منهما في المرحلة الأولى من أكبر عملية تبادل منذ بدء الحرب، فيما أعلن عمدة كييف انقطاع التدفئة عن حيين جراء القصف.",
+    "headline": "زيلينسكي: روسيا تسعى لعرقلة السلام بعد ضربة على كييف أودت بسبعة",
+    "dek": "أعلن المبعوثان الأمريكيان ستيف ويتكوف وجاريد كوشنر أنهما سيتوجهان إلى بيلاروس يوم الأربعاء للإشراف على تبادل أسرى بدأ هناك يوم الثلاثاء، بحسب وكالة فرانس برس.",
     "key_points": [
-      "أودى قصف صاروخي روسي على كييف مساء الثلاثاء بحياة 7 أشخاص، بحسب عمدة المدينة فيتالي كليتشكو.",
-      "حررت عملية تبادل بوساطة إماراتية أمريكية 500 أسير من كل جانب، في المرحلة الأولى من أكبر تبادل منذ بدء الحرب، وفق صحيفة ذا ناشونال.",
-      "أشاد الأمين العام لمجلس التعاون جاسم محمد البديوي بالوساطة الإماراتية الأمريكية المشتركة، بحسب وام، فيما اتفق الطرفان على هدنة لعيد الميلاد."
+      "أسفر وابل من الصواريخ الباليستية الروسية على كييف ليل الثلاثاء عن مقتل 7 أشخاص على الأقل وانقطاع التدفئة في حيّين، وفق مسؤولين.",
+      "قال الرئيس الأوكراني فولوديمير زيلينسكي إن روسيا تحاول منع اقتراب السلام، فيما يتوجه مبعوثان أمريكيان للإشراف على تبادل أسرى.",
+      "سلّمت كل من روسيا وأوكرانيا 500 أسير حرب في بيلاروس يوم الثلاثاء، بحسب وزارة الدفاع الروسية."
     ],
     "what_happened": [
-      "شنت روسيا هجوماً صاروخياً على كييف مساء الثلاثاء 15 ديسمبر، ما أسفر عن مقتل 7 أشخاص، بينهم شخص فارق الحياة في المستشفى، بحسب عمدة كييف فيتالي كليتشكو، وفق ما نقلته شبكة إن بي سي نيوز. وذكرت وكالة فرانس برس، عبر صحيفة غلف نيوز، أن الحصيلة المحدثة التي أعلنها كليتشكو تضمنت 12 مصاباً، في حين أفادت إن بي سي نيوز بإصابة 10 أشخاص، بينهم 4 أطفال. وأورد ملخص لقناة الجزيرة حصيلة وفيات أعلى، لم تتمكن فووم نيوز من التحقق منها بمقارنتها بالأرقام الرسمية.",
-      "وكتب كليتشكو على تطبيق تيليغرام أن دوي الانفجارات يتردد في أنحاء المدينة، وأن العاصمة \"هدف لهجمات بصواريخ باليستية\". وأشار إلى أضرار لحقت بالبنية التحتية الحيوية وانقطاع التدفئة عن حيين، بحسب غلف نيوز. وفي ضربة منفصلة على مدينة دنيبرو، قُتل شخص واحد، وفق حاكم المنطقة أولكسندر غانجا، كما نقلت غلف نيوز.",
-      "وتزامن الهجوم مع إفراج كل من روسيا وأوكرانيا عن 500 أسير، أي 1000 أسير إجمالاً، في عملية تبادل جرت بوساطة مشتركة بين دولة الإمارات والولايات المتحدة، بحسب صحيفتي ذا ناشونال وخليج تايمز. وذكرت صحيفة ذا جابان تايمز أن وزارة الدفاع الروسية أكدت وساطة البلدين، رغم أن الصحيفة نفسها وصفت الاتفاق بأنه تم برعاية أمريكية. وأفادت الجزيرة بأن التبادل جرى في بيلاروس، وأنه يمثل المرحلة الأولى من عملية يُتوقع أن تشمل الإفراج عن 3404 أسرى على مدى يومين.",
-      "وقال الرئيس الأوكراني فولوديمير زيلينسكي إن تصرفات روسيا تُظهر أنها تبذل كل ما في وسعها لعرقلة المساعي نحو السلام، وفق إن بي سي نيوز. من جهتها، شكرت وزارة الخارجية الإماراتية روسيا وأوكرانيا على تعاونهما مع جهود الوساطة، بحسب خليج تايمز."
+      "قُتل 7 أشخاص على الأقل جراء وابل من الصواريخ الباليستية الروسية استهدف كييف ليل الثلاثاء 15 ديسمبر، وفق ما أعلنه رئيس بلدية المدينة فيتالي كليتشكو، بحسب وكالة فرانس برس. وتباينت التقارير بشأن عدد المصابين؛ إذ ذكرت فرانس برس أنهم 12، فيما أفادت شبكة إن بي سي نيوز في وقت سابق بإصابة 10 بينهم 4 أطفال، وأشار عنوان في صحيفة كييف إندبندنت إلى 20 مصاباً بينهم 4 أطفال. وتحدث كليتشكو عن \"أضرار في البنية التحتية الحيوية\" وانقطاع التدفئة في حيّين مع انخفاض درجات الحرارة إلى ما دون الصفر، وفق فرانس برس.",
+      "وقال الرئيس الأوكراني فولوديمير زيلينسكي عبر وسائل التواصل الاجتماعي إن روسيا تطلق صواريخ باليستية \"في وقت يتوجه فيه الممثلان الأمريكيان ستيف ويتكوف وجاريد كوشنر نحو حدودنا لدعم عملية تبادل الأسرى\"، مضيفاً أن \"الروس يحاولون فعل كل ما بوسعهم لضمان ألا يقترب السلام\"، بحسب فرانس برس. وفي سياق منفصل، أعلنت السلطات مقتل شخصين في هجوم على منطقة كيروفوغراد وسط البلاد، فيما أعلن حاكم المنطقة مقتل شخص في دنيبرو.",
+      "وبدأت عملية التبادل في بيلاروس يوم الثلاثاء، إذ سلّم كل طرف 500 أسير حرب، وفق وزارة الدفاع الروسية، وقال زيلينسكي إنها شملت عسكريين أوكرانيين محتجزين لدى روسيا منذ عام 2022. وأعلن المبعوثان ويتكوف وكوشنر أنهما سيتوجهان إلى بيلاروس يوم الأربعاء للإشراف على التبادل، وقال كوشنر لشبكة سي إن إن إنهما يأملان في تأمين الإفراج عن 3400 أسير إجمالاً، بحسب فرانس برس. وكان الرئيس الأمريكي دونالد ترامب قد قال يوم السبت إن اتصاله بالرئيس الروسي فلاديمير بوتين أفضى إلى إتمام اتفاق لتبادل 1702 شخص من كل جانب، أي ما مجموعه 3404، وفق وكالة أسوشيتد برس.",
+      "ووصف مركز تنسيق شؤون أسرى الحرب في أوكرانيا عمليات التبادل المتفق عليها بأنها \"الأكبر على الإطلاق\"، بحسب فرانس برس. وتنسب رواية فرانس برس دور الإشراف إلى المبعوثين الأمريكيين ولا تذكر دولة الإمارات، في حين وصفت تقارير سابقة عملية التبادل بأنها جرت بوساطة مشتركة بين الإمارات والولايات المتحدة، وأشار عنوان في صحيفة غلف توداي إلى إشادة الأمين العام لمجلس التعاون لدول الخليج العربية بنجاح الوساطة الإماراتية الأمريكية. وفي قمة مجموعة العشرين في ميامي يوم الثلاثاء، قال ترامب إنه يعتقد أن زيلينسكي لا يريد اتفاق سلام وعليه إجراء انتخابات، وفق فرانس برس."
     ],
     "why_it_matters": [
-      "تُعد هذه العملية الوساطة الـ28 التي تنجزها دولة الإمارات منذ اندلاع النزاع، ليرتفع عدد الأسرى المفرج عنهم عبر الوساطة الإماراتية الأمريكية إلى 9537 أسيراً، وفق ذا ناشونال وخليج تايمز. وأشارت الصحيفتان إلى أن الإمارات استضافت أيضاً 3 جولات من المحادثات الثلاثية بين روسيا وأوكرانيا والولايات المتحدة في أبوظبي. وقال معالي جاسم محمد البديوي، الأمين العام لمجلس التعاون لدول الخليج العربية، إن التبادل يعكس \"الدور الدولي البارز\" للإمارات والولايات المتحدة، مجدداً دعم المجلس للحل السلمي، بحسب ما نقلته وكالة أنباء الإمارات (وام) من الرياض في 16 ديسمبر.",
-      "وبالنسبة لسكان كييف، خلّف القصف أضراراً في البنية التحتية الحيوية وانقطاعاً للتدفئة عن حيين في ذروة الشتاء، بحسب كليتشكو. وذكرت إن بي سي نيوز أن روسيا تهاجم كييف ومدناً أوكرانية أخرى بشكل شبه متواصل منذ سبتمبر."
+      "تأتي الضربة في وقت لا تزال فيه جهود السلام التي تقودها الولايات المتحدة متعثرة بسبب عدة قضايا من بينها الأراضي، بحسب فرانس برس. كما قال زيلينسكي إن الولايات المتحدة أخّرت عمداً لعدة أشهر تسليم صواريخ اعتراضية من طرازي باتريوت وناسامز، ولم يرد في التقارير أي رد أمريكي على ذلك. وكان زيلينسكي قد حذّر الشركاء يوم الأحد 13 ديسمبر، قبل الضربة بيومين، من الترحيب بعودة روسيا إلى الساحة الدولية \"بينما تحاول التسبب في انقطاع الكهرباء في أوكرانيا خلال الشتاء القارس\"، وفق أسوشيتد برس.",
+      "وبالنسبة لسكان كييف، عنى الهجوم انقطاع التدفئة في ظل درجات حرارة تحت الصفر، بعد أشهر من الضربات المتكررة على منشآت الطاقة في المدينة وجسورها فوق نهر دنيبرو، بحسب فرانس برس. وعلى الصعيد الخليجي، ربط عنوان في صحيفة غلف توداي عملية التبادل بالوساطة الإماراتية الأمريكية التي أشاد بها الأمين العام لمجلس التعاون، رغم أن أحدث رواية لفرانس برس لا تشير إلى دور إماراتي."
     ],
     "whats_next": [
-      "من المقرر الإفراج عن بقية الأسرى ضمن عملية التبادل الممتدة على يومين، غير أن موعد المرحلة الثانية لم يُؤكد بعد. وذكرت ذا جابان تايمز أن روسيا وأوكرانيا اتفقتا على هدنة مرتقبة لعيد الميلاد، إلا أن مواعيدها الدقيقة غير معروفة، ولا يزال الطرفان متباعدين بشأن قضايا رئيسية، من بينها الأراضي. ويُترقب صدور أي أرقام محدثة للضحايا من مسؤولي كييف، وأي بيان روسي بشأن القصف، وتفاصيل الصواريخ المستخدمة، والمدة التي سيستغرقها انقطاع التدفئة."
+      "كان من المقرر أن يزور زيلينسكي باريس يوم الأربعاء 16 ديسمبر لبحث مشروع للدفاع الجوي بدعم أوروبي، بحسب فرانس برس. وتتجه الأنظار إلى تأكيد وصول ويتكوف وكوشنر إلى بيلاروس، وتوقيت الإفراج عن بقية الأسرى، والهدنة الخاصة بعيدي الميلاد ورأس السنة التي أكدها الطرفان يوم الاثنين، والتي تشمل موعدي عيد الميلاد لدى الكاثوليك والأرثوذكس، من دون تحديد الأيام بدقة. ولم يحدد المسؤولون مدة انقطاع التدفئة في كييف، ولم تُسجَّل أي تصريحات روسية بشأن الضربة."
     ],
-    "meta_description": "مقتل 7 أشخاص بقصف صاروخي روسي على كييف، فيما حررت عملية تبادل أسرى بوساطة إماراتية أمريكية 1000 أسير في المرحلة الأولى من أكبر تبادل بين روسيا وأوكرانيا.",
+    "meta_description": "زيلينسكي يتهم روسيا بعرقلة السلام بعد ضربة صاروخية على كييف أودت بسبعة أشخاص، فيما يتوجه ويتكوف وكوشنر إلى بيلاروس للإشراف على تبادل الأسرى.",
     "keywords": [
-      "قصف كييف",
-      "تبادل الأسرى روسيا وأوكرانيا",
-      "الوساطة الإماراتية",
-      "وساطة الإمارات أوكرانيا",
-      "الحرب الروسية الأوكرانية",
+      "ضربة كييف",
+      "زيلينسكي السلام",
+      "تبادل الأسرى روسيا أوكرانيا",
+      "الوساطة الإماراتية أوكرانيا",
+      "ويتكوف كوشنر بيلاروس",
       "هدنة عيد الميلاد أوكرانيا",
       "أخبار أوكرانيا اليوم"
     ]
   },
   "social": {
-    "x": "A Russian missile strike on Kyiv killed seven people, the mayor says, hours after a UAE-US mediated swap freed 1,000 Russian and Ukrainian prisoners, the 28th exchange mediated by the UAE. #Ukraine #UAE",
-    "telegram": "🇺🇦 Russian missile strike on Kyiv kills seven, Mayor Klitschko says.\nHours earlier, a UAE-US mediated swap freed 500 prisoners from each side.\nIt is the first stage of the war's largest exchange.",
-    "facebook": "A Russian missile strike on Kyiv killed seven people and cut heating in two districts, according to Mayor Vitali Klitschko. It came hours after the UAE and the US jointly mediated an exchange that freed 1,000 prisoners, the first stage of the war's largest swap.",
-    "instagram": "Kyiv hit hours after a major prisoner swap.\nA Russian missile strike killed seven people, the mayor says.\nThe UAE and US mediated the release of 500 prisoners from each side.\nIt is the UAE's 28th mediated exchange since the war began.\nFull story: link in bio\n#Ukraine #Kyiv #UAE #Russia #VoomNews",
-    "linkedin": "The UAE and the US jointly mediated the release of 1,000 prisoners by Russia and Ukraine, the first stage of an exchange expected to free 3,404 over two days. It is the 28th exchange mediated by the UAE, taking the total freed through UAE-US mediation to 9,537. GCC Secretary-General Jasem Mohamed Albudaiwi praised the role of both countries. Hours later, a Russian missile strike killed seven people in Kyiv, a reminder of how far apart the parties remain.",
-    "whatsapp": "Russian strike kills seven in Kyiv hours after UAE-US mediated swap frees 1,000 prisoners.\nThe UAE has now mediated 28 exchanges, helping free 9,537 prisoners."
+    "x": "Zelensky says Russia's ballistic missile strike on Kyiv, which killed at least seven, shows it is trying to keep peace from coming closer, as US envoys head to Belarus to oversee a prisoner swap. #Ukraine #Kyiv",
+    "telegram": "🚨 Russian missile strike on Kyiv kills at least seven and cuts heating in two districts.\nZelensky says Russia is trying to stop peace coming closer.\nUS envoys Witkoff and Kushner head to Belarus to oversee the prisoner swap.",
+    "facebook": "A Russian ballistic missile attack on Kyiv on Tuesday night killed at least seven people and cut heating in two districts, the city's mayor said. President Zelensky said the strike came as US envoys headed to Belarus to oversee a prisoner exchange, and accused Russia of working to keep peace away.",
+    "instagram": "Kyiv hit as a prisoner swap gets under way.\nAt least seven killed in a Russian ballistic missile attack on Tuesday night.\nZelensky says Russia is trying to keep peace from coming closer.\n500 prisoners handed over by each side in Belarus.\nFull story: link in bio\n#Ukraine #Kyiv #Russia #PrisonerExchange #WorldNews",
+    "linkedin": "Russia's missile strike on Kyiv, which killed at least seven people, came hours after the first stage of a large prisoner exchange began in Belarus. Zelensky said the attack showed Russia was working against peace, while US envoys Steve Witkoff and Jared Kushner prepared to oversee the swap. The GCC Secretary-General praised the UAE-US mediation of the exchange, underlining the Gulf's role in humanitarian diplomacy. Peace talks remain deadlocked over territory.",
+    "whatsapp": "Zelensky says Kyiv strike that killed seven pushes peace further away.\nIt hit as a prisoner swap the GCC credits to UAE-US mediation got under way."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "The fact sheet does not support the timing words 'hours before', 'Hours earlier' and 'The attack came hours after' (dek, key point 2, What happened para 3). No source says how far apart the swap and the strike were. Replaced with neutral wording ('as', 'came as').; 'No official has confirmed a figure above seven' overstates what we know. The fact sheet lists any higher toll from Klitschko or the State Emergency Service as UNKNOWN. Changed to say Voom News could not verify Al Jazeera's higher toll against official figures. The unverified 'at least 12 dead' figure stays out of the article.; 'Speaking from Riyadh on 16 December' is not supported. The fact sheet says WAM reported from Riyadh on 16 December, not that Albudaiwi spoke there. Reattributed to WAM's Riyadh report.; What happened para 2 had four sentences, against the format's 2 to 3. Dropped the NBC photo-caption sentence about a bus stop: the fact sheet does not establish that the caption refers to this strike, and it is too thin to run as fact.; Why it matters para 2: 'underlining how far apart the two sides remain even as humanitarian steps go ahead' is editorial inference, not attributed fact. Removed it. The 'far apart' point is attributed to The Japan Times in What's next.; Why it matters para 2: the claim about infrastructure damage and heating cuts was unattributed. Attributed it to Klitschko.; What's next stated as fact that no Russian statement, missile details or interception figures 'have been published'. These are unknowns, not confirmed absences, so this was reframed as what to watch for.; Style: compound modifier hyphenated as 'UAE-US-mediated' in the headline, key point and meta description.; Why it matters para 1: the claim about the Abu Dhabi talks lacked attribution. Added a source reference."
+    "score": 8,
+    "notes": "Headline: 'pushes peace further away' overstates Zelensky's quote, which says Russia is trying to ensure peace 'does NOT come closer'. Reworded closer to the quote.; Dek: 'began hours before Russia's missile barrage' is not in the fact sheet, which says only that the swap began on Tuesday and the strike was on Tuesday night. Changed to 'began there on Tuesday'.; Key point 2: Zelensky's official title was incomplete. It now reads 'Ukrainian President Volodymyr Zelensky' and stays under 25 words.; Key point 3: 'first stage' is not established in the fact sheet. The key point also presented the GCC's credit to UAE-US mediation without the conflict with AFP, which does not mention the UAE. Rewritten to the attributed Defence Ministry fact only; the mediation conflict is now explained in the body.; What happened para 3: the 'largest ever' quote came from Ukraine's prisoner-of-war coordination centre via AFP but was attached to Trump's AP-sourced figure. Separated and attributed correctly.; What happened para 3: Trump lacked his title on first mention. Changed to 'US President Donald Trump'. Also noted that 1,702 per side makes 3,404, against Kushner's 3,400.; What happened para 4 and Why it matters: 'The National and Khaleej Times' are not named in the fact sheet, which says only 'earlier sources'. Names removed.; GCC Secretary-General's praise attributed to 'a Gulf Today report'. Only the headline was read, so it is now attributed to 'a Gulf Today headline'.; Why it matters: 'Washington stepped up its push for a deal' is not in the fact sheet. Removed.; Why it matters: the claim that this was the '28th exchange the UAE has mediated since the war began' is not in the fact sheet. Removed.; Meta description: 'the war's largest prisoner swap' was an unattributed claim, since 'largest ever' is the coordination centre's description. It also lacked the exact keyword 'Kyiv strike'. Rewritten at 142 characters.; Dnipro death: 'died' changed to 'killed' to match the source wording."
   },
   "breaking": false,
   "status": "published",

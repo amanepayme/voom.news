@@ -1,5 +1,184 @@
 [
   {
+    "at": "2026-12-16T09:04:03.104Z",
+    "slug": "abu-dhabi-to-add-6-850-branded-homes-as-sales-value-jumps-316",
+    "queries": [
+      "Saadiyat Island",
+      "Abu Dhabi skyline",
+      "luxury apartment building"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu Dhabi Skyline fron Corniche Rd.JPG\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T09:03:54.692Z",
+    "slug": "saudi-worker-housing-firm-mnzil-raises-61-4m-in-series-b-reports-say",
+    "queries": [
+      "worker accommodation",
+      "Riyadh skyline",
+      "construction workers"
+    ],
+    "found": {
+      "wikimedia": 11,
+      "openverse": 3
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"Construction Worker\" (CC0)"
+  },
+  {
+    "at": "2026-12-16T09:03:46.145Z",
+    "slug": "abu-dhabi-factory-to-make-lipitor-and-celebrex-locally-under-viatris-deal",
+    "queries": [
+      "pharmaceutical factory",
+      "Abu Dhabi skyline",
+      "medicine pills"
+    ],
+    "found": {
+      "wikimedia": 8,
+      "openverse": 4
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"Free white capsule medicine pills\" (CC0)"
+  },
+  {
+    "at": "2026-12-16T09:03:37.468Z",
+    "slug": "gaza-documentary-naza-and-four-arab-directed-films-make-oscars-shortlists",
+    "queries": [
+      "Venice Film Festival",
+      "Los Angeles",
+      "cinema screen"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [],
+    "previews_ok": 5,
+    "result": "chose wikimedia \"LA Skyline Mountains2.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T09:02:35.906Z",
+    "slug": "new-york-s-the-carlyle-hotel-to-open-in-dubai-s-difc-in-2029",
+    "queries": [
+      "DIFC Dubai",
+      "Dubai skyline",
+      "hotel suite"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"DIFC - Dubai - United Arab Emirates - panoramio (1).jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-16T09:01:46.753Z",
+    "slug": "uae-leaders-congratulate-bahrain-s-king-hamad-on-national-day",
+    "queries": [
+      "Bahrain flag",
+      "Manama skyline",
+      "national flags"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Official flag of Bahrain.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T09:00:57.688Z",
+    "slug": "abu-dhabi-factory-to-make-lipitor-and-celebrex-locally-under-viatris-deal",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T09:00:12.359Z",
+    "slug": "emirates-islamic-and-dubai-land-department-sign-cash-management-deal",
+    "queries": [
+      "Dubai Land Department",
+      "Dubai skyline",
+      "bank office"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T08:59:23.845Z",
+    "slug": "saudi-worker-housing-firm-mnzil-raises-61-4m-in-series-b-reports-say",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T08:58:22.831Z",
+    "slug": "wio-bank-brings-instalment-plans-to-apple-pay-checkout-in-the-uae",
+    "queries": [
+      "Apple Pay",
+      "Dubai skyline",
+      "credit card"
+    ],
+    "found": {
+      "wikimedia": 18
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Apple-payment-square.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-16T08:56:33.303Z",
+    "slug": "abu-dhabi-to-add-6-850-branded-homes-as-sales-value-jumps-316",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T08:56:12.866Z",
+    "slug": "uk-inflation-holds-at-3-6-in-november-as-fuel-prices-fall",
+    "queries": [
+      "Bank of England",
+      "London",
+      "petrol pump"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [],
+    "previews_ok": 5,
+    "result": "chose wikimedia \"Bank of England Building, London, UK - Diliff.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T08:54:01.443Z",
+    "slug": "uae-stays-in-global-top-five-capital-exporters-for-second-year",
+    "queries": [
+      "DIFC Dubai",
+      "Dubai skyline",
+      "stock exchange"
+    ],
+    "found": {
+      "wikimedia": 2
+    },
+    "errors": [],
+    "previews_ok": 2,
+    "result": "chose wikimedia \"DIFC - Dubai - United Arab Emirates - panoramio (1).jpg\" (CC BY 3.0)"
+  },
+  {
     "at": "2026-12-16T06:23:36.930Z",
     "slug": "israel-strikes-hezbollah-sites-in-bekaa-first-raid-under-eisenkot",
     "queries": [
@@ -1918,186 +2097,5 @@
     "errors": [],
     "previews_ok": 8,
     "result": "chose wikimedia \"Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 01.jpg\" (Public domain)"
-  },
-  {
-    "at": "2026-12-14T04:17:24.196Z",
-    "slug": "dubai-freehold-rental-contracts-reach-384-954-in-11-months-up-6-5",
-    "queries": [
-      "Dubai Marina",
-      "Dubai skyline",
-      "apartment building"
-    ],
-    "found": {
-      "wikimedia": 21
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai Marina Skyline.jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-14T04:17:16.577Z",
-    "slug": "abu-dhabi-court-ordered-two-men-to-repay-dh174-800-lost-in-telegram-scam",
-    "queries": [
-      "Telegram app",
-      "Abu Dhabi skyline",
-      "smartphone banking"
-    ],
-    "found": {
-      "wikimedia": 15,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-14T04:17:08.032Z",
-    "slug": "uk-military-chief-to-warn-russia-likely-to-intensify-ukraine-war-in-2027",
-    "queries": [
-      "Ministry of Defence London",
-      "Whitehall London",
-      "military uniform"
-    ],
-    "found": {
-      "wikimedia": 11
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Ministry of Defence Main Building Mars 2014.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-14T04:16:39.816Z",
-    "slug": "mariah-carey-closes-christmastime-tour-at-abu-dhabi-s-etihad-arena",
-    "queries": [
-      "Etihad Arena",
-      "Yas Island",
-      "concert stage"
-    ],
-    "found": {
-      "wikimedia": 15,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"SexBomb Girls performing in Abu Dhabi in 2026.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-14T04:16:05.454Z",
-    "slug": "3iq-opens-abu-dhabi-office-with-adgm-licence-names-rachel-pether-to-lead",
-    "queries": [
-      "Abu Dhabi Global Market",
-      "Abu Dhabi skyline",
-      "Bitcoin"
-    ],
-    "found": {
-      "wikimedia": 17
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-14T04:14:58.345Z",
-    "slug": "former-canadian-pm-paul-martin-who-helped-create-the-g20-dies-at-88",
-    "queries": [
-      "Parliament Hill",
-      "Ottawa",
-      "Canadian flag"
-    ],
-    "found": {
-      "wikimedia": 20
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Centre Block - Parliament Hill.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-14T04:14:35.421Z",
-    "slug": "uk-military-chief-to-warn-russia-likely-to-intensify-ukraine-war-in-2027",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-14T04:13:35.735Z",
-    "slug": "australia-vows-to-stamp-out-antisemitism-a-year-after-bondi-shooting",
-    "queries": [
-      "Bondi Beach",
-      "Sydney",
-      "surf lifesavers"
-    ],
-    "found": {
-      "wikimedia": 19,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Bondi Beach, southwest view 20230224 2.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-14T04:12:27.518Z",
-    "slug": "hong-kong-ends-dubai-s-six-year-run-as-world-travel-awards-top-airport",
-    "queries": [
-      "Hong Kong airport",
-      "Dubai airport",
-      "airport terminal"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"HONG KONG INTERNATIONAL AIRPORT (6).jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-14T04:11:52.622Z",
-    "slug": "dubai-s-aber-mobile-car-inspection-25-minute-visits-from-dh370",
-    "queries": [
-      "RTA Dubai",
-      "Dubai road",
-      "car inspection"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"RTA center dubai.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-14T04:10:58.639Z",
-    "slug": "abu-dhabi-court-ordered-two-men-to-repay-dh174-800-lost-in-telegram-scam",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-14T04:10:12.528Z",
-    "slug": "emaar-properties-tops-97-of-emaar-development-as-buyout-nears-close",
-    "queries": [
-      "Dubai Financial Market",
-      "Dubai skyline",
-      "stock ticker"
-    ],
-    "found": {
-      "wikimedia": 20,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Stock Market\" (CC0)"
-  },
-  {
-    "at": "2026-12-14T04:09:47.645Z",
-    "slug": "dubai-freehold-rental-contracts-reach-384-954-in-11-months-up-6-5",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
   }
 ]
