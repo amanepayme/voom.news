@@ -1,0 +1,111 @@
+{
+  "id": "79c09c0ce0c0",
+  "slug": "uae-central-bank-and-cyber-council-prepare-banks-for-post-quantum-era",
+  "image_queries": [
+    "UAE Central Bank",
+    "Abu Dhabi skyline",
+    "quantum computer"
+  ],
+  "photo_tries": 2,
+  "story_key": "cbuae-cyber-council-post-quantum-readiness",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-16T06:19:59.776Z",
+  "updated_at": "2026-12-16T06:19:59.776Z",
+  "updates": [],
+  "sources": [],
+  "en": {
+    "headline": "UAE Central Bank and cyber council prepare banks for post-quantum era",
+    "dek": "The initiative, backed by Abu Dhabi firm QuantumGate, aims to build a common framework for moving to quantum-resistant encryption, covering planning, implementation and verification, WAM reported.",
+    "key_points": [
+      "The Central Bank of the UAE and the UAE Cyber Security Council are preparing the financial sector for post-quantum cryptography, WAM reported.",
+      "The two bodies held a workshop for banks as part of work towards a common transition framework, according to WAM.",
+      "QuantumGate is providing tools for cryptographic inventories, risk assessments and transition planning, WAM and other outlets reported."
+    ],
+    "what_happened": [
+      "The Central Bank of the UAE (CBUAE) is working with the UAE Cyber Security Council to prepare the country's financial sector to adopt post-quantum cryptography (PQC), the Emirates News Agency (WAM) reported from Abu Dhabi on 11 December 2026. WAM describes PQC as advanced encryption designed to prevent data from being decrypted by quantum computers. It said the effort aims to strengthen cyber resilience and keep financial services running.",
+      "According to WAM, the two bodies held a workshop for representatives of banks operating in the UAE. The initiative seeks to establish a common framework for the move to PQC that covers planning, implementation and verification, and accounts for legacy systems and data needing long-term protection. Reports differ on its scope: WAM mentions only banks, while PostQuantum.com says it extends to all CBUAE-regulated institutions, including insurers, finance companies, payment service providers and exchange houses.",
+      "PostQuantum.com reports that institutions have been asked to begin assessing their exposure to quantum computing now and to build the transition into their technology and resilience programmes. The Fintech Times says the first step is an inventory of cryptographic assets. Outlets also describe the move differently: The Fintech Times and GRC Report call it a launched or announced programme, while WAM describes ongoing work.",
+      "Technical support is coming from QuantumGate, which PostQuantum.com describes as an Abu Dhabi cybersecurity company under the Advanced Technology Research Council. According to WAM, it is supplying tools for cryptographic asset inventory, risk assessment and transition planning under its existing collaboration with the Council. \"The transition to post-quantum cryptography is a comprehensive, multi-year engineering and resilience programme,\" said Dr Najwa Aaraj, CEO of QuantumGate, as quoted by WAM."
+    ],
+    "why_it_matters": [
+      "Security MEA says cryptography underpins payments, digital banking and data protection, and that the shift to PQC will touch every part of the sector, from infrastructure to third-party relationships and governance. The Fintech Times says the concern is that sufficiently powerful quantum computers, \"if they emerge within the next decade or two\", could break the asymmetric encryption that protects payments, digital banking and stored financial data. For institutions in the UAE, the sources point to long-term technology work, with The Fintech Times naming a cryptographic inventory as the starting point.",
+      "Mohamed Al Kuwaiti, Head of Cybersecurity for the UAE Government, said, as quoted by Security MEA: \"Post-quantum readiness is essential to protecting the UAE's digital infrastructure over the long term.\" PostQuantum.com reports that he told the GITEX Summit four days before the announcement that more than 15% of the UAE's critical infrastructure entities had begun moving to PQC. No source mentions deadlines, binding rules, costs or changes for customers."
+    ],
+    "whats_next": [
+      "The sources do not say when the framework will be published, whether further workshops are planned or whether assessments will become mandatory. Watch for any formal guidance or circular from the CBUAE, clarity on whether firms licensed in ADGM or DIFC are included, and how quickly institutions complete their cryptographic inventories. Internationally, the US National Institute of Standards and Technology finalised its first PQC standards in 2024, according to The Fintech Times."
+    ],
+    "meta_description": "The Central Bank of the UAE and the UAE Cyber Security Council are preparing banks for post-quantum cryptography, with QuantumGate supplying tools.",
+    "keywords": [
+      "post-quantum cryptography UAE",
+      "CBUAE post-quantum",
+      "UAE Cyber Security Council",
+      "QuantumGate",
+      "Central Bank of the UAE",
+      "UAE banks cybersecurity",
+      "quantum computing banking UAE"
+    ]
+  },
+  "ar": {
+    "headline": "المركزي ومجلس الأمن السيبراني يهيئان البنوك لعصر ما بعد الكم",
+    "dek": "تهدف المبادرة، بدعم من شركة كوانتم غيت في أبوظبي، إلى بناء إطار موحد للانتقال إلى تشفير مقاوم للحوسبة الكمية يشمل التخطيط والتنفيذ والتحقق، بحسب وام.",
+    "key_points": [
+      "يعمل مصرف الإمارات العربية المتحدة المركزي ومجلس الأمن السيبراني لحكومة الإمارات على تهيئة القطاع المالي لتشفير ما بعد الكم، وفق وام.",
+      "عقدت الجهتان ورشة عمل للبنوك ضمن جهود الوصول إلى إطار موحد للانتقال، بحسب وكالة أنباء الإمارات.",
+      "توفر كوانتم غيت أدوات لحصر الأصول التشفيرية وتقييم المخاطر وتخطيط الانتقال، حسبما أفادت وام ووسائل إعلام أخرى."
+    ],
+    "what_happened": [
+      "يتعاون مصرف الإمارات العربية المتحدة المركزي مع مجلس الأمن السيبراني لحكومة دولة الإمارات لتهيئة القطاع المالي في الدولة لاعتماد تشفير ما بعد الكم، بحسب ما أوردته وكالة أنباء الإمارات (وام) من أبوظبي في 11 ديسمبر 2026. وتصف الوكالة هذا النوع من التشفير بأنه تشفير متقدم صُمم لمنع الحواسيب الكمية من فك تشفير البيانات. وأوضحت أن الجهود تستهدف تعزيز المرونة السيبرانية وضمان استمرارية الخدمات المالية.",
+      "ووفقاً لوام، نظمت الجهتان ورشة عمل لممثلي البنوك العاملة في الدولة. وتسعى المبادرة إلى وضع إطار موحد للانتقال إلى تشفير ما بعد الكم يغطي مراحل التخطيط والتنفيذ والتحقق، ويراعي الأنظمة القديمة والبيانات التي تتطلب حماية طويلة الأمد. وتتباين التقارير بشأن نطاقها؛ إذ تقتصر وام على ذكر البنوك، في حين يفيد موقع PostQuantum.com بأنها تشمل جميع المؤسسات الخاضعة لرقابة المصرف المركزي، ومنها شركات التأمين وشركات التمويل ومزودو خدمات الدفع ومحلات الصرافة.",
+      "وذكر موقع PostQuantum.com أن المؤسسات طُلب منها البدء فوراً في تقييم مدى تعرضها لمخاطر الحوسبة الكمية، وإدراج عملية الانتقال ضمن برامجها التقنية وبرامج المرونة. فيما أشار موقع The Fintech Times إلى أن الخطوة الأولى تتمثل في حصر الأصول التشفيرية. كما تختلف وسائل الإعلام في توصيف الخطوة، فبينما يصفها The Fintech Times وGRC Report ببرنامج أُطلق أو أُعلن عنه، تتحدث وام عن عمل جارٍ.",
+      "ويأتي الدعم التقني من شركة كوانتم غيت، التي يصفها PostQuantum.com بأنها شركة للأمن السيبراني في أبوظبي تابعة لمجلس أبحاث التكنولوجيا المتطورة. ووفقاً لوام، تقدم الشركة أدوات لحصر الأصول التشفيرية وتقييم المخاطر وتخطيط الانتقال في إطار تعاونها القائم مع المجلس. ونقلت وام عن الدكتورة نجوى الأعرج، الرئيسة التنفيذية لكوانتم غيت، قولها: \"إن الانتقال إلى تشفير ما بعد الكم برنامج هندسي شامل لتعزيز المرونة يمتد لسنوات عدة\"."
+    ],
+    "why_it_matters": [
+      "يقول موقع Security MEA إن التشفير يشكل أساس المدفوعات والخدمات المصرفية الرقمية وحماية البيانات، وإن التحول إلى تشفير ما بعد الكم سيطال كل جوانب القطاع، من البنية التحتية إلى العلاقات مع الأطراف الثالثة والحوكمة. ويشير The Fintech Times إلى أن مصدر القلق هو أن الحواسيب الكمية القوية بما يكفي، \"إذا ظهرت خلال العقد أو العقدين المقبلين\"، قد تتمكن من كسر التشفير غير المتماثل الذي يحمي المدفوعات والخدمات المصرفية الرقمية والبيانات المالية المخزنة. وبالنسبة للمؤسسات في الإمارات، تشير المصادر إلى عمل تقني طويل الأمد، يبدأ وفق The Fintech Times بحصر الأصول التشفيرية.",
+      "وقال الدكتور محمد الكويتي، رئيس الأمن السيبراني لحكومة دولة الإمارات، بحسب ما نقل عنه Security MEA: \"الجاهزية لمرحلة ما بعد الكم ضرورية لحماية البنية التحتية الرقمية لدولة الإمارات على المدى الطويل\". وأفاد PostQuantum.com بأنه أعلن في قمة جيتكس، قبل أربعة أيام من الإعلان، أن أكثر من 15% من جهات البنية التحتية الحيوية في الدولة بدأت الانتقال إلى تشفير ما بعد الكم. ولم يتطرق أي مصدر إلى مواعيد نهائية أو قواعد ملزمة أو تكاليف أو تغييرات على العملاء."
+    ],
+    "whats_next": [
+      "لم تحدد المصادر موعد نشر الإطار، ولا ما إذا كانت هناك ورش عمل إضافية مقررة، أو ما إذا كانت التقييمات ستصبح إلزامية. ومن المنتظر متابعة أي إرشادات رسمية أو تعميم يصدر عن المصرف المركزي، وتوضيح ما إذا كانت الشركات المرخصة في سوق أبوظبي العالمي أو مركز دبي المالي العالمي مشمولة، ومدى سرعة إنجاز المؤسسات لحصر أصولها التشفيرية. ودولياً، اعتمد المعهد الوطني الأمريكي للمعايير والتكنولوجيا أولى معاييره لتشفير ما بعد الكم في عام 2024، وفقاً لـ The Fintech Times."
+    ],
+    "meta_description": "مصرف الإمارات المركزي ومجلس الأمن السيبراني يهيئان البنوك لتشفير ما بعد الكم بإطار موحد للانتقال، بدعم أدوات من كوانتم غيت في أبوظبي لحماية القطاع.",
+    "keywords": [
+      "تشفير ما بعد الكم الإمارات",
+      "مصرف الإمارات المركزي",
+      "مجلس الأمن السيبراني الإمارات",
+      "كوانتم غيت",
+      "الحوسبة الكمية البنوك",
+      "الأمن السيبراني البنوك الإمارات",
+      "محمد الكويتي"
+    ]
+  },
+  "social": {
+    "x": "",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "whatsapp": ""
+  },
+  "factcheck": {
+    "score": 8,
+    "notes": "Meta description is empty; it must be 140 to 155 characters and include the main keyword.; Keywords list is empty; 5 to 8 are required.; The dek implies the CBUAE itself is working with QuantumGate. The fact sheet says QuantumGate supports the effort under its existing collaboration with the Cyber Security Council. The dek's 'financial institutions' also overstates the disputed scope (WAM mentions only banks), and the dek carries no attribution.; Key point 1 has no attribution.; Key point 2 says banks were 'briefed on' the framework, which goes beyond the fact sheet. WAM says only that a workshop was held for banks and that the initiative aims to set up a common framework.; Why it matters, paragraph 1 opens with an unattributed claim ('Encryption underpins payments...'). This is Security MEA's claim, and the source says 'cryptography'.; 'if they emerge within the next decade or two' copies 9 consecutive words from The Fintech Times without quotation marks. The copy rule allows a maximum of 8 words outside an attributed quote.; 'Could break the encryption' drops the source's specific 'asymmetric encryption'.; The unattributed inference 'For banks, payment firms and exchange houses... multi-year technology work' treats the disputed wider scope (payment firms, exchange houses) as fact. It has been reworded and attributed.; 'Days earlier' has been made precise as 'four days earlier', per PostQuantum.com.; Standards note: all sources are search-result excerpts and no full article was read. Quotes are truncated, so the full WAM text should be checked before publication if possible."
+  },
+  "breaking": false,
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/uae-central-bank-and-cyber-council-prepare-banks-for-post-quantum-era.jpg",
+    "thumb": "/images/2026/12/uae-central-bank-and-cyber-council-prepare-banks-for-post-quantum-era-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Abu Dhabi skyline of high-rise towers seen across blue water with sailboats under a clear sky",
+    "alt_ar": "أفق أبوظبي بأبراجه الشاهقة يظهر عبر المياه الزرقاء مع قوارب شراعية تحت سماء صافية",
+    "caption": "File photo: Abu Dhabi's skyline, pictured in December 2014.",
+    "caption_ar": "صورة أرشيفية: أفق أبوظبي، في ديسمبر 2014.",
+    "credit": "Wadiia / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+    "provider": "wikimedia"
+  }
+}

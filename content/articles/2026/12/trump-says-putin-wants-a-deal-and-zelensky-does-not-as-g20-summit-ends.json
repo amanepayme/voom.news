@@ -11,85 +11,122 @@
     "RU"
   ],
   "published_at": "2026-12-16T02:42:49.069Z",
-  "updated_at": "2026-12-16T02:42:49.069Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-16T06:10:30.381Z",
+  "updates": [
+    {
+      "at": "2026-12-16T06:10:30.381Z",
+      "note": "Updated to lead with Zelensky's Reuters interview offering to step down and to report that Brazil was the only country not to sign the Doral Declaration."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/world/lula-criticizes-trump-for-not-acknowledging-his-election-victory-3016645"
+    },
+    {
+      "name": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"
+    },
+    {
+      "name": "The Standard (Hong Kong)",
+      "url": "https://www.thestandard.com.hk/world/article/351506/Zelensky-says-he-is-ready-to-step-down-if-Russia-stops-the-war"
+    },
+    {
+      "name": "Latin Times",
+      "url": "https://www.latintimes.com/zelensky-leave-office-if-russia-ends-war-602831"
+    }
+  ],
   "en": {
-    "headline": "Trump says Putin wants a deal and Zelensky does not as G20 summit ends",
-    "dek": "Speaking in Doral, Florida, Trump said Zelensky should hold an election, as a White House-released G20 declaration made no mention of Russia's war in Ukraine.",
+    "headline": "Zelensky says he would step down to end war as G20 text omits Ukraine",
+    "dek": "Brazil was the only country not to sign the US-hosted summit's Doral Declaration, Arab News reported, while DW and The Guardian said the text makes no mention of Ukraine.",
     "key_points": [
-      "US President Donald Trump said he believes Vladimir Putin wants a peace deal but Volodymyr Zelensky does not.",
-      "The White House-released Doral Declaration leaves out the war in Ukraine, and not all G20 members endorsed it, according to reports.",
-      "The text names the Strait of Hormuz and Bab al-Mandab in a call for free, safe and predictable navigation, The Irish Times reported."
+      "Ukrainian President Volodymyr Zelensky told Reuters he would step down and not seek re-election if it would help end the war with Russia.",
+      "Brazil was the only country not to sign the G20 Doral Declaration, citing omitted issues such as climate change, Arab News reported.",
+      "US President Donald Trump said Zelensky \"should do it\" and hold elections, according to Arab News."
     ],
     "what_happened": [
-      "US President Donald Trump said on Tuesday 15 December that he believes Russian President Vladimir Putin wants to make a deal on the war in Ukraine, but Ukrainian President Volodymyr Zelensky does not. \"I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal. Now, I may be wrong, but I just don't believe it,\" Trump told a closing news conference, according to Arab News. He added that \"it takes two to tango\", RFE/RL reported.",
-      "The remarks came at the end of the two-day G20 leaders' summit held at Trump National Doral Miami, Trump's golf club in Doral, Florida. Asked about a report that Zelensky had said he would step down if Putin agreed to end the war, Trump replied \"he should do it\" and said Zelensky \"should go through an election\", Arab News reported. The outlet noted that rights groups and observers have raised doubts about Russian elections, a point it said Trump brushed off.",
-      "The White House published the Doral Declaration, a text of about 3,000 words that does not mention Russia's war in Ukraine, according to RFE/RL and The Irish Times. Newser, citing the South China Morning Post, said not all members endorsed the text. Russian Foreign Minister Sergei Lavrov said the United States had pushed for Ukraine to be left out, according to Arab News, and no US response to his claim has been reported.",
-      "European leaders also addressed the war. German Chancellor Friedrich Merz confronted Lavrov over what he called a \"senseless war\", Newser reported. French President Emmanuel Macron said Trump understood that Putin started the war and could end it, and regretted Ukraine's absence from the declaration, according to RFE/RL."
+      "Ukrainian President Volodymyr Zelensky said on Tuesday he would be willing to step down and not seek re-election if it would help end the war with Russia, in a Reuters interview re-reported by ABC News and The Standard. \"If the price is me, I'm ready yesterday,\" he said, adding: \"I will go out and will say that I will never go to elections.\" Accounts of his condition differ: ABC and The Standard describe it as helping to end the war, while Latin Times says he tied it to Russia agreeing to stop the war and provide security guarantees.",
+      "Zelensky accused Russian President Vladimir Putin of questioning his legitimacy as an excuse to avoid peace talks, and said the US team was trying to save Putin's face politically, calling it \"a huge historical mistake\", The Standard reported. He also said he was willing to meet Putin in any neutral country. According to ABC, he said an election would need a ceasefire of at least 60 to 90 days and that he was ready to compromise by freezing the conflict along the current front line.",
+      "At the G20 summit in Florida, US President Donald Trump responded that Zelensky \"should do it\" and should hold elections, according to Arab News. Replying to Trump's remark that \"it takes two to tango\", Zelensky said: \"We are ready for this tango,\" ABC and The Standard reported. Putin addressed the summit by video link on Monday, local time, saying Ukraine needed a legitimate government before any peace treaty could be signed, ABC reported.",
+      "Brazil was the only country that did not sign the Doral Declaration, released on Tuesday, according to Arab News. The Brazilian government said the text left out issues such as climate change and renewable energy, and its foreign ministry said the wording on forced labour aimed to legitimise US tariffs on other countries, including Brazil. DW and The Guardian reported that the declaration does not mention Ukraine. Russian Foreign Minister Sergei Lavrov has said the United States pushed for that, as Voom reported earlier, and no US explanation has been reported."
     ],
     "why_it_matters": [
-      "Trump's comments contrast with remarks from European leaders at the summit, where Merz challenged Russia's delegate and Macron regretted that Ukraine was left out of the text. The war is nearing the end of its fourth year, RFE/RL noted. A closing declaration that omits the conflict and, according to reports, lacked the backing of all members offers no shared G20 position on it.",
-      "For the Gulf, the declaration's most direct relevance is on shipping and energy. It names the Strait of Hormuz, the Bab al-Mandab strait and the Black Sea in a call for safe and predictable navigation. It also says strong reserves of crude oil and petroleum products help countries withstand supply disruptions, according to The Irish Times. The text does not mention Trump's war on Iran or climate change, according to RFE/RL and The Irish Times."
+      "Putin's call for a legitimate government in Kyiv bears directly on Zelensky's position. His five-year term officially ended in 2024, but Ukraine's martial law bans elections in wartime, and polls have found Ukrainians do not want a vote during the war, according to ABC. The BBC reported that divisions over Ukraine overshadowed the summit, held as the war that began with Russia's invasion in February 2022 continues.",
+      "Strains also surfaced beyond Ukraine. Brazilian President Luiz Inácio Lula da Silva said on the sidelines of the summit that Trump was \"making a political mistake by providing refuge\" to those who lost Brazil's October election, and that Trump had not publicly acknowledged his victory, Arab News reported. Lula said there was no animosity between them, though relations between Brazil and the US have been strained in recent months, according to the same report."
     ],
     "whats_next": [
-      "Britain takes over the G20 presidency next year, according to Arab News, though no date has been given for its summit. No date has been set for Ukraine peace talks, and there has been no reported response from Kyiv to Trump's remarks. Watch for statements from Zelensky, any White House reply to Lavrov's claim, and clarification of which members did not back the declaration."
+      "No date has been set for peace talks, a ceasefire or a Putin–Zelensky meeting, and no Kremlin reaction to Zelensky's offer had been reported. Watch for Moscow's response, any White House reply to Zelensky's criticism of the US team, and the full Reuters text clarifying the conditions he attached to stepping down."
     ],
-    "meta_description": "Trump says Putin wants a Ukraine deal and Zelensky does not, as the G20 Doral Declaration omits the war but cites the Strait of Hormuz and Black Sea.",
+    "meta_description": "Zelensky tells Reuters he would step down if it helped end the war, as the G20 Doral Declaration omits Ukraine and Brazil declines to sign it.",
     "keywords": [
-      "G20 summit Doral",
-      "Trump Putin Zelensky deal",
-      "Doral Declaration",
+      "Zelensky step down",
+      "G20 Doral Declaration",
       "G20 declaration Ukraine",
+      "Brazil G20 declaration",
+      "Trump Zelensky elections",
       "Ukraine war peace talks",
-      "Strait of Hormuz shipping",
-      "Lavrov G20"
+      "G20 summit Miami"
     ]
   },
   "ar": {
-    "headline": "ترامب: بوتين يريد اتفاقاً وزيلينسكي لا يريده مع ختام قمة العشرين",
-    "dek": "قال ترامب في دورال بولاية فلوريدا إن على زيلينسكي إجراء انتخابات، فيما خلا إعلان مجموعة العشرين الذي نشره البيت الأبيض من أي إشارة إلى الحرب الروسية في أوكرانيا.",
+    "headline": "زيلينسكي مستعد للتنحي لإنهاء الحرب وإعلان قمة العشرين يغفل أوكرانيا",
+    "dek": "البرازيل وحدها لم توقّع إعلان دورال الصادر عن القمة التي استضافتها الولايات المتحدة، بحسب عرب نيوز، فيما أفادت دويتشه فيله وذا غارديان بأن النص لا يذكر أوكرانيا.",
     "key_points": [
-      "قال الرئيس الأمريكي دونالد ترامب إنه يعتقد أن فلاديمير بوتين يريد اتفاق سلام، بينما لا يريده فولوديمير زيلينسكي.",
-      "أغفل إعلان دورال الذي نشره البيت الأبيض الحرب في أوكرانيا، ولم يحظَ بتأييد جميع أعضاء المجموعة، بحسب تقارير.",
-      "ذكر النص مضيق هرمز وباب المندب في دعوة إلى ملاحة حرة وآمنة ويمكن التنبؤ بها، وفق صحيفة آيرish تايمز."
+      "قال الرئيس الأوكراني فولوديمير زيلينسكي لرويترز إنه مستعد للتنحي وعدم الترشح مجدداً إذا كان ذلك سيساعد في إنهاء الحرب مع روسيا.",
+      "كانت البرازيل الدولة الوحيدة التي لم توقّع إعلان دورال لمجموعة العشرين، مشيرة إلى إغفاله قضايا مثل تغيّر المناخ، وفق عرب نيوز.",
+      "قال الرئيس الأمريكي دونالد ترامب إن على زيلينسكي \"أن يفعل ذلك\" وأن يجري انتخابات، بحسب عرب نيوز."
     ],
     "what_happened": [
-      "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء 15 ديسمبر إنه يعتقد أن الرئيس الروسي فلاديمير بوتين يرغب في التوصل إلى اتفاق بشأن الحرب في أوكرانيا، خلافاً للرئيس الأوكراني فولوديمير زيلينسكي. ونقلت صحيفة عرب نيوز عنه قوله في مؤتمر صحفي ختامي: \"أعتقد أن بوتين يريد إبرام اتفاق، ولا أعتقد أن زيلينسكي يريد ذلك. ربما أكون مخطئاً، لكنني لا أصدق ذلك\". وأضاف أن \"رقصة التانغو تحتاج إلى طرفين\"، بحسب إذاعة أوروبا الحرة/راديو ليبرتي.",
-      "وجاءت التصريحات في ختام قمة قادة مجموعة العشرين التي استمرت يومين في منتجع ترامب ناشيونال دورال ميامي، نادي الغولف المملوك لترامب في دورال بولاية فلوريدا. وعندما سُئل عن تقرير أفاد بأن زيلينسكي قال إنه سيتنحى إذا وافق بوتين على إنهاء الحرب، أجاب ترامب: \"عليه أن يفعل ذلك\"، مضيفاً أن زيلينسكي \"يجب أن يخوض انتخابات\"، وفق عرب نيوز. وأشارت الصحيفة إلى أن منظمات حقوقية ومراقبين شككوا في الانتخابات الروسية، وهي نقطة قالت إن ترامب تجاهلها.",
-      "ونشر البيت الأبيض إعلان دورال، وهو نص من نحو 3,000 كلمة لا يتطرق إلى الحرب الروسية في أوكرانيا، بحسب إذاعة أوروبا الحرة وصحيفة آيرش تايمز. وذكر موقع نيوزر، نقلاً عن صحيفة ساوث تشاينا مورنينغ بوست، أن النص لم يحظَ بتأييد جميع الأعضاء. وقال وزير الخارجية الروسي سيرغي لافروف إن الولايات المتحدة دفعت باتجاه استبعاد أوكرانيا من النص، وفق عرب نيوز، ولم يُبلَّغ عن أي رد أمريكي على ذلك.",
-      "وتناول القادة الأوروبيون الحرب أيضاً، إذ واجه المستشار الألماني فريدريش ميرتس لافروف بشأن ما وصفه بـ\"حرب لا معنى لها\"، بحسب نيوزر. وقال الرئيس الفرنسي إيمانويل ماكرون إن ترامب يدرك أن بوتين هو من بدأ الحرب وبإمكانه إنهاؤها، معرباً عن أسفه لغياب أوكرانيا عن الإعلان، وفق إذاعة أوروبا الحرة."
+      "أعلن الرئيس الأوكراني فولوديمير زيلينسكي، يوم الثلاثاء، استعداده للتنحي وعدم الترشح لولاية جديدة إذا كان ذلك سيسهم في إنهاء الحرب مع روسيا، وذلك في مقابلة مع رويترز نقلتها شبكة ABC News وصحيفة ذا ستاندرد. وقال: \"إذا كان الثمن هو أنا، فأنا مستعد منذ الأمس\"، مضيفاً: \"سأخرج وأقول إنني لن أخوض الانتخابات أبداً\". وتتباين الروايات بشأن شرطه، إذ تصفه ABC وذا ستاندرد بأنه المساعدة في إنهاء الحرب، بينما تقول لاتين تايمز إنه ربطه بموافقة روسيا على وقف الحرب وتقديم ضمانات أمنية.",
+      "واتهم زيلينسكي الرئيس الروسي فلاديمير بوتين بالتشكيك في شرعيته ذريعةً للتهرب من محادثات السلام، وقال إن الفريق الأمريكي يحاول حفظ ماء وجه بوتين سياسياً، واصفاً ذلك بأنه \"خطأ تاريخي كبير\"، بحسب ذا ستاندرد. كما أبدى استعداده للقاء بوتين في أي دولة محايدة. ووفق ABC، قال إن إجراء الانتخابات يتطلب وقفاً لإطلاق النار لمدة 60 إلى 90 يوماً على الأقل، وإنه مستعد لتسوية تقوم على تجميد النزاع على خط المواجهة الحالي.",
+      "وفي قمة مجموعة العشرين بولاية فلوريدا، ردّ الرئيس الأمريكي دونالد ترامب بأن على زيلينسكي \"أن يفعل ذلك\" وأن يجري انتخابات، بحسب عرب نيوز. ورداً على قول ترامب إن \"رقصة التانغو تحتاج إلى اثنين\"، قال زيلينسكي: \"نحن مستعدون لهذا التانغو\"، وفق ABC وذا ستاندرد. وكان بوتين قد خاطب القمة عبر الفيديو يوم الاثنين بالتوقيت المحلي، قائلاً إن أوكرانيا تحتاج إلى حكومة شرعية قبل توقيع أي معاهدة سلام، بحسب ABC.",
+      "وأفادت عرب نيوز بأن البرازيل كانت الدولة الوحيدة التي لم توقّع إعلان دورال الصادر يوم الثلاثاء. وقالت الحكومة البرازيلية إن النص أغفل قضايا مثل تغيّر المناخ والطاقة المتجددة، فيما رأت وزارة خارجيتها أن الصياغة المتعلقة بالعمل القسري تهدف إلى إضفاء الشرعية على الرسوم الجمركية الأمريكية المفروضة على دول أخرى، منها البرازيل. وذكرت دويتشه فيله وذا غارديان أن الإعلان لا يأتي على ذكر أوكرانيا. وكان وزير الخارجية الروسي سيرغي لافروف قد قال إن الولايات المتحدة دفعت نحو ذلك، كما نشرت Voom سابقاً، ولم تُنقل أي توضيحات أمريكية بهذا الشأن."
     ],
     "why_it_matters": [
-      "تتباين تصريحات ترامب مع مواقف القادة الأوروبيين في القمة، حيث تحدى ميرتس ممثل روسيا، فيما أبدى ماكرون أسفه لاستبعاد أوكرانيا من النص. وأشارت إذاعة أوروبا الحرة إلى أن الحرب تقترب من نهاية عامها الرابع. ولا يقدم إعلان ختامي يتجاهل النزاع، ويفتقر بحسب تقارير إلى دعم جميع الأعضاء، موقفاً موحداً لمجموعة العشرين بشأنه.",
-      "وبالنسبة إلى منطقة الخليج، تتمثل الأهمية المباشرة للإعلان في الملاحة والطاقة، إذ يذكر مضيق هرمز ومضيق باب المندب والبحر الأسود في دعوة إلى ملاحة آمنة ويمكن التنبؤ بها. كما ينص على أن الاحتياطيات القوية من النفط الخام والمنتجات البترولية تساعد الدول على مواجهة اضطرابات الإمدادات، وفق آيرش تايمز. ولا يتطرق النص إلى حرب ترامب على إيران ولا إلى تغير المناخ، بحسب إذاعة أوروبا الحرة وآيرش تايمز."
+      "تمسّ دعوة بوتين إلى قيام حكومة شرعية في كييف موقع زيلينسكي مباشرة؛ فولايته الممتدة خمس سنوات انتهت رسمياً عام 2024، غير أن الأحكام العرفية في أوكرانيا تحظر إجراء الانتخابات زمن الحرب، وقد أظهرت استطلاعات أن الأوكرانيين لا يرغبون في التصويت خلال الحرب، بحسب ABC. وأفادت هيئة الإذاعة البريطانية (BBC) بأن الخلافات حول أوكرانيا طغت على القمة، التي انعقدت في ظل استمرار الحرب المندلعة منذ الغزو الروسي في فبراير 2022.",
+      "وظهرت توترات تتجاوز الملف الأوكراني؛ إذ قال الرئيس البرازيلي لويز إيناسيو لولا دا سيلفا على هامش القمة إن ترامب \"يرتكب خطأً سياسياً بتوفير الملاذ\" للخاسرين في انتخابات أكتوبر البرازيلية، وإنه لم يعترف علناً بفوزه، بحسب عرب نيوز. وأكد لولا عدم وجود عداء بينهما، رغم توتر العلاقات بين البرازيل والولايات المتحدة في الأشهر الأخيرة، وفق التقرير ذاته."
     ],
     "whats_next": [
-      "تتولى بريطانيا رئاسة مجموعة العشرين العام المقبل، بحسب عرب نيوز، من دون تحديد موعد لقمتها. ولم يُحدَّد موعد لمحادثات سلام بشأن أوكرانيا، ولم يُبلَّغ عن أي رد من كييف على تصريحات ترامب. ويُنتظر صدور تصريحات من زيلينسكي، وأي رد من البيت الأبيض على ادعاء لافروف، وتوضيح بشأن الأعضاء الذين لم يؤيدوا الإعلان."
+      "لم يُحدَّد أي موعد لمحادثات السلام أو لوقف إطلاق النار أو للقاء يجمع بوتين وزيلينسكي، ولم يُنقل أي رد من الكرملين على عرض زيلينسكي. وتتجه الأنظار إلى رد موسكو، وأي تعليق من البيت الأبيض على انتقادات زيلينسكي للفريق الأمريكي، والنص الكامل لمقابلة رويترز الذي قد يوضح الشروط التي ربط بها تنحيه."
     ],
-    "meta_description": "ترامب يقول إن بوتين يريد اتفاقاً بشأن أوكرانيا وزيلينسكي لا يريده، فيما يغفل إعلان دورال لقمة العشرين الحرب ويذكر مضيق هرمز وباب المندب والبحر الأسود.",
+    "meta_description": "زيلينسكي يبدي لرويترز استعداده للتنحي إذا ساعد ذلك في إنهاء الحرب، فيما يغفل إعلان دورال لقمة مجموعة العشرين أوكرانيا وترفض البرازيل توقيعه دون تردد.",
     "keywords": [
-      "قمة مجموعة العشرين دورال",
-      "ترامب بوتين زيلينسكي",
+      "زيلينسكي يتنحى",
+      "قمة مجموعة العشرين",
       "إعلان دورال",
       "قمة العشرين أوكرانيا",
-      "مفاوضات السلام في أوكرانيا",
-      "مضيق هرمز الملاحة",
-      "لافروف قمة العشرين"
+      "البرازيل ترفض توقيع إعلان العشرين",
+      "ترامب زيلينسكي انتخابات",
+      "محادثات السلام روسيا أوكرانيا",
+      "الحرب الروسية الأوكرانية"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "Zelensky tells Reuters he would step down and never run again if it helps end the war: \"If the price is me, I'm ready yesterday.\" Brazil was the only country not to sign the G20 Doral Declaration, which omits Ukraine. #G20 #Ukraine",
+    "telegram": "🇺🇦 Zelensky says he would step down and not seek re-election if it helps end the war.\nTrump: he \"should do it\" and hold elections.\nBrazil was the only country not to sign the G20 Doral Declaration, which omits Ukraine.",
+    "facebook": "Ukrainian President Volodymyr Zelensky told Reuters he would step down and never stand for election again if it would help end the war with Russia. At the G20 in Florida, Donald Trump said Zelensky \"should do it\". The summit's Doral Declaration made no mention of Ukraine, and Brazil was the only country that did not sign it.",
+    "instagram": "Zelensky says he is ready to go if it ends the war.\n\"If the price is me, I'm ready yesterday,\" he told Reuters.\nTrump says Zelensky \"should do it\" and hold elections.\nBrazil was the only country not to sign the G20 Doral Declaration, which omits Ukraine.\nFull story: link in bio\n#Zelensky #Ukraine #G20 #Trump #WorldNews",
+    "linkedin": "The G20 summit hosted by the US in Florida closed without a shared position on Russia's war in Ukraine: the Doral Declaration does not mention the conflict, and Brazil declined to sign, citing the omission of climate change and objections to wording it linked to US tariffs. Separately, President Zelensky told Reuters he would step down and forgo re-election if it helped end the war, responding to Moscow's challenge to his legitimacy. He said any vote would require a ceasefire of at least 60 to 90 days. The episode highlights how divided the forum remains on both security and trade.",
+    "whatsapp": "Zelensky says he would step down to help end the war; Brazil alone refuses to sign the G20 Doral Declaration.\nWhy it matters: the G20 ended with no shared position on Ukraine as peace talks remain unscheduled."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Dek: 'widened a split with European leaders' is an unsupported characterisation. The sources describe a rift with Zelensky, and Macron partly endorsed Trump's view that Putin could end the war. Rewritten with a sourced fact (Trump's election remark).; What happened, para 1: 'wants to end the war in Ukraine' paraphrases beyond the quote ('wants to make a deal'). Aligned with the source wording.; What happened, para 2: 'offered to step down' overstates the fact sheet, which says Zelensky 'had said he would step down'. Corrected.; What happened, para 3: Lavrov's claim was not attributed to a publication. Added 'according to Arab News' and named the Doral Declaration.; What happened, para 4: 'European leaders took a different line' is an editorial framing that does not fit Macron's remarks. Neutralised.; Why it matters, para 1: 'widening gap between Washington and its main European allies' and 'raise questions about how far the G20 can act' are unattributed analysis and speculation. Replaced with sourced facts.; Why it matters, para 2: 'US war on Iran' is sourced to both RFE/RL and The Irish Times, not to The Irish Times alone. Attribution fixed, and wording aligned to the fact sheet ('Trump's war on Iran').; Key point 3 lacked attribution. Added The Irish Times.; Meta description was empty. Written at 149 characters, including the main keyword.; Keywords were empty. Added 7 search terms.; Note: Burnham's 'Prime Minister' title is unverified per the fact sheet, so it is correctly omitted. Keep it out until it is checked."
+    "score": 8,
+    "notes": "Trump quote 'I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal...' is not in the fact sheet. Removed from key point 3 and What happened.; Claim that Britain takes over the G20 presidency next year, attributed to Arab News, is not in the fact sheet. Removed.; Gulf angle about the declaration calling for safe navigation through the Strait of Hormuz and Bab al-Mandab 'as previously reported' is not in the fact sheet. Removed as unsupported.; Dek attributes the Ukraine omission to Arab News. The fact sheet sources the omission to DW and Guardian headlines, not Arab News. Reattributed.; Lavrov's claim that the US pushed for the omission was attributed to 'Arab News reported earlier'. The fact sheet says only that it came from our earlier story. Reattributed.; Why it matters linked Brazil's refusal to sign to the lack of a shared position on Ukraine. Brazil objected over climate change, renewable energy and forced labour wording, not Ukraine, so the link was misleading. Rewritten using the BBC's 'divisions over Ukraine' framing with attribution.; 'Zelensky's offer goes to the centre of Moscow's stated objection' was editorialising. Softened and tied to Putin's attributed statement.; What happened paragraph 2 had five sentences, over the 2 to 3 sentence limit. Restructured.; Key point 1 lacked Zelensky's title and key point 3 lacked Trump's title. Both added.; Meta description wording 'Brazil refuses to sign... which makes no mention of Ukraine' implied Brazil refused over Ukraine. Rewritten at 142 characters.; Caution: the Zelensky interview material rests on search-result excerpts of re-reported Reuters copy. Zelensky's exact condition remains unconfirmed and is flagged as a conflict in the text. The POLITICO 'first time since full-scale war' claim is correctly omitted."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends.jpg",
+    "thumb": "/images/2026/12/trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "A fountain in a lake beside the 18th green of a golf course lined with palm trees under a blue sky",
+    "alt_ar": "نافورة في بحيرة بجوار الحفرة الثامنة عشرة في ملعب غولف تحيط به أشجار النخيل تحت سماء زرقاء",
+    "caption": "File photo: The 18th hole of the Blue Monster course at the Doral golf resort in Miami, Florida, pictured in 2010.",
+    "caption_ar": "صورة أرشيفية: الحفرة الثامنة عشرة في ملعب بلو مونستر بمنتجع دورال للغولف في ميامي بولاية فلوريدا، عام 2010.",
+    "credit": "Cfmyers / Wikimedia Commons",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DoralGolfResortNovember2010.jpg",
+    "provider": "wikimedia"
+  }
 }

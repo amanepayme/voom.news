@@ -2,11 +2,11 @@
   "id": "916b14aeb893",
   "slug": "dubai-nol-plus-members-to-get-national-bonds-savings-rewards",
   "image_queries": [
-    "Dubai Metro",
-    "Dubai skyline",
-    "metro train"
+    "Nol card",
+    "Dubai tram",
+    "savings coins"
   ],
-  "photo_tries": 1,
+  "photo_tries": 2,
   "story_key": "rta-national-bonds-transit-savings-rewards",
   "category": "uae",
   "countries": [
@@ -110,5 +110,19 @@
     "notes": "Key point 2 and the meta description used the present tense ('can open'), which implies the scheme is live. No launch date has been announced, so this was changed to future or conditional wording.; What happened, paragraph 4: 'not to individual trips' was stated flatly and without attribution. The sources only fail to mention per-trip rewards; they do not rule them out. Reworded to say neither report described per-trip rewards, and attributed.; What happened, paragraph 4: the expectation that points can be converted to savings was not attributed. It is now attributed to Gulf News, with Khaleej Times' 'may' kept alongside.; What happened, paragraph 2: 'world's first public transport rewards model linking sustainable mobility with long-term savings' copied more than 8 consecutive source words outside quotation marks. The claim is now quoted and attributed, and Khaleej Times' 'first-of-its-kind' wording is added.; Why it matters, paragraph 1: the existing hotel, restaurant and shop offers came from Khaleej Times but were not attributed. The 'saving rather than spending' point is supported by both Gulf News and Khaleej Times, so attribution was broadened. 'Low entry point' was softened to neutral wording.; Why it matters, paragraph 2: Al Ali's two stated aims come from Khaleej Times; attribution added.; What's next: added that all quotes so far come from National Bonds and that no RTA official has commented, which is supported by the fact sheet's unknowns. The Writer's note to confirm against the WAM release, which did not load, still stands."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/dubai-nol-plus-members-to-get-national-bonds-savings-rewards.jpg",
+    "thumb": "/images/2026/12/dubai-nol-plus-members-to-get-national-bonds-savings-rewards-thumb.jpg",
+    "kind": "illustrative",
+    "alt": "A small glass jar with a clip-top lid holding a few coins on a wooden table",
+    "alt_ar": "برطمان زجاجي صغير بغطاء مشبك يحتوي على بضع قطع نقدية فوق طاولة خشبية",
+    "caption": "Illustrative image: Coins saved in a glass jar.",
+    "caption_ar": "صورة تعبيرية: قطع نقدية مدخرة في برطمان زجاجي.",
+    "credit": "Free Images / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:-finance_-wealth_-savings_-security_-coin.jpg",
+    "provider": "wikimedia"
+  }
 }

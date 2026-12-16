@@ -27,14 +27,38 @@
     "IN"
   ],
   "published_at": "2026-12-15T10:27:19.813Z",
-  "updated_at": "2026-12-15T19:58:13.383Z",
+  "updated_at": "2026-12-16T06:15:27.985Z",
   "updates": [
     {
       "at": "2026-12-15T19:58:13.383Z",
       "note": "Updated with new information."
+    },
+    {
+      "at": "2026-12-16T06:15:27.985Z",
+      "note": "The death toll has risen from five to 18 after ECL said 10 more bodies were found, about 40 miners remain missing, and the safety board official's name has been corrected to Girish Chandra Srivastava."
     }
   ],
   "sources": [
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/india-mine-blast-toll-rises-to-18-as-hopes-fade-for-dozens-missing-3016651"
+    },
+    {
+      "name": "Khaleej Times (Reuters)",
+      "url": "https://www.khaleejtimes.com/world/asia/india-coal-mine-blast-death-toll-rises"
+    },
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/uae/expresses-solidarity-india-deadly-coal-mine-explosion"
+    },
+    {
+      "name": "Millennium Post",
+      "url": "https://www.millenniumpost.in/bengal/bengal-mine-blast-toll-mounts-to-18-nearly-40-workers-still-trapped-multi-agency-rescue-ops-on-687135"
+    },
+    {
+      "name": "Telangana Today",
+      "url": "https://telanganatoday.com/bengal-mine-disaster-death-toll-rises-to-18-after-ten-more-bodies-spotted"
+    },
     {
       "name": "Arab News (AP)",
       "url": "https://www.arabnews.com/world/india-coal-mine-explosion-kills-2-people-and-leaves-at-least-53-workers-trapped-3016502"
@@ -49,80 +73,80 @@
     }
   ],
   "en": {
-    "headline": "India mine blast: four bodies found as toxic gas slows West Bengal rescue",
-    "dek": "The death toll at the Chinakuri colliery near Asansol has risen to five, PTI reported, while five rescuers and two mine employees were evacuated after gas exposure and falls.",
+    "headline": "India coal mine blast death toll rises to 18, about 40 still missing",
+    "dek": "Mine owner Eastern Coalfields Limited says 10 more bodies have been located at the Chinakuri mine in West Bengal, as the Army joins rescuers facing toxic gas.",
     "key_points": [
-      "Rescue teams found four bodies inside the Chinakuri No. 3 Colliery near Asansol on Tuesday, taking the death toll to five, PTI reported.",
-      "Toxic gas, intense heat and damaged ventilation are slowing efforts to reach at least 50 trapped workers, officials and rescuers said.",
-      "The Army is joining the operation and an Australian mine rescue team is expected on Wednesday, West Bengal Chief Minister Suvendu Adhikari said."
+      "Eastern Coalfields Limited said on Wednesday that 10 more bodies had been found, raising the confirmed death toll to 18.",
+      "About 40 miners remain unaccounted for, and rescuers say survival chances are bleak because of toxic gas levels.",
+      "The Army is joining the rescue, and an Australian expert who advised the 2023 Silkyara tunnel rescue says he is travelling there."
     ],
     "what_happened": [
-      "National Disaster Response Force (NDRF) teams found four bodies inside the Chinakuri No. 3 Colliery in Kulti, near Asansol in West Bengal, on Tuesday 15 December, taking the death toll to five, according to the Press Trust of India (PTI). West Bengal Chief Minister Suvendu Adhikari told reporters that, according to the NDRF, the bodies had been located \"beyond the 28th level\". Reports say the bodies were located, and it is not yet clear whether they have been brought to the surface.",
-      "Figures for those still underground differ. PTI puts the number at 53, based on Adhikari's original figure of 57, which AFP also uses, while Satish Jha, chairman of mine owner ECL, and state Public Works Minister Ajay Poddar earlier said 51 were trapped, and The Guardian says at least 50. Reports of the earlier death toll also varied, with The Guardian citing one killed and ECL and AFP saying two of five workers pulled out had died; PTI's new total of five is based on Adhikari's figure.",
-      "The blast happened at around 7pm local time on Sunday and damaged the mine's main ventilation system, PTI reported, and the failure of the primary fan let smoke and gas build up. Five rescuers lost consciousness after breathing toxic gas and two ECL employees were hurt in falls, officials told PTI. All seven were evacuated for treatment, and the operation was suspended for two to four hours.",
-      "By Tuesday afternoon, teams had advanced about 1,190 metres and had ventilation up to Pillar 27, between the 12th and 13th levels, according to ECL bulletins quoted by PTI. The suspected blast site is at the 32nd level, about 2.2km horizontally from the mine's single entrance and about 340 metres below the surface, PTI reported. Team captain Keshab Banerjee told AFP the heat underground was \"unbearable\", and officials told PTI that gas concentrations in some sections reached 500 to 540 parts per million."
+      "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal has risen to 18, mine owner Eastern Coalfields Limited (ECL) said on Wednesday 16 December. The company said 10 more bodies had been found, bringing confirmed fatalities to 18 from the five previously reported. About 40 miners are still unaccounted for, according to AFP, while an ECL bulletin cited by Millennium Post put the number still trapped at around 40.",
+      "Accounts of how the 18 are made up differ. An ECL statement reported by Indian outlets including Millennium Post said one body was recovered on the night of the blast and seven during overnight operations, while 10 more have been located but remain underground. Reuters, citing ECL, said 17 bodies were found late on Tuesday and on Wednesday, in addition to one person killed on Sunday.",
+      "The bodies were in a \"severely decomposed state\" and were sent to a medical college for identification, senior district official Ponnambalam S told Reuters. Senior police officer Pranav Kumar told reporters the bodies \"could not be identified\" because of their condition, AFP reported. No victims have been named.",
+      "The number of miners first trapped also varies: AFP, citing the mine owner, says 58, while Reuters says at least 50. The thermal coal mine in the Raniganj coalfield is run by ECL, a subsidiary of state-run Coal India, with private partner Innovative Mining Projects under a revenue-sharing arrangement, Reuters reported. Indian media reports place the mine at Kulti in Paschim Bardhaman district."
     ],
     "why_it_matters": [
-      "The workers came from across India. Of the 57 first feared trapped, 29 were from Jharkhand, 13 from West Bengal and 7 from Madhya Pradesh, with the rest from Chhattisgarh, Bihar, Odisha and Uttar Pradesh, PTI reported. On Monday, Girish Kumar of the Coal India Limited safety board said survival chances were believed to be extremely slim, according to AFP. An official told PTI that rescuers can carry oxygen for only 1 to 1.5 hours and must retreat when gas levels become dangerous.",
-      "Families are demanding information, and the operator's conduct is under scrutiny. PTI reported that some relatives stopped ambulances to find out who was being carried out, and The Guardian said relatives clashed with police. AFP reported that on Monday some protesters attacked the mine office and police used batons to disperse them. Adhikari said a director of the private company running the mine, which is owned by ECL, and one employee had been arrested, according to AFP. Sudipta Pal, president of the Chinakuri Mine Contract Workers' Union, said the union warned senior officials of serious safety hazards on 11 December. Haulage operator Bijoy Garai told AFP that management ignored a warning about gas building up on Saturday. The available reports do not include a response from ECL or the operator to these claims. A preliminary ECL investigation pointed to methane building up during coal extraction, AFP reported. State Congress chief Subhankar Sarkar alleged during a site visit on Tuesday that authorities were hiding the real death toll."
+      "Rescuers and officials told Reuters privately that the chances of finding survivors were bleak, as toxic gas in several sections is above permissible limits. Experts said carbon monoxide levels are more than 40 times the permitted level, and officials said some rescue workers have fallen ill. Girish Chandra Srivastava, a member of the Coal India Safety Board, told AFP survival chances were slim. Relatives told AFP they had been barred from viewing the remains, and some held noisy protests, after which authorities deployed security personnel.",
+      "Reuters said the disaster could be India's worst coal mine accident in two decades. Government data shows at least 172 people have died in 144 mining accidents in India since 2022, AFP reported, and Reuters said mine deaths have almost doubled in that period, with a trade union calling for an end to privately run mines. ECL has said the blast followed a build-up of methane during coal extraction. Separately, West Bengal Chief Minister Suvendu Adhikari said a director and an employee of the private operating company had been arrested, according to AFP; the reports do not say whether that company is Innovative Mining Projects. In a statement reported on Tuesday, the UAE Ministry of Foreign Affairs expressed solidarity with India, offered condolences to the victims' families and wished the injured a speedy recovery."
     ],
     "whats_next": [
-      "Adhikari said Army personnel would join the operation on Tuesday night. He also said a specialist mine rescue team from Australia was expected on Wednesday; according to PTI, the team was due to land in Kathmandu at 10.30pm on Tuesday before being brought to Andal airport near Asansol on Wednesday morning. A Statesman headline, whose timing is unclear, reported Adhikari as warning that the rescue would take at least 24 more hours. Readers should watch for the identities of the dead, any contact with those still trapped, details of the arrests and whether a formal inquiry or compensation is announced."
+      "An Army team is joining the search on Wednesday, Reuters reported, while AFP said army personnel were already among the rescue teams. Australian rescue expert Arnold Dix, a key adviser in the 2023 rescue of 41 men from the Silkyara tunnel, said he was heading to Chinakuri, and Adhikari said an Australian expert team was expected on Wednesday. Watch for the recovery of the 10 located bodies, the identification of the dead, any charges against those arrested, and any announcement of an inquiry or compensation."
     ],
-    "meta_description": "India mine blast: four bodies found at Chinakuri colliery in West Bengal, taking the death toll to five, as toxic gas and heat slow the rescue of miners.",
+    "meta_description": "India mine blast death toll rises to 18 at Chinakuri colliery in West Bengal as about 40 miners remain missing and the Army joins the rescue effort.",
     "keywords": [
       "India mine blast",
       "Chinakuri mine",
       "West Bengal coal mine explosion",
-      "Asansol mine rescue",
-      "Kulti colliery blast",
+      "India mine death toll",
+      "Eastern Coalfields",
       "India trapped miners",
-      "Suvendu Adhikari mine"
+      "Kulti coal mine blast"
     ]
   },
   "ar": {
-    "headline": "انفجار منجم في الهند: انتشال 4 جثث والغاز السام يعرقل الإنقاذ في البنغال",
-    "dek": "ارتفعت حصيلة القتلى في منجم تشيناكوري قرب أسانسول إلى 5، بحسب وكالة PTI، فيما أُجلي 5 من فرق الإنقاذ وموظفان بعد تعرضهم للغاز وحوادث سقوط.",
+    "headline": "ارتفاع حصيلة انفجار منجم فحم في الهند إلى 18 قتيلاً ونحو 40 مفقوداً",
+    "dek": "أعلنت شركة إيسترن كولفيلدز ليمتد المالكة للمنجم العثور على 10 جثث إضافية في منجم تشيناكوري بولاية البنغال الغربية، فيما ينضم الجيش إلى فرق إنقاذ تواجه غازات سامة.",
     "key_points": [
-      "عثرت فرق الإنقاذ يوم الثلاثاء على 4 جثث داخل منجم تشيناكوري رقم 3 قرب أسانسول، لترتفع الحصيلة إلى 5 قتلى، وفق PTI.",
-      "يبطئ الغاز السام والحرارة الشديدة وتضرر نظام التهوية جهود الوصول إلى 50 عاملاً محاصرين على الأقل، بحسب مسؤولين ومنقذين.",
-      "قال رئيس وزراء ولاية البنغال الغربية سوفيندو أديكاري إن الجيش ينضم إلى العملية وإن فريق إنقاذ أسترالياً متخصصاً يُنتظر وصوله الأربعاء."
+      "أعلنت شركة إيسترن كولفيلدز ليمتد يوم الأربعاء العثور على 10 جثث إضافية، لترتفع حصيلة القتلى المؤكدة إلى 18.",
+      "لا يزال نحو 40 عاملاً في عداد المفقودين، ويقول المنقذون إن فرص النجاة ضئيلة بسبب مستويات الغازات السامة.",
+      "ينضم الجيش إلى عمليات الإنقاذ، فيما أعلن خبير أسترالي شارك في إنقاذ عمال نفق سيلكيارا عام 2023 أنه في طريقه إلى الموقع."
     ],
     "what_happened": [
-      "عثرت فرق القوة الوطنية للاستجابة للكوارث (NDRF) يوم الثلاثاء 15 ديسمبر على 4 جثث داخل منجم تشيناكوري رقم 3 في كولتي قرب أسانسول بولاية البنغال الغربية، لترتفع حصيلة القتلى إلى 5، وفقاً لوكالة برس ترست أوف إنديا (PTI). وأبلغ رئيس وزراء الولاية سوفيندو أديكاري الصحفيين أن الجثث، بحسب القوة الوطنية، عُثر عليها \"بعد المستوى الـ28\". وتشير التقارير إلى تحديد مواقع الجثث، من دون أن يتضح بعد ما إذا كانت قد نُقلت إلى السطح.",
-      "وتتباين الأرقام بشأن العالقين تحت الأرض؛ إذ تقدّرهم PTI بـ53 استناداً إلى الرقم الأولي لأديكاري البالغ 57، وهو الرقم الذي تعتمده أيضاً وكالة فرانس برس، في حين قال ساتيش جها، رئيس شركة ECL المالكة للمنجم، ووزير الأشغال العامة في الولاية أجاي بودار في وقت سابق إن 51 شخصاً محاصرون، فيما تقول صحيفة الغارديان إن العدد 50 على الأقل. كما تفاوتت التقارير بشأن الحصيلة السابقة، إذ أشارت الغارديان إلى مقتل شخص واحد، بينما قالت ECL وفرانس برس إن 2 من أصل 5 عمال انتُشلوا قد فارقوا الحياة، وتستند حصيلة PTI الجديدة البالغة 5 قتلى إلى رقم أديكاري.",
-      "ووقع الانفجار نحو الساعة 7 مساء الأحد بالتوقيت المحلي، وألحق أضراراً بنظام التهوية الرئيسي للمنجم، بحسب PTI، ما أدى تعطل المروحة الأساسية فيه إلى تراكم الدخان والغاز. وأفاد مسؤولون للوكالة بأن 5 من المنقذين فقدوا الوعي بعد استنشاق غاز سام، وأُصيب موظفان في ECL جراء السقوط، وأُجلي السبعة جميعاً لتلقي العلاج، وعُلّقت العملية لمدة تتراوح بين ساعتين و4 ساعات.",
-      "وبحلول عصر الثلاثاء، تقدمت الفرق نحو 1,190 متراً وأعادت التهوية حتى العمود 27 بين المستويين 12 و13، وفق نشرات ECL التي نقلتها PTI. ويُشتبه في أن موقع الانفجار يقع في المستوى الـ32، على بعد نحو 2.2 كيلومتر أفقياً من المدخل الوحيد للمنجم وعلى عمق نحو 340 متراً تحت السطح، بحسب الوكالة. وقال قائد الفريق كيشاب بانيرجي لفرانس برس إن الحرارة تحت الأرض \"لا تُحتمل\"، فيما ذكر مسؤولون لـPTI أن تركيز الغاز في بعض الأقسام بلغ ما بين 500 و540 جزءاً في المليون."
+      "ارتفعت حصيلة ضحايا الانفجار الذي وقع يوم الأحد في منجم الفحم تشيناكوري رقم 3 بولاية البنغال الغربية إلى 18 قتيلاً، وفق ما أعلنته الشركة المالكة إيسترن كولفيلدز ليمتد يوم الأربعاء 16 ديسمبر. وأوضحت الشركة أنه عُثر على 10 جثث إضافية، لترتفع الوفيات المؤكدة من 5 أُعلن عنها سابقاً إلى 18. ولا يزال نحو 40 عاملاً في عداد المفقودين بحسب وكالة الصحافة الفرنسية، فيما أشارت نشرة صادرة عن الشركة نقلتها صحيفة ميلينيوم بوست إلى أن عدد العالقين يبلغ نحو 40.",
+      "وتتباين الروايات حول توزيع الحصيلة؛ إذ ذكر بيان للشركة نقلته وسائل إعلام هندية منها ميلينيوم بوست أنه انتُشلت جثة واحدة ليلة الانفجار وسبع جثث خلال عمليات ليلية، بينما حُدد موقع 10 جثث أخرى لا تزال تحت الأرض. في المقابل، نقلت وكالة رويترز عن الشركة أنه عُثر على 17 جثة في وقت متأخر من يوم الثلاثاء ويوم الأربعاء، إضافة إلى شخص لقي حتفه يوم الأحد.",
+      "وقال المسؤول البارز في المنطقة بونامبالام إس لرويترز إن الجثث كانت في \"حالة تحلل شديد\"، وأُرسلت إلى كلية طبية للتعرف على هويات أصحابها. وأفاد الضابط البارز في الشرطة براناف كومار للصحفيين بأنه \"تعذر التعرف\" على الجثث بسبب حالتها، بحسب وكالة الصحافة الفرنسية. ولم تُكشف أسماء أي من الضحايا.",
+      "ويتفاوت كذلك عدد العمال الذين علقوا في البداية؛ إذ تقول وكالة الصحافة الفرنسية نقلاً عن الشركة المالكة إنهم 58، بينما تقول رويترز إنهم 50 على الأقل. وذكرت رويترز أن منجم الفحم الحراري الواقع في حقل رانيغانج تديره الشركة، وهي تابعة لشركة كول إنديا الحكومية، بالشراكة مع الشركة الخاصة إنوفيتيف ماينينغ بروجكتس وفق ترتيب لتقاسم الإيرادات. وتشير تقارير إعلامية هندية إلى أن المنجم يقع في كولتي بمقاطعة باشيم باردامان."
     ],
     "why_it_matters": [
-      "ينحدر العمال من مختلف أنحاء الهند؛ فمن بين 57 خُشي في البداية أنهم محاصرون، هناك 29 من ولاية جharkhand جهارخاند، و13 من البنغال الغربية، و7 من ماديا براديش، والبقية من تشهاتيسغار وبيهار وأوديشا وأوتار براديش، وفق PTI. وقال غيريش كومار من مجلس السلامة في شركة كول إنديا المحدودة يوم الاثنين إن فرص النجاة يُعتقد أنها ضئيلة للغاية، بحسب فرانس برس. وأوضح مسؤول لـPTI أن المنقذين لا يستطيعون حمل الأكسجين إلا لمدة تتراوح بين ساعة وساعة ونصف، ويتعين عليهم الانسحاب عندما تبلغ مستويات الغاز حداً خطيراً.",
-      "وتطالب الأسر بالحصول على معلومات، فيما يخضع أداء الجهة المشغلة للتدقيق. وذكرت PTI أن بعض الأقارب أوقفوا سيارات إسعاف لمعرفة هوية من يُنقلون، وقالت الغارديان إن أقارب اشتبكوا مع الشرطة. وأفادت فرانس برس بأن محتجين هاجموا مكتب المنجم يوم الاثنين، واستخدمت الشرطة الهراوات لتفريقهم. وقال أديكاري، بحسب فرانس برس، إن مديراً في الشركة الخاصة التي تدير المنجم المملوك لـECL وموظفاً آخر قد اعتُقلا. وقال سوديبتا بال، رئيس نقابة عمال العقود في منجم تشيناكوري، إن النقابة حذرت كبار المسؤولين في 11 ديسمبر من مخاطر جسيمة تتعلق بالسلامة، فيما قال مشغل النقل بيجوي غاراي لفرانس برس إن الإدارة تجاهلت تحذيراً من تراكم الغاز يوم السبت. ولا تتضمن التقارير المتاحة رداً من ECL أو الجهة المشغلة على هذه الادعاءات. وأشار تحقيق أولي أجرته ECL إلى تراكم غاز الميثان أثناء استخراج الفحم، بحسب فرانس برس. واتهم رئيس حزب المؤتمر في الولاية سوبهانكار سركار، خلال زيارته الموقع يوم الثلاثاء، السلطات بإخفاء الحصيلة الحقيقية للقتلى."
+      "أبلغ منقذون ومسؤولون رويترز في أحاديث خاصة بأن فرص العثور على ناجين ضئيلة، لأن مستويات الغازات السامة في عدة أقسام تتجاوز الحدود المسموح بها. وقال خبراء إن مستويات أول أكسيد الكربون تزيد على 40 ضعف المستوى المسموح، فيما أفاد مسؤولون بأن بعض عمال الإنقاذ أصيبوا بوعكات. وقال غيريش تشاندرا سريفاستافا، عضو مجلس السلامة في كول إنديا، لوكالة الصحافة الفرنسية إن فرص النجاة ضعيفة. وأفاد ذوو الضحايا الوكالة بأنهم مُنعوا من رؤية الرفات، ونظم بعضهم احتجاجات صاخبة، نشرت السلطات على إثرها عناصر أمنية.",
+      "وذكرت رويترز أن الكارثة قد تكون أسوأ حادث في مناجم الفحم بالهند منذ عقدين. وأظهرت بيانات حكومية أوردتها وكالة الصحافة الفرنسية أن 172 شخصاً على الأقل لقوا حتفهم في 144 حادثاً بالمناجم في الهند منذ عام 2022، فيما أشارت رويترز إلى أن وفيات المناجم تضاعفت تقريباً خلال تلك الفترة، مع مطالبة نقابة عمالية بإنهاء تشغيل المناجم من قبل القطاع الخاص. وأرجعت الشركة الانفجار إلى تراكم غاز الميثان أثناء استخراج الفحم. وفي سياق منفصل، قال رئيس وزراء ولاية البنغال الغربية سوفيندو أديكاري إنه جرى توقيف مدير وموظف في الشركة الخاصة المشغلة، بحسب وكالة الصحافة الفرنسية، دون أن توضح التقارير ما إذا كانت هي شركة إنوفيتيف ماينينغ بروجكتس. وفي بيان أُعلن يوم الثلاثاء، أعربت وزارة الخارجية الإماراتية عن تضامن دولة الإمارات مع الهند، وقدمت تعازيها لأسر الضحايا، متمنية الشفاء العاجل للمصابين."
     ],
     "whats_next": [
-      "قال أديكاري إن عناصر من الجيش سينضمون إلى العملية ليل الثلاثاء، وإن فريق إنقاذ متخصصاً في المناجم من أستراليا يُنتظر وصوله الأربعاء؛ وبحسب PTI، كان من المقرر أن يهبط الفريق في كاتماندو الساعة 10:30 مساء الثلاثاء قبل نقله صباح الأربعاء إلى مطار أندال قرب أسانسول. ونقل عنوان في صحيفة ذا ستيتسمان، لم يتضح توقيته، تحذير أديكاري من أن الإنقاذ سيستغرق 24 ساعة إضافية على الأقل. ويُترقب الكشف عن هويات القتلى، وأي اتصال بالعالقين، وتفاصيل الاعتقالات، وما إذا كان سيُعلن عن تحقيق رسمي أو تعويضات."
+      "أفادت رويترز بأن فريقاً من الجيش ينضم إلى عمليات البحث يوم الأربعاء، بينما ذكرت وكالة الصحافة الفرنسية أن أفراداً من الجيش كانوا بالفعل ضمن فرق الإنقاذ. وأعلن خبير الإنقاذ الأسترالي أرنولد ديكس، الذي كان مستشاراً رئيسياً في عملية إنقاذ 41 عاملاً من نفق سيلكيارا عام 2023، أنه متجه إلى تشيناكوري، فيما قال أديكاري إن من المتوقع وصول فريق خبراء أسترالي يوم الأربعاء. وتتجه الأنظار إلى انتشال الجثث العشر التي حُدد موقعها، والتعرف على هويات الضحايا، وأي تهم توجه إلى الموقوفين، وأي إعلان عن تحقيق أو تعويضات."
     ],
-    "meta_description": "انفجار منجم في الهند: انتشال 4 جثث من منجم تشيناكوري بالبنغال الغربية وارتفاع الحصيلة إلى 5 قتلى، فيما يعرقل الغاز السام والحرارة إنقاذ العمال العالقين.",
+    "meta_description": "ارتفاع حصيلة انفجار منجم فحم في الهند إلى 18 قتيلاً في منجم تشيناكوري بالبنغال الغربية، مع بقاء نحو 40 عاملاً مفقودين وانضمام الجيش لجهود الإنقاذ.",
     "keywords": [
-      "انفجار منجم الهند",
+      "انفجار منجم في الهند",
       "منجم تشيناكوري",
       "انفجار منجم فحم البنغال الغربية",
-      "إنقاذ عمال منجم أسانسول",
-      "عمال محاصرون في منجم بالهند",
-      "حادث منجم فحم الهند",
-      "أخبار الهند اليوم"
+      "حصيلة ضحايا منجم الهند",
+      "عمال عالقون في منجم بالهند",
+      "كارثة منجم فحم الهند",
+      "الإمارات تتضامن مع الهند"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "The death toll from the Chinakuri coal mine blast in West Bengal has risen to 18, mine owner ECL says. About 40 miners are still missing as the Army joins rescuers facing toxic gas. #India #WestBengal",
+    "telegram": "⛏️ India mine blast toll rises to 18, says mine owner ECL\nAbout 40 miners still missing at Chinakuri, West Bengal\nArmy joins rescue; toxic gas makes survival unlikely",
+    "facebook": "The death toll from Sunday's coal mine explosion in West Bengal, India, has risen to 18 after 10 more bodies were found, mine owner Eastern Coalfields Limited said. About 40 miners remain unaccounted for, and rescuers say toxic gas leaves slim chances of finding survivors.",
+    "instagram": "India's Chinakuri mine disaster toll rises to 18.\n⛏️ 10 more bodies found, says mine owner ECL\n⚠️ About 40 miners still missing\n🪖 Army joins rescue as toxic gas lingers\nFull story: link in bio\n#India #WestBengal #CoalMine #MineSafety #WorldNews",
+    "linkedin": "The Chinakuri No. 3 coal mine explosion in West Bengal has now killed 18 people, according to operator Eastern Coalfields Limited, with about 40 miners still missing. The mine is run by the Coal India subsidiary with private partner Innovative Mining Projects under a revenue-sharing arrangement, Reuters reported. Mine deaths in India have almost doubled since 2022, and a trade union is calling for an end to privately run mines. The disaster puts mine safety and the oversight of private operators under renewed scrutiny.",
+    "whatsapp": "India mine blast toll rises to 18, about 40 still missing in West Bengal.\nToxic gas means rescuers see slim chances of finding survivors."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Dek says 'seven rescuers' were evacuated, but PTI reports five rescuers plus two ECL employees hurt in falls; the two employees are not described as rescuers.; Key point 2 is unattributed. The 340 metres depth refers to the suspected blast site, not a confirmed location of the trapped workers.; 'State-run Eastern Coalfields Ltd' is not in the fact sheet, which only says 'ECL'. Removed the expansion and 'state-run'.; ECL is used in paragraph 2 before the reader is told it owns the mine.; What happened paragraph 3 has four sentences; the format allows 2 to 3. Restructured.; 'Restored ventilation up to Pillar 27' overstates the source, which says teams 'had ventilation up to Pillar 27'.; The conflict over the earlier death toll was omitted: The Guardian says one killed, while ECL and AFP say two died. Added with attribution.; AFP's use of the 57 figure was omitted from the conflicting trapped counts. Added.; 'Questions over safety are growing' is an unattributed editorial judgement. Removed.; 'Workers told AFP that warnings about gas build-up were ignored' overgeneralises. Only haulage operator Bijoy Garai said the warning was ignored; machine operator Guddu Kumar made a separate claim. Attributed precisely.; The Statesman headline on 'at least 24 more hours' has unclear timing, and this was not flagged. Added that caveat.; The relatives sentence closely tracked the source wording. Rephrased.; Meta description and keywords were empty. Added."
+    "notes": "Headline copied 11 consecutive words from the AFP/Arab News headline ('India mine blast toll rises to 18 as hopes fade for'), breaking the 8-word rule. It has been rewritten.; Headline said '40 missing', but the sources say 'about 40' or 'around 40'. This has been fixed.; 'Up from five, AFP reported': the fact sheet does not attribute the earlier figure of five to AFP. It also notes an intermediate total of 8. The line now refers to the five previously reported, without the AFP attribution.; What happened paragraph 2 had four sentences; the format allows 2 to 3. The Reuters 'worst in two decades' line has moved to Why it matters.; The 1 + 7 + 10 breakdown, the 'more than 63 hours' detail and the Kulti/Paschim Bardhaman location come from sources 4 to 7. The researcher saw these only as search-result text and flagged them for checking. The '63 hours' detail has been cut. The breakdown and location are now attributed specifically to Indian media reports. Verify them against the full pages before publishing.; Legal risk: the arrests of a director and an employee of 'the private operating company' sat right after Innovative Mining Projects was named. This implied they were the same firm, which the sources do not confirm. A clarifying line has been added, and the arrests are now separate from the methane cause to avoid implying blame.; UAE foreign ministry statement: the fact sheet only confirms it was reported on Tuesday 15 December, not that it was issued that day. This has been reworded. The ministry's wish for a speedy recovery for the injured has been added.; Chief Minister title made specific: 'West Bengal Chief Minister'.; Key point 3 said the Australian expert 'is heading to the site' as fact. It is now attributed to Dix himself."
   },
   "breaking": false,
   "status": "published"

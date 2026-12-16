@@ -2,11 +2,11 @@
   "id": "db7351903cf7",
   "slug": "israel-strikes-hezbollah-sites-in-bekaa-first-raid-under-eisenkot",
   "image_queries": [
-    "Bekaa Valley",
-    "Lebanon",
-    "fighter jet"
+    "Baalbek",
+    "Lebanon mountains",
+    "Israeli Air Force"
   ],
-  "photo_tries": 1,
+  "photo_tries": 2,
   "story_key": "israel-strikes-lebanon-under-eisenkot",
   "category": "world",
   "countries": [
@@ -120,5 +120,19 @@
     "notes": "Meta description was empty; the format requires 140 to 155 characters including the main keyword.; Keywords array was empty; the format requires 5 to 8 search terms.; Why it matters opened with an unattributed editorial judgement ('The strikes suggest the change of government in Israel has not eased military pressure'). It is now attributed to The Arab Weekly analysis in the fact sheet.; IISS paraphrase added 'mainly', which is not in the fact sheet. The report lists assassinations, sabotage and cyber operations 'regardless of any US–Iran deal'. Fixed.; IISS Gulf point was overstated as the war having 'deepened' Gulf doubts. The report says it 'confirmed perceptions' of US unreliability. Fixed, and the point about seeking new defence partners is restored.; Dek said Hokayem warned an offensive 'remains likely'. The fact sheet says he said the chance 'remains high'. Aligned to the source wording.; What's next described the Beirut protests only as against disarmament efforts. The fact sheet says they also targeted a weapons smuggling and explosives case against Hezbollah. Completed.; IISS findings were not attributed to The National, which reported them. Attribution added.; Janta's previous strike in November comes from The Boston Report only, not general 'Lebanese media'. It is now attributed specifically.; Caution: all Hokayem material (quote, London venue, view on Trump) comes only from an unread brief summary [S]. His title and the date he spoke are unknown. The article keeps him untitled and attributes the quote to The National. Editors should verify against the full piece before publication.; Ceasefire is described more precisely as the US-sponsored Israel–Lebanon ceasefire."
   },
   "breaking": false,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/israel-strikes-hezbollah-sites-in-bekaa-first-raid-under-eisenkot.jpg",
+    "thumb": "/images/2026/12/israel-strikes-hezbollah-sites-in-bekaa-first-raid-under-eisenkot-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Ancient Roman stone walls and tall columns at the Baalbek temple complex under a clear blue sky",
+    "alt_ar": "جدران حجرية وأعمدة رومانية قديمة شاهقة في مجمع معابد بعلبك تحت سماء زرقاء صافية",
+    "caption": "File photo: The Propylaea of the Roman temple complex at Baalbek, a Unesco World Heritage site in Lebanon's Bekaa Valley.",
+    "caption_ar": "صورة أرشيفية: البوابة الرئيسية لمجمع المعابد الرومانية في بعلبك، أحد مواقع التراث العالمي لليونسكو في وادي البقاع بلبنان.",
+    "credit": "Vyacheslav Argenberg / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_The_Propylaea_(Roman_Heliopolis).jpg",
+    "provider": "wikimedia"
+  }
 }

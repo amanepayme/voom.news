@@ -1,5 +1,36 @@
 [
   {
+    "started_at": "2026-12-16T06:06:30.679Z",
+    "edition": "update",
+    "wire_items": 290,
+    "published": [
+      "sharjah-ruler-returns-to-uae-after-surgery-sheikha-jawaher-says",
+      "houthis-claim-six-attacks-on-saudi-targets-including-riyadh-jeddah-port",
+      "singapore-airlines-extends-dubai-flight-suspension-to-april-30-2027",
+      "ad-ports-group-delists-from-adx-after-l-imad-completes-full-takeover",
+      "triple-a-gets-full-vara-broker-dealer-licence-in-dubai-firm-says",
+      "dubai-air-taxi-completes-first-piloted-flight-between-certified-vertiports",
+      "uae-central-bank-and-cyber-council-prepare-banks-for-post-quantum-era",
+      "kerala-artist-wins-60-000-richard-mille-art-prize-at-louvre-abu-dhabi",
+      "etihad-rail-turns-passenger-train-into-dune-sandworm-in-liwa-desert"
+    ],
+    "updated": [
+      "trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends",
+      "nvidia-s-huang-reportedly-admitted-more-affairs-in-closed-hearing",
+      "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
+      "india-coal-mine-blast-kills-two-traps-more-than-50-in-west-bengal",
+      "saudi-arabia-expected-to-host-2030-g20-summit-sources-say",
+      "trump-and-xi-due-to-meet-at-miami-g20-as-trade-truce-nears-expiry"
+    ],
+    "held": [
+      {
+        "story": "tecom-dh1bn-dubai-science-park-expansion",
+        "reason": "fact-check score 7: The whole story rests on one TradingView headline that was never opened. TECOM's site, DFM, WAM and Dubai Media Office have not confirmed it. Under the rule against unverified market news about a listed company, the 16 December release or a DFM disclosure should be obtained before publication. Score capped at 7 for this reason.; Headline stated the announcement as confirmed fact with no attribution; changed to 'report says'.; What happened paragraph 1 said 'has announced' without attribution in the same sentence; attribution to the TradingView headline added.; 'then Senior Vice President' implies Janahi has left the role, which the fact sheet does not say; changed to 'quoted in 2024 as Senior Vice President'.; 'At the time' wrongly tied Janahi's AGBI comments to the June 2024 Dubai Media Office announcement; the AGBI piece is a separate 2024 article, so changed to 'In 2024'.; 'Demand for space across TECOM's districts has been high' was an unattributed characterisation; reworded to rest on TECOM's own reported figures.; 'Life sciences, healthcare and research companies' is a sector description not in the fact sheet; replaced with the sourced example of AstraZeneca (per AGBI).; The Dubai Land Department register advice and the investment-advice disclaimer are not in the fact sheet and do not fit the story (TECOM leases commercial space); removed.; Arabian Business was not clearly the source for the Dh615 million Innovation Hub project; reworded so the Dh4.3 billion figure alone is attributed to Arabian Business, with other projects listed separately.; 'which should set out what will be built...' speculated about the contents of a future disclosure; reworded as what to watch for.; Dek's 'adds to the... wider growth push' implied the plan is part of the existing programme, which is unconfirmed; reworded.; Meta description stated the announcement as fact; attribution to TradingView added (148 characters).; Keywords 'Al Barsha South offices' and 'Dubai free zone office space' imply office space, which is unconfirmed; replaced."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-16T02:39:14.170Z",
     "edition": "morning",
     "wire_items": 985,

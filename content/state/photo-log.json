@@ -1,5 +1,237 @@
 [
   {
+    "at": "2026-12-16T06:23:36.930Z",
+    "slug": "israel-strikes-hezbollah-sites-in-bekaa-first-raid-under-eisenkot",
+    "queries": [
+      "Baalbek",
+      "Lebanon mountains",
+      "Israeli Air Force"
+    ],
+    "found": {
+      "wikimedia": 9
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Lebanon, Baalbek, The Propylaea (Roman Heliopolis).jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-16T06:23:28.003Z",
+    "slug": "dubai-nol-plus-members-to-get-national-bonds-savings-rewards",
+    "queries": [
+      "Nol card",
+      "Dubai tram",
+      "savings coins"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"-finance -wealth -savings -security -coin.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-16T06:23:18.874Z",
+    "slug": "sharjah-ruler-returns-to-uae-after-surgery-sheikha-jawaher-says",
+    "queries": [
+      "Sharjah Ruler's Office",
+      "Sharjah skyline",
+      "UAE flag"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Flag of the United Arab Emirates.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T06:23:09.194Z",
+    "slug": "triple-a-gets-full-vara-broker-dealer-licence-in-dubai-firm-says",
+    "queries": [
+      "Dubai International Financial Centre",
+      "Dubai skyline",
+      "cryptocurrency coins"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Skyline on 10 January 2008.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-16T06:23:01.427Z",
+    "slug": "uae-central-bank-and-cyber-council-prepare-banks-for-post-quantum-era",
+    "queries": [
+      "UAE Central Bank",
+      "Abu Dhabi skyline",
+      "quantum computer"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T06:22:54.947Z",
+    "slug": "etihad-rail-turns-passenger-train-into-dune-sandworm-in-liwa-desert",
+    "queries": [
+      "Etihad Rail",
+      "Liwa desert",
+      "passenger train"
+    ],
+    "found": {
+      "wikimedia": 3
+    },
+    "errors": [],
+    "previews_ok": 3,
+    "result": "Photo Editor chose none of 3: All three photos show the Etihad Campus tram stop in Manchester, UK, which is unrelated to Etihad Rail in Abu Dhabi and would mislead readers."
+  },
+  {
+    "at": "2026-12-16T06:22:53.250Z",
+    "slug": "etihad-rail-turns-passenger-train-into-dune-sandworm-in-liwa-desert",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T06:20:47.928Z",
+    "slug": "kerala-artist-wins-60-000-richard-mille-art-prize-at-louvre-abu-dhabi",
+    "queries": [
+      "Louvre Abu Dhabi",
+      "Abu Dhabi skyline",
+      "clay pots"
+    ],
+    "found": {
+      "wikimedia": 21
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"LouvreAD tree.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T06:20:21.869Z",
+    "slug": "uae-central-bank-and-cyber-council-prepare-banks-for-post-quantum-era",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T06:18:26.834Z",
+    "slug": "triple-a-gets-full-vara-broker-dealer-licence-in-dubai-firm-says",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-16T06:18:20.237Z",
+    "slug": "dubai-air-taxi-completes-first-piloted-flight-between-certified-vertiports",
+    "queries": [
+      "Joby Aviation",
+      "Dubai Marina",
+      "air taxi"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Joby Aviation S4 experimental eVTOL aircraft at Edwards AFB.jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-16T06:18:06.924Z",
+    "slug": "ad-ports-group-delists-from-adx-after-l-imad-completes-full-takeover",
+    "queries": [
+      "Abu Dhabi Securities Exchange",
+      "Abu Dhabi skyline",
+      "container port"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T06:13:32.846Z",
+    "slug": "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
+    "queries": [
+      "Kyiv",
+      "Ukraine",
+      "air defence missile"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"2017 - Київ - Світанок над Дніпром.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T06:13:25.858Z",
+    "slug": "singapore-airlines-extends-dubai-flight-suspension-to-april-30-2027",
+    "queries": [
+      "Singapore Airlines",
+      "Dubai airport",
+      "passenger jet"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Singapore Airlines Airbus A380 at Sydney Airport room added.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T06:10:53.176Z",
+    "slug": "trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends",
+    "queries": [
+      "Trump National Doral",
+      "Kyiv",
+      "national flags"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"DoralGolfResortNovember2010.jpg\" (CC0)"
+  },
+  {
+    "at": "2026-12-16T06:10:42.068Z",
+    "slug": "houthis-claim-six-attacks-on-saudi-targets-including-riyadh-jeddah-port",
+    "queries": [
+      "Al Faisaliah Tower",
+      "Riyadh skyline",
+      "cargo port"
+    ],
+    "found": {
+      "wikimedia": 14,
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-16T06:10:04.702Z",
+    "slug": "sharjah-ruler-returns-to-uae-after-surgery-sheikha-jawaher-says",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-16T02:59:33.868Z",
     "slug": "nvidia-s-huang-reportedly-admitted-more-affairs-in-closed-hearing",
     "queries": [
@@ -1862,242 +2094,6 @@
   {
     "at": "2026-12-14T04:09:47.645Z",
     "slug": "dubai-freehold-rental-contracts-reach-384-954-in-11-months-up-6-5",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-14T04:08:53.282Z",
-    "slug": "uae-central-bank-starts-post-quantum-readiness-for-financial-sector",
-    "queries": [
-      "Central Bank UAE",
-      "Abu Dhabi skyline",
-      "data encryption"
-    ],
-    "found": {
-      "wikimedia": 11,
-      "openverse": 2
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-14T04:07:38.287Z",
-    "slug": "trump-says-he-is-not-happy-about-houthi-strikes-on-saudi-arabia",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-14T04:06:25.076Z",
-    "slug": "stripe-gets-in-principle-uae-central-bank-nod-for-two-payment-licences",
-    "queries": [
-      "Central Bank UAE",
-      "Dubai skyline",
-      "payment terminal"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-14T04:04:59.304Z",
-    "slug": "microsoft-azure-outage-disrupts-indigo-forcing-flight-cancellations",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-14T04:04:22.966Z",
-    "slug": "earthquake-in-china-s-gansu-province-kills-at-least-39-injures-88",
-    "queries": [
-      "Gansu",
-      "Northwest China",
-      "collapsed building"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"甘肃兰州，建于1958年12月的五〇四厂专用黄河铁桥.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-14T04:02:29.346Z",
-    "slug": "kuwait-air-defences-respond-to-hostile-drones-tanker-hit-near-hormuz",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-14T04:02:20.690Z",
-    "slug": "sheikh-khaled-leads-uae-delegation-at-g20-summit-in-miami",
-    "queries": [
-      "G20 summit",
-      "Miami skyline",
-      "world flags"
-    ],
-    "found": {
-      "wikimedia": 17
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Miami, Florida skyline.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-13T19:23:24.532Z",
-    "slug": "israel-s-cabinet-to-vote-monday-on-state-inquiry-into-october-7-failures",
-    "queries": [
-      "Israeli Prime Minister's Office",
-      "Israel flag",
-      "conference room"
-    ],
-    "found": {
-      "wikimedia": 13,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Prime Minister's Office, Tel Aviv. VI.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-13T19:23:16.646Z",
-    "slug": "uae-and-seven-nations-condemn-latest-israeli-airstrike-in-gaza",
-    "queries": [
-      "Gaza City",
-      "Gaza Strip",
-      "foreign ministers meeting"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Damage in Gaza Strip during the October 2023 - 29.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-13T19:23:06.468Z",
-    "slug": "paid-parking-comes-to-jvt-villa-areas-in-dubai-from-december-15",
-    "queries": [
-      "Jumeirah Village Triangle",
-      "Dubai villas",
-      "parking meter"
-    ],
-    "found": {
-      "wikimedia": 8,
-      "openverse": 2
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"The Villa - Dubai - United Arab Emirates - panoramio (1).jpg\" (CC BY 3.0)"
-  },
-  {
-    "at": "2026-12-13T19:22:59.043Z",
-    "slug": "sarwa-s-40m-round-drives-47-2m-regional-startup-haul-in-12-days",
-    "queries": [
-      "Dubai skyline",
-      "Riyadh",
-      "trading app"
-    ],
-    "found": {
-      "wikimedia": 22
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-13T19:21:25.528Z",
-    "slug": "uae-joins-oecd-forum-on-tax-administration-as-associate-member",
-    "queries": [
-      "OECD",
-      "Abu Dhabi skyline",
-      "tax documents"
-    ],
-    "found": {
-      "wikimedia": 20,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Secretary Blinken Signs a Guest Book at the Ministerial Council Meeting of the Organization for Economic Cooperation and Development (51554771163).png\" (Public domain)"
-  },
-  {
-    "at": "2026-12-13T19:20:45.296Z",
-    "slug": "liwa-international-festival-opens-at-tal-moreeb-runs-until-2-january",
-    "queries": [
-      "Tal Moreeb",
-      "Liwa desert",
-      "sand dunes"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Liwa Sports Club Car Sand Race in Liwa International Festival 2022.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T19:20:25.106Z",
-    "slug": "crypto-exchange-bybit-opens-abu-dhabi-office-adding-to-dubai-base",
-    "queries": [
-      "Bybit",
-      "Abu Dhabi skyline",
-      "cryptocurrency trading"
-    ],
-    "found": {
-      "wikimedia": 19,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Trading Cryptocurrency on Mobile Web\" (CC0)"
-  },
-  {
-    "at": "2026-12-13T19:19:20.942Z",
-    "slug": "uae-sends-water-aid-to-tuvalu-and-el-nino-relief-to-latin-america",
-    "queries": [
-      "Tuvalu",
-      "Pacific island",
-      "water tank"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Tuvalu Land Reclamation Program 2025.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-13T19:17:50.628Z",
-    "slug": "guggenheim-abu-dhabi-opens-on-saadiyat-with-28-galleries",
-    "queries": [
-      "Guggenheim Abu Dhabi",
-      "Saadiyat Island",
-      "art museum"
-    ],
-    "found": {
-      "wikimedia": 17
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Saadiyat Island Model Pict 1.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-13T19:17:32.672Z",
-    "slug": "paid-parking-comes-to-jvt-villa-areas-in-dubai-from-december-15",
     "queries": [],
     "found": {},
     "errors": [],

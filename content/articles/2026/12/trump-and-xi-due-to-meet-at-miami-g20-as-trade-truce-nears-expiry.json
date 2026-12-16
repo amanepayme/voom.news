@@ -17,14 +17,38 @@
     "MX"
   ],
   "published_at": "2026-12-15T14:32:26.728Z",
-  "updated_at": "2026-12-15T19:54:50.883Z",
+  "updated_at": "2026-12-16T06:15:53.350Z",
   "updates": [
     {
       "at": "2026-12-15T19:54:50.883Z",
       "note": "Updated to lead with Trump's day 2 push on energy and AI, his plan to discuss AI guardrails with Xi, the truce's January expiry, criticism of the Lavrov photos and day 1 Ukraine developments."
+    },
+    {
+      "at": "2026-12-16T06:15:53.350Z",
+      "note": "Trump's closing press conference remarks tying US AI guardrails to China, pushback from Burnham, Lula and Macron, and Xi's comments on AI now lead the story."
     }
   ],
   "sources": [
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns-3016650"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
+    },
+    {
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+    },
+    {
+      "name": "The Hill / AP",
+      "url": "https://thehill.com/homenews/ap/ap-international/ap-the-latest-trump-to-press-for-more-energy-production-and-meet-with-xi-on-day-2-of-g20-summit/"
+    },
     {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/us/2026/12/15/trump-xi-g20-miami/"
@@ -36,103 +60,83 @@
     {
       "name": "Arab News (AFP)",
       "url": "https://www.arabnews.com/world/russia-pointedly-posts-pictures-of-lavrov-mingling-with-rubio-vance-3016571"
-    },
-    {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
-    },
-    {
-      "name": "NBC News",
-      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
-    },
-    {
-      "name": "CBS News Miami",
-      "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
-    },
-    {
-      "name": "Semafor",
-      "url": "https://www.semafor.com/article/12/15/2026/ai-regulation-set-to-dominate-trump-xi-meeting"
-    },
-    {
-      "name": "ANI",
-      "url": "https://www.aninews.in/news/world/us/trump-rejects-global-overregulation-of-ai-says-open-to-guardrails-talks-with-china20261215230758/"
     }
   ],
   "en": {
-    "headline": "Trump presses G20 on energy and AI, plans guardrails talks with Xi",
-    "dek": "On the Miami summit's shortened final day, the White House played down hopes for Trump's dinner with Xi, while photos of Rubio and Vance with Lavrov drew criticism.",
+    "headline": "Trump ties AI guardrails to China at G20 close as leaders push back",
+    "dek": "Trump told G20 leaders the US would reject any global AI regime, while Britain's Burnham, Brazil's Lula and France's Macron called for regulation without delay.",
     "key_points": [
-      "US President Donald Trump opened the G20's second day in Miami on 15 December pushing energy production and AI, The National reported.",
-      "Trump said he will raise possible AI guardrails with Chinese President Xi Jinping and said Washington rejects global AI over-regulation, ANI reported.",
-      "Russian officials posted photos of Rubio and Vance with Lavrov, which critics in Washington and Kyiv called a propaganda win, The National said."
+      "US President Donald Trump said the US will adopt AI guardrails if China does, and will not if China does not.",
+      "Earlier, Trump told the G20 in Doral, Florida, that Washington would reject any global regime to regulate artificial intelligence.",
+      "Leaders of Britain, Brazil and France urged regulation now, while Chinese President Xi Jinping said AI must stay \"people-centred\"."
     ],
     "what_happened": [
-      "US President Donald Trump opened the second and final day of the G20 summit at his National Doral Golf Club in Miami on Tuesday 15 December, where he was expected to press leaders to raise energy production and advance AI development, according to The National. \"In particular, I'll be talking to President Xi about that, because we're both the leaders by a lot, and we want to see if guardrails will be necessary,\" Trump said, NBC News reported. ANI said he told the second plenary session that Washington would reject any global attempt to over-regulate AI but was open to talks with Xi and other countries on safeguards.",
-      "Trump was due to host Chinese President Xi Jinping for dinner as the summit's last major event. The White House called the evening a friendly occasion and lowered hopes of any major announcement, The National reported. The National said leaders are expected to prolong the US-China trade truce before it lapses in January, though no extension had been officially announced in the coverage available, and CBS News said it is the pair's fourth meeting this year, returning a dinner Xi hosted for Trump in Shenzhen last month.",
-      "The final day was shortened after what The Guardian called \"rambling speeches\" and a late night at Mar-a-Lago, and Trump asked some leaders to give up their turn to speak and eat lunch at the negotiating table, according to a summary of the newspaper's report. Separately, Russia's embassy in Kenya posted photos of US Secretary of State Marco Rubio and Vice President JD Vance with Russian Foreign Minister Sergey Lavrov at a formal dinner late on Monday, with the caption \"Isolation of Russia in process\", AFP reported. Most sources place that dinner at Mar-a-Lago in Palm Beach, though one report by The National said it was at Trump's Miami golf course.",
-      "The images followed a first day in which Russian President Vladimir Putin, invited by Trump, addressed the summit by video link and said he was open to a peaceful settlement, The National reported. European Commission President Ursula von der Leyen told him: \"you choose to start this war… you can end it any day – why not today?\", while the leaders of Britain, France, Germany and Italy called on him to end the \"illegal\" war, according to The National and AFP. On Monday, Trump announced a temporary ceasefire in Ukraine over the coming days, The National said, without giving further details."
+      "US President Donald Trump said on Tuesday 15 December that Washington could agree to guardrails on artificial intelligence (AI) only if China does the same, according to AFP. Speaking at his closing press conference of the G20 summit in Doral, Florida, shortly before dinner with Chinese President Xi Jinping, Trump said: \"I want to find out now if they're going to do guardrails, we're going to do guardrails… But if they're not going to do guardrails, we can't,\" AFP and NBC News reported. He added: \"We're leading China right now. Everybody knows that.\"",
+      "Trump described guardrails as possibly \"the most important topic\" of the dinner, though AFP and NBC News quoted his wording slightly differently. NBC said he told reporters the issue \"depends on what China does\" and that the two countries might find a way to develop guardrails together. AP reported that he also took questions on the stock market before ending the press conference to go to the dinner, which AFP said was his fourth meeting with Xi this year.",
+      "Earlier on Tuesday, Trump told the G20 plenary session that the US would reject any global regime to regulate AI, but said he could work something out with China and possibly a few other countries, according to AFP. A France 24 headline said he \"totally rejects\" global AI rules, and its report said he argued Washington and Beijing should lead on safeguards, while The Guardian described him as open to a light-touch approach led by the two powers. AFP said Trump favours light-touch regulation on the advice of influential Silicon Valley backers.",
+      "Pushing back, Britain's Prime Minister Andy Burnham said on Monday that the UK would make global AI rules an urgent priority, warned the world could be \"weeks away\" from a dangerous AI incident and admitted that getting Trump to agree to guardrails would \"be a challenge, definitely\", AFP reported. Brazilian President Luiz Inácio Lula da Silva called the current lack of regulation a \"recipe for disaster\", and French President Emmanuel Macron told journalists after the summit: \"We should not wait for catastrophe to have real regulation,\" according to AFP. Xi said on Tuesday that AI development must stay \"people-centred\" and \"be used for good\", while calling for continued progress in the technology, AFP reported."
     ],
     "why_it_matters": [
-      "The outcome of US-China talks on AI rules and on the trade truce will be watched by businesses and investors, with Trump describing the two countries as \"the leaders by a lot\" in AI. Semafor reported that few experts or officials expect much progress on stronger AI guardrails. Coverage of Trump's stance has varied: AP said he signalled a willingness for \"some regulation\", while The Guardian's live blog headline stressed his rejection of AI \"over-regulation\".",
-      "The Lavrov photos have drawn criticism of Washington's contacts with Moscow while the war in Ukraine continues. Former US ambassador to Russia Michael McFaul wrote on X that the photos reminded him that \"Putin's embrace of Trump has yielded real results for Russia\", The National reported. Norway's Prime Minister Jonas Gahr Store defended the contact, saying the US and Russia need to talk, especially about Ukraine, according to Norwegian media cited by The National."
+      "The US and China are by far the world's two biggest AI powers, according to AFP, so Trump's position suggests any guardrails he accepts would come through a deal with Beijing rather than a wider international agreement. The two countries have agreed to pursue some form of AI cooperation, but without breakthroughs so far, AFP said. China has focused on cheaper open models, while the US is home to the most advanced AI companies, including Anthropic, OpenAI and Google, AFP added.",
+      "Britain, which takes over the G20 presidency next year, has said it will make global AI rules an urgent priority. AFP reported that concerns about AI outpacing humanity's ability to control it are shared by other G20 leaders, industry experts and members of the public, and AP said most Americans think AI development is moving too fast. AFP also noted that AI and data centres were a major issue in November's US midterm elections, which the Democrats won heavily."
     ],
     "whats_next": [
-      "Watch for official readouts from the White House or Beijing after the Trump–Xi dinner, any formal announcement on extending the trade truce before its January expiry, and what Trump says at his Tuesday press conference. Also watch whether the G20 issues a final declaration, whether leaders sign up to the energy commitments the US sought, whether the US State Department responds to the Lavrov photos, and whether Moscow or Kyiv confirm the terms of Trump's announced ceasefire."
+      "No White House or Chinese readout of the Trump–Xi dinner, and no announcement on AI or on extending the US-China trade truce that expires in January, appeared in the reports available. The National reported that Trump said Xi had ordered 250 Boeing planes and agreed to buy more soybeans, but neither China nor Boeing had confirmed this in the coverage seen. An AP live page headline said a G20 declaration includes a footnote on Trump's term for AI, though the text and the list of signatories have not been confirmed. Watch for the declaration's publication and for any response from Beijing to Trump's conditional offer on guardrails."
     ],
-    "meta_description": "On the G20 Miami summit's final day, Trump pushed leaders on energy and AI and said he will discuss AI guardrails with Xi as Lavrov photos drew criticism.",
+    "meta_description": "Trump told the G20 the US rejects global AI rules and will add AI guardrails only if China does, as Burnham, Lula and Macron urged regulation now.",
     "keywords": [
-      "G20 Miami",
+      "Trump AI guardrails China",
+      "G20 Miami AI",
       "Trump Xi dinner",
-      "AI guardrails Trump Xi",
-      "US China trade truce",
+      "global AI regulation",
       "G20 summit 2026",
-      "Rubio Vance Lavrov photos",
-      "Putin G20 video"
+      "Burnham AI rules",
+      "US China AI"
     ]
   },
   "ar": {
-    "headline": "ترامب يحث قمة العشرين على الطاقة والذكاء الاصطناعي ويبحث الضوابط مع شي",
-    "dek": "في اليوم الختامي المختصر لقمة ميامي، خفّض البيت الأبيض سقف التوقعات من عشاء ترامب وشي، فيما أثارت صور روبيو وفانس مع لافروف انتقادات واسعة.",
+    "headline": "ترامب يربط ضوابط الذكاء الاصطناعي بالصين في ختام قمة العشرين",
+    "dek": "أبلغ ترامب قادة مجموعة العشرين أن الولايات المتحدة سترفض أي نظام عالمي للذكاء الاصطناعي، فيما دعا بورنهام البريطاني ولولا البرازيلي وماكرون الفرنسي إلى تنظيمه دون تأخير.",
     "key_points": [
-      "افتتح الرئيس الأمريكي دونالد ترامب اليوم الثاني لقمة العشرين في ميامي في 15 ديسمبر داعياً إلى إنتاج الطاقة والذكاء الاصطناعي، بحسب ذا ناشيونال.",
-      "قال ترامب إنه سيبحث مع الرئيس الصيني شي جين بينغ ضوابط محتملة للذكاء الاصطناعي، مؤكداً رفض واشنطن الإفراط في تنظيمه عالمياً، وفق وكالة ANI.",
-      "نشر مسؤولون روس صوراً لروبيو وفانس مع لافروف، وصفها منتقدون في واشنطن وكييف بأنها مكسب دعائي لموسكو، بحسب ذا ناشيونال."
+      "قال الرئيس الأمريكي دونالد ترامب إن بلاده ستعتمد ضوابط للذكاء الاصطناعي إذا فعلت الصين ذلك، ولن تعتمدها إن لم تفعل.",
+      "وفي وقت سابق، أبلغ ترامب قمة العشرين في دورال بولاية فلوريدا أن واشنطن سترفض أي نظام عالمي لتنظيم الذكاء الاصطناعي.",
+      "طالب قادة بريطانيا والبرازيل وفرنسا بالتنظيم فوراً، فيما قال الرئيس الصيني شي جين بينغ إن الذكاء الاصطناعي يجب أن يظل \"متمحوراً حول الإنسان\"."
     ],
     "what_happened": [
-      "افتتح الرئيس الأمريكي دونالد ترامب يوم الثلاثاء 15 ديسمبر اليوم الثاني والأخير من قمة مجموعة العشرين في ناديه ناشيونال دورال للغولف بميامي، حيث كان متوقعاً أن يحث القادة على زيادة إنتاج الطاقة والمضي في تطوير الذكاء الاصطناعي، وفقاً لصحيفة ذا ناشيونال. ونقلت شبكة إن بي سي نيوز عن ترامب قوله: \"سأتحدث تحديداً مع الرئيس شي في هذا الشأن، لأننا نتصدر بفارق كبير، ونريد أن نرى ما إذا كانت الضوابط ضرورية\". وذكرت وكالة ANI أنه أبلغ الجلسة العامة الثانية بأن واشنطن سترفض أي مسعى دولي للإفراط في تنظيم الذكاء الاصطناعي، لكنها منفتحة على محادثات مع شي ودول أخرى بشأن الضمانات.",
-      "وكان من المقرر أن يستضيف ترامب الرئيس الصيني شي جين بينغ على العشاء بوصفه آخر الفعاليات الرئيسية للقمة. وبحسب ذا ناشيونال، وصف البيت الأبيض الأمسية بأنها مناسبة ودية وخفّض التوقعات بصدور أي إعلان كبير. وأفادت الصحيفة بأن من المتوقع أن يمدد الزعيمان الهدنة التجارية الأمريكية الصينية قبل انتهائها في يناير، وإن لم يُعلن رسمياً عن أي تمديد في التغطيات المتاحة، فيما ذكرت شبكة سي بي إس نيوز أن هذا هو اللقاء الرابع بينهما هذا العام، رداً على عشاء استضافه شي لترامب في شنتشن الشهر الماضي.",
-      "وجرى اختصار اليوم الختامي بعد ما وصفته صحيفة الغارديان بـ\"خطابات مطوّلة ومتشعبة\" وسهرة امتدت حتى وقت متأخر في مارالاغو، وطلب ترامب من بعض القادة التنازل عن دورهم في الكلمات وتناول الغداء على طاولة المفاوضات، وفقاً لملخص لتقرير الصحيفة. وفي سياق منفصل، نشرت السفارة الروسية في كينيا صوراً لوزير الخارجية الأمريكي ماركو روبيو ونائب الرئيس جيه دي فانس مع وزير الخارجية الروسي سيرغي لافروف خلال عشاء رسمي في وقت متأخر من يوم الاثنين، مرفقة بتعليق \"عزل روسيا جارٍ\"، بحسب وكالة فرانس برس. وتشير معظم المصادر إلى أن العشاء أقيم في مارالاغو ببالم بيتش، بينما ذكر تقرير لذا ناشيونال أنه أقيم في ملعب الغولف التابع لترامب في ميامي.",
-      "وجاءت الصور عقب يوم أول خاطب فيه الرئيس الروسي فلاديمير بوتين القمة عبر الاتصال المرئي بدعوة من ترامب، وقال إنه منفتح على تسوية سلمية، وفقاً لذا ناشيونال. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين مخاطبة إياه: \"أنت اخترت بدء هذه الحرب... ويمكنك إنهاؤها في أي يوم، فلماذا لا يكون اليوم؟\"، فيما دعاه قادة بريطانيا وفرنسا وألمانيا وإيطاليا إلى إنهاء الحرب \"غير الشرعية\"، بحسب ذا ناشيونال وفرانس برس. وأعلن ترامب يوم الاثنين وقفاً مؤقتاً لإطلاق النار في أوكرانيا خلال الأيام المقبلة، وفق ذا ناشيونال، من دون تقديم تفاصيل إضافية."
+      "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء 15 ديسمبر إن واشنطن قد توافق على وضع ضوابط للذكاء الاصطناعي شرط أن تحذو الصين حذوها، وفق وكالة فرانس برس. وأضاف في مؤتمره الصحفي الختامي لقمة مجموعة العشرين في دورال بولاية فلوريدا، قبيل عشاء مع الرئيس الصيني شي جين بينغ: \"أريد أن أعرف الآن ما إذا كانوا سيضعون ضوابط، فسنضع ضوابط... أما إذا لم يضعوها، فلا يمكننا ذلك\"، بحسب فرانس برس وشبكة إن بي سي نيوز. وتابع: \"نحن نتقدم على الصين حالياً. الجميع يعرف ذلك\".",
+      "ووصف ترامب مسألة الضوابط بأنها قد تكون \"أهم موضوع\" على مائدة العشاء، وإن نقلت فرانس برس وإن بي سي نيوز عباراته بصيغ متباينة قليلاً. وذكرت إن بي سي أنه قال للصحفيين إن المسألة \"تتوقف على ما ستفعله الصين\"، وإن البلدين قد يجدان سبيلاً لتطوير الضوابط معاً. وأفادت وكالة أسوشيتد برس بأنه أجاب أيضاً عن أسئلة بشأن سوق الأسهم قبل أن ينهي المؤتمر متوجهاً إلى العشاء، الذي قالت فرانس برس إنه لقاؤه الرابع مع شي هذا العام.",
+      "وكان ترامب قد أبلغ الجلسة العامة للقمة في وقت سابق من الثلاثاء أن الولايات المتحدة سترفض أي نظام عالمي لتنظيم الذكاء الاصطناعي، لكنه أشار إلى إمكانية التوصل إلى ترتيب مع الصين وربما عدد قليل من الدول الأخرى، وفق فرانس برس. وجاء في عنوان لقناة فرانس 24 أنه \"يرفض تماماً\" القواعد العالمية، وذكر تقريرها أنه رأى أن على واشنطن وبكين قيادة جهود الضمانات، بينما وصفته صحيفة الغارديان بأنه منفتح على نهج تنظيمي مخفف تقوده القوتان. وقالت فرانس برس إن ترامب يفضل التنظيم المخفف بناءً على نصائح داعمين نافذين له في وادي السيليكون.",
+      "وفي المقابل، قال رئيس الوزراء البريطاني آندي بورنهام يوم الاثنين إن المملكة المتحدة ستجعل القواعد العالمية للذكاء الاصطناعي أولوية عاجلة، محذراً من أن العالم قد يكون على بعد \"أسابيع\" من حادث خطير مرتبط بالذكاء الاصطناعي، ومقراً بأن إقناع ترامب بالموافقة على الضوابط \"سيكون تحدياً بالتأكيد\"، بحسب فرانس برس. ووصف الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا غياب التنظيم الحالي بأنه \"وصفة لكارثة\"، فيما قال الرئيس الفرنسي إيمانويل ماكرون للصحفيين بعد القمة: \"لا ينبغي أن ننتظر وقوع كارثة لنحظى بتنظيم حقيقي\"، وفق الوكالة ذاتها. أما شي فقال الثلاثاء إن تطوير الذكاء الاصطناعي يجب أن يبقى \"متمحوراً حول الإنسان\" وأن \"يُستخدم للخير\"، داعياً في الوقت نفسه إلى مواصلة التقدم في هذه التقنية، بحسب فرانس برس."
     ],
     "why_it_matters": [
-      "ستحظى نتائج المحادثات الأمريكية الصينية بشأن قواعد الذكاء الاصطناعي والهدنة التجارية بمتابعة الشركات والمستثمرين، في ظل وصف ترامب للبلدين بأنهما يتصدران المجال \"بفارق كبير\". وأفاد موقع سيمافور بأن قلة من الخبراء والمسؤولين يتوقعون تقدماً ملموساً نحو ضوابط أقوى للذكاء الاصطناعي. وتباينت التغطيات لموقف ترامب، إذ قالت وكالة أسوشيتد برس إنه أبدى استعداداً لـ\"بعض التنظيم\"، بينما ركّز عنوان المدونة المباشرة للغارديان على رفضه \"الإفراط في تنظيم\" الذكاء الاصطناعي.",
-      "وأثارت صور لافروف انتقادات لاتصالات واشنطن مع موسكو في ظل استمرار الحرب في أوكرانيا. وكتب السفير الأمريكي السابق لدى روسيا مايكل ماكفول على منصة إكس أن الصور ذكّرته بأن \"احتضان بوتين لترامب حقق نتائج فعلية لروسيا\"، وفقاً لذا ناشيونال. في المقابل، دافع رئيس الوزراء النرويجي يوناس غار ستوره عن هذا التواصل، قائلاً إن على الولايات المتحدة وروسيا أن تتحاورا، لا سيما بشأن أوكرانيا، بحسب وسائل إعلام نرويجية نقلت عنها ذا ناشيونال."
+      "تُعد الولايات المتحدة والصين أكبر قوتين في مجال الذكاء الاصطناعي في العالم بفارق كبير، وفق فرانس برس، ما يعني أن أي ضوابط يقبلها ترامب ستأتي على الأرجح عبر اتفاق مع بكين لا عبر اتفاق دولي أوسع. وقالت الوكالة إن البلدين اتفقا على السعي إلى شكل من أشكال التعاون في هذا المجال، لكن دون تحقيق اختراقات حتى الآن. وأضافت أن الصين تركز على النماذج المفتوحة الأقل تكلفة، بينما تضم الولايات المتحدة أكثر شركات الذكاء الاصطناعي تقدماً، ومنها أنثروبيك وأوبن إيه آي وغوغل.",
+      "وأعلنت بريطانيا، التي تتولى رئاسة مجموعة العشرين العام المقبل، أنها ستجعل القواعد العالمية للذكاء الاصطناعي أولوية عاجلة. وذكرت فرانس برس أن المخاوف من تجاوز الذكاء الاصطناعي قدرة البشرية على التحكم فيه يتشاركها قادة آخرون في المجموعة وخبراء في القطاع وأفراد من الجمهور، فيما قالت أسوشيتد برس إن معظم الأمريكيين يرون أن تطوير هذه التقنية يمضي بسرعة مفرطة. وأشارت فرانس برس أيضاً إلى أن الذكاء الاصطناعي ومراكز البيانات كانا قضية رئيسية في انتخابات التجديد النصفي الأمريكية في نوفمبر، التي فاز بها الديمقراطيون بفارق كبير."
     ],
     "whats_next": [
-      "تتجه الأنظار إلى البيانات الرسمية التي قد تصدر عن البيت الأبيض أو بكين بعد عشاء ترامب وشي، وإلى أي إعلان رسمي عن تمديد الهدنة التجارية قبل انتهائها في يناير، وما سيقوله ترامب في مؤتمره الصحفي يوم الثلاثاء. كما يُترقب ما إذا كانت مجموعة العشرين ستصدر إعلاناً ختامياً، وما إذا كان القادة سيوافقون على التزامات الطاقة التي سعت إليها واشنطن، وما إذا كانت وزارة الخارجية الأمريكية سترد على صور لافروف، وما إذا كانت موسكو أو كييف ستؤكدان شروط وقف إطلاق النار الذي أعلنه ترامب."
+      "لم تتضمن التقارير المتاحة أي بيان رسمي من البيت الأبيض أو الجانب الصيني بشأن عشاء ترامب وشي، ولا أي إعلان يخص الذكاء الاصطناعي أو تمديد الهدنة التجارية الأمريكية الصينية التي تنتهي في يناير. وأفادت صحيفة ذا ناشونال بأن ترامب قال إن شي طلب 250 طائرة من بوينغ ووافق على شراء مزيد من فول الصويا، لكن لم تؤكد الصين ولا بوينغ ذلك في التغطيات المتاحة. وذكر عنوان على صفحة البث المباشر لأسوشيتد برس أن إعلان مجموعة العشرين يتضمن حاشية تتعلق بالمصطلح الذي يستخدمه ترامب للذكاء الاصطناعي، غير أن النص وقائمة الموقعين لم يتأكدا بعد. وتتجه الأنظار إلى نشر الإعلان وإلى أي رد من بكين على عرض ترامب المشروط بشأن الضوابط."
     ],
-    "meta_description": "قمة العشرين في ميامي: ترامب يحث القادة على تعزيز الطاقة والذكاء الاصطناعي ويعتزم بحث ضوابطه مع شي، وصور روبيو وفانس مع لافروف تثير انتقادات واسعة.",
+    "meta_description": "ترامب يبلغ قمة العشرين رفض أمريكا قواعد عالمية للذكاء الاصطناعي وقبول الضوابط فقط إذا التزمت الصين، وبورنهام ولولا وماكرون يطالبون بتنظيم فوري.",
     "keywords": [
-      "قمة العشرين ميامي",
+      "ترامب الذكاء الاصطناعي الصين",
+      "قمة مجموعة العشرين",
+      "تنظيم الذكاء الاصطناعي",
       "ترامب وشي جين بينغ",
-      "ترامب الذكاء الاصطناعي",
-      "الهدنة التجارية بين أمريكا والصين",
-      "مجموعة العشرين 2026",
-      "صور روبيو وفانس مع لافروف",
-      "بوتين قمة العشرين"
+      "ضوابط الذكاء الاصطناعي",
+      "قمة العشرين فلوريدا",
+      "أمريكا والصين الذكاء الاصطناعي"
     ]
   },
   "social": {
-    "x": "On the G20's final day in Miami, Trump pressed leaders on energy and AI and said he will discuss AI guardrails with Xi. The White House is playing down hopes for their dinner. #G20 #AI",
-    "telegram": "🌐 G20 Miami, final day: Trump pushes leaders on energy output and AI.\nHe says he will raise AI guardrails with Xi at dinner; US-China trade truce expires in January.\nRussian posts of Rubio and Vance with Lavrov draw criticism.",
-    "facebook": "Donald Trump used the G20's shortened final day in Miami to press leaders on energy production and AI, saying he will discuss possible AI guardrails with Xi Jinping. The White House has played down expectations of a major announcement from their dinner, as a US-China trade truce nears its January expiry.",
-    "instagram": "G20 Miami ends with AI, energy and a Xi dinner.\nTrump pressed leaders to boost energy output and AI.\nHe says he will discuss AI guardrails with Xi.\nPhotos of Rubio and Vance with Lavrov drew criticism.\nFull story: link in bio\n#G20 #Trump #XiJinping #AI #Miami",
-    "linkedin": "At the G20 in Miami, President Trump pressed leaders to raise energy production and advance AI, while saying Washington rejects global over-regulation of AI. He said he will discuss possible guardrails with Xi Jinping, though Semafor reports few experts expect much progress. The US-China trade truce is due to expire in January, and The National says leaders are expected to extend it, with no official announcement yet.",
-    "whatsapp": "Trump presses G20 on energy and AI, plans guardrails talks with Xi.\nThe US-China trade truce, due to expire in January, is on the dinner agenda."
+    "x": "Trump at G20 close: the US will add AI guardrails if China does, and won't if it doesn't. Burnham, Lula and Macron urged regulation now; Xi said AI must stay \"people-centred\". #G20 #AI",
+    "telegram": "🤖 Trump says US AI guardrails depend on China\nHe told the G20 the US rejects any global AI regime\nBritain, Brazil and France called for regulation now",
+    "facebook": "Closing the G20 in Florida, Donald Trump said the US will adopt AI guardrails only if China does. Earlier he told leaders Washington rejects any global AI regime, while Britain, Brazil and France urged regulation without delay.",
+    "instagram": "Trump puts AI rules in China's hands 🤖\nThe US will add AI guardrails only if China does, Trump said.\nHe told the G20 the US rejects any global AI regime.\nBurnham, Lula and Macron called for regulation now.\nFull story: link in bio\n#G20 #AI #Trump #China #TechPolicy",
+    "linkedin": "At the close of the G20, President Trump said US guardrails on AI will depend on whether China adopts them, after telling leaders Washington rejects any global regulatory regime. Leaders of Britain, Brazil and France pressed for regulation now, and the UK plans to make global AI rules a priority of its G20 presidency next year. For companies building or deploying AI, the outcome points to rules shaped by a US-China understanding rather than a multilateral framework.",
+    "whatsapp": "Trump: US will add AI guardrails only if China does. Any global AI rules now hinge on the world's two biggest AI powers."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Key point 1 and What happened paragraph 1 said Trump pressed or urged leaders on energy and AI as fact. The National reported only that he was 'expected to press' them. Reworded to match the source.; Key point 2 used 'what he called global over-regulation', which presents ANI's paraphrase and a Guardian headline as Trump's own words. It also had no attribution. Reattributed to ANI.; Why it matters stated as fact that the US and China 'lead in AI'. That is Trump's claim ('we're both the leaders by a lot'), so it is now attributed to him.; Why it matters said US-China 'trade terms shape global supply chains', which is not in the fact sheet. Removed.; Why it matters misrepresented McFaul: he said the photos reminded him that Putin's embrace of Trump had yielded results, not that 'the images showed' this. Fixed with an accurate partial quote.; Why it matters said the photos 'reopened questions about Washington's approach to Moscow', which is interpretive and unsourced. Changed to the sourced 'drawn criticism'.; What happened paragraph 2 closely mirrored the fact-sheet wording on the trade truce and the White House description, including an 11-word run on the truce. Rephrased to avoid copying.; What happened paragraph 4 had an awkward word order on the ceasefire sentence. Fixed."
+    "notes": "What happened, paragraph 4 had four sentences; the Voom format allows two to three per paragraph. It has been restructured to three sentences.; Burnham's comments were linked to the UK's G20 presidency as if he had said the UK would act 'when it takes over'. The fact sheet gives these as two separate facts: he said the UK would make global AI rules an urgent priority, and the UK takes over the presidency next year. This was reworded in What happened and in Why it matters.; The Lula and Macron quotes had no attribution in their sentence. 'According to AFP' was added, along with the fact sheet's context that Macron spoke to journalists after the summit.; 'France 24 reported that he \"totally rejects\" global AI rules': the phrase comes from France 24's headline. The source could not be fetched and is known only from a summary. The attribution was changed to France 24's headline and summary.; The dek said 'the US rejects' a global AI regime; the source says Trump told leaders the US 'would reject' one. Tense corrected.; Why it matters: the sentence on China's open models and US AI companies had no attribution. 'AFP said' was added.; Why it matters: 'sets up a contrast with the UK's coming G20 presidency' was mild editorial framing. It was rewritten as attributed fact.; Correctly omitted and must stay out: the unconfirmed 'Doral Declaration' and Brazil opt-out (aggregator only), the 'more than two and a half hours' dinner length (aggregator only), and the sensitive Nvidia/Huang material. The Mar-a-Lago day-one dinner was correctly not conflated with the Tuesday bilateral dinner."
   },
   "breaking": false,
   "status": "published",
