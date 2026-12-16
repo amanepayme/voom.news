@@ -13,7 +13,7 @@
     "US"
   ],
   "published_at": "2026-12-16T02:47:46.892Z",
-  "updated_at": "2026-12-16T12:02:57.873Z",
+  "updated_at": "2026-12-16T17:47:47.074Z",
   "updates": [
     {
       "at": "2026-12-16T06:12:36.366Z",
@@ -22,119 +22,122 @@
     {
       "at": "2026-12-16T12:02:57.873Z",
       "note": "This update leads with the Dow erasing its 2026 gains and Wednesday's Asian market falls, adds the Fed's 2027 rate outlook and Lutnick's defence, and notes differing figures for Nvidia's close."
+    },
+    {
+      "at": "2026-12-16T17:47:47.074Z",
+      "note": "Updated with Wednesday's chip-led Nasdaq rebound, Nvidia's faded gains and the recovery of an estimated $200 million in stolen Nvidia chips in California."
     }
   ],
   "sources": [
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/business/markets/2026/12/16/manus-on-markets-nvidia-tumbles-50-from-peak-amid-fresh-claims-about-huangs-affairs/"
+      "name": "AP via ClickOnDetroit",
+      "url": "https://www.clickondetroit.com/news/national/2026/12/16/police-recover-an-estimated-200m-in-stolen-nvidia-chips-after-pursuing-a-fleeing-tractor-trailer/"
     },
     {
-      "name": "CNN via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-just-wiped-2026-gains-211950146.html"
+      "name": "AP via CBN",
+      "url": "https://cbn.com/news/us/police-recover-estimated-200m-stolen-nvidia-chips-after-pursuing-fleeing-tractor-trailer"
     },
     {
-      "name": "Gotrade News",
-      "url": "https://heygotrade.com/en/news/sp-500-falls-yearly-gain-shrinks-dow-erases-gains"
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868"
     },
     {
-      "name": "Orient Ink",
-      "url": "https://orientink.substack.com/p/hot-core-ppi-sinks-wall-street-as"
+      "name": "ABC News",
+      "url": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436"
     },
     {
-      "name": "Unbiased Headlines",
-      "url": "https://unbiasedheadlines.com/article/dow-falls-786-points-to-erase-2026-gains-as-nvidia-closes-at-lowest-level-since"
+      "name": "UPI",
+      "url": "https://www.upi.com/Top_News/US/2026/12/16/California-stolen-Nvidia-chips-recovered/6681797427179/"
     },
     {
-      "name": "Investing.com via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html"
+      "name": "Fox Business",
+      "url": "https://www.foxbusiness.com/fox-news-tech/california-police-recover-200m-stolen-nvidia-chips-charge-two-men"
     },
     {
-      "name": "Reuters via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-sharply-worries-020653606.html"
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html"
     },
     {
-      "name": "piQ Markets",
-      "url": "https://piqmarkets.com/story/asian-stocks-fall-as-ai-spending-doubts-and-fed-rate-outlook-weigh"
+      "name": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stock-market-today-chip-stocks-jump-4-percent-nvidia-fades-december-16-2026"
     }
   ],
   "en": {
-    "headline": "Dow erases 2026 gains as Nvidia falls to lowest close since May 2025",
-    "dek": "The Dow fell 786.04 points to 47,713.51 on Tuesday as every S&P 500 sector closed lower, and Asian stocks mostly slipped on Wednesday over AI and Fed worries.",
+    "headline": "Chip stocks lift Nasdaq early; $200m in stolen Nvidia chips recovered",
+    "dek": "Semiconductor shares rallied on Wednesday morning after the Dow and Nasdaq turned negative for 2026, while California police said they had recovered stolen Nvidia chips.",
     "key_points": [
-      "The Dow Jones Industrial Average fell 786.04 points, or 1.62%, on Tuesday and is now lower for 2026.",
-      "Nvidia was the biggest drag on the S&P 500 and closed at its lowest level since May 2025.",
-      "Most Asian markets fell on Wednesday amid doubts over AI valuations and expectations of further US rate rises."
+      "Chip stocks led a Nasdaq rebound on Wednesday morning, a day after the Dow and Nasdaq turned negative for 2026.",
+      "Nvidia gave back nearly all of an early gain of up to 3.9%, while Micron and AMD rose more than 5%.",
+      "Police near Los Angeles recovered Nvidia chips valued at an estimated $200 million after a truck chase; two men have been arrested."
     ],
     "what_happened": [
-      "The Dow Jones Industrial Average fell 786.04 points, or 1.62%, to close at 47,713.51 on Tuesday, 15 December, wiping out all its gains for 2026, according to Gotrade News, Orient Ink and Unbiased Headlines. investingLive, as cited by Gotrade, said the Dow is now down 0.72% for the year. The index had peaked in August just under 54,350, when it was up almost 11% for 2026, Unbiased Headlines said.",
-      "The S&P 500 fell 1.3% to 6,893.46, its second straight decline, and AP, as cited by Gotrade, said it is up only 0.7% for the year; Orient Ink said it was the index's lowest close since 13 April and 11.84% below its 6 October record. The Nasdaq fell 0.87% to 23,106.43, according to Orient Ink, and CNN said the index is in the red for 2026, having already given up its yearly gains almost a month earlier. Every S&P 500 sector closed lower, although Oracle rose 9.9% after strong earnings, Unbiased Headlines and Gotrade reported.",
-      "Nvidia was the largest drag on the S&P 500, taking 12.4 points off the index, according to Orient Ink, and sources agree its shares closed at their lowest level since May 2025. Reports differ on the details: Unbiased Headlines put the close at $119.22, down 3.56%, The National cited Bloomberg at $119.18, AP via Gotrade put the fall at 3.6% and Reuters via piQ Markets at 3.5%. Last week Nvidia said in a regulatory filing that its data centre partners were struggling to secure financing, land and power, and Nscale, which Nvidia backs, then suspended construction of a data centre in West Virginia while it seeks financing, according to Unbiased Headlines.",
-      "Asian stocks mostly fell on Wednesday, 16 December, with Australia's S&P/ASX 200 down 1.4% and Singapore's Straits Times Index down 0.4%, while futures for India's Nifty 50 were largely flat, Investing.com reported. Figures for South Korea's KOSPI differed between sources. Investing.com reported a 0.6% rise after early losses of about 3%, while piQ Markets carried headlines reporting falls of 4.34% and 2.36%, although their timing is unclear."
+      "Semiconductor stocks led a rally on Wall Street on Wednesday morning, 16 December, a day after the Dow Jones Industrial Average and the Nasdaq Composite turned negative for 2026, according to Yahoo Finance and The Company Chronicle. The PHLX Semiconductor Index rose as much as 5.5% and was 4.12% higher at 9,204 at 11:48am New York time, when the Nasdaq was up 0.58% at 23,240 and the S&P 500 up 0.58% at 6,933, The Company Chronicle reported. Trading was still under way and closing figures were not available.",
+      "The Dow opened slightly higher at 47,767.64 but turned lower within minutes, JBizNews reported. Sources gave differing readings for the index through the morning, from a fall of about 100 points, according to Upstox, to a gain of 0.28% at 11:48am, according to The Company Chronicle.",
+      "Nvidia rose to a high of $123.83, up 3.9%, but had slipped back to $119.49 by 11:48am, just 0.2% above Tuesday's close of $119.22, according to The Company Chronicle. At that time Micron was up 5.88% at $787.00 and AMD up 5.72% at $439.58, while Upstox reported gains for Broadcom, TSMC, Intel and Qualcomm. Upstox said large AI spenders including Alphabet, Meta, Amazon and Microsoft fell on concerns over high borrowing costs, and that software and consulting stocks dropped as much as 5%.",
+      "In a separate case, investigators said on Tuesday that police near Los Angeles had recovered stolen Nvidia computing chips following a chase involving a tractor-trailer, AP reported. AP put the value at an estimated $200 million, while ABC News, NBC News and UPI said it was more than $200 million. Amrinder Singh, 25, was arrested after Ontario, California police stopped the truck on a freeway about a week earlier, and a 36-year-old man was arrested later, according to AP and NBC News; AP and Fontana police name him as Partap Rana Bhanu, while NBC gives his name as Bhanu Partap Rana."
     ],
     "why_it_matters": [
-      "Reuters reported that producer price data on Tuesday showed prices eased in November but services costs rebounded, suggesting inflation could stay high and strengthening bets on another Federal Reserve rate rise next month; Orient Ink and Unbiased Headlines described the core reading as hot. The Fed raised rates last week and projected at least two more increases in 2027, Reuters said. James Knightley, chief international economist at ING, said Fed officials had lost patience after missing their 2% inflation target for most of six years and that he expects a rise in January, according to Reuters.",
-      "Reuters said global stocks have been hit by bouts of selling in recent months over doubts about debt-funded AI spending, and that a \"meaningful downturn in the AI boom\" could spread to the wider economy. Nvidia also faces political scrutiny in Washington: its chief executive, Jensen Huang, testified at three congressional hearings in December, and Investing.com reported that he admitted an extramarital affair with a former executive of Megaspeed, a company linked to chip smuggling allegations. At a 3 December Senate Banking Committee hearing, Huang denied knowing Megaspeed was involved in smuggling, the Christian Science Monitor reported, while a Yahoo Finance headline said the matter had raised blackmail fears in Congress and that Nvidia was defending his testimony."
+      "The S&P 500 has lost about $4 trillion in market value in December, including roughly $1.2 trillion from chip stocks and $815 billion from Nvidia alone, according to Yahoo Finance. Wednesday's gains were concentrated in chipmakers. AP's headline said most of the US stock market fell even as Nvidia led Wall Street higher, and Nvidia's own early gain had largely faded by midday. The semiconductor index remains 37% below its record close of 14,635 on 22 June, The Company Chronicle said.",
+      "In the theft case, Singh is held in San Bernardino County on a grand theft charge, according to online jail records cited by AP, and a judge entered a denial plea at his arraignment. Fox Business reported that the charge is felony grand theft with a sentencing enhancement alleging the property was worth more than $3 million, and that he is held on $100,000 bail. Fox News, citing two unnamed federal law enforcement sources, said both men are Indian nationals, that the FBI is examining the case from a national security perspective and that immigration detainers have been lodged; the FBI, ICE and Nvidia have not confirmed this on the record. Police have not said what type of chips were taken, where from or where they were headed, citing the ongoing investigation, UPI and NBC News reported, while ABC News said Nvidia has taken the chips back."
     ],
     "whats_next": [
-      "US Commerce Secretary Howard Lutnick is due to appear at a hearing on Thursday, 17 December, on Nvidia chip exports to China. On Tuesday he defended his department's export control enforcement, saying \"we have increased the enforcement staff 50% over the last two years\", and called allegations in recent media reports \"false and bogus\", Investing.com reported. CBS News reported earlier in December, citing several sources, that Lutnick had personally interfered with investigations, which he denies. Investors will also watch the Bank of Japan's decision, upcoming US inflation data, signals on a possible Fed rate rise in January, and whether Nvidia holds the $110 to $120 support zone that strategists flagged after it broke below $125, according to Unbiased Headlines."
+      "Micron reports earnings after the market closes on Thursday, 17 December, with Wall Street expecting revenue of about $62 billion, more than four times its level a year earlier, according to Yahoo Finance and JBizNews. Wednesday's closing figures will show whether the chip rally held. In the theft case, Singh's next court date is Monday, according to online jail records cited by AP, and the task force is still working to identify others involved."
     ],
-    "meta_description": "The Dow Jones fell 786 points to erase its 2026 gains as Nvidia hit its lowest close since May 2025, while Asian stocks dipped on AI and Fed worries.",
+    "meta_description": "Chip stocks led a Nasdaq rebound on Wednesday morning, a day after the Dow erased its 2026 gains. Police also recovered $200m in stolen Nvidia chips.",
     "keywords": [
-      "Dow Jones today",
-      "Nvidia shares",
       "Nvidia stock price",
-      "stock market news",
-      "Asian markets today",
-      "Fed rate hike",
-      "AI stocks",
-      "Lutnick Nvidia"
+      "Nasdaq today",
+      "chip stocks",
+      "Dow Jones today",
+      "stolen Nvidia chips",
+      "Micron earnings",
+      "stock market news"
     ]
   },
   "ar": {
-    "headline": "داو جونز يمحو مكاسب 2026 وإنفيديا عند أدنى إغلاق منذ مايو 2025",
-    "dek": "تراجع مؤشر داو جونز 786.04 نقطة إلى 47,713.51 نقطة الثلاثاء مع إغلاق جميع قطاعات ستاندرد آند بورز 500 على انخفاض، فيما هبطت معظم الأسهم الآسيوية الأربعاء وسط مخاوف الذكاء الاصطناعي والفيدرالي.",
+    "headline": "أسهم الرقائق تدعم ناسداك واستعادة رقائق إنفيديا مسروقة بـ200 مليون دولار",
+    "dek": "ارتفعت أسهم أشباه الموصلات صباح الأربعاء بعد تحوّل داو جونز وناسداك إلى المنطقة السلبية لعام 2026، فيما أعلنت شرطة كاليفورنيا استعادة رقائق إنفيديا مسروقة.",
     "key_points": [
-      "هبط مؤشر داو جونز الصناعي 786.04 نقطة أو 1.62% يوم الثلاثاء، وبات منخفضاً منذ بداية عام 2026.",
-      "شكّلت إنفيديا أكبر ضغط على مؤشر ستاندرد آند بورز 500، وأغلق سهمها عند أدنى مستوى منذ مايو 2025.",
-      "تراجعت معظم الأسواق الآسيوية الأربعاء وسط شكوك حول تقييمات الذكاء الاصطناعي وتوقعات بمزيد من رفع الفائدة الأمريكية."
+      "قادت أسهم الرقائق انتعاش ناسداك صباح الأربعاء، بعد يوم من تحوّل داو جونز وناسداك إلى المنطقة السلبية لعام 2026.",
+      "تخلّى سهم إنفيديا عن معظم مكاسبه المبكرة التي بلغت 3.9%، بينما ارتفع سهما مايكرون وAMD بأكثر من 5%.",
+      "استعادت الشرطة قرب لوس أنجلوس رقائق إنفيديا تُقدَّر قيمتها بنحو 200 مليون دولار بعد مطاردة شاحنة، واعتُقل رجلان."
     ],
     "what_happened": [
-      "أغلق مؤشر داو جونز الصناعي يوم الثلاثاء 15 ديسمبر منخفضاً 786.04 نقطة، أو 1.62%، عند 47,713.51 نقطة، ليمحو كامل مكاسبه لعام 2026، بحسب Gotrade News وOrient Ink وUnbiased Headlines. ونقلت Gotrade عن investingLive أن المؤشر بات متراجعاً بنسبة 0.72% منذ بداية العام، بينما ذكرت Unbiased Headlines أنه بلغ ذروته في أغسطس دون 54,350 نقطة بقليل، حين كانت مكاسبه السنوية تقارب 11%.",
-      "وتراجع مؤشر ستاندرد آند بورز 500 بنسبة 1.3% إلى 6,893.46 نقطة في ثاني انخفاض متتالٍ، ونقلت Gotrade عن وكالة أسوشيتد برس أن مكاسبه السنوية لا تتجاوز 0.7%، فيما أفادت Orient Ink بأنه أدنى إغلاق له منذ 13 أبريل، وأقل بنسبة 11.84% من مستواه القياسي المسجل في 6 أكتوبر. وانخفض مؤشر ناسداك 0.87% إلى 23,106.43 نقطة وفق Orient Ink، وذكرت CNN أنه في المنطقة الحمراء لعام 2026 بعدما فقد مكاسبه السنوية قبل نحو شهر. وأغلقت جميع قطاعات ستاندرد آند بورز 500 على انخفاض، رغم صعود سهم أوراكل 9.9% عقب نتائج أعمال قوية، بحسب Unbiased Headlines وGotrade.",
-      "وكانت إنفيديا أكبر عامل ضاغط على مؤشر ستاندرد آند بورز 500، إذ اقتطعت منه 12.4 نقطة وفق Orient Ink، وتتفق المصادر على أن سهمها أغلق عند أدنى مستوى منذ مايو 2025، مع تباين في التفاصيل: فقد حددت Unbiased Headlines سعر الإغلاق عند 119.22 دولاراً بتراجع 3.56%، ونقلت The National عن بلومبرغ سعر 119.18 دولاراً، بينما قدّرت أسوشيتد برس عبر Gotrade الهبوط بنسبة 3.6%، ورويترز عبر piQ Markets بنسبة 3.5%. وكانت إنفيديا قد أفادت الأسبوع الماضي في إفصاح تنظيمي بأن شركاءها في مراكز البيانات يواجهون صعوبات في تأمين التمويل والأراضي والطاقة، ثم علّقت شركة Nscale المدعومة من إنفيديا بناء مركز بيانات في ولاية فرجينيا الغربية ريثما تحصل على تمويل، بحسب Unbiased Headlines.",
-      "وتراجعت معظم الأسهم الآسيوية يوم الأربعاء 16 ديسمبر، إذ انخفض مؤشر S&P/ASX 200 الأسترالي 1.4% ومؤشر ستريتس تايمز في سنغافورة 0.4%، فيما استقرت تقريباً العقود الآجلة لمؤشر نيفتي 50 الهندي، وفق Investing.com. وتباينت أرقام مؤشر كوسبي الكوري الجنوبي بين المصادر، إذ أفاد Investing.com بارتفاعه 0.6% بعد خسائر مبكرة بنحو 3%، بينما نشرت piQ Markets عناوين تشير إلى تراجعه 4.34% و2.36%، من دون وضوح توقيتها."
+      "قادت أسهم أشباه الموصلات موجة صعود في وول ستريت صباح الأربعاء 16 ديسمبر، وذلك بعد يوم من تحوّل مؤشري داو جونز الصناعي وناسداك المركب إلى المنطقة السلبية لعام 2026، بحسب ياهو فايننس وذا كومباني كرونيكل. وأفادت ذا كومباني كرونيكل بأن مؤشر فيلادلفيا لأشباه الموصلات ارتفع بما يصل إلى 5.5%، وكان مرتفعاً بنسبة 4.12% عند 9,204 نقاط في الساعة 11:48 صباحاً بتوقيت نيويورك، حين صعد ناسداك 0.58% إلى 23,240 نقطة وإس آند بي 500 بنسبة 0.58% إلى 6,933 نقطة. وكان التداول لا يزال جارياً ولم تتوفر أرقام الإغلاق بعد.",
+      "وذكر موقع JBizNews أن مؤشر داو جونز افتتح على ارتفاع طفيف عند 47,767.64 نقطة، لكنه تراجع خلال دقائق. وتباينت المصادر في قراءاتها للمؤشر خلال الصباح، بين تراجع بنحو 100 نقطة وفق أبستوكس، وارتفاع بنسبة 0.28% عند الساعة 11:48 صباحاً وفق ذا كومباني كرونيكل.",
+      "وبحسب ذا كومباني كرونيكل، صعد سهم إنفيديا إلى أعلى مستوى عند 123.83 دولاراً بزيادة 3.9%، قبل أن يتراجع إلى 119.49 دولاراً بحلول الساعة 11:48، أي أعلى بنسبة 0.2% فقط من إغلاق الثلاثاء البالغ 119.22 دولاراً. وفي التوقيت نفسه، ارتفع سهم مايكرون 5.88% إلى 787.00 دولاراً وسهم AMD بنسبة 5.72% إلى 439.58 دولاراً، فيما أفادت أبستوكس بمكاسب لأسهم برودكوم وTSMC وإنتل وكوالكوم. وقالت أبستوكس إن أسهم كبار المنفقين على الذكاء الاصطناعي، ومنها ألفابت وميتا وأمازون ومايكروسوفت، تراجعت بفعل المخاوف من ارتفاع تكاليف الاقتراض، وإن أسهم البرمجيات والاستشارات هبطت بما يصل إلى 5%.",
+      "وفي قضية منفصلة، أعلن محققون يوم الثلاثاء أن الشرطة قرب لوس أنجلوس استعادت رقائق حوسبة مسروقة من إنفيديا إثر مطاردة لشاحنة مقطورة، بحسب وكالة أسوشيتد برس التي قدّرت قيمتها بنحو 200 مليون دولار، في حين ذكرت ABC News وNBC News ووكالة UPI أنها تتجاوز 200 مليون دولار. ووفقاً لأسوشيتد برس وNBC News، اعتُقل أمريندر سينغ (25 عاماً) بعد أن أوقفت شرطة أونتاريو في كاليفورنيا الشاحنة على طريق سريع قبل نحو أسبوع، ثم اعتُقل لاحقاً رجل يبلغ 36 عاماً تسمّيه أسوشيتد برس وشرطة فونتانا بارتاب رانا بهانو، بينما تورد NBC اسمه بهانو بارتاب رانا."
     ],
     "why_it_matters": [
-      "أفادت رويترز بأن بيانات أسعار المنتجين الصادرة الثلاثاء أظهرت تراجع الأسعار في نوفمبر مع عودة تكاليف الخدمات إلى الارتفاع، ما يشير إلى احتمال بقاء التضخم مرتفعاً ويعزز الرهانات على رفع جديد لأسعار الفائدة من قبل الاحتياطي الفيدرالي الشهر المقبل، فيما وصفت Orient Ink وUnbiased Headlines القراءة الأساسية بأنها مرتفعة. وذكرت رويترز أن الفيدرالي رفع الفائدة الأسبوع الماضي وتوقع زيادتين على الأقل في عام 2027. ونقلت عن جيمس نايتلي، كبير الاقتصاديين الدوليين في ING، قوله إن مسؤولي الفيدرالي نفد صبرهم بعد إخفاقهم في بلوغ مستهدف التضخم البالغ 2% معظم السنوات الست الماضية، وإنه يتوقع رفع الفائدة في يناير.",
-      "وقالت رويترز إن الأسهم العالمية تعرضت لموجات بيع في الأشهر الأخيرة بسبب الشكوك حول الإنفاق على الذكاء الاصطناعي الممول بالديون، وإن \"تراجعاً ملموساً في طفرة الذكاء الاصطناعي\" قد يمتد إلى الاقتصاد الأوسع. وتواجه إنفيديا كذلك تدقيقاً سياسياً في واشنطن، إذ أدلى رئيسها التنفيذي جنسن هوانغ بشهادته في ثلاث جلسات استماع بالكونغرس خلال ديسمبر، وأفاد Investing.com بأنه أقرّ بعلاقة خارج إطار الزواج مع مسؤولة تنفيذية سابقة في شركة Megaspeed المرتبطة بادعاءات تهريب رقائق. وذكرت صحيفة كريستيان ساينس مونيتور أن هوانغ نفى، خلال جلسة للجنة المصرفية في مجلس الشيوخ في 3 ديسمبر، علمه بتورط Megaspeed في التهريب، بينما أشار عنوان على موقع Yahoo Finance إلى أن القضية أثارت مخاوف من الابتزاز في الكونغرس، وأن إنفيديا تدافع عن شهادته."
+      "فقد مؤشر إس آند بي 500 نحو 4 تريليونات دولار من قيمته السوقية خلال ديسمبر، منها قرابة 1.2 تريليون دولار من أسهم الرقائق و815 مليار دولار من إنفيديا وحدها، بحسب ياهو فايننس. وتركّزت مكاسب الأربعاء في شركات صناعة الرقائق، إذ أشار عنوان أسوشيتد برس إلى تراجع معظم سوق الأسهم الأميركية رغم قيادة إنفيديا لوول ستريت نحو الارتفاع، كما تلاشت معظم مكاسب إنفيديا المبكرة بحلول منتصف النهار. وقالت ذا كومباني كرونيكل إن مؤشر أشباه الموصلات لا يزال أدنى بنسبة 37% من إغلاقه القياسي البالغ 14,635 نقطة في 22 يونيو.",
+      "وفي قضية السرقة، يُحتجز سينغ في مقاطعة سان برناردينو بتهمة السرقة الكبرى، وفق سجلات السجن الإلكترونية التي استشهدت بها أسوشيتد برس، وسجّل القاضي دفعاً بالإنكار خلال جلسة توجيه الاتهام. وأفادت فوكس بيزنس بأن التهمة جناية سرقة كبرى مع ظرف مشدّد للعقوبة يفيد بأن قيمة الممتلكات تتجاوز 3 ملايين دولار، وأنه محتجز بكفالة قدرها 100 ألف دولار. ونقلت فوكس نيوز عن مصدرين اتحاديين في جهات إنفاذ القانون لم تسمّهما أن الرجلين يحملان الجنسية الهندية، وأن مكتب التحقيقات الفيدرالي يدرس القضية من منظور الأمن القومي، وأن أوامر احتجاز تتعلق بالهجرة صدرت بحقهما، غير أن مكتب التحقيقات الفيدرالي وإدارة الهجرة والجمارك وإنفيديا لم تؤكد ذلك رسمياً. وذكرت UPI وNBC News أن الشرطة لم تكشف نوع الرقائق المسروقة أو مصدرها أو وجهتها بسبب استمرار التحقيق، فيما أفادت ABC News بأن إنفيديا استردّت الرقائق."
     ],
     "whats_next": [
-      "من المقرر أن يمثل وزير التجارة الأمريكي هوارد لوتنيك في جلسة استماع يوم الخميس 17 ديسمبر بشأن صادرات رقائق إنفيديا إلى الصين. ودافع لوتنيك الثلاثاء عن إنفاذ وزارته لضوابط التصدير، قائلاً \"زدنا موظفي الإنفاذ بنسبة 50% خلال العامين الماضيين\"، ووصف الادعاءات الواردة في تقارير إعلامية حديثة بأنها \"كاذبة وملفقة\"، بحسب Investing.com. وكانت شبكة CBS News قد أفادت في وقت سابق من ديسمبر، نقلاً عن عدة مصادر، بأن لوتنيك تدخل شخصياً في تحقيقات، وهو ما ينفيه. كما يترقب المستثمرون قرار بنك اليابان، وبيانات التضخم الأمريكية المقبلة، وأي إشارات إلى رفع محتمل للفائدة في يناير، ومدى صمود سهم إنفيديا في نطاق الدعم بين 110 و120 دولاراً الذي حدده المحللون بعد كسره مستوى 125 دولاراً، وفق Unbiased Headlines."
+      "تعلن مايكرون نتائجها المالية بعد إغلاق السوق يوم الخميس 17 ديسمبر، وتتوقع وول ستريت إيرادات بنحو 62 مليار دولار، أي أكثر من أربعة أضعاف مستواها قبل عام، بحسب ياهو فايننس وJBizNews. وستكشف أرقام إغلاق الأربعاء ما إذا كان صعود أسهم الرقائق قد صمد. وفي قضية السرقة، يمثل سينغ مجدداً أمام المحكمة يوم الاثنين، وفق سجلات السجن الإلكترونية التي استشهدت بها أسوشيتد برس، فيما يواصل فريق العمل جهوده لتحديد بقية المتورطين."
     ],
-    "meta_description": "داو جونز يتراجع 786 نقطة ويمحو مكاسب 2026، وسهم إنفيديا عند أدنى إغلاق منذ مايو 2025، والأسهم الآسيوية تنخفض وسط مخاوف الذكاء الاصطناعي والفيدرالي.",
+    "meta_description": "أسهم الرقائق تقود انتعاش ناسداك صباح الأربعاء بعد خسائر داو جونز لعام 2026، والشرطة الأميركية تستعيد رقائق إنفيديا مسروقة بقيمة 200 مليون دولار.",
     "keywords": [
-      "داو جونز اليوم",
       "سهم إنفيديا",
-      "سعر سهم انفيديا",
+      "ناسداك اليوم",
+      "أسهم الرقائق",
+      "داو جونز اليوم",
+      "سرقة رقائق إنفيديا",
+      "نتائج مايكرون",
       "أخبار البورصة الأمريكية",
-      "الأسواق الآسيوية اليوم",
-      "رفع الفائدة الفيدرالي",
-      "أسهم الذكاء الاصطناعي",
-      "لوتنيك إنفيديا"
+      "وول ستريت اليوم"
     ]
   },
   "social": {
-    "x": "The Dow fell 786 points on Tuesday to wipe out its 2026 gains, with Nvidia, now near half its October peak, the biggest drag on the S&P 500. Asian stocks also slipped on AI and Fed worries. #Nvidia #StockMarket",
-    "telegram": "📉 The Dow dropped 786 points to 47,713.51, erasing its 2026 gains.\nNvidia closed near $119, its lowest since May 2025 and about half its record.\nAsian stocks mostly fell on AI doubts and Fed rate fears.",
-    "facebook": "Wall Street's Dow Jones index has erased all its gains for 2026 after a 786-point fall on Tuesday. Nvidia, now trading at about half its October record, was the biggest drag on the S&P 500, and most Asian markets followed lower on Wednesday.",
-    "instagram": "The Dow just wiped out its 2026 gains.\nDow down 786 points to 47,713.51\nNvidia near $119, about half its October record\nAustralia's ASX 200 down 1.4% on AI and Fed worries\nFull story: link in bio\n#Nvidia #DowJones #StockMarket #AIstocks #WallStreet",
-    "linkedin": "The Dow Jones Industrial Average has erased its 2026 gains after falling 1.62% on Tuesday, with Nvidia the largest drag on the S&P 500. Producer price data showing a rebound in services costs strengthened expectations of another Federal Reserve rate rise, after the Fed projected at least two more increases in 2027. Reuters notes recurring market concern over debt-funded AI spending, while Nvidia's own filing flagged partners struggling to secure financing, land and power for data centres.",
-    "whatsapp": "Dow erases 2026 gains as Nvidia slides to half its peak. AI spending doubts and Fed rate fears are now weighing on markets from New York to Sydney."
+    "x": "Chip stocks led a Nasdaq rebound on Wednesday after the Dow erased its 2026 gains. Nvidia faded from a 3.9% gain, while California police recovered an estimated $200m in stolen Nvidia chips. #Nvidia #WallStreet",
+    "telegram": "📈 Chip stocks lift the Nasdaq a day after the Dow wiped out its 2026 gains.\nNvidia gave back most of an early 3.9% rise; Micron and AMD up over 5%.\nSeparately, police recover an estimated $200m in stolen Nvidia chips in California.",
+    "facebook": "Semiconductor shares led a Wall Street rebound on Wednesday morning, a day after the Dow and Nasdaq turned negative for 2026. Nvidia faded after an early jump, while Micron and AMD rose more than 5%. In California, police recovered Nvidia chips worth an estimated $200 million from a stolen tractor-trailer.",
+    "instagram": "Chip stocks bounce back on Wall Street 📈\nThe chip index rose as much as 5.5% on Wednesday morning.\nNvidia gave back nearly all of an early 3.9% gain.\nPolice recovered an estimated $200m in stolen Nvidia chips in California.\nFull story: link in bio\n#Nvidia #Nasdaq #StockMarket #ChipStocks #WallStreet",
+    "linkedin": "Semiconductor stocks led a Nasdaq rebound on Wednesday, a day after the Dow and Nasdaq erased their 2026 gains and following a December sell-off that has cost the S&P 500 about $4 trillion in market value. Nvidia's early gain faded, while Micron and AMD rose more than 5% ahead of Micron's earnings on Thursday. Separately, the recovery of an estimated $200 million in stolen Nvidia chips in California underlines the security risks facing high-value AI hardware supply chains.",
+    "whatsapp": "Chip stocks lift Nasdaq as police recover $200m in stolen Nvidia chips.\nInvestors are testing whether the December tech sell-off has run its course."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Invented fact: 'about half its 6 October record of $239.24, The National reported'. The National page had no usable text, and neither a Nvidia record date nor a $239.24 figure appears in the fact sheet. Removed.; Headline and meta description say Nvidia slid to 'half its peak'. This rests only on The National's URL slug, not on any read text. Replaced with the sourced 'lowest close since May 2025'.; Key point 2 says Nvidia closed 'about half its October record'. No Nvidia record date or price is in the fact sheet; 6 October is the S&P 500's record. Rewritten.; What's next places Lutnick's Thursday testimony before the Senate Banking Committee. The fact sheet does not name the committee for his hearing; that committee is linked to Huang's 3 December appearance. Removed.; 'The Fed raised rates last week and projected at least two more increases in 2027' was a standalone unattributed sentence. Attributed to Reuters.; 'Every S&P 500 sector closed lower, though Oracle rose 9.9%' was unattributed. Attributed to Unbiased Headlines and Gotrade.; The Nvidia percentage fall ('between 3.5% and 3.6%') was unattributed. Each figure is now attributed to its source; $119.18 (The National/Bloomberg) and $119.22 (Unbiased Headlines) are still unconfirmed and should be checked against an exchange or Bloomberg figure before publication.; The conflict over the producer price data was not shown. Orient Ink and Unbiased Headlines describe a 'hot' core reading, while Reuters reports easing prices with a services rebound. Both versions are now attributed.; The CBS allegation was softened and loosely sourced. Restored to the fact-sheet wording ('earlier in December', 'several sources', 'personally interfered') and kept clearly as an allegation Lutnick denies.; Lutnick's staffing claim was paraphrased and dropped 'enforcement'. Now quoted exactly.; Reuters phrase 'meaningful downturn in the AI boom' was used without quotation marks. Now quoted.; The Huang paragraph lacked balance on Megaspeed. Added his sourced denial (Christian Science Monitor) that he knew Megaspeed was involved in smuggling. The woman is still not named, and the privacy-sensitive detail is kept to the minimum tied to the smuggling inquiry.; The Nscale data centre suspension in the fact sheet was omitted. Added with attribution.; piQ Markets KOSPI figures (4.34%, 2.36%) were vague. They are now stated with a caveat about unclear timing.; Format: What happened paragraphs 2 and 3 had four sentences each; the Voom limit is three. Restructured.; Meta description depended on the unsupported 'half its peak' claim. Rewritten at 149 characters with the keyword 'Dow Jones'.; Needs confirmation: the first names 'Jensen' and 'Howard' and Huang's title 'chief executive' do not appear explicitly in the fact sheet. They are well established but should be confirmed by the desk."
+    "notes": "Invented figure: 'On Tuesday the Dow had fallen 786.04 points to close at 47,713.51' is not in the fact sheet. Removed.; Invented event: the Howard Lutnick hearing on Nvidia chip exports to China is not in the fact sheet. Removed.; Unsupported interpretation: 'suggest confidence in AI-linked shares remains fragile' is editorial opinion with no source. Replaced with attributed facts.; Speculation: 'The chip theft highlights the value of AI hardware' assumes the chip type, which police have not disclosed. Removed.; Unflagged source conflict on value: AP says an 'estimated $200 million', but ABC, NBC and UPI say 'more than $200 million'. Both versions now attributed.; Possible copying: the theft lede closely followed AP's wording (recovered … chips worth an estimated $200 million after pursuing a … tractor-trailer). Rewritten.; Fairness and legal care: the article omitted that a judge entered a denial plea at Singh's arraignment, which balances the charge details. Added.; Nationality and FBI claims rest only on unnamed Fox News sources. Attribution tightened and the lack of on-the-record confirmation from the FBI, ICE or Nvidia made explicit.; Headline, dek and meta description used 'as', which implies a link between the theft and the stock moves. Reworded.; Format: the first What happened paragraph had 4 sentences (limit is 3). Trimmed.; Note for desk: the fact sheet was built from search extracts only. Key figures and names should be checked against the full articles before publishing, and closing figures added when available."
   },
   "breaking": false,
   "status": "published",

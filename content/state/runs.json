@@ -1,5 +1,31 @@
 [
   {
+    "started_at": "2026-12-16T17:35:42.796Z",
+    "edition": "update",
+    "wire_items": 587,
+    "published": [
+      "drones-hit-two-foreign-tankers-near-iraq-s-basra-port-baghdad-says",
+      "israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria",
+      "aldar-launches-dh30bn-plus-dubai-masterplan-with-almost-12-000-homes",
+      "dubai-metro-blue-line-to-serve-about-one-million-people-by-2040-rta-says",
+      "khalil-ailabouni-voice-who-announced-uae-s-formation-dies",
+      "saudi-pif-to-place-ea-under-new-savvy-entertainment-gaming-group",
+      "us-supreme-court-agrees-to-review-83-3m-carroll-verdict-against-trump",
+      "dubai-new-year-s-eve-katy-perry-amr-diab-and-fireworks-at-six-sites",
+      "uae-envoy-congratulates-israel-s-new-pm-eisenkot-meets-lapid",
+      "egyptian-proptech-aqar-exit-announces-uae-launch-eyes-all-seven-emirates"
+    ],
+    "updated": [
+      "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
+      "nvidia-s-huang-reportedly-admitted-more-affairs-in-closed-hearing",
+      "tecom-group-plans-dh1-billion-dubai-science-park-expansion-report-says",
+      "shah-rukh-khan-to-visit-dubai-on-19-and-20-december-before-king-opens",
+      "mashreq-offers-bitcoin-trading-in-app-signs-hashkey-mena-crypto-mou"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-16T11:55:43.848Z",
     "edition": "update",
     "wire_items": 390,

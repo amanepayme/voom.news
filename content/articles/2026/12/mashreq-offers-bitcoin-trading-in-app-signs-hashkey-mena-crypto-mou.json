@@ -27,9 +27,30 @@
     "AE"
   ],
   "published_at": "2026-12-15T20:03:48.837Z",
-  "updated_at": "2026-12-15T20:03:48.837Z",
-  "updates": [],
+  "updated_at": "2026-12-16T17:50:39.688Z",
+  "updates": [
+    {
+      "at": "2026-12-16T17:50:39.688Z",
+      "note": "An official 16 December announcement now confirms Aquanow's role and VARA licence, and adds fees, 24/7 trading and Mashreq's promoter-only status."
+    }
+  ],
   "sources": [
+    {
+      "name": "Crypto Reporter (Mashreq/Aquanow press release)",
+      "url": "https://www.crypto-reporter.com/press-releases/mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile-134475/"
+    },
+    {
+      "name": "TechAfrica News",
+      "url": "https://techafricanews.com/2026/12/16/mashreq-launches-in-app-cryptocurrency-trading-uae/"
+    },
+    {
+      "name": "Mashreq crypto trading product page",
+      "url": "https://www.mashreq.com/en/uae/neo/investments/crypto-trading/"
+    },
+    {
+      "name": "Cryptonews.net (BSCN)",
+      "url": "https://cryptonews.net/news/market/33905899/"
+    },
     {
       "name": "Cryptonews.net",
       "url": "https://cryptonews.net/news/market/33904713/"
@@ -45,92 +66,83 @@
     {
       "name": "TokenPost",
       "url": "https://www.tokenpost.com/news/business/75733"
-    },
-    {
-      "name": "ChainCatcher",
-      "url": "https://www.chaincatcher.com/en/article/2313212"
-    },
-    {
-      "name": "KuCoin News",
-      "url": "https://www.kucoin.com/news/flash/hashkey-mena-and-mashreq-bank-sign-mou-to-explore-digital-asset-integration"
     }
   ],
   "en": {
-    "headline": "Mashreq offers bitcoin trading in app, signs HashKey MENA crypto MoU",
-    "dek": "Mashreq names Aquanow, not HashKey, as its in-app trading provider, while the separate HashKey MENA agreement only sets out plans to explore future digital asset cooperation.",
+    "headline": "Mashreq taps VARA-licensed Aquanow to run crypto trading in its app",
+    "dek": "A joint announcement dated 16 December says Aquanow handles trading accounts, execution and custody, while Mashreq's product page says the bank acts solely as a financial promoter.",
     "key_points": [
-      "Eligible Mashreq retail customers can buy and sell bitcoin, ether, solana and XRP in the bank's mobile app, according to Cryptonews.net.",
-      "Mashreq names Aquanow as its trading provider, and coins bought cannot be moved to an outside wallet, the report said.",
-      "Separately, Mashreq and Dubai-licensed HashKey MENA signed an exploratory MoU on 14 December with no products or launch date named."
+      "Mashreq has formally announced crypto trading in the Mashreq Mobile app in partnership with Aquanow, a broker-dealer regulated by Dubai's VARA.",
+      "Aquanow ME FZE holds VARA licence VL/24/01/001 and is responsible for trading accounts, trade execution and custody, according to Mashreq.",
+      "Mashreq lists a promotional fee of 0.35% per trade plus VAT, with trading available around the clock from $1."
     ],
     "what_happened": [
-      "Mashreq, which has provided banking services in the UAE since 1967, says eligible retail customers can buy and sell bitcoin inside its mobile banking app, according to Cryptonews.net. The report says supported coins also include ether, solana and XRP. ChainCatcher, citing The Defiant, reported that customers can trade without leaving the app for an outside platform.",
-      "Customers open a separate trading account from the app's \"Wealth\" tab, Cryptonews.net reported. To do so, they need an active Mashreq current or savings account and valid ID, and they must meet the broker's eligibility rules. Trades start at $1 and cash in the account is held in US dollars. Sale proceeds usually take one business day before they can be withdrawn back to Mashreq, and the bank's Key Facts Statement sets a minimum trading fee of $0.01, the report said.",
-      "Mashreq names Aquanow as the company behind the in-app trading, according to Cryptonews.net. The bank's product page describes the service as \"available now\" but does not say when it started. The Defiant, via ChainCatcher, described the feature as newly launched, but it is not clear how recently it went live.",
-      "In a separate step, Mashreq and HashKey MENA signed a memorandum of understanding on 14 December, according to Cryptonews.net and TokenPost, and Cryptonews.net said HashKey MENA announced it on its official X account. KuCoin News, citing ME News, gave the date in UTC+8 time, so the signing may have fallen late on 13 December in GST. The firms will study cooperation on digital assets, banking services or infrastructure, technology and customer experience, but Coin Edition reported that no launch date, financial terms or named services were given."
+      "Mashreq has launched cryptocurrency trading within the Mashreq Mobile app in partnership with Aquanow, according to a joint announcement dated 16 December 2026 and published by Crypto Reporter. The release describes Aquanow as a virtual asset service provider regulated by Dubai's Virtual Assets Regulatory Authority (VARA). Crypto trading joins the bank's existing digital investments, which already include stocks, ETFs, mutual funds, Smart Portfolios, bonds and precious metals, according to the release and TechAfrica News.",
+      "Mashreq's product page says the broker-dealer services are provided by Aquanow ME FZE under VARA licence number VL/24/01/001, and Cryptonews.net said the same number appears on VARA's public register. Under the arrangement, Mashreq provides access through its app while Aquanow is responsible for the trading accounts, trade execution and custody, according to the release and TechAfrica News; Cryptonews.net reported that Aquanow may appoint a third party to hold assets on its behalf. The product page says Mashreq acts \"solely in its capacity as a financial promoter\", has no discretion or control over client orders and is not responsible for how they are priced, executed or settled.",
+      "Customers with an active current or savings account can open a trading account in the app's Wealth tab and fund it instantly from their Mashreq account, according to the release and Cryptonews.net. Trades start from $1 and can be placed 24/7, including weekends; coins cannot be moved to outside wallets, and sale proceeds can usually be withdrawn to Mashreq one business day after settlement, Cryptonews.net reported. Earlier reports listed bitcoin, ether, solana and XRP among the supported coins, and the available extracts do not show whether the release names others.",
+      "\"By bringing cryptocurrency trading directly into Mashreq Mobile, we are making digital assets more accessible within a trusted banking environment,\" Mashreq said in the release; the extracts available do not name the speaker. A second, unattributed quote reported by TechAfrica News says: \"Mashreq brings the banking experience and customer relationships; Aquanow brings the regulated brokerage, liquidity and operational infrastructure.\""
     ],
     "why_it_matters": [
-      "For Mashreq customers, the service allows crypto purchases from the same app they use for everyday banking, with trades starting at $1, though coins bought cannot be moved to an outside wallet. No source states which regulator oversees the in-app service or whether crypto holdings carry any protection similar to bank deposits. The percentage commission and spread have not been reported.",
-      "According to Cryptonews.net, the MoU aims to connect HashKey MENA's licensed digital asset services with Mashreq's banking to give UAE customers more integrated, compliant services. HashKey MENA is the Dubai arm of Hong Kong-listed HashKey Holdings. According to Coin Edition, citing VARA's public register, it holds a virtual asset service provider licence from Dubai's Virtual Assets Regulatory Authority covering broker-dealer services. Coin Edition also cites Chainalysis data showing the UAE crypto economy grew 32% to $104.8 billion in the year to June 2026. TokenPost noted that the MoU does not itself make crypto trading available through Mashreq."
+      "For UAE residents, the announcement sets out who stands behind the service: according to the release, a VARA-licensed broker-dealer, not the bank, is responsible for executing trades and for custody of customers' crypto. VARA lists Aquanow as a broker-dealer permitted to deal with retail investors via licensed financial institutions, Cryptonews.net reported. Mashreq's FAQ lists a promotional fee of 0.35% per trade, plus 5% VAT on the fee where applicable, and the bank says promotional prices may change, Cryptonews.net reported. The spread on top of the fee, pricing after the promotion ends and whether holdings carry any protection similar to bank deposits are not stated in the available sources.",
+      "For the wider market, the arrangement shows a UAE bank offering crypto through its own app while a licensed provider handles execution and custody, according to the release and Mashreq's product page. Separately, Mashreq signed a memorandum of understanding with HashKey MENA on 14 December. Cryptonews.net said that agreement is distinct from the Aquanow service and only covers exploring cooperation, and no source links the two."
     ],
     "whats_next": [
-      "Neither Mashreq nor HashKey MENA has set a date for any joint service, so the next step to watch is whether the exploratory MoU turns into named products. Readers should also watch for an official Mashreq statement on the trading feature, including its launch date, full fees, transfer limits and which UAE regulator supervises it."
+      "The release does not give an exact launch date, and Mashreq's FAQ, according to Cryptonews.net, is dated June 2026, so it is not clear when the service first went live. Readers should watch for the full release naming the executives quoted, any additional coins or trading limits, fees after the promotional period and whether the HashKey MENA talks lead to named products."
     ],
-    "meta_description": "Mashreq bitcoin trading is available in the bank's UAE app via Aquanow from $1 a trade, while a separate HashKey MENA MoU was signed on 14 December.",
+    "meta_description": "Mashreq crypto trading runs through VARA-licensed Aquanow, with trades from $1, a 0.35% promotional fee and 24/7 access in the Mashreq Mobile app.",
     "keywords": [
-      "Mashreq bitcoin trading",
-      "Mashreq crypto app",
-      "HashKey MENA Mashreq",
+      "Mashreq crypto trading",
+      "Mashreq Aquanow",
       "buy bitcoin UAE bank",
-      "crypto trading UAE",
-      "VARA licensed exchange",
-      "Mashreq Aquanow"
+      "Mashreq Mobile app crypto",
+      "VARA licensed broker",
+      "crypto trading UAE fees",
+      "Mashreq bitcoin"
     ]
   },
   "ar": {
-    "headline": "المشرق يتيح تداول البتكوين عبر تطبيقه ويوقع مذكرة تفاهم مع HashKey MENA",
-    "dek": "يعتمد بنك المشرق على شركة Aquanow لا HashKey مزوداً لخدمة التداول داخل التطبيق، فيما تقتصر المذكرة المنفصلة مع HashKey MENA على استكشاف تعاون مستقبلي في الأصول الرقمية.",
+    "headline": "المشرق يتيح تداول العملات المشفرة عبر تطبيقه بالشراكة مع «أكوا ناو»",
+    "dek": "إعلان مشترك بتاريخ 16 ديسمبر يفيد بأن «أكوا ناو» تتولى حسابات التداول والتنفيذ والحفظ، فيما تؤكد صفحة المنتج لدى المشرق أن البنك يعمل بصفته مروّجاً مالياً فقط.",
     "key_points": [
-      "بات بإمكان عملاء التجزئة المؤهلين في المشرق شراء وبيع البتكوين والإيثر وسولانا وXRP عبر تطبيق البنك، بحسب موقع Cryptonews.net.",
-      "يحدد المشرق شركة Aquanow مزوداً لخدمة التداول، ولا يمكن نقل العملات المشتراة إلى محفظة خارجية، وفق التقرير.",
-      "وقع المشرق بشكل منفصل مذكرة تفاهم استكشافية مع HashKey MENA المرخصة في دبي في 14 ديسمبر، من دون الإعلان عن منتجات أو موعد إطلاق."
+      "أعلن بنك المشرق رسمياً إطلاق تداول العملات المشفرة عبر تطبيق «المشرق موبايل» بالشراكة مع «أكوا ناو» الخاضعة لرقابة «فارا» في دبي.",
+      "تحمل شركة «أكوا ناو إم إي» المنطقة الحرة الترخيص رقم VL/24/01/001 من «فارا»، وتتولى حسابات التداول وتنفيذ الصفقات والحفظ، بحسب المشرق.",
+      "يحدد المشرق رسوماً ترويجية بنسبة 0.35% لكل صفقة إضافة إلى ضريبة القيمة المضافة، مع تداول على مدار الساعة بدءاً من دولار واحد."
     ],
     "what_happened": [
-      "أفاد موقع Cryptonews.net بأن بنك المشرق، الذي يقدم خدماته المصرفية في دولة الإمارات منذ عام 1967، يتيح لعملاء التجزئة المؤهلين شراء البتكوين وبيعه من داخل تطبيقه المصرفي على الهاتف المتحرك. وأضاف التقرير أن العملات المدعومة تشمل أيضاً الإيثر وسولانا وXRP. ونقل موقع ChainCatcher عن The Defiant أن العملاء يستطيعون التداول دون الحاجة إلى مغادرة التطبيق والانتقال إلى منصة خارجية.",
-      "وبحسب Cryptonews.net، يفتح العملاء حساب تداول مستقلاً من خلال قسم \"Wealth\" في التطبيق، ويشترط لذلك امتلاك حساب جارٍ أو حساب توفير فعّال لدى المشرق، وهوية سارية، واستيفاء شروط الأهلية الخاصة بالوسيط. وتبدأ الصفقات من دولار واحد، فيما يُحتفظ بالرصيد النقدي في الحساب بالدولار الأمريكي. وأشار التقرير إلى أن عائدات البيع تحتاج عادة إلى يوم عمل واحد قبل إمكانية سحبها إلى حساب المشرق، وأن بيان الحقائق الأساسية للبنك يحدد حداً أدنى لرسوم التداول قدره 0.01 دولار.",
-      "ووفق Cryptonews.net، يسمي المشرق شركة Aquanow بوصفها الجهة التي تقف وراء خدمة التداول داخل التطبيق. وتصف صفحة المنتج على موقع البنك الخدمة بأنها \"متاحة الآن\" من دون تحديد تاريخ بدء تشغيلها. ووصفت The Defiant، عبر ChainCatcher، الخدمة بأنها أُطلقت حديثاً، إلا أنه لم يتضح متى بدأ العمل بها تحديداً.",
-      "وفي خطوة منفصلة، وقع المشرق وHashKey MENA مذكرة تفاهم في 14 ديسمبر، بحسب Cryptonews.net وTokenPost، وذكر الأول أن HashKey MENA أعلنت عنها عبر حسابها الرسمي على منصة X. وأورد موقع KuCoin News، نقلاً عن ME News، التاريخ بتوقيت UTC+8، ما يعني أن التوقيع ربما جرى في وقت متأخر من 13 ديسمبر بتوقيت الإمارات. وسيدرس الطرفان التعاون في مجالات الأصول الرقمية والخدمات المصرفية أو البنية التحتية والتكنولوجيا وتجربة العملاء، غير أن موقع Coin Edition أفاد بعدم الإعلان عن موعد إطلاق أو شروط مالية أو خدمات محددة."
+      "أطلق بنك المشرق خدمة تداول العملات المشفرة داخل تطبيق «المشرق موبايل» بالشراكة مع «أكوا ناو»، وفقاً لإعلان مشترك مؤرخ في 16 ديسمبر 2026 نشره موقع «كريبتو ريبورتر». ويصف البيان «أكوا ناو» بأنها مزوّد خدمات أصول افتراضية خاضع لرقابة سلطة تنظيم الأصول الافتراضية في دبي «فارا». وتنضم الخدمة الجديدة إلى منتجات الاستثمار الرقمي القائمة لدى البنك، والتي تشمل الأسهم والصناديق المتداولة وصناديق الاستثمار المشتركة والمحافظ الذكية والسندات والمعادن الثمينة، بحسب البيان وموقع «تك أفريكا نيوز».",
+      "وتوضح صفحة المنتج لدى المشرق أن خدمات الوساطة والتداول تقدمها شركة «أكوا ناو إم إي» المنطقة الحرة بموجب ترخيص «فارا» رقم VL/24/01/001، فيما ذكر موقع «كريبتونيوز.نت» أن الرقم ذاته مدرج في السجل العام لـ«فارا». وبموجب هذا الترتيب، يوفر المشرق إمكانية الوصول عبر تطبيقه، بينما تتحمل «أكوا ناو» مسؤولية حسابات التداول وتنفيذ الصفقات والحفظ، وفقاً للبيان و«تك أفريكا نيوز»، وأفاد «كريبتونيوز.نت» بأن «أكوا ناو» قد تعيّن طرفاً ثالثاً لحفظ الأصول نيابة عنها. وتشير صفحة المنتج إلى أن المشرق يعمل «حصراً بصفته مروّجاً مالياً»، ولا يملك أي سلطة تقديرية أو تحكم في أوامر العملاء، وليس مسؤولاً عن تسعيرها أو تنفيذها أو تسويتها.",
+      "ويمكن للعملاء الذين يملكون حساباً جارياً أو حساب توفير نشطاً فتح حساب تداول من خلال تبويب «الثروة» في التطبيق وتمويله فوراً من حسابهم لدى المشرق، بحسب البيان و«كريبتونيوز.نت». وتبدأ الصفقات من دولار واحد ويمكن تنفيذها على مدار الساعة طوال أيام الأسبوع بما في ذلك عطلات نهاية الأسبوع، ولا يمكن نقل العملات إلى محافظ خارجية، فيما يمكن عادةً سحب عائدات البيع إلى المشرق بعد يوم عمل واحد من التسوية، وفق «كريبتونيوز.نت». وكانت تقارير سابقة قد ذكرت البيتكوين والإيثر وسولانا وXRP ضمن العملات المدعومة، ولا تُظهر المقتطفات المتاحة ما إذا كان البيان يذكر عملات أخرى.",
+      "وقال المشرق في البيان: «من خلال إتاحة تداول العملات المشفرة مباشرة في تطبيق المشرق موبايل، نجعل الأصول الرقمية في متناول العملاء بشكل أكبر ضمن بيئة مصرفية موثوقة»، ولا تكشف المقتطفات المتاحة اسم المتحدث. ونقل موقع «تك أفريكا نيوز» تصريحاً ثانياً غير منسوب جاء فيه: «يقدم المشرق الخبرة المصرفية والعلاقات مع العملاء، فيما تقدم أكوا ناو خدمات الوساطة المرخصة والسيولة والبنية التشغيلية»."
     ],
     "why_it_matters": [
-      "تتيح الخدمة لعملاء المشرق شراء العملات المشفرة من التطبيق ذاته الذي يستخدمونه في معاملاتهم المصرفية اليومية، بصفقات تبدأ من دولار واحد، مع عدم إمكانية نقل العملات المشتراة إلى محفظة خارجية. ولم يحدد أي من المصادر الجهة التنظيمية المشرفة على الخدمة داخل التطبيق، ولا ما إذا كانت حيازات العملات المشفرة تحظى بحماية مماثلة للودائع المصرفية. كما لم تُعلن نسبة العمولة أو فارق السعر.",
-      "وبحسب Cryptonews.net، تهدف المذكرة إلى ربط خدمات الأصول الرقمية المرخصة لدى HashKey MENA بالخدمات المصرفية للمشرق، لتقديم خدمات أكثر تكاملاً وامتثالاً لعملاء الإمارات. وHashKey MENA هي ذراع دبي لشركة HashKey Holdings المدرجة في هونغ كونغ، وتحمل، وفق Coin Edition استناداً إلى السجل العام لسلطة تنظيم الأصول الافتراضية في دبي (VARA)، ترخيص مزود خدمات أصول افتراضية يشمل خدمات الوساطة والتداول. ونقل Coin Edition أيضاً بيانات Chainalysis التي تُظهر نمو اقتصاد العملات المشفرة في الإمارات بنسبة 32% إلى 104.8 مليار دولار خلال العام المنتهي في يونيو 2026. وأشار TokenPost إلى أن المذكرة بحد ذاتها لا تجعل تداول العملات المشفرة متاحاً عبر المشرق."
+      "بالنسبة للمقيمين في الإمارات، يوضح الإعلان الجهة التي تقف خلف الخدمة، إذ إن وسيطاً مرخصاً من «فارا»، وليس البنك، هو المسؤول عن تنفيذ الصفقات وحفظ العملات المشفرة للعملاء، وفقاً للبيان. وأفاد «كريبتونيوز.نت» بأن «فارا» تدرج «أكوا ناو» وسيطاً مسموحاً له بالتعامل مع المستثمرين الأفراد عبر مؤسسات مالية مرخصة. كما ذكر الموقع أن قسم الأسئلة الشائعة لدى المشرق يحدد رسوماً ترويجية بنسبة 0.35% لكل صفقة، إضافة إلى ضريبة القيمة المضافة بنسبة 5% على الرسوم حيثما ينطبق ذلك، وأن البنك يشير إلى أن الأسعار الترويجية قابلة للتغيير. ولا توضح المصادر المتاحة فارق السعر الإضافي على الرسوم، ولا الأسعار بعد انتهاء العرض الترويجي، ولا ما إذا كانت الحيازات تتمتع بأي حماية مماثلة للودائع المصرفية.",
+      "وعلى مستوى السوق الأوسع، يُظهر هذا الترتيب بنكاً إماراتياً يقدم العملات المشفرة عبر تطبيقه الخاص، فيما يتولى مزوّد مرخص التنفيذ والحفظ، وفقاً للبيان وصفحة المنتج لدى المشرق. وفي سياق منفصل، وقّع المشرق مذكرة تفاهم مع «هاش كي مينا» في 14 ديسمبر، وذكر «كريبتونيوز.نت» أن هذه الاتفاقية منفصلة عن خدمة «أكوا ناو» وتقتصر على استكشاف آفاق التعاون، ولا يربط أي مصدر بين الأمرين."
     ],
     "whats_next": [
-      "لم يحدد المشرق ولا HashKey MENA موعداً لأي خدمة مشتركة، لذا تبقى الخطوة المرتقبة معرفة ما إذا كانت المذكرة الاستكشافية ستتحول إلى منتجات محددة. ويُنتظر أيضاً صدور بيان رسمي من المشرق بشأن خدمة التداول، يتضمن تاريخ إطلاقها ورسومها الكاملة وحدود التحويل والجهة التنظيمية الإماراتية المشرفة عليها."
+      "لا يحدد البيان موعداً دقيقاً للإطلاق، كما أن قسم الأسئلة الشائعة لدى المشرق مؤرخ في يونيو 2026 بحسب «كريبتونيوز.نت»، ما يجعل موعد بدء الخدمة فعلياً غير واضح. ويُنتظر صدور البيان الكامل متضمناً أسماء المسؤولين التنفيذيين المقتبسة تصريحاتهم، إلى جانب أي عملات إضافية أو حدود للتداول، والرسوم بعد انتهاء الفترة الترويجية، وما إذا كانت المحادثات مع «هاش كي مينا» ستفضي إلى منتجات محددة."
     ],
-    "meta_description": "تداول البتكوين في بنك المشرق متاح عبر تطبيقه في الإمارات بالشراكة مع Aquanow من دولار واحد للصفقة، مع مذكرة تفاهم منفصلة وقعها البنك مع HashKey MENA في ديسمبر.",
+    "meta_description": "تداول العملات المشفرة في بنك المشرق عبر «أكوا ناو» المرخصة من فارا: صفقات من دولار واحد ورسوم ترويجية 0.35% وتداول على مدار الساعة في تطبيق المشرق موبايل.",
     "keywords": [
-      "تداول البتكوين بنك المشرق",
-      "شراء بتكوين في الإمارات",
-      "المشرق العملات المشفرة",
-      "تطبيق المشرق كريبتو",
-      "HashKey MENA المشرق",
-      "تداول العملات الرقمية الإمارات",
-      "سلطة تنظيم الأصول الافتراضية دبي",
-      "بنك يبيع بتكوين في دبي"
+      "تداول العملات المشفرة بنك المشرق",
+      "المشرق أكوا ناو",
+      "شراء بيتكوين من بنك في الإمارات",
+      "تطبيق المشرق موبايل كريبتو",
+      "وسيط مرخص من فارا",
+      "رسوم تداول العملات الرقمية الإمارات",
+      "المشرق بيتكوين"
     ]
   },
   "social": {
-    "x": "Mashreq customers can now trade bitcoin, ether, solana and XRP in the bank's app via provider Aquanow, from $1 a trade. Separately, it signed an exploratory digital assets MoU with HashKey MENA. #UAE #Crypto",
-    "telegram": "🏦 Mashreq app now offers bitcoin, ether, solana and XRP trading via Aquanow, from $1.\nCoins can't be moved to outside wallets.\nSeparate MoU with HashKey MENA has no products or dates yet.",
-    "facebook": "Eligible Mashreq customers can buy and sell bitcoin and other coins inside the bank's mobile app, with trades from $1 through provider Aquanow. The bank has also signed a separate, exploratory memorandum of understanding with Dubai-licensed HashKey MENA, though no joint products or dates have been announced.",
-    "instagram": "Your bank app now trades bitcoin 👀\nMashreq offers bitcoin, ether, solana and XRP via Aquanow\nTrades start at $1; coins stay inside the platform\nSeparate MoU signed with HashKey MENA, no products yet\nFull story: link in bio\n#Mashreq #Bitcoin #UAE #Fintech #Dubai",
-    "linkedin": "Mashreq has added crypto trading to its UAE mobile banking app, with Aquanow named as the provider and trades starting at $1, according to Cryptonews.net. In a separate move, the bank signed a memorandum of understanding with VARA-licensed HashKey MENA to explore cooperation on digital assets, banking infrastructure and technology. No launch dates, financial terms or named services have been disclosed for the MoU. The steps reflect growing ties between UAE banks and licensed digital asset firms.",
-    "whatsapp": "Mashreq adds bitcoin trading to its app and signs a HashKey MENA crypto MoU.\nUAE bank customers can trade crypto from $1, but coins can't leave the platform."
+    "x": "Mashreq has formally announced crypto trading in its app with Aquanow, a VARA-licensed broker-dealer that handles execution and custody. Trades from $1, 0.35% promotional fee plus VAT, 24/7. #UAE #Crypto",
+    "telegram": "💱 Mashreq confirms Aquanow partnership for in-app crypto trading.\nAquanow ME FZE (VARA licence VL/24/01/001) runs accounts, execution and custody.\nTrades from $1, 0.35% promotional fee plus VAT, open 24/7.",
+    "facebook": "Mashreq has officially announced cryptocurrency trading in the Mashreq Mobile app, powered by VARA-regulated Aquanow. The bank acts only as a promoter, while Aquanow executes trades and handles custody. Trades start from $1 with a promotional fee of 0.35% plus VAT.",
+    "instagram": "Mashreq's crypto trading now has a named, licensed partner.\nAquanow, regulated by Dubai's VARA, runs trades and custody.\nTrades start from $1, open 24/7 including weekends.\nPromotional fee: 0.35% per trade plus VAT.\nFull story: link in bio\n#Mashreq #CryptoUAE #Bitcoin #DubaiFintech #VARA",
+    "linkedin": "Mashreq has announced cryptocurrency trading in its mobile app through a partnership with Aquanow, a broker-dealer licensed by Dubai's Virtual Assets Regulatory Authority. Under the structure, Mashreq acts solely as a financial promoter, while Aquanow is responsible for trading accounts, execution and custody. The model shows one route for UAE banks to offer digital assets through a licensed partner rather than holding a licence directly. Spreads, post-promotion pricing and the exact launch date have not yet been disclosed.",
+    "whatsapp": "Mashreq names VARA-licensed Aquanow as the firm running crypto trading in its app. Customers now know who executes and holds their crypto, and the 0.35% promotional fee."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "What happened, para 3: 'Canadian-linked provider Aquanow' is not in the fact sheet. Aquanow's origin and licence status are listed as unknown, so the descriptor was removed.; Dek: 'only commits both firms to explore' overstates the MoU. Whether it is binding is unknown. Reworded to 'sets out plans to explore' and attributed the Aquanow fact to Mashreq.; What happened, para 4: 'banking infrastructure' narrows the sourced wording 'banking services or infrastructure'. Corrected.; What happened, para 4: the date conflict was not reflected. KuCoin, citing ME News, gives 14 December in UTC+8, which could be late 13 December in GST. Added with attribution.; What happened, para 4: the X-account announcement is sourced to Cryptonews.net only, not TokenPost. Attribution was reordered so each claim matches its source.; Why it matters, para 1: 'holdings stay inside the bank's platform' is inaccurate. The trading account is separate and run with a named provider. Reworded to what the source says: coins cannot be moved to an outside wallet.; Why it matters, para 2: 'points to closer links between UAE banks and licensed crypto firms' is unattributed analysis. Replaced with the sourced stated aim of the MoU.; Why it matters, para 2: the VARA licence description was tightened to 'a virtual asset service provider licence covering broker-dealer services' and attributed to Coin Edition, citing VARA's register.; What happened, para 2: grammar fixed in the eligibility sentence.; Meta description: reworded to avoid implying HashKey is linked to the in-app trading, and kept within 140 to 155 characters (148).; Sourcing caveat: all sources are secondary crypto news outlets, with no Mashreq or HashKey press release and no WAM story. What's next was kept so that it flags this gap."
+    "score": 8,
+    "notes": "Dek attributes Mashreq's 'promoter only' role to the 16 December announcement. The fact sheet sources that wording to Mashreq's product page [3], not the release.; What happened para 2 says Mashreq 'does not control, price, execute or settle client orders'. The source says the bank has no discretion or control over orders and is not responsible for their pricing, execution or settlement. That is a different claim, so it has been reworded to match.; The coin list (bitcoin, ether, solana, XRP) is attributed to Cryptonews.net. The fact sheet does not tie the list to any named source; it only says the list was in our earlier version. The attribution has been softened to 'earlier reports' and the open question about other coins is flagged.; 'Coins cannot be moved to outside wallets...' had no attribution. It is now attributed to Cryptonews.net.; What's next attributes to Cryptonews.net the inference that the product may have been live before the announcement. That inference comes from our own fact-sheet note, not the source. It has been rewritten as a neutral statement that the go-live date is unclear.; Why it matters says Mashreq offers crypto 'rather than holding a licence itself'. Whether Mashreq holds any licence is not in the fact sheet, so this has been removed.; Why it matters says Aquanow 'holds' customers' crypto. The source says Aquanow is responsible for custody and may use a third-party custodian, so it has been reworded.; Why it matters para 1 had no attribution for who executes and holds the crypto. It is now attributed to the release.; The second quote was paraphrased with eight consecutive words lifted from the source. It is now a direct, attributed quote, sourced to TechAfrica News.; What happened paras 2 and 3 had four sentences each, above the 2-to-3 sentence limit. They have been restructured.; 'Have not been disclosed' is changed to 'are not stated in the available sources', because we have not seen the full release."
   },
   "breaking": false,
   "status": "published"

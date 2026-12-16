@@ -1,0 +1,142 @@
+{
+  "id": "1a90331bc82c",
+  "slug": "israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria",
+  "image_queries": [
+    "UNDOF",
+    "Quneitra Syria",
+    "UN armoured vehicle"
+  ],
+  "photo_tries": 2,
+  "story_key": "israeli-shell-kills-two-un-peacekeepers-syria",
+  "category": "world",
+  "countries": [
+    "SY",
+    "IL",
+    "NP"
+  ],
+  "published_at": "2026-12-16T17:40:35.566Z",
+  "updated_at": "2026-12-16T17:40:35.566Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-3016715"
+    },
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/16/israeli-military-says-artillery-shell-accidentally-hits-un-facility-in-southern-syria/"
+    },
+    {
+      "name": "BBC (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/world/articles/two-un-peacekeepers-killed-israeli-164818196.html"
+    },
+    {
+      "name": "CNN (via ABC17 News)",
+      "url": "https://abc17news.com/news/national-world/cnn-world/2026/12/16/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/"
+    },
+    {
+      "name": "Nation News",
+      "url": "https://nationnews.com/2026/12/16/two-un-peacekeepers-killed-12-others-injured-in-syria"
+    },
+    {
+      "name": "The Bay Area Brief",
+      "url": "https://thebayareabrief.com/articles/israeli-artillery-shell-un-facility-syria-two-nepali-peacekeepers-killed-undof-eisenkot-dec-16-2026"
+    },
+    {
+      "name": "SEE News",
+      "url": "https://see.news/israel-admits-unintentional-strike-on-un-peacekeeping-base-in-syria"
+    }
+  ],
+  "en": {
+    "headline": "Israeli shell kills two Nepalese UN peacekeepers in southern Syria",
+    "dek": "UN chief António Guterres said 12 other Nepalese peacekeepers were wounded, while Israel called the strike on the UN facility inadvertent and ordered an investigation.",
+    "key_points": [
+      "An Israeli artillery shell struck a UN Disengagement Observer Force site in southern Syria on Wednesday, killing two Nepalese peacekeepers.",
+      "UN Secretary-General António Guterres said 12 other Nepalese peacekeepers were wounded, though reported injury figures range from 10 to about 15.",
+      "Israel said the shell hit the site inadvertently, expressed regret, apologised to Nepal and ordered an investigation."
+    ],
+    "what_happened": [
+      "Two Nepalese peacekeepers serving with the UN Disengagement Observer Force (UNDOF) were killed on Wednesday, 16 December, when an Israeli artillery shell hit a UN facility in southern Syria, according to Arab News, the BBC and CNN. Syria's foreign ministry said the site lies near Mount Hermon.",
+      "Speaking at his year-end press conference, UN Secretary-General António Guterres said the two were killed early in the morning when their position in the Golan was hit by fire from the Israel Defense Forces, CNN reported. He said 12 other Nepalese peacekeepers were wounded. Accounts of the injured differ: The National reported 10 wounded and The Guardian 10 other UN staff, Syria's ministry cited 10 without saying whether they were peacekeepers, and CNN and The Times of Israel, the latter citing early Israeli military information, reported about 15.",
+      "The Israeli military confirmed the incident, saying a shell fired during its operation in what it calls \"the security zone\" struck the UN facility \"inadvertently\", according to Arab News and The National. The military expressed regret and said it would look into the circumstances immediately and thoroughly, Arab News reported. Israel did not say what it had been targeting, The National reported.",
+      "Israel's Prime Minister, Gadi Eisenkot, ordered an investigation, his office said in a statement reported by Arab News, adding that he \"expresses his deep regret over the incident and reiterates Israel's commitment to the safety and security of UN personnel\". Israel's government said it had apologised to Nepal, according to the BBC, and its Foreign Ministry offered condolences and pledged cooperation, SEE News reported. Syria's foreign ministry condemned the attack as a \"flagrant violation of international law\" and warned of \"a continuous Israeli escalation against Syrian territory\", according to Arab News."
+    ],
+    "why_it_matters": [
+      "UNDOF has monitored the buffer zone between the Israeli-occupied Golan Heights and Syria since 1974, according to the BBC, with troops drawn from Nepal, India, Fiji and Uruguay. The force has more than 1,000 personnel, and Nepal was its largest contributor as of June, with 247, CNN reported. The casualties came from the force's largest national contingent.",
+      "Israel moved into parts of southern Syria after Bashar Al Assad's government fell in December 2024, according to Arab News, sending troops into the buffer zone, nearby areas and the summit of Mount Hermon, the BBC reported. Arab News reported that Israel has since operated a de facto security zone in the area, where its forces patrol, operate checkpoints and carry out raids on villages; Israel says it acts for security reasons. CNN noted the incident came days into Israel's new government, which has promised to reset relations with the international community."
+    ],
+    "whats_next": [
+      "Israel has not said when its investigation will conclude or whether its findings will be published. Watch for a statement from Nepal's government, for the release of the victims' names by officials, for any separate UN inquiry or Security Council discussion, and for whether UNDOF adjusts its deployment. Syria has repeatedly called on Israel to pull its forces back to the buffer zone, according to Arab News."
+    ],
+    "meta_description": "Two Nepalese UN peacekeepers were killed when an Israeli artillery shell hit a UN site in southern Syria. Israel calls it inadvertent, opens probe.",
+    "keywords": [
+      "UN peacekeepers killed Syria",
+      "Nepalese peacekeepers killed",
+      "Israeli shell UN facility",
+      "UNDOF Golan Heights",
+      "Israel Syria news",
+      "Mount Hermon UN site",
+      "Gadi Eisenkot investigation"
+    ]
+  },
+  "ar": {
+    "headline": "قذيفة إسرائيلية تقتل جنديين نيباليين من قوات حفظ السلام جنوب سوريا",
+    "dek": "أعلن الأمين العام للأمم المتحدة أنطونيو غوتيريش إصابة 12 جندياً نيبالياً آخرين، فيما وصفت إسرائيل إصابة المنشأة الأممية بأنها غير مقصودة وأمرت بفتح تحقيق.",
+    "key_points": [
+      "أصابت قذيفة مدفعية إسرائيلية موقعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك جنوب سوريا يوم الأربعاء، ما أسفر عن مقتل جنديين نيباليين.",
+      "قال الأمين العام للأمم المتحدة أنطونيو غوتيريش إن 12 جندياً نيبالياً آخرين أصيبوا، بينما تراوحت أعداد المصابين المتداولة بين 10 ونحو 15.",
+      "قالت إسرائيل إن القذيفة أصابت الموقع عن غير قصد، وأعربت عن أسفها واعتذرت لنيبال وأمرت بإجراء تحقيق."
+    ],
+    "what_happened": [
+      "لقي جنديان نيباليان يخدمان في قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) حتفهما يوم الأربعاء 16 ديسمبر، إثر سقوط قذيفة مدفعية إسرائيلية على منشأة أممية جنوب سوريا، بحسب ما أوردته عرب نيوز وهيئة الإذاعة البريطانية (بي بي سي) وشبكة سي إن إن. وأفادت وزارة الخارجية السورية بأن الموقع يقع قرب جبل الشيخ.",
+      "وقال الأمين العام للأمم المتحدة أنطونيو غوتيريش، خلال مؤتمره الصحفي لنهاية العام، إن الجنديين قُتلا في ساعات الصباح الأولى عندما تعرّض موقعهما في الجولان لنيران من جيش الدفاع الإسرائيلي، وفق ما نقلته سي إن إن، مضيفاً أن 12 جندياً نيبالياً آخرين أصيبوا. وتباينت الروايات بشأن عدد المصابين؛ إذ أفادت ذا ناشيونال بإصابة 10، وذكرت الغارديان إصابة 10 آخرين من موظفي الأمم المتحدة، فيما أشارت الخارجية السورية إلى 10 مصابين دون تحديد ما إذا كانوا من قوات حفظ السلام، بينما تحدثت سي إن إن وتايمز أوف إسرائيل، نقلاً عن معلومات أولية للجيش الإسرائيلي، عن نحو 15 مصاباً.",
+      "وأكد الجيش الإسرائيلي وقوع الحادث، موضحاً أن قذيفة أُطلقت خلال عملياته فيما يسميه \"المنطقة الأمنية\" أصابت المنشأة الأممية \"عن غير قصد\"، بحسب عرب نيوز وذا ناشيونال. وأعرب الجيش عن أسفه، مؤكداً أنه سيبحث ملابسات الحادث على نحو فوري وشامل، وفق عرب نيوز، فيما ذكرت ذا ناشيونال أن إسرائيل لم تكشف عن الهدف الذي كانت تستهدفه.",
+      "وأمر رئيس الوزراء الإسرائيلي غادي آيزنكوت بفتح تحقيق، وفق بيان لمكتبه نقلته عرب نيوز، جاء فيه أنه \"يعرب عن أسفه العميق للحادث ويجدد التزام إسرائيل بسلامة وأمن موظفي الأمم المتحدة\". وقالت الحكومة الإسرائيلية إنها قدمت اعتذارها لنيبال، بحسب بي بي سي، فيما قدمت وزارة الخارجية الإسرائيلية التعازي وتعهدت بالتعاون، وفق سي نيوز. من جهتها، دانت وزارة الخارجية السورية الهجوم بوصفه \"انتهاكاً صارخاً للقانون الدولي\"، محذرة من \"تصعيد إسرائيلي متواصل ضد الأراضي السورية\"، بحسب عرب نيوز."
+    ],
+    "why_it_matters": [
+      "تتولى قوة أندوف منذ عام 1974 مراقبة المنطقة العازلة بين مرتفعات الجولان المحتلة من قبل إسرائيل وسوريا، بحسب بي بي سي، وتضم قوات من نيبال والهند وفيجي والأوروغواي. ويتجاوز عدد أفرادها 1,000 فرد، وكانت نيبال أكبر المساهمين فيها حتى يونيو بـ247 فرداً، وفق سي إن إن، ما يعني أن الضحايا ينتمون إلى أكبر وحدة وطنية في القوة.",
+      "وتوغلت إسرائيل في أجزاء من جنوب سوريا عقب سقوط حكومة بشار الأسد في ديسمبر 2024، بحسب عرب نيوز، إذ دفعت بقواتها إلى المنطقة العازلة والمناطق المجاورة وقمة جبل الشيخ، وفق بي بي سي. وذكرت عرب نيوز أن إسرائيل تدير منذ ذلك الحين منطقة أمنية بحكم الأمر الواقع، تسيّر فيها قواتها دوريات وتقيم نقاط تفتيش وتنفذ مداهمات للقرى، فيما تقول إسرائيل إنها تتحرك لدواعٍ أمنية. وأشارت سي إن إن إلى أن الحادث وقع بعد أيام من تولي الحكومة الإسرائيلية الجديدة مهامها، والتي تعهدت بإعادة ضبط علاقاتها مع المجتمع الدولي."
+    ],
+    "whats_next": [
+      "لم تحدد إسرائيل موعداً لانتهاء التحقيق، ولم تعلن ما إذا كانت ستنشر نتائجه. ويُترقب صدور بيان عن حكومة نيبال، وإعلان المسؤولين أسماء الضحايا، وأي تحقيق أممي منفصل أو مناقشة في مجلس الأمن، إضافة إلى ما إذا كانت أندوف ستعدّل انتشارها. وكانت سوريا قد طالبت إسرائيل مراراً بسحب قواتها إلى المنطقة العازلة، بحسب عرب نيوز."
+    ],
+    "meta_description": "مقتل جنديين نيباليين من قوات حفظ السلام الأممية بقذيفة إسرائيلية أصابت موقعاً للأمم المتحدة جنوب سوريا، وإسرائيل تصفها بغير المقصودة وتفتح تحقيقاً.",
+    "keywords": [
+      "مقتل جنود حفظ السلام في سوريا",
+      "قذيفة إسرائيلية موقع الأمم المتحدة",
+      "قوة أندوف الجولان",
+      "جنود نيباليون",
+      "جبل الشيخ",
+      "إسرائيل سوريا أخبار",
+      "غادي آيزنكوت تحقيق"
+    ]
+  },
+  "social": {
+    "x": "Two Nepalese UN peacekeepers were killed when an Israeli artillery shell hit a UN site in southern Syria. UN chief Guterres says 12 more were wounded; Israel calls it inadvertent and is investigating. #Syria #UN",
+    "telegram": "🕊️ Two Nepalese UN peacekeepers killed by Israeli shell at UN site in southern Syria\nGuterres says 12 other Nepalese peacekeepers wounded\nIsrael calls it inadvertent, apologises to Nepal and opens probe",
+    "facebook": "Two Nepalese peacekeepers with the UN Disengagement Observer Force were killed on Wednesday when an Israeli artillery shell struck a UN facility in southern Syria. UN Secretary-General António Guterres said 12 other Nepalese peacekeepers were wounded. Israel said the strike was inadvertent and has ordered an investigation.",
+    "instagram": "Two UN peacekeepers killed at a UN site in southern Syria.\nAn Israeli artillery shell hit a UNDOF facility on Wednesday.\nUN chief Guterres says 12 other Nepalese peacekeepers were wounded.\nIsrael says it was inadvertent and has opened an investigation.\nFull story: link in bio\n#Syria #UnitedNations #Peacekeepers #Nepal #WorldNews",
+    "linkedin": "Two Nepalese peacekeepers serving with the UN Disengagement Observer Force were killed when an Israeli artillery shell hit a UN facility in southern Syria, with UN Secretary-General António Guterres reporting 12 more wounded. Israel described the strike as inadvertent, apologised to Nepal and ordered an investigation. The incident comes days into Israel's new government, which has pledged to reset relations with the international community. It also puts renewed focus on peacekeeper safety in the buffer zone Israel has entered since December 2024.",
+    "whatsapp": "Israeli shell kills two Nepalese UN peacekeepers at UN site in southern Syria.\nIsrael says it was inadvertent and is investigating as questions grow over peacekeeper safety."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Original 'why it matters' included an unattributed editorial judgement ('The deaths raise fresh questions about the safety of peacekeepers'), which is not in the fact sheet. Replaced with a sourced fact: the casualties came from UNDOF's largest national contingent.; 'The National and The Guardian reported 10 wounded UN staff' merged two different wordings. Only The Guardian said 'UN staff'; The National said 10 wounded. Syria's ministry did not say whether the 10 were peacekeepers. Separated and clarified.; The military's regret and pledge to investigate thoroughly come only from Arab News [1], but the sentence inherited attribution to Arab News and The National. Re-attributed to Arab News.; The December 2024 date for Assad's fall comes from Arab News [1], while the BBC only said 'two years ago'. Attribution adjusted.; Eisenkot's first mention lacked the 'Israel's' qualifier; the source of his office's statement (Arab News) was not named. Fixed.; Syria's repeated calls for an Israeli withdrawal in 'What's next' were unattributed. Attributed to Arab News.; Sentence on the de facto security zone closely tracked fact-sheet wording; rephrased to reduce copying risk."
+  },
+  "breaking": true,
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria.jpg",
+    "thumb": "/images/2026/12/israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "UN peacekeepers in blue berets and caps at a shaded observation post overlooking a wide valley",
+    "alt_ar": "عناصر من قوات حفظ السلام الأممية بقبعات زرقاء في نقطة مراقبة مظللة تطل على وادٍ واسع",
+    "caption": "File photo: UN Disengagement Observer Force (UNDOF) personnel at the Bental observation post in the Golan Heights in 2017.",
+    "caption_ar": "صورة أرشيفية: عناصر من قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في نقطة مراقبة بنتال في مرتفعات الجولان عام 2017.",
+    "credit": "Benjamín Núñez González / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Puesto_de_observaci%C3%B3n_de_UNDOF_en_Bental,_Altos_del_Gol%C3%A1n,_2017_08.jpg",
+    "provider": "wikimedia"
+  }
+}
