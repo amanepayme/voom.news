@@ -3,277 +3,277 @@
     "name": "WAM (Emirates News Agency)",
     "ok": true,
     "items": 0,
-    "checked_at": "2026-12-17T18:02:17.224Z"
+    "checked_at": "2026-12-17T22:29:07.146Z"
   },
   {
     "name": "The National",
     "ok": true,
-    "items": 20,
-    "checked_at": "2026-12-17T18:02:17.258Z"
+    "items": 15,
+    "checked_at": "2026-12-17T22:29:07.171Z"
   },
   {
     "name": "Gulf News",
     "ok": false,
     "items": 0,
     "error": "HTTP 404",
-    "checked_at": "2026-12-17T18:02:17.259Z"
+    "checked_at": "2026-12-17T22:29:07.172Z"
   },
   {
     "name": "Khaleej Times",
     "ok": true,
-    "items": 10,
-    "checked_at": "2026-12-17T18:02:17.260Z"
+    "items": 4,
+    "checked_at": "2026-12-17T22:29:07.172Z"
   },
   {
     "name": "Emirates 24|7",
     "ok": true,
     "items": 0,
-    "checked_at": "2026-12-17T18:02:17.261Z"
+    "checked_at": "2026-12-17T22:29:07.173Z"
   },
   {
     "name": "Arabian Business",
     "ok": false,
     "items": 0,
     "error": "HTTP 405",
-    "checked_at": "2026-12-17T18:02:17.263Z"
+    "checked_at": "2026-12-17T22:29:07.174Z"
   },
   {
     "name": "Zawya",
     "ok": false,
     "items": 0,
     "error": "HTTP 403",
-    "checked_at": "2026-12-17T18:02:17.263Z"
+    "checked_at": "2026-12-17T22:29:07.175Z"
   },
   {
     "name": "Arab News",
     "ok": true,
     "items": 50,
-    "checked_at": "2026-12-17T18:02:17.264Z"
+    "checked_at": "2026-12-17T22:29:07.176Z"
   },
   {
     "name": "Saudi Gazette",
     "ok": true,
     "items": 0,
-    "checked_at": "2026-12-17T18:02:17.629Z"
+    "checked_at": "2026-12-17T22:29:07.331Z"
   },
   {
     "name": "Gulf Times (Qatar)",
     "ok": true,
     "items": 0,
-    "checked_at": "2026-12-17T18:02:17.678Z"
+    "checked_at": "2026-12-17T22:29:07.366Z"
   },
   {
     "name": "Times of Oman",
     "ok": false,
     "items": 0,
     "error": "HTTP 404",
-    "checked_at": "2026-12-17T18:02:17.687Z"
+    "checked_at": "2026-12-17T22:29:07.429Z"
   },
   {
     "name": "Kuwait Times",
     "ok": false,
     "items": 0,
     "error": "HTTP 404",
-    "checked_at": "2026-12-17T18:02:17.781Z"
+    "checked_at": "2026-12-17T22:29:07.470Z"
   },
   {
     "name": "Gulf Daily News (Bahrain)",
     "ok": false,
     "items": 0,
     "error": "HTTP 404",
-    "checked_at": "2026-12-17T18:02:17.836Z"
+    "checked_at": "2026-12-17T22:29:07.524Z"
   },
   {
     "name": "Al Arabiya English",
     "ok": false,
     "items": 0,
     "error": "HTTP 403",
-    "checked_at": "2026-12-17T18:02:17.877Z"
+    "checked_at": "2026-12-17T22:29:07.544Z"
   },
   {
     "name": "Al Jazeera",
     "ok": true,
     "items": 25,
-    "checked_at": "2026-12-17T18:02:17.943Z"
+    "checked_at": "2026-12-17T22:29:07.588Z"
   },
   {
     "name": "BBC Middle East",
     "ok": true,
-    "items": 2,
-    "checked_at": "2026-12-17T18:02:17.978Z"
+    "items": 1,
+    "checked_at": "2026-12-17T22:29:07.657Z"
   },
   {
     "name": "BBC World",
     "ok": true,
-    "items": 10,
-    "checked_at": "2026-12-17T18:02:18.037Z"
+    "items": 9,
+    "checked_at": "2026-12-17T22:29:07.699Z"
   },
   {
     "name": "Google News: UAE",
     "ok": true,
-    "items": 70,
-    "checked_at": "2026-12-17T18:02:18.082Z"
+    "items": 65,
+    "checked_at": "2026-12-17T22:29:07.706Z"
   },
   {
     "name": "Google News: GCC",
     "ok": true,
-    "items": 67,
-    "checked_at": "2026-12-17T18:02:18.106Z"
+    "items": 61,
+    "checked_at": "2026-12-17T22:29:07.709Z"
   },
   {
     "name": "Google News: UAE business",
     "ok": true,
-    "items": 30,
-    "checked_at": "2026-12-17T18:02:18.113Z"
+    "items": 21,
+    "checked_at": "2026-12-17T22:29:07.712Z"
   },
   {
     "name": "Google News AR: الإمارات",
     "ok": true,
-    "items": 69,
-    "checked_at": "2026-12-17T18:02:18.131Z"
+    "items": 61,
+    "checked_at": "2026-12-17T22:29:07.782Z"
   },
   {
     "name": "Fintech News Middle East",
     "ok": true,
     "items": 0,
-    "checked_at": "2026-12-17T18:02:18.192Z"
+    "checked_at": "2026-12-17T22:29:07.890Z"
   },
   {
     "name": "Google News: UAE fintech",
     "ok": true,
-    "items": 8,
-    "checked_at": "2026-12-17T18:02:18.233Z"
+    "items": 3,
+    "checked_at": "2026-12-17T22:29:08.018Z"
   },
   {
     "name": "Google News: Gulf crypto and regulation",
     "ok": true,
-    "items": 9,
-    "checked_at": "2026-12-17T18:02:18.563Z"
+    "items": 5,
+    "checked_at": "2026-12-17T22:29:08.196Z"
   },
   {
     "name": "Google News AR: التقنية المالية",
     "ok": true,
-    "items": 6,
-    "checked_at": "2026-12-17T18:02:18.619Z"
+    "items": 2,
+    "checked_at": "2026-12-17T22:29:08.211Z"
   },
   {
     "name": "The National: Arts & Culture",
     "ok": true,
-    "items": 1,
-    "checked_at": "2026-12-17T18:02:18.669Z"
+    "items": 0,
+    "checked_at": "2026-12-17T22:29:08.223Z"
   },
   {
     "name": "Google News: UAE entertainment",
     "ok": true,
-    "items": 16,
-    "checked_at": "2026-12-17T18:02:18.683Z"
+    "items": 8,
+    "checked_at": "2026-12-17T22:29:08.282Z"
   },
   {
     "name": "Google News: Gulf events",
     "ok": true,
-    "items": 5,
-    "checked_at": "2026-12-17T18:02:18.698Z"
+    "items": 1,
+    "checked_at": "2026-12-17T22:29:08.301Z"
   },
   {
     "name": "Google News AR: ترفيه",
     "ok": true,
-    "items": 33,
-    "checked_at": "2026-12-17T18:02:18.754Z"
+    "items": 14,
+    "checked_at": "2026-12-17T22:29:08.313Z"
   },
   {
     "name": "Wamda",
     "ok": true,
     "items": 0,
-    "checked_at": "2026-12-17T18:02:18.811Z"
+    "checked_at": "2026-12-17T22:29:08.383Z"
   },
   {
     "name": "Google News: Gulf startups",
     "ok": true,
-    "items": 5,
-    "checked_at": "2026-12-17T18:02:18.966Z"
+    "items": 7,
+    "checked_at": "2026-12-17T22:29:08.466Z"
   },
   {
     "name": "Google News: UAE tourism",
     "ok": true,
-    "items": 8,
-    "checked_at": "2026-12-17T18:02:18.969Z"
+    "items": 5,
+    "checked_at": "2026-12-17T22:29:08.560Z"
   },
   {
     "name": "Google News: Dubai property",
     "ok": true,
-    "items": 20,
-    "checked_at": "2026-12-17T18:02:18.979Z"
+    "items": 9,
+    "checked_at": "2026-12-17T22:29:08.563Z"
   },
   {
     "name": "Google News: DLD and developers",
     "ok": true,
     "items": 4,
-    "checked_at": "2026-12-17T18:02:19.036Z"
+    "checked_at": "2026-12-17T22:29:08.680Z"
   },
   {
     "name": "Google News AR: عقارات دبي",
     "ok": true,
-    "items": 13,
-    "checked_at": "2026-12-17T18:02:19.072Z"
+    "items": 4,
+    "checked_at": "2026-12-17T22:29:08.687Z"
   },
   {
     "name": "Google News: World top stories",
     "ok": true,
-    "items": 17,
-    "checked_at": "2026-12-17T18:02:19.197Z"
+    "items": 12,
+    "checked_at": "2026-12-17T22:29:08.731Z"
   },
   {
     "name": "Google News: Top stories",
     "ok": true,
-    "items": 22,
-    "checked_at": "2026-12-17T18:02:19.237Z"
+    "items": 28,
+    "checked_at": "2026-12-17T22:29:08.745Z"
   },
   {
     "name": "The Guardian World",
     "ok": true,
-    "items": 21,
-    "checked_at": "2026-12-17T18:02:19.261Z"
+    "items": 16,
+    "checked_at": "2026-12-17T22:29:08.759Z"
   },
   {
     "name": "NPR World",
     "ok": true,
     "items": 1,
-    "checked_at": "2026-12-17T18:02:19.290Z"
+    "checked_at": "2026-12-17T22:29:08.813Z"
   },
   {
     "name": "DW World",
     "ok": true,
-    "items": 4,
-    "checked_at": "2026-12-17T18:02:19.410Z"
+    "items": 1,
+    "checked_at": "2026-12-17T22:29:08.853Z"
   },
   {
     "name": "France 24",
     "ok": true,
     "items": 24,
-    "checked_at": "2026-12-17T18:02:19.418Z"
+    "checked_at": "2026-12-17T22:29:08.918Z"
   },
   {
     "name": "UN News",
     "ok": true,
-    "items": 2,
-    "checked_at": "2026-12-17T18:02:19.432Z"
+    "items": 0,
+    "checked_at": "2026-12-17T22:29:08.922Z"
   },
   {
     "name": "BBC Business",
     "ok": true,
-    "items": 9,
-    "checked_at": "2026-12-17T18:02:19.452Z"
+    "items": 5,
+    "checked_at": "2026-12-17T22:29:08.991Z"
   },
   {
     "name": "BBC Technology",
     "ok": true,
-    "items": 2,
-    "checked_at": "2026-12-17T18:02:19.472Z"
+    "items": 1,
+    "checked_at": "2026-12-17T22:29:09.000Z"
   },
   {
     "name": "BBC Sport",
     "ok": true,
-    "items": 18,
-    "checked_at": "2026-12-17T18:02:19.492Z"
+    "items": 17,
+    "checked_at": "2026-12-17T22:29:09.034Z"
   }
 ]

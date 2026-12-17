@@ -1,0 +1,124 @@
+{
+  "id": "3b2a46b13066",
+  "slug": "saudi-startup-robotat-raises-sar-360-000-to-rent-robots-to-farms",
+  "image": {
+    "file": "/images/2026/12/saudi-startup-robotat-raises-sar-360-000-to-rent-robots-to-farms.jpg",
+    "thumb": "/images/2026/12/saudi-startup-robotat-raises-sar-360-000-to-rent-robots-to-farms-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Riyadh skyline at dusk with Kingdom Centre, Al Faisaliah Tower and city lights",
+    "alt_ar": "أفق الرياض عند الغسق مع برج المملكة وبرج الفيصلية وأضواء المدينة",
+    "caption": "File photo: The Riyadh skyline at dusk, February 2018.",
+    "caption_ar": "صورة أرشيفية: أفق مدينة الرياض عند الغسق، فبراير 2018.",
+    "credit": "B.alotaby / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Al-Kharj",
+    "Riyadh",
+    "agricultural robot"
+  ],
+  "photo_tries": 1,
+  "story_key": "robotat-saudi-robot-rental-round",
+  "category": "fintech",
+  "countries": [
+    "SA"
+  ],
+  "published_at": "2026-12-17T22:44:50.225Z",
+  "updated_at": "2026-12-17T22:44:50.225Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Jawlah",
+      "url": "https://jawlah.co/en/70092"
+    },
+    {
+      "name": "entARABI",
+      "url": "https://entarabi.com/en/2026/12/6-7-billion-riyals-market-size-targeted-by-saudi-robotics-for-agriculture/"
+    },
+    {
+      "name": "NASL",
+      "url": "https://nasl-tech.com/en/home/"
+    }
+  ],
+  "en": {
+    "headline": "Saudi startup Robotat raises SAR 360,000 to rent robots to farms",
+    "dek": "The Riyadh-based robotics arm of NASL is preparing a seed round to expand its electric robot fleet, which it plans to rent to farms and solar plants per hectare.",
+    "key_points": [
+      "Saudi startup Robotat says it has closed a pre-seed funding round of SAR 360,000, with no investors named.",
+      "The company's model is to own, operate and maintain electric robots that spray, mow and clear weeds, charging clients per hectare.",
+      "Robotat is preparing a seed round and plans to start farm services in Al-Kharj before expanding to Riyadh and Qassim."
+    ],
+    "what_happened": [
+      "Robotat, a Riyadh-based robotics company, says it has closed a SAR 360,000 pre-seed funding round. Jawlah and entARABI reported the round on 17 December 2026. Neither report names the investors or says how much of the company was sold.",
+      "Robotat is the robotics arm of NASL, a Saudi company that describes itself on its website as \"a tech holding company in robotics and AI\". Five engineers founded the startup, according to Jawlah and entARABI. Jawlah reported that chief executive and co-founder Mohammed Al-Qahtani holds a master's degree in robotics and AI from King Fahd University of Petroleum and Minerals. He previously worked at Aramco, SABIC and stc.",
+      "Jawlah named the other co-founders as electrical engineer Abdullah Al-Khanbashi, civil engineer Abdulaziz Al-Nafisi, infrastructure and cloud computing specialist Mohammed Al-Rajhi, and AI and data engineer Mishari Al-Bukairi. Both outlets said the company has begun preparing for a seed round. That round would fund a larger fleet of electric robots and wider operations in Saudi Arabia.",
+      "According to the reports, Robotat currently uses a tracked electric robot that takes three interchangeable attachments: a sprayer, a mower and a plough for removing weeds with their roots. It is also building its own software to plan tasks and send reports to clients. It is developing a robot designed in Saudi Arabia, which it plans to assemble in the kingdom."
+    ],
+    "why_it_matters": [
+      "Robotat has chosen a rental model, often called robotics-as-a-service, instead of selling machines. It keeps ownership of the robots and charges clients by the area worked, according to the reports. Jawlah reported that the company first planned to sell robots but changed course after finding that the purchase cost put off many farms, especially those needing regular work. Al-Qahtani said, as paraphrased by Jawlah, that farms need work done on time and at a clear cost.",
+      "The company is targeting large farms and solar plants. Jawlah noted that large solar plants need weeds and plants cleared between the panels. It added that field work is harder in summer, when the midday ban on outdoor work in direct sunlight applies to employers covered by the labour law. Robotat cites about 262,000 farms in Saudi Arabia and the national goal of 58.7 gigawatts of solar capacity by 2030. Jawlah reported that the company puts the market it can serve at SAR 4.2 billion to SAR 6.7 billion a year, while entARABI gave a figure of up to SAR 6.7 billion. Jawlah stressed that these are the company's own estimates, not revenue or existing contracts."
+    ],
+    "whats_next": [
+      "Robotat is negotiating operating contracts with major farms, according to Jawlah. entARABI reported that the company is working to turn its 2026 trials at an operating Saudi solar plant into paid services. No signed clients have been named. Farm services are due to begin in Al-Kharj and then expand in stages to the Riyadh and Qassim regions, with each area required to prove the service before the next, although no start dates have been given. The size, timing and lead investor of the planned seed round have not been disclosed."
+    ],
+    "meta_description": "Saudi startup Robotat says it has closed a SAR 360,000 pre-seed round to grow its fleet of electric robots for farms and solar plants, priced per hectare.",
+    "keywords": [
+      "Robotat Saudi startup",
+      "Saudi robotics startup funding",
+      "robotics as a service Saudi Arabia",
+      "agriculture robots Saudi Arabia",
+      "solar farm robots",
+      "Riyadh startup pre-seed round",
+      "NASL Technology"
+    ]
+  },
+  "ar": {
+    "headline": "الناشئة السعودية روبوتات تجمع 360 ألف ريال لتأجير الروبوتات للمزارع",
+    "dek": "تستعد ذراع الروبوتات التابعة لشركة نسل، ومقرها الرياض، لجولة تمويل أولية لتوسيع أسطول روبوتاتها الكهربائية التي تعتزم تأجيرها للمزارع ومحطات الطاقة الشمسية بالهكتار.",
+    "key_points": [
+      "أعلنت الشركة الناشئة السعودية روبوتات إغلاق جولة تمويل ما قبل البذرية بقيمة 360 ألف ريال، من دون الكشف عن المستثمرين.",
+      "يقوم نموذج الشركة على امتلاك روبوتات كهربائية للرش والقص وإزالة الأعشاب وتشغيلها وصيانتها، مع محاسبة العملاء بالهكتار.",
+      "تستعد روبوتات لجولة تمويل بذرية، وتخطط لبدء خدمات المزارع في الخرج قبل التوسع إلى الرياض والقصيم."
+    ],
+    "what_happened": [
+      "أعلنت شركة روبوتات المتخصصة في الروبوتات، ومقرها الرياض، أنها أغلقت جولة تمويل ما قبل البذرية بقيمة 360 ألف ريال، وفق ما أوردته منصتا جولة وentARABI في 17 ديسمبر 2026. ولم يذكر أي من التقريرين أسماء المستثمرين أو الحصة التي بيعت من الشركة.",
+      "وتُعد روبوتات ذراع الروبوتات لشركة نسل السعودية، التي تصف نفسها على موقعها الإلكتروني بأنها \"شركة تقنية قابضة في مجال الروبوتات والذكاء الاصطناعي\". وبحسب جولة وentARABI، أسس الشركة خمسة مهندسين. وأفادت جولة بأن الرئيس التنفيذي والشريك المؤسس محمد القحطاني يحمل درجة الماجستير في الروبوتات والذكاء الاصطناعي من جامعة الملك فهد للبترول والمعادن، وسبق له العمل في أرامكو وسابك وstc.",
+      "وذكرت جولة أن بقية الشركاء المؤسسين هم مهندس الكهرباء عبدالله الخنبشي، ومهندس الهندسة المدنية عبدالعزيز النفيسي، والمتخصص في البنية التحتية والحوسبة السحابية محمد الراجحي، ومهندس الذكاء الاصطناعي والبيانات مشاري البكيري. وأشارت المنصتان إلى أن الشركة بدأت التحضير لجولة تمويل بذرية لتمويل أسطول أكبر من الروبوتات الكهربائية وتوسيع عملياتها داخل المملكة.",
+      "ووفقاً للتقارير، تستخدم روبوتات حالياً روبوتاً كهربائياً مجنزراً يعمل بثلاثة ملحقات قابلة للتبديل، هي رشاش ومقص ومحراث لاقتلاع الأعشاب من جذورها. كما تطور برمجياتها الخاصة لتخطيط المهام وإرسال التقارير إلى العملاء، وتعمل على روبوت مصمم في السعودية تعتزم تجميعه داخل المملكة."
+    ],
+    "why_it_matters": [
+      "اختارت روبوتات نموذج التأجير، المعروف بالروبوتات كخدمة، بدلاً من بيع الآلات، إذ تحتفظ بملكية الروبوتات وتحاسب العملاء وفق المساحة المنجزة بحسب التقارير. وأفادت جولة بأن الشركة خططت في البداية لبيع الروبوتات، لكنها غيرت توجهها بعدما تبين أن تكلفة الشراء تُنفّر كثيراً من المزارع، لا سيما تلك التي تحتاج إلى عمل منتظم. ونقلت جولة عن القحطاني، بتصرف، أن المزارع تحتاج إلى إنجاز العمل في وقته وبتكلفة واضحة.",
+      "وتستهدف الشركة المزارع الكبيرة ومحطات الطاقة الشمسية، إذ أشارت جولة إلى أن المحطات الشمسية الكبرى تحتاج إلى إزالة الأعشاب والنباتات بين الألواح، وأن العمل الميداني يصبح أصعب صيفاً حين يسري حظر العمل وقت الظهيرة تحت أشعة الشمس المباشرة على أصحاب العمل الخاضعين لنظام العمل. وتستند روبوتات إلى وجود نحو 262 ألف مزرعة في السعودية، والهدف الوطني البالغ 58.7 غيغاواط من الطاقة الشمسية بحلول 2030. وذكرت جولة أن الشركة تقدّر حجم السوق الذي يمكنها خدمته بما بين 4.2 مليار و6.7 مليار ريال سنوياً، فيما أورد entARABI رقماً يصل إلى 6.7 مليار ريال، وشددت جولة على أن هذه تقديرات الشركة نفسها وليست إيرادات أو عقوداً قائمة."
+    ],
+    "whats_next": [
+      "تتفاوض روبوتات على عقود تشغيل مع مزارع كبرى بحسب جولة، فيما أفاد entARABI بأن الشركة تعمل على تحويل تجاربها خلال 2026 في محطة طاقة شمسية سعودية عاملة إلى خدمات مدفوعة، ولم يُكشف عن أي عملاء متعاقدين. ومن المقرر أن تنطلق خدمات المزارع في الخرج ثم تتوسع على مراحل إلى منطقتي الرياض والقصيم، على أن تثبت الخدمة نجاحها في كل منطقة قبل الانتقال إلى التالية، من دون تحديد مواعيد للبدء. ولم يُفصح بعد عن حجم جولة التمويل البذرية المرتقبة أو توقيتها أو المستثمر الرئيسي فيها."
+    ],
+    "meta_description": "أعلنت الشركة الناشئة السعودية روبوتات إغلاق جولة تمويل بقيمة 360 ألف ريال لتوسيع أسطول روبوتاتها الكهربائية لخدمة المزارع ومحطات الطاقة الشمسية بالهكتار.",
+    "keywords": [
+      "روبوتات شركة ناشئة سعودية",
+      "تمويل شركات ناشئة السعودية",
+      "روبوتات زراعية السعودية",
+      "الروبوتات كخدمة",
+      "روبوتات محطات الطاقة الشمسية",
+      "شركة نسل القابضة",
+      "جولة تمويل ما قبل البذرية الرياض"
+    ]
+  },
+  "social": {
+    "x": "Saudi startup Robotat has closed a SAR 360,000 pre-seed round. It rents electric robots to farms and solar plants, charging per hectare, and is now preparing a seed round. #SaudiStartups #AgriTech",
+    "telegram": "🤖 Saudi startup Robotat closes a SAR 360,000 pre-seed round\nIt rents robots that spray, mow and weed farms and solar plants, priced per hectare\nServices start in Al-Kharj, then Riyadh and Qassim",
+    "facebook": "Riyadh-based Robotat says it has closed a SAR 360,000 pre-seed round to grow its robot rental service for farms and solar plants. Instead of selling robots, the company operates them and charges clients per hectare worked. It is now preparing for a seed round.",
+    "instagram": "Robots for hire on Saudi farms 🤖🌱\nRobotat closes a SAR 360,000 pre-seed round\nIts electric robots spray, mow and clear weeds\nClients pay per hectare, starting in Al-Kharj\nFull story: link in bio\n#SaudiStartups #AgriTech #Robotics #Riyadh #StartupFunding",
+    "linkedin": "Saudi startup Robotat, the robotics arm of NASL, says it has closed a SAR 360,000 pre-seed round and is preparing for a seed raise. Its model is robotics-as-a-service: the company owns, runs and maintains electric robots and charges farms and solar plants per hectare worked. According to Jawlah, the team moved away from selling robots after finding purchase costs deterred customers. Robotat estimates its addressable market at SAR 4.2bn to 6.7bn a year, a company figure rather than revenue.",
+    "whatsapp": "Saudi startup Robotat raises SAR 360,000 to rent robots to farms and solar plants.\nAn early Gulf test of pay-per-hectare robotics instead of buying machines."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Meta description was empty; it must be 140 to 155 characters and include the main keyword.; Dek said Robotat 'rents' robots to farms and solar plants. The fact sheet names no signed clients or contracts, and solar plant work so far is trials only. Reworded to 'plans to rent'.; Key point 2 presented the rental service as already running with clients. Reworded as the company's model.; Why it matters called the model 'an early example of robotics-as-a-service in the Gulf'. This is unsupported and forces a Gulf angle that the fact sheet says is not supported. Removed.; Why it matters linked the summer midday ban directly to solar plant work. Jawlah made two separate points: summer work is harder because of the ban, and solar plants need vegetation cleared. Reworded to match.; NASL's self-description 'a tech holding company in robotics and AI' was copied from its website without quotation marks. Now quoted and attributed.; What's next said 'Robotat says it is negotiating' without naming the outlet. This comes from Jawlah only, so it is now attributed to Jawlah.; What happened paragraph 2 ran long. Split into shorter sentences; the timing of the Al-Kharj launch is now flagged as undisclosed in What's next."
+  },
+  "breaking": false,
+  "status": "published"
+}

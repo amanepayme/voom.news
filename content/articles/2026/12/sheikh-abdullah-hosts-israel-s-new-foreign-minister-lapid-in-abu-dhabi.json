@@ -28,9 +28,38 @@
     "IL"
   ],
   "published_at": "2026-12-17T18:06:07.307Z",
-  "updated_at": "2026-12-17T18:06:07.307Z",
-  "updates": [],
+  "updated_at": "2026-12-17T22:33:06.440Z",
+  "updates": [
+    {
+      "at": "2026-12-17T22:33:06.440Z",
+      "note": "Updated with Sheikh Abdullah's call to implement Trump's Gaza plan, worsening winter conditions in Gaza, expected Board of Peace talks in Abu Dhabi, and new details on Lapid's unannounced arrival."
+    }
+  ],
   "sources": [
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/uaes-foreign-minister-urges-progress-on-trumps-gaza-peace-plan-in-meeting-with-new-israeli-counterpart-3016889"
+    },
+    {
+      "name": "JNS",
+      "url": "https://www.jns.org/news/israel-news/lapid-concludes-first-trip-as-foreign-minister-in-uae"
+    },
+    {
+      "name": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/israels-fm-lapid-makes-first-foreign-visit-uae-what-know"
+    },
+    {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/lapid-makes-unannounced-trip-to-uae-to-meet-emirati-counterpart/"
+    },
+    {
+      "name": "JFeed",
+      "url": "https://www.jfeed.com/middleeast/lapid-secret-uae-visit"
+    },
+    {
+      "name": "Al Bawaba",
+      "url": "https://www.albawaba.com/news/israeli-fm-visits-uae-first-official-1643655"
+    },
     {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/17/sheikh-abdullah-meets-israels-new-foreign-minister/"
@@ -38,107 +67,85 @@
     {
       "name": "Khaleej Times (WAM)",
       "url": "https://www.khaleejtimes.com/uae/uae-foreign-minister-meets-israeli-counterpart-yair-lapid"
-    },
-    {
-      "name": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/middle-east/israel-uae-agree-to-work-toward-reviving-regional-cooperation-forums/4163087"
-    },
-    {
-      "name": "The Jerusalem Post",
-      "url": "http://www.jpost.com/israel-news/article-918587"
-    },
-    {
-      "name": "The Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog_entry/lapid-makes-unannounced-trip-to-uae-to-meet-emirati-counterpart"
-    },
-    {
-      "name": "Israel National News",
-      "url": "https://www.israelnationalnews.com/news/438933"
-    },
-    {
-      "name": "The Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
-    },
-    {
-      "name": "The Jerusalem Post",
-      "url": "http://www.jpost.com/israel-news/article-918560"
     }
   ],
   "en": {
-    "headline": "Sheikh Abdullah hosts Israel's new foreign minister Lapid in Abu Dhabi",
-    "dek": "The UAE readout says Sheikh Abdullah backed President Trump's Gaza plan, while Israel says the two ministers agreed to work towards reviving the Negev Forum and I2U2.",
+    "headline": "Sheikh Abdullah urges Gaza plan progress as Lapid visits Abu Dhabi",
+    "dek": "Israel's new foreign minister made an unannounced first trip abroad to the UAE, where Israel says both sides agreed to work towards reviving the Negev Forum and I2U2.",
     "key_points": [
-      "Sheikh Abdullah bin Zayed received Israeli Foreign Minister Yair Lapid in Abu Dhabi on Thursday, 17 December 2026.",
-      "According to WAM, Sheikh Abdullah voiced UAE support for President Trump's comprehensive Gaza plan and urged steady, sufficient aid for civilians.",
-      "Israel's Foreign Ministry said the ministers agreed to work on bringing back the Negev Forum and the I2U2 grouping."
+      "Sheikh Abdullah called for implementation of Trump's Gaza peace plan and more aid during talks with Yair Lapid in Abu Dhabi, WAM reported.",
+      "Israel's Foreign Ministry said the ministers agreed to work towards reconvening the Negev Forum and reviving the I2U2 grouping.",
+      "Trump's Board of Peace representatives are expected to meet Israeli officials in Abu Dhabi in the week of 17 December, Arab News reported."
     ],
     "what_happened": [
-      "His Highness Sheikh Abdullah bin Zayed Al Nahyan, Deputy Prime Minister and Minister of Foreign Affairs, received Israel's Minister of Foreign Affairs, Yair Lapid, in Abu Dhabi on Thursday 17 December, according to WAM and The National. The National said it was Lapid's first diplomatic trip since Israel's new government, led by Prime Minister Gadi Eisenkot, took power a week earlier, while Anadolu, citing the Israeli Foreign Ministry, described it as his first diplomatic trip abroad since returning to office. The Times of Israel reported that the visit had not been announced in advance.",
-      "According to WAM, Sheikh Abdullah congratulated Lapid again on his appointment and said he was keen to work with him to advance cooperation and support regional and global peace and security. The two discussed the humanitarian situation in Gaza and the importance of moving forward with US President Donald Trump's plan, WAM reported. Sheikh Abdullah said the UAE supports that comprehensive plan and called for \"concerted efforts\" to improve the humanitarian response and keep aid reaching civilians steadily and in sufficient quantities.",
-      "Sheikh Abdullah also stressed the need to end extremism and tensions in the region, and said UAE-Israel ties had grown across various sectors since the Abraham Accords were signed, WAM reported. Reem bint Ebrahim Al Hashimy, Minister of State for International Cooperation, and Mohamed Mahmoud Al Khaja, UAE Ambassador to Israel, attended the meeting, according to WAM.",
-      "Israeli accounts focused on regional forums: the Israeli Foreign Ministry said the ministers agreed to work towards reconvening the Negev Forum and reviving I2U2, a point not included in the WAM readout. The Times of Israel quoted Lapid as saying the pair had \"discussed at length deepening the agreements between the countries\". The visit followed a phone call last week in which Sheikh Abdullah invited Lapid to the UAE, The National reported."
+      "His Highness Sheikh Abdullah bin Zayed Al Nahyan, Deputy Prime Minister and Minister of Foreign Affairs, called for Trump's 20-point Gaza peace plan to be implemented and for more humanitarian aid during talks with Israeli Foreign Minister Yair Lapid in Abu Dhabi, Arab News reported, citing WAM. Sheikh Abdullah reaffirmed UAE support for the US-backed plan and stressed that enough aid must reach civilians in Gaza. Lapid concluded the visit on Thursday 17 December, according to JNS, citing Israel's Foreign Ministry.",
+      "Israel's Foreign Ministry said the two ministers agreed to work towards reconvening the Negev Forum and reviving I2U2, JNS reported. In a Hebrew-language post on X, Lapid wrote: \"We agreed to work together to renew the Negev Forum, to renew the I2U2 strategic-economic forum, and we also discussed extensively the deepening of agreements between the countries,\" according to Al-Monitor's translation. The UAE readouts carried by Arab News and Al Bawaba did not mention either forum, focusing instead on Gaza, the Trump plan, aid and bilateral ties.",
+      "Sheikh Abdullah welcomed Lapid's appointment and said he wanted to work with the new Israeli government to strengthen cooperation, adding that ties had grown across several sectors since the Abraham Accords were signed in 2020, Arab News reported. Sheikh Abdullah's office said the talks also covered opportunities to widen cooperation in various sectors and efforts to promote regional security and stability, according to Al Bawaba. The visit followed a phone call on 11 December in which Sheikh Abdullah congratulated Lapid on his appointment and invited him to the UAE, according to Arab News.",
+      "The trip was Lapid's first abroad since taking office, coming a week after Eisenkot's government took office and ended Benjamin Netanyahu's tenure, according to Arab News and Al-Monitor. Lapid was greeted on arrival by Reem bint Ebrahim Al Hashimy, Minister of State for International Cooperation, and travelled to the UAE Foreign Ministry with her and Mohamed Mahmoud Al Khaja, UAE Ambassador to Israel, Al-Monitor reported. The Times of Israel and Al-Monitor described the trip as unannounced, and JFeed reported, citing Channel 13, that Lapid flew on a private plane for what people close to him called \"security reasons\"."
     ],
     "why_it_matters": [
-      "The visit was Lapid's first diplomatic trip since Israel's new government took office, according to The National. That government replaced Benjamin Netanyahu's and has pledged to repair Israel's standing abroad, the newspaper said. The UAE used the meeting to restate its focus on Gaza aid and the Trump plan, while Israel highlighted regional forums it wants to revive.",
-      "For businesses and investors, the I2U2 grouping of India, Israel, the UAE and the US covers energy, food security, water, transport and technology, according to Anadolu. The Negev Forum, launched in March 2022, brings together Israel, the US, the UAE, Bahrain, Egypt and Morocco, Anadolu reported. No source reported any agreements signed or any immediate change to flights, trade or visas."
+      "The meeting comes as Gaza's humanitarian crisis worsens despite the October 2025 ceasefire, with winter storms flooding makeshift shelters used by hundreds of thousands of displaced Palestinians, according to Arab News. Eisenkot has pledged to honour Israel's commitments under the Trump plan, the newspaper said, while Sheikh Abdullah used the talks to call for more aid to reach civilians, according to WAM.",
+      "For businesses and investors in the UAE, the I2U2 point carries the clearest economic angle: Lapid described it as a \"strategic-economic forum\", and Al Bawaba says it brings together India, Israel, the UAE and the US. No source has reported any agreements signed, and the UAE readouts reported so far do not mention the Negev Forum or I2U2."
     ],
     "whats_next": [
-      "No date or venue has been announced for a Negev Forum or I2U2 meeting, and no response from other members has been reported. According to The Jerusalem Post, Lapid said on Sunday that Morocco's foreign minister, Nasser Bourita, had reminded him of an agreement for Morocco to host the next Negev Forum meeting. Watch also for President Trump's planned meeting with Prime Minister Eisenkot in Florida, which The National has reported is due next week."
+      "Attention now turns to talks expected in Abu Dhabi in the week of 17 December between representatives of Trump's Board of Peace and Israeli officials, as US-led efforts on the plan's next phase continue, according to Arab News. Exact dates, participants, the agenda and any link to Lapid's visit have not been disclosed. No date, venue or host has been announced for a Negev Forum or I2U2 meeting, and no reaction from India, the US, Bahrain, Egypt or Morocco has been reported."
     ],
-    "meta_description": "Sheikh Abdullah bin Zayed receives Israeli Foreign Minister Yair Lapid in Abu Dhabi as UAE backs Trump Gaza plan and Israel seeks to revive forums.",
+    "meta_description": "Sheikh Abdullah bin Zayed urges progress on Trump's Gaza peace plan and more aid as Israel's Yair Lapid visits Abu Dhabi on his first trip abroad.",
     "keywords": [
-      "Sheikh Abdullah bin Zayed Yair Lapid",
+      "Sheikh Abdullah bin Zayed Lapid",
       "UAE Israel relations",
       "Lapid Abu Dhabi visit",
-      "Trump Gaza plan UAE",
+      "Trump Gaza peace plan UAE",
+      "Gaza aid UAE",
       "Negev Forum",
       "I2U2",
-      "Abraham Accords"
+      "Board of Peace Abu Dhabi"
     ]
   },
   "ar": {
-    "headline": "عبدالله بن زايد يستقبل وزير الخارجية الإسرائيلي يائير لابيد في أبوظبي",
-    "dek": "ذكرت وكالة أنباء الإمارات أن سموه أكد دعم خطة الرئيس ترامب بشأن غزة، فيما قالت إسرائيل إن الوزيرين اتفقا على العمل لإحياء منتدى النقب ومجموعة I2U2.",
+    "headline": "عبدالله بن زايد يدعو لتنفيذ خطة غزة خلال زيارة لابيد إلى أبوظبي",
+    "dek": "وزير الخارجية الإسرائيلي الجديد أجرى زيارة غير معلنة إلى الإمارات في أول رحلة خارجية له، وتقول إسرائيل إن الجانبين اتفقا على العمل لإحياء منتدى النقب ومجموعة I2U2.",
     "key_points": [
-      "استقبل سمو الشيخ عبدالله بن زايد وزير الخارجية الإسرائيلي يائير لابيد في أبوظبي يوم الخميس 17 ديسمبر 2026.",
-      "أكد سموه، بحسب وام، دعم الإمارات لخطة الرئيس ترامب الشاملة بشأن غزة، داعياً إلى إيصال المساعدات للمدنيين بانتظام وبكميات كافية.",
-      "قالت وزارة الخارجية الإسرائيلية إن الوزيرين اتفقا على العمل لإعادة إحياء منتدى النقب ومجموعة I2U2."
+      "دعا الشيخ عبدالله بن زايد إلى تنفيذ خطة ترامب للسلام في غزة وزيادة المساعدات خلال محادثاته مع يائير لابيد في أبوظبي، بحسب وام.",
+      "قالت وزارة الخارجية الإسرائيلية إن الوزيرين اتفقا على العمل لإعادة عقد منتدى النقب وإحياء مجموعة I2U2.",
+      "يُتوقع أن يلتقي ممثلو مجلس السلام التابع لترامب مسؤولين إسرائيليين في أبوظبي خلال أسبوع 17 ديسمبر، وفق عرب نيوز."
     ],
     "what_happened": [
-      "استقبل سمو الشيخ عبدالله بن زايد آل نهيان، نائب رئيس مجلس الوزراء وزير الخارجية، معالي يائير لابيد، وزير الخارجية الإسرائيلي، في أبوظبي يوم الخميس 17 ديسمبر، وفق ما أفادت وكالة أنباء الإمارات (وام) وصحيفة ذا ناشونال. وذكرت ذا ناشونال أنها أول رحلة دبلوماسية للابيد منذ تولي الحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت السلطة قبل أسبوع، في حين وصفتها وكالة الأناضول، نقلاً عن الخارجية الإسرائيلية، بأنها أول رحلة دبلوماسية له إلى الخارج منذ عودته إلى المنصب. وأفادت صحيفة تايمز أوف إسرائيل بأن الزيارة لم يُعلن عنها مسبقاً.",
-      "وبحسب وام، جدد سموه تهنئة لابيد بمنصبه، مؤكداً حرصه على العمل معه لتعزيز التعاون ودعم السلام والأمن على المستويين الإقليمي والدولي. وبحث الجانبان الوضع الإنساني في غزة وأهمية المضي قدماً في خطة الرئيس الأمريكي دونالد ترامب. وأكد سموه دعم الإمارات لهذه الخطة الشاملة، داعياً إلى تضافر الجهود لتحسين الاستجابة الإنسانية وضمان وصول المساعدات إلى المدنيين بشكل مستدام وبكميات كافية.",
-      "كما شدد سموه على ضرورة إنهاء التطرف والتوترات في المنطقة، مشيراً إلى أن العلاقات الإماراتية الإسرائيلية شهدت نمواً في مختلف القطاعات منذ توقيع اتفاقيات إبراهيم، بحسب وام. وحضر اللقاء معالي ريم بنت إبراهيم الهاشمي، وزيرة دولة لشؤون التعاون الدولي، وسعادة محمد محمود آل خاجة، سفير الدولة لدى إسرائيل، وفق الوكالة.",
-      "وركزت الروايات الإسرائيلية على المنتديات الإقليمية، إذ قالت الخارجية الإسرائيلية إن الوزيرين اتفقا على العمل نحو إعادة انعقاد منتدى النقب وإحياء مجموعة I2U2، وهي نقطة لم ترد في بيان وام. ونقلت تايمز أوف إسرائيل عن لابيد قوله إن الجانبين ناقشا \"باستفاضة تعميق الاتفاقيات بين البلدين\". وجاءت الزيارة بعد اتصال هاتفي الأسبوع الماضي دعا خلاله سموه لابيد إلى زيارة الإمارات، بحسب ذا ناشونال."
+      "دعا سمو الشيخ عبدالله بن زايد آل نهيان، نائب رئيس مجلس الوزراء وزير الخارجية، إلى تنفيذ خطة الرئيس الأمريكي ترامب للسلام في غزة المؤلفة من 20 بنداً، وإلى زيادة المساعدات الإنسانية، وذلك خلال محادثاته في أبوظبي مع وزير الخارجية الإسرائيلي يائير لابيد، بحسب ما أوردته صحيفة عرب نيوز نقلاً عن وكالة أنباء الإمارات (وام). وجدد سموه دعم الإمارات للخطة المدعومة أمريكياً، مؤكداً ضرورة وصول مساعدات كافية إلى المدنيين في غزة. واختتم لابيد زيارته يوم الخميس 17 ديسمبر، وفق موقع JNS نقلاً عن وزارة الخارجية الإسرائيلية.",
+      "وذكر موقع JNS أن وزارة الخارجية الإسرائيلية قالت إن الوزيرين اتفقا على العمل من أجل إعادة عقد منتدى النقب وإحياء مجموعة I2U2. وكتب لابيد في منشور باللغة العبرية على منصة إكس: \"اتفقنا على العمل معاً لتجديد منتدى النقب، وتجديد منتدى I2U2 الاستراتيجي الاقتصادي، كما ناقشنا بتوسع تعميق الاتفاقيات بين البلدين\"، بحسب ترجمة موقع المونيتور. في المقابل، لم تتطرق البيانات الإماراتية التي نشرتها عرب نيوز والبوابة إلى أي من المنتديين، وركزت على غزة وخطة ترامب والمساعدات والعلاقات الثنائية.",
+      "ورحب سمو الشيخ عبدالله بن زايد بتعيين لابيد، معرباً عن رغبته في العمل مع الحكومة الإسرائيلية الجديدة لتعزيز التعاون، ومشيراً إلى أن العلاقات شهدت نمواً في قطاعات عدة منذ توقيع اتفاقيات إبراهيم عام 2020، بحسب عرب نيوز. وأفاد مكتب سموه بأن المحادثات تناولت أيضاً فرص توسيع التعاون في مختلف القطاعات والجهود الرامية إلى تعزيز الأمن والاستقرار في المنطقة، وفق البوابة. وجاءت الزيارة عقب اتصال هاتفي في 11 ديسمبر هنأ خلاله سموه لابيد بتعيينه ودعاه إلى زيارة الإمارات، بحسب عرب نيوز.",
+      "وتُعد هذه أول زيارة خارجية للابيد منذ توليه منصبه، وجاءت بعد أسبوع من تسلّم حكومة آيزنكوت مهامها وإنهاء ولاية بنيامين نتنياهو، وفق عرب نيوز والمونيتور. وكانت معالي ريم بنت إبراهيم الهاشمي، وزيرة دولة لشؤون التعاون الدولي، في استقبال لابيد لدى وصوله، ورافقته مع سعادة محمد محمود الخاجة، سفير الدولة لدى إسرائيل، إلى وزارة الخارجية، بحسب المونيتور. ووصفت صحيفة تايمز أوف إسرائيل والمونيتور الزيارة بأنها غير معلنة، فيما ذكر موقع JFeed نقلاً عن القناة 13 أن لابيد سافر على متن طائرة خاصة لما وصفه مقربون منه بـ\"أسباب أمنية\"."
     ],
     "why_it_matters": [
-      "وفقاً لذا ناشونال، تُعد الزيارة أول رحلة دبلوماسية للابيد منذ تولي الحكومة الإسرائيلية الجديدة مهامها، وهي حكومة حلّت محل حكومة بنيامين نتنياهو وتعهدت بإصلاح مكانة إسرائيل في الخارج. واستثمرت الإمارات اللقاء لتأكيد أولويتها بشأن المساعدات إلى غزة وخطة ترامب، بينما أبرزت إسرائيل المنتديات الإقليمية التي تسعى إلى إحيائها.",
-      "وبالنسبة لقطاع الأعمال والمستثمرين، تغطي مجموعة I2U2، التي تضم الهند وإسرائيل والإمارات والولايات المتحدة، مجالات الطاقة والأمن الغذائي والمياه والنقل والتكنولوجيا، بحسب الأناضول. أما منتدى النقب، الذي انطلق في مارس 2022، فيجمع إسرائيل والولايات المتحدة والإمارات والبحرين ومصر والمغرب، وفق الوكالة. ولم يُشر أي مصدر إلى توقيع اتفاقيات أو إلى تغييرات فورية في الرحلات الجوية أو التجارة أو التأشيرات."
+      "يأتي اللقاء في وقت تتفاقم فيه الأزمة الإنسانية في غزة رغم وقف إطلاق النار المعلن في أكتوبر 2025، إذ أغرقت العواصف الشتوية الملاجئ المؤقتة التي يقيم فيها مئات الآلاف من الفلسطينيين النازحين، بحسب عرب نيوز. وأضافت الصحيفة أن آيزنكوت تعهد بالوفاء بالتزامات إسرائيل بموجب خطة ترامب، فيما استثمر سمو الشيخ عبدالله بن زايد المحادثات للدعوة إلى إيصال مزيد من المساعدات إلى المدنيين، وفق وام.",
+      "وبالنسبة إلى الشركات والمستثمرين في الإمارات، يحمل ملف I2U2 البعد الاقتصادي الأوضح، إذ وصفه لابيد بأنه \"منتدى استراتيجي اقتصادي\"، فيما يشير موقع البوابة إلى أنه يضم الهند وإسرائيل والإمارات والولايات المتحدة. ولم يُعلن عن توقيع أي اتفاقيات، كما لم تذكر البيانات الإماراتية الصادرة حتى الآن منتدى النقب أو مجموعة I2U2."
     ],
     "whats_next": [
-      "لم يُعلن بعد عن موعد أو مكان لاجتماع منتدى النقب أو مجموعة I2U2، ولم تُنشر أي ردود من الأعضاء الآخرين. وبحسب جيروزاليم بوست، قال لابيد يوم الأحد إن وزير الخارجية المغربي ناصر بوريطة ذكّره باتفاق على استضافة المغرب الاجتماع المقبل لمنتدى النقب. ويُترقب كذلك اللقاء المزمع بين الرئيس ترامب ورئيس الوزراء آيزنكوت في فلوريدا، والمقرر الأسبوع المقبل وفق ذا ناشونال."
+      "تتجه الأنظار الآن إلى محادثات مرتقبة في أبوظبي خلال أسبوع 17 ديسمبر بين ممثلي مجلس السلام التابع لترامب ومسؤولين إسرائيليين، في ظل استمرار الجهود الأمريكية بشأن المرحلة التالية من الخطة، بحسب عرب نيوز. ولم يُكشف بعد عن المواعيد الدقيقة أو المشاركين أو جدول الأعمال أو أي صلة بزيارة لابيد. كما لم يُعلن أي موعد أو مكان أو جهة مضيفة لاجتماع منتدى النقب أو مجموعة I2U2، ولم تُسجل أي ردود فعل من الهند أو الولايات المتحدة أو البحرين أو مصر أو المغرب."
     ],
-    "meta_description": "عبدالله بن زايد يستقبل وزير الخارجية الإسرائيلي يائير لابيد في أبوظبي، ويؤكد دعم الإمارات لخطة ترامب بشأن غزة، وإسرائيل تسعى لإحياء منتدى النقب وI2U2.",
+    "meta_description": "عبدالله بن زايد يدعو إلى تنفيذ خطة ترامب للسلام في غزة وزيادة المساعدات خلال زيارة وزير الخارجية الإسرائيلي يائير لابيد إلى أبوظبي في أول رحلة خارجية له.",
     "keywords": [
       "عبدالله بن زايد لابيد",
-      "يائير لابيد أبوظبي",
+      "زيارة لابيد أبوظبي",
       "العلاقات الإماراتية الإسرائيلية",
-      "خطة ترامب غزة الإمارات",
+      "خطة ترامب للسلام في غزة",
+      "مساعدات غزة الإمارات",
       "منتدى النقب",
-      "مجموعة I2U2",
-      "اتفاقيات إبراهيم"
+      "I2U2",
+      "مجلس السلام أبوظبي"
     ]
   },
   "social": {
-    "x": "Sheikh Abdullah bin Zayed hosts Israel's new foreign minister Yair Lapid in Abu Dhabi. WAM says the UAE backed Trump's Gaza plan; Israel says the pair agreed to work on reviving the Negev Forum and I2U2. #UAE #AbuDhabi",
-    "telegram": "🇦🇪 Sheikh Abdullah bin Zayed received Israeli FM Yair Lapid in Abu Dhabi on his first trip since Israel's new government took office.\nWAM: UAE supports Trump's Gaza plan and steady aid for civilians.\nIsrael: both sides to work on reviving the Negev Forum and I2U2.",
-    "facebook": "Sheikh Abdullah bin Zayed received Israel's new Foreign Minister Yair Lapid in Abu Dhabi on Thursday. According to WAM, he voiced UAE support for President Trump's Gaza plan and called for steady aid to civilians, while Israel's Foreign Ministry said the two agreed to work towards reviving the Negev Forum and I2U2.",
-    "instagram": "Israel's new foreign minister makes Abu Dhabi his first stop.\nSheikh Abdullah bin Zayed received Yair Lapid on 17 December.\nWAM: the UAE supports Trump's comprehensive Gaza plan.\nIsrael: both sides to work on reviving the Negev Forum and I2U2.\nFull story: link in bio\n#UAE #AbuDhabi #Israel #Gaza #AbrahamAccords",
-    "linkedin": "Sheikh Abdullah bin Zayed, UAE Deputy Prime Minister and Minister of Foreign Affairs, hosted Israeli Foreign Minister Yair Lapid in Abu Dhabi, the first high-level contact with Israel's new government. The UAE readout centred on Gaza aid and support for President Trump's plan. Israel's Foreign Ministry said the two agreed to work towards reviving the Negev Forum and I2U2, a grouping with India and the US covering energy, food security, water, transport and technology. No dates or agreements have yet been announced.",
-    "whatsapp": "Sheikh Abdullah hosts Israel's new FM Lapid in Abu Dhabi. UAE backs Trump's Gaza plan; Israel says regional forums like I2U2 may return."
+    "x": "Sheikh Abdullah bin Zayed urged implementation of Trump's Gaza peace plan and more aid as Israel's Yair Lapid made an unannounced first trip abroad to Abu Dhabi. Israel says both sides will work to revive the Negev Forum and I2U2. #UAE #Gaza",
+    "telegram": "🇦🇪 Sheikh Abdullah urges Trump Gaza plan progress and more aid in talks with Israel's Lapid in Abu Dhabi.\nIsrael says the two agreed to work on reviving the Negev Forum and I2U2.\nBoard of Peace talks with Israeli officials are expected in Abu Dhabi this week.",
+    "facebook": "Sheikh Abdullah bin Zayed called for Trump's Gaza peace plan to be implemented and for more aid to reach civilians during talks with Israeli Foreign Minister Yair Lapid in Abu Dhabi. It was Lapid's first trip abroad since taking office, and Israel says the two agreed to work towards reviving the Negev Forum and I2U2.",
+    "instagram": "Israel's new foreign minister chose Abu Dhabi for his first trip abroad.\nSheikh Abdullah urged progress on Trump's Gaza peace plan and more aid.\nIsrael says both sides will work to revive the Negev Forum and I2U2.\nBoard of Peace talks are expected in Abu Dhabi this week.\nFull story: link in bio\n#UAE #AbuDhabi #Gaza #Israel #Diplomacy",
+    "linkedin": "UAE Foreign Minister Sheikh Abdullah bin Zayed hosted Israel's new foreign minister, Yair Lapid, in Abu Dhabi, pressing for implementation of Trump's Gaza peace plan and greater humanitarian aid. Israel's Foreign Ministry said the two agreed to work towards reconvening the Negev Forum and reviving I2U2, the India-Israel-UAE-US economic grouping. The UAE readout did not mention the forums, and no agreements were reported signed. Board of Peace talks with Israeli officials are expected in Abu Dhabi this week.",
+    "whatsapp": "Sheikh Abdullah urges Gaza plan progress and more aid as Israel's Lapid visits Abu Dhabi.\nIsrael says the two will work to revive the Negev Forum and I2U2 economic grouping."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Why it matters: 'The visit is the first high-level contact between the UAE and Israel's new government' is not in the fact sheet and conflicts with it. Sheikh Abdullah and Lapid spoke by phone last week, and Lapid met Ambassador Al Khaja on 16 December. Replaced with the sourced fact that it was Lapid's first diplomatic trip since the government took office (The National).; Why it matters: 'cooperation formats that had stalled' is an unattributed characterisation. Reworded to 'regional forums it wants to revive', which reflects the Israeli Foreign Ministry's own framing.; What happened para 4: the phone-call invitation was unattributed. Now attributed to The National. The paragraph was also restructured to stay within three sentences.; Why it matters para 2: the Negev Forum launch date and membership were not explicitly attributed. Now attributed to Anadolu.; What's next: 'other members have not publicly responded' asserts a fact the fact sheet lists as UNKNOWN. Changed to 'no response from other members has been reported'.; What's next: 'No date or venue has been set' changed to 'announced' to match the fact sheet.; What's next: the Bourita point was presented as a direct report of Bourita's action. The source says Lapid said on Sunday that Bourita had reminded him. Corrected attribution and changed 'earlier agreement' to 'an agreement'.; Meta description: 'forums will be revived' overstated the outcome, since the ministers only agreed to work towards it. Rewritten (147 characters) to say Israel seeks to revive them.; Key point 3: slightly reworded to reduce close echo of source phrasing."
+    "notes": "Key point 1: 'President' Trump is not in the fact sheet, which calls it 'Trump's' plan. The title was removed and the sentence shortened to stay under 25 words.; Key point 3 and What's next: 'this week' is stale in a follow-up published after the visit. The fact sheet defines it as the week of 17 December, so that wording is now used.; What happened, paragraph 4: 'Prime Minister Gadi Eisenkot' is not supported. The fact sheet gives only 'Eisenkot' and 'Eisenkot's government', with no first name or title. Changed to 'Eisenkot's government'.; What happened, paragraph 4: the 'replaced Benjamin Netanyahu's' government framing was reworded to follow Arab News: the government 'took office and ended Netanyahu's tenure'.; What happened, paragraph 4: the 'unannounced' claim was credited to the Times of Israel only. The fact sheet attributes it to both the Times of Israel and Al-Monitor.; What happened, paragraph 4: the last sentence joined two separately sourced claims with a semicolon. It was rewritten so each claim is clearly attributed.; Why it matters, paragraph 1: 'the UAE used the talks to press for faster aid delivery' is unattributed, and 'faster' is not in the fact sheet. The sources say Sheikh Abdullah called for more aid and for enough aid to reach civilians. Fixed and attributed to WAM via Arab News.; Why it matters, paragraph 2: saying a revived I2U2 'could reopen a channel for four-way economic projects' is unsourced speculation. 'Reopen' also implies the forum was closed, which no source says. Replaced with Lapid's own sourced description of I2U2 as a 'strategic-economic forum'.; Why it matters, paragraph 2: 'the UAE has not confirmed the forum commitments in its own statements' goes too far. The fact sheet lists this as UNKNOWN. Changed to say the UAE readouts reported so far do not mention the forums.; What's next: the article said the Board of Peace talks are 'on the plan's next phase', but the fact sheet lists their agenda as unknown. Reworded so the talks come in the context of continuing US-led efforts on the next phase, attributed to Arab News.; What's next: 'other member states' is vague, and forum membership beyond I2U2 is not in the fact sheet. Replaced with the specific countries named in the fact sheet: India, the US, Bahrain, Egypt and Morocco.; Missing NEW fact: the 11 December phone call, in which Sheikh Abdullah congratulated Lapid and invited him. It was added and attributed to Arab News.; Note: 'Yair' (Lapid's first name) and Sheikh Abdullah's full name and title do not appear verbatim in the fact sheet. Both are retained as unambiguous identities of the principals, and the full title follows house style for UAE leaders."
   },
   "breaking": false,
   "status": "published"

@@ -30,9 +30,26 @@
     "IL"
   ],
   "published_at": "2026-12-17T00:45:43.312Z",
-  "updated_at": "2026-12-17T00:45:43.312Z",
-  "updates": [],
+  "updated_at": "2026-12-17T22:38:51.241Z",
+  "updates": [
+    {
+      "at": "2026-12-17T22:38:51.241Z",
+      "note": "The vote is now expected on Friday rather than Thursday, and the article adds details of the final French draft, including the 31 March 2027 decision deadline and narrowed tasks."
+    }
+  ],
   "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/europe/2026/12/17/france-seeks-to-slow-unifil-withdrawal-and-buy-time-for-new-south-lebanon-security-force/"
+    },
+    {
+      "name": "The Jerusalem Post",
+      "url": "https://jpost.com/middle-east/article-918611"
+    },
+    {
+      "name": "Asharq Al-Awsat",
+      "url": "https://english.aawsat.com/arab-world/5353919-french-%E2%80%98technical%E2%80%99-draft-resolution-seeks-avert-security-vacuum-lebanon-after"
+    },
     {
       "name": "Arab News (Reuters)",
       "url": "https://www.arabnews.com/world/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote-3016746"
@@ -51,80 +68,80 @@
     }
   ],
   "en": {
-    "headline": "UN Security Council could vote Thursday on France's UNIFIL exit plan",
-    "dek": "Hezbollah warned on Wednesday that any military force deployed outside Resolution 1701 would be an occupation force, as it rejected a separate US-backed initiative for Lebanon.",
+    "headline": "France pushes Friday UN vote to slow UNIFIL exit from south Lebanon",
+    "dek": "The final French draft gives the Security Council until 31 March 2027 to decide on future support for Lebanon, after amendments negotiated with the US, Russia and China.",
     "key_points": [
-      "The UN Security Council could vote as early as Thursday on a French draft covering the final stages of UNIFIL's withdrawal from Lebanon.",
-      "The draft confirms the peacekeeping mandate ends on 31 December and allows limited activities while the force pulls out.",
-      "Hezbollah said any force sent outside Resolution 1701 would be an occupation, and rejected a US-proposed Lebanon Sovereignty Initiative."
+      "A UN diplomat told The National the Security Council will probably vote on Friday morning in New York on France's revised UNIFIL resolution.",
+      "The final draft slows the peacekeepers' departure and sets 31 March 2027 as the deadline to decide on future international support for Lebanon.",
+      "Paris negotiated amendments with the US, Russia and China to avoid a veto, and the text narrows what UNIFIL can do while it withdraws."
     ],
     "what_happened": [
-      "The UN Security Council could vote as early as Thursday, 17 December, on a revised French resolution governing the last phase of the peacekeepers' departure from Lebanon, according to a Reuters report carried by Arab News. Diplomats said the draft was placed under a final silence procedure with a deadline of 10am New York time (15:00 GMT) on Wednesday, after which it can go to a vote unless a council member objects.",
-      "The draft, seen by Reuters, confirms that the mandate of the UN Interim Force in Lebanon (UNIFIL) expires on 31 December and permits the force to carry out limited tasks as it withdraws. It also adds measures to protect personnel and narrows the force's responsibilities. France incorporated further amendments from the United States, Russia and China, and three diplomats told Reuters earlier in the week that Paris had softened some proposals to address US objections.",
-      "French Foreign Minister Jean-Noel Barrot told parliament on Tuesday that France was negotiating a resolution at the council in New York to allow a \"responsible and orderly withdrawal of UNIFIL\". France has sought a compromise that keeps some peacekeeping duties in place for now and leaves room for future multilateral support, including an international force, while the US and Israel oppose extending the mandate, Reuters reported.",
-      "Separately, Hezbollah said on Wednesday that any military force sent to Lebanon outside the provisions of Resolution 1701 would be \"an occupation force rejected by our people\", according to Arab News. The group condemned the US-proposed Lebanon Sovereignty Initiative, saying it would \"entrench American guardianship\" over the country, and repeated its opposition to any council draft that ends UNIFIL's mission. Arab News did not report a direct Hezbollah comment on the French draft."
+      "The UN Security Council is likely to vote on Friday on a French resolution to slow the withdrawal of the UN Interim Force in Lebanon (UNIFIL). A UN diplomat told The National the vote would \"probably take place on Friday morning\" in New York. The French Foreign Ministry declined to confirm a date but ruled out Thursday, the day reported earlier, and on Thursday afternoon it said its UN mission, headed by Ambassador Jerome Bonnafont, had circulated the final draft to council members, according to Asharq Al-Awsat.",
+      "Paris hopes to secure the vote without opposition from the three veto-holding powers, the US, Russia and China, after negotiating several amendments with their delegations, Asharq Al-Awsat reported. An earlier version of The National's report quoted a UN diplomat as expecting adoption with Russia and China abstaining, but that line was absent from the newspaper's updated story. French Foreign Ministry spokesman Pascal Confavreux described the text as \"a technical resolution that will, in effect, slow down the pace at which Unifil members depart, in order to avoid any gap in the performance of its functions.\"",
+      "The draft is the third version and is dated 15 December. It says the council must decide on future arrangements \"no later than 31 March 2027\", and UNIFIL's current departure date is 31 December, The National reported. The Jerusalem Post said that decision could cover continued UN involvement after UNIFIL leaves and that the text moves the final withdrawal deadline from September to December 2027, while Asharq Al-Awsat said it has been clear since summer 2025 that the force would leave by the end of 2027 and that France's biggest gain may be securing three months for Lebanon to decide who will replace UNIFIL.",
+      "The force's remaining tasks are clearing mines and unexploded ordnance, supporting the Lebanese navy and countering maritime smuggling, with reporting limited to major developments south of the Litani River, according to The National. Sources differ on coordination. The National said it is largely limited to the safe movement of UN staff and the withdrawal, The Jerusalem Post said UNIFIL would keep coordination between the Lebanese and Israeli militaries to prevent friction, and Asharq Al-Awsat said the force's intermediary role at military meetings in Naqoura is removed. The draft calls for a permanent ceasefire and full implementation of Resolution 1701 but does not explicitly demand an Israeli withdrawal, The National reported."
     ],
     "why_it_matters": [
-      "UNIFIL has operated in southern Lebanon since 1978, and its exit comes after a new war between Israel and Hezbollah broke out in March 2026. The Lebanese government had campaigned for an extension, fearing the drawdown could leave a security void, according to Reuters. The mandate ends on 31 December, and Arab News reported that the force is scheduled to complete its withdrawal by the end of 2027; in August 2025 the mission had about 10,800 military and civilian personnel, according to Al Jazeera.",
-      "The US initiative, according to a leaked proposal cited by Arab News, seeks international backing for disarming non-state armed groups, chiefly Hezbollah. Hezbollah says the plan would in effect overturn Resolution 1701 and accuses the Lebanese government of \"submitting to Israel's will\". The government has been trying to disarm the group since taking office in February 2025, Arab News reported."
+      "Israel and the US opposed French efforts to reverse the decision to end UNIFIL, and the latest text is a compromise, The Jerusalem Post said, while Lebanon failed to win a six-month extension, according to Asharq Al-Awsat. The draft does not say who will mediate between Lebanon and Israel once the Naqoura role ends, and Lebanon refuses direct dealings with Israel without a mediator, Asharq Al-Awsat reported. Israeli troops still occupy parts of south Lebanon despite a patchy ceasefire in the war that Hezbollah drew Lebanon into in March, and Hezbollah refuses to disarm, according to The National.",
+      "France is pursuing a multinational European force with Italy, an EU mission to train and equip the Lebanese army, and the council resolution, Asharq Al-Awsat said. Separately, a US Lebanon Sovereignty Initiative would operate outside the UN. It would expect participating countries to have formally designated at least Hezbollah's military wing as a terrorist organisation, and it has invited countries including Saudi Arabia, Jordan, Egypt and France, according to a document seen by The National."
     ],
     "whats_next": [
-      "Watch for whether any council member objected during the silence procedure, whether the vote goes ahead on Thursday, and how the US, Russia and China cast their ballots, as well as the final text on permitted activities. On the US track, Asharq News reported that a signing ceremony for the Lebanon Sovereignty Initiative was expected within two weeks, according to Arab News. Official responses to Hezbollah's warning from Beirut, the UN, Washington or Israel had not been reported."
+      "The vote is expected on Friday in New York, according to a UN diplomat speaking to The National and to The Jerusalem Post, and the result and each member's position have not yet been reported. The EU council must formally launch its Lebanon support mission in January or February, the Security Council faces its 31 March 2027 decision deadline, and Washington aims to assemble an initial group for its initiative in the coming weeks. A source told The Jerusalem Post that French President Emmanuel Macron is expected to visit UNIFIL personnel in south Lebanon \"in the near future\"."
     ],
-    "meta_description": "UN Security Council could vote Thursday on France's UNIFIL withdrawal resolution as Hezbollah warns any force outside Resolution 1701 is an occupation.",
+    "meta_description": "France's UNIFIL resolution faces a likely Friday UN Security Council vote, slowing the peacekeepers' exit and setting a 31 March 2027 decision deadline.",
     "keywords": [
       "UNIFIL withdrawal",
       "UN Security Council Lebanon vote",
-      "Hezbollah occupation warning",
-      "Lebanon Sovereignty Initiative",
+      "France UNIFIL resolution",
+      "south Lebanon peacekeepers",
       "Resolution 1701",
-      "Lebanon peacekeepers",
-      "France UN resolution Lebanon"
+      "Lebanon Sovereignty Initiative",
+      "EU mission Lebanon"
     ]
   },
   "ar": {
-    "headline": "مجلس الأمن قد يصوّت الخميس على خطة فرنسا لإنهاء مهمة اليونيفيل",
-    "dek": "حذّر حزب الله الأربعاء من أن أي قوة عسكرية تُنشر خارج القرار 1701 ستكون قوة احتلال، معلناً رفضه مبادرة منفصلة مدعومة أمريكياً بشأن لبنان.",
+    "headline": "فرنسا تطرح للتصويت الجمعة قراراً أممياً لإبطاء انسحاب اليونيفيل",
+    "dek": "يمنح المشروع الفرنسي النهائي مجلس الأمن مهلة حتى 31 مارس 2027 للبتّ في الدعم المستقبلي للبنان، بعد تعديلات تفاوضت عليها باريس مع الولايات المتحدة وروسيا والصين.",
     "key_points": [
-      "قد يصوّت مجلس الأمن الدولي في وقت مبكر الخميس على مشروع فرنسي يتناول المراحل الأخيرة لانسحاب اليونيفيل من لبنان.",
-      "يؤكد المشروع انتهاء ولاية قوة حفظ السلام في 31 ديسمبر، ويسمح لها بأنشطة محدودة خلال الانسحاب.",
-      "قال حزب الله إن أي قوة تُرسل خارج القرار 1701 ستكون احتلالاً، ورفض مبادرة سيادة لبنان التي اقترحتها الولايات المتحدة."
+      "قال دبلوماسي أممي لصحيفة ذا ناشونال إن مجلس الأمن سيصوّت على الأرجح صباح الجمعة في نيويورك على القرار الفرنسي المعدّل بشأن اليونيفيل.",
+      "يبطئ المشروع النهائي مغادرة قوات حفظ السلام، ويحدد 31 مارس 2027 موعداً نهائياً للبتّ في الدعم الدولي المستقبلي للبنان.",
+      "تفاوضت باريس على تعديلات مع واشنطن وموسكو وبكين لتفادي الفيتو، ويضيّق النص نطاق مهام اليونيفيل خلال انسحابها."
     ],
     "what_happened": [
-      "قد يصوّت مجلس الأمن الدولي في وقت مبكر الخميس 17 ديسمبر على مشروع قرار فرنسي معدّل ينظّم المرحلة الأخيرة من مغادرة قوات حفظ السلام لبنان، وفق تقرير لوكالة رويترز نشرته صحيفة عرب نيوز. وأفاد دبلوماسيون بأن المشروع وُضع تحت إجراء الصمت النهائي حتى الساعة العاشرة صباح الأربعاء بتوقيت نيويورك (15:00 بتوقيت غرينتش)، ويمكن بعدها طرحه للتصويت ما لم يعترض أحد أعضاء المجلس.",
-      "ويؤكد المشروع، الذي اطّلعت عليه رويترز، أن ولاية قوة الأمم المتحدة المؤقتة في لبنان (اليونيفيل) تنتهي في 31 ديسمبر، ويتيح للقوة تنفيذ مهام محدودة أثناء انسحابها، كما يضيف تدابير لحماية الأفراد ويقلّص نطاق مسؤولياتها. وأدرجت فرنسا تعديلات إضافية من الولايات المتحدة وروسيا والصين، فيما قال ثلاثة دبلوماسيين لرويترز في وقت سابق من الأسبوع إن باريس خففت بعض مقترحاتها لمعالجة اعتراضات أمريكية.",
-      "وقال وزير الخارجية الفرنسي جان نويل بارو أمام البرلمان الثلاثاء إن فرنسا تتفاوض في مجلس الأمن بنيويورك على قرار يتيح \"انسحاباً مسؤولاً ومنظماً لليونيفيل\". وأفادت رويترز بأن فرنسا سعت إلى حل وسط يُبقي على بعض مهام حفظ السلام في الوقت الراهن ويترك المجال لدعم متعدد الأطراف مستقبلاً، بما في ذلك قوة دولية، في حين تعارض الولايات المتحدة وإسرائيل تمديد الولاية.",
-      "وفي سياق منفصل، قال حزب الله الأربعاء إن أي قوة عسكرية تُرسل إلى لبنان خارج أحكام القرار 1701 ستكون \"قوة احتلال يرفضها شعبنا\"، بحسب عرب نيوز. وندّد الحزب بمبادرة سيادة لبنان التي اقترحتها الولايات المتحدة، قائلاً إنها \"تكرّس الوصاية الأمريكية\" على البلاد، وجدّد معارضته لأي مشروع في المجلس ينهي مهمة اليونيفيل. ولم تنقل عرب نيوز تعليقاً مباشراً من حزب الله على المشروع الفرنسي."
+      "يُرجَّح أن يصوّت مجلس الأمن الدولي يوم الجمعة على قرار فرنسي يهدف إلى إبطاء انسحاب قوة الأمم المتحدة المؤقتة في لبنان (اليونيفيل)، إذ أفاد دبلوماسي أممي لصحيفة ذا ناشونال بأن التصويت \"سيجري على الأرجح صباح الجمعة\" في نيويورك. وامتنعت وزارة الخارجية الفرنسية عن تأكيد موعد محدد، لكنها استبعدت يوم الخميس الذي أُعلن عنه سابقاً، وذكرت بعد ظهر الخميس أن بعثتها لدى الأمم المتحدة، برئاسة السفير جيروم بونافون، وزّعت المسودة النهائية على أعضاء المجلس، وفقاً لصحيفة الشرق الأوسط.",
+      "وأفادت الشرق الأوسط بأن باريس تأمل تمرير القرار دون اعتراض من الدول الثلاث دائمة العضوية صاحبة حق النقض، الولايات المتحدة وروسيا والصين، بعد التفاوض مع وفودها على عدة تعديلات. وكانت نسخة سابقة من تقرير ذا ناشونال قد نقلت عن دبلوماسي أممي توقعه اعتماد القرار مع امتناع روسيا والصين عن التصويت، غير أن هذه العبارة غابت عن النسخة المحدّثة. ووصف المتحدث باسم الخارجية الفرنسية باسكال كونفافرو النص بأنه \"قرار تقني سيؤدي فعلياً إلى إبطاء وتيرة مغادرة عناصر اليونيفيل، تفادياً لأي فجوة في أداء مهامها\".",
+      "والمسودة هي النسخة الثالثة ومؤرخة في 15 ديسمبر، وتنص على أن يقرر المجلس الترتيبات المستقبلية \"في موعد لا يتجاوز 31 مارس 2027\"، فيما يحلّ موعد المغادرة الحالي لليونيفيل في 31 ديسمبر، بحسب ذا ناشونال. وذكرت جيروزاليم بوست أن هذا القرار قد يشمل استمرار مشاركة الأمم المتحدة بعد رحيل اليونيفيل، وأن النص يرجئ الموعد النهائي للانسحاب من سبتمبر إلى ديسمبر 2027، في حين قالت الشرق الأوسط إنه بات واضحاً منذ صيف 2025 أن القوة ستغادر بحلول نهاية 2027، وإن أكبر مكسب لفرنسا ربما يكون تأمين ثلاثة أشهر للبنان ليقرر من سيحلّ محل اليونيفيل.",
+      "وتقتصر المهام المتبقية للقوة على إزالة الألغام والذخائر غير المنفجرة، ودعم البحرية اللبنانية، ومكافحة التهريب البحري، مع حصر التقارير في التطورات الكبرى جنوب نهر الليطاني، وفقاً لذا ناشونال. وتتباين المصادر بشأن التنسيق؛ فقد ذكرت ذا ناشونال أنه يقتصر إلى حد كبير على التنقل الآمن لموظفي الأمم المتحدة وعملية الانسحاب، وقالت جيروزاليم بوست إن اليونيفيل ستحافظ على التنسيق بين الجيشين اللبناني والإسرائيلي لمنع الاحتكاك، بينما أفادت الشرق الأوسط بإلغاء دور الوسيط الذي تؤديه القوة في الاجتماعات العسكرية بالناقورة. ويدعو المشروع إلى وقف دائم لإطلاق النار وتنفيذ كامل للقرار 1701، لكنه لا يطالب صراحة بانسحاب إسرائيلي، بحسب ذا ناشونال."
     ],
     "why_it_matters": [
-      "تعمل اليونيفيل في جنوب لبنان منذ عام 1978، ويأتي انسحابها بعد اندلاع حرب جديدة بين إسرائيل وحزب الله في مارس 2026. وكانت الحكومة اللبنانية قد سعت إلى التمديد خشية أن يخلّف تقليص القوة فراغاً أمنياً، وفق رويترز. وتنتهي الولاية في 31 ديسمبر، فيما ذكرت عرب نيوز أن من المقرر أن تستكمل القوة انسحابها بحلول نهاية 2027، وكان عدد أفراد البعثة نحو 10,800 من العسكريين والمدنيين في أغسطس 2025، بحسب قناة الجزيرة.",
-      "وتسعى المبادرة الأمريكية، وفق مقترح مسرّب أوردته عرب نيوز، إلى حشد دعم دولي لنزع سلاح الجماعات المسلحة من غير الدول، وفي مقدمتها حزب الله. ويقول الحزب إن الخطة ستلغي فعلياً القرار 1701، ويتهم الحكومة اللبنانية بـ\"الخضوع لإرادة إسرائيل\". وذكرت عرب نيوز أن الحكومة تحاول نزع سلاح الحزب منذ توليها السلطة في فبراير 2025."
+      "ذكرت جيروزاليم بوست أن إسرائيل والولايات المتحدة عارضتا المساعي الفرنسية للتراجع عن قرار إنهاء مهمة اليونيفيل، وأن النص الأخير يمثل حلاً وسطاً، فيما أخفق لبنان في الحصول على تمديد لستة أشهر، وفقاً للشرق الأوسط. ولا تحدد المسودة الجهة التي ستتولى الوساطة بين لبنان وإسرائيل بعد انتهاء دور الناقورة، في وقت يرفض فيه لبنان أي تعامل مباشر مع إسرائيل دون وسيط، بحسب الصحيفة ذاتها. ولا تزال القوات الإسرائيلية تحتل أجزاء من جنوب لبنان رغم وقف إطلاق نار متقطع في الحرب التي جرّ حزب الله لبنان إليها في مارس، فيما يرفض الحزب نزع سلاحه، وفقاً لذا ناشونال.",
+      "وأفادت الشرق الأوسط بأن فرنسا تعمل على ثلاثة مسارات: قوة أوروبية متعددة الجنسيات بالتعاون مع إيطاليا، وبعثة للاتحاد الأوروبي لتدريب الجيش اللبناني وتجهيزه، وقرار مجلس الأمن. وفي مسار منفصل، ستعمل مبادرة أمريكية باسم \"مبادرة سيادة لبنان\" خارج إطار الأمم المتحدة، وتتوقع من الدول المشاركة أن تكون قد صنّفت رسمياً الجناح العسكري لحزب الله على الأقل منظمة إرهابية، وقد وُجّهت الدعوة إلى دول منها السعودية والأردن ومصر وفرنسا، بحسب وثيقة اطلعت عليها ذا ناشونال."
     ],
     "whats_next": [
-      "تتجه الأنظار إلى ما إذا كان أي عضو في المجلس قد اعترض خلال إجراء الصمت، وما إذا كان التصويت سيجري الخميس، وكيف ستصوّت الولايات المتحدة وروسيا والصين، إضافة إلى النص النهائي بشأن الأنشطة المسموح بها. وعلى المسار الأمريكي، أفادت قناة الشرق بأن مراسم توقيع مبادرة سيادة لبنان متوقعة خلال أسبوعين، بحسب عرب نيوز. ولم تُسجَّل حتى الآن ردود رسمية على تحذير حزب الله من بيروت أو الأمم المتحدة أو واشنطن أو إسرائيل."
+      "يُتوقع إجراء التصويت يوم الجمعة في نيويورك، وفق دبلوماسي أممي تحدث إلى ذا ناشونال وجيروزاليم بوست، ولم تُعلن بعد النتيجة ولا مواقف الأعضاء. ويتعين على مجلس الاتحاد الأوروبي إطلاق بعثة دعم لبنان رسمياً في يناير أو فبراير، فيما يواجه مجلس الأمن مهلة 31 مارس 2027 لاتخاذ قراره، وتسعى واشنطن إلى تشكيل مجموعة أولية لمبادرتها خلال الأسابيع المقبلة. وقال مصدر لجيروزاليم بوست إن من المتوقع أن يزور الرئيس الفرنسي إيمانويل ماكرون عناصر اليونيفيل في جنوب لبنان \"في المستقبل القريب\"."
     ],
-    "meta_description": "مجلس الأمن قد يصوّت الخميس على مشروع قرار فرنسي لانسحاب اليونيفيل من لبنان، وحزب الله يحذّر من أن أي قوة خارج القرار 1701 ستكون قوة احتلال.",
+    "meta_description": "مجلس الأمن يصوّت على الأرجح الجمعة على قرار فرنسي بشأن اليونيفيل يبطئ انسحاب قوات حفظ السلام من جنوب لبنان ويحدد 31 مارس 2027 موعداً للبتّ في الدعم الدولي.",
     "keywords": [
       "انسحاب اليونيفيل",
-      "مجلس الأمن لبنان",
-      "حزب الله قوة احتلال",
-      "مبادرة سيادة لبنان",
+      "مجلس الأمن لبنان تصويت",
+      "القرار الفرنسي اليونيفيل",
+      "قوات حفظ السلام جنوب لبنان",
       "القرار 1701",
-      "قوات حفظ السلام في لبنان",
-      "مشروع قرار فرنسي لبنان"
+      "مبادرة سيادة لبنان",
+      "بعثة الاتحاد الأوروبي لبنان"
     ]
   },
   "social": {
-    "x": "The UN Security Council may vote Thursday on France's plan for UNIFIL's final withdrawal from Lebanon. Hezbollah warns any force outside Resolution 1701 would be an occupation. #Lebanon #UNIFIL",
-    "telegram": "🇺🇳 UN Security Council could vote Thursday on France's UNIFIL withdrawal resolution.\nMandate ends 31 December; only limited tasks allowed during the pullout.\nHezbollah says any force outside Resolution 1701 would be an occupation.",
-    "facebook": "The UN Security Council could vote as early as Thursday on a French resolution covering the final stages of UNIFIL's withdrawal from southern Lebanon, where peacekeepers have served since 1978. Hezbollah has warned that any new force deployed outside Resolution 1701 would be treated as an occupation.",
-    "instagram": "UN peacekeepers' exit from Lebanon heads to a vote.\nFrance's draft confirms UNIFIL's mandate ends on 31 December.\nThe force could carry out only limited tasks while it withdraws.\nHezbollah calls any force outside Resolution 1701 an occupation.\nFull story: link in bio\n#Lebanon #UNIFIL #UnitedNations #Hezbollah #WorldNews",
-    "linkedin": "The UN Security Council could vote as early as Thursday on a French resolution setting out the final phase of UNIFIL's withdrawal from Lebanon, with amendments from the US, Russia and China. The draft confirms the mandate ends on 31 December and limits the force's responsibilities during the drawdown. Lebanon's government had sought an extension over fears of a security void, while a separate US-backed initiative on disarming non-state groups has been rejected by Hezbollah. The outcome will shape security arrangements in southern Lebanon through 2027.",
-    "whatsapp": "UN Security Council may vote Thursday on ending UNIFIL's Lebanon mission. Hezbollah warns any replacement force outside Resolution 1701 would be an occupation."
+    "x": "The UN Security Council is likely to vote Friday on France's plan to slow UNIFIL's exit from south Lebanon. The final draft sets 31 March 2027 to decide what replaces the peacekeepers. #Lebanon #UNIFIL",
+    "telegram": "🇺🇳 UN Security Council likely to vote Friday on France's UNIFIL resolution.\nThe draft slows the peacekeepers' exit and sets a 31 March 2027 decision deadline.\nParis amended the text with the US, Russia and China to avoid a veto.",
+    "facebook": "France's final draft resolution on UN peacekeepers in south Lebanon is heading for a likely Security Council vote on Friday. The text slows UNIFIL's withdrawal and gives the council until 31 March 2027 to decide on future support for Lebanon, while narrowing the force's remaining tasks.",
+    "instagram": "UN peacekeepers in Lebanon: a key vote is coming.\nSecurity Council vote likely on Friday in New York.\nFrance's draft slows UNIFIL's withdrawal from south Lebanon.\nA decision on what replaces it is due by 31 March 2027.\nFull story: link in bio\n#Lebanon #UNIFIL #UnitedNations #MiddleEast #VoomNews",
+    "linkedin": "France has circulated a final draft resolution to slow the withdrawal of UNIFIL from south Lebanon, with a Security Council vote likely on Friday. The text, amended with the US, Russia and China to avoid a veto, sets 31 March 2027 as the deadline to decide on future international support. Parallel tracks include an EU mission to train the Lebanese army and a US-led initiative that has invited Saudi Arabia, Jordan, Egypt and France. The outcome will shape who fills the security role in south Lebanon after UNIFIL.",
+    "whatsapp": "UN vote on slowing UNIFIL's Lebanon exit likely Friday. It decides how long peacekeepers stay while a replacement force is chosen."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Headline 'set to vote' overstates certainty. Sources say only that the council 'could vote as early as Thursday', and it is unknown whether any member objected during the silence procedure.; Dek says 'foreign force'. Hezbollah's statement as reported refers to 'any military force sent to Lebanon'. Changed to 'military force'.; Key point 2 adds 'only' to 'limited activities', which is not in the source. Removed.; The silence procedure is described as lasting 'until 10am'. The fact sheet says 'by 10:00 New York time (15:00 GMT)'. Reworded as a deadline and the GMT time added.; Why it matters, paragraph 1, merges attributions. It credits Arab News with a claim framed as 'under the 2025 council decision', but Arab News only says the withdrawal is scheduled to finish by end-2027, and the 31 December mandate end comes from Reuters. Separated and attributed precisely.; Why it matters, paragraph 2, opens with unsupported analysis: 'The debate over what replaces the force is becoming a test of Lebanon's direction.' This is opinion with no source. Removed.; The claim that the government has been trying to disarm Hezbollah since February 2025 was unattributed. Attributed to Arab News.; What's next says the signing ceremony was expected 'within two weeks of the draft statement circulated on 12 December'. The source only says 'within two weeks'. The link to 12 December is an inference. Fixed.; The line 'The sources do not report a direct Hezbollah comment' is newsroom meta-language. Reworded to attribute to Arab News.; Meta description was empty. It must be 140 to 155 characters with the main keyword. Added (151 characters).; Keywords array was empty. It needs 5 to 8. Added."
+    "notes": "Key point 1 attributes the Friday timing only to 'a UN diplomat'. The fact sheet says the diplomat told The National, so the outlet has been added.; Key point 3 presented the narrowing of UNIFIL's tasks as part of the veto-avoidance amendments. The sources link the amendments to avoiding a veto (Asharq Al-Awsat) and the weakening to placating Washington (The National), so the two facts are now stated separately.; What happened, paragraph 3: 'UNIFIL's mandate currently ends on 31 December' is not what the fact sheet says. The National gives 31 December as UNIFIL's 'current departure date', and the wording has been corrected.; What happened, paragraph 3 omitted the conflict on the withdrawal end date. The Jerusalem Post says the deadline moves from September to December 2027, while Asharq Al-Awsat says the end-2027 exit has been clear since summer 2025. Both versions are now attributed.; What happened, paragraph 3: Asharq Al-Awsat's point said 'choose a replacement force', but the source says 'decide who will replace UNIFIL'. The paraphrase now follows the source more closely.; Why it matters, paragraph 1: 'after a war that began in March' implies the war has ended. The source describes a patchy ceasefire, so this has been reworded.; Why it matters, paragraph 2: 'require members to have designated' overstates the source. The document says participants 'would be expected' to have designated Hezbollah's military wing, and the wording has been softened.; What's next: the Friday vote expectation was unattributed. It is now attributed to a UN diplomat speaking to The National and to The Jerusalem Post.; Meta description: 'slowing peacekeepers' exit ... until a March 2027 decision' implied the slowdown lasts only until March. It has been rewritten (152 characters)."
   },
   "breaking": false,
   "status": "published"

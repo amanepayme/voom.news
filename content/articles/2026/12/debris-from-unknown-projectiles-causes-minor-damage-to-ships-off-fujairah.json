@@ -13,98 +13,127 @@
     "AE"
   ],
   "published_at": "2026-12-16T21:25:40.292Z",
-  "updated_at": "2026-12-17T18:06:05.411Z",
+  "updated_at": "2026-12-17T22:33:23.150Z",
   "updates": [
     {
       "at": "2026-12-17T18:06:05.411Z",
       "note": "The story now leads with Anadolu's report that UKMTO confirmed an attack off the UAE coast and The National's report that Iran struck at least eight tankers in 24 hours, including two near Basra."
+    },
+    {
+      "at": "2026-12-17T22:33:23.150Z",
+      "note": "Updated with UKMTO's latest Fujairah report, Reuters' account of at least eight tankers hit in 24 hours, named ships at Fujairah and the identification of the vessel sunk off Djibouti as the tanker Lilac."
     }
   ],
   "sources": [
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/17/live-us-iran-war-strikes-tankers-basra-uae-fujairah-hormuz/"
+      "name": "Middle East Eye live blog (via Khanlist)",
+      "url": "https://khanlist.com/story/ukmto-reports-multiple-unknown-projectile-debris-at-uaes-8381b156"
     },
     {
-      "name": "Anadolu Ajansı, via Google News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0I4S19pSEZwZzZCZFFPNi1odGdzd3JXRWE1REhUbHJBWk9fU1hjQUdSU0tGSkJMUFdUUm9BRXpLMlB3MmJ3ek5SUXhUTzZjY3M0d2l3Y19kVEZCcEJJRXJib2tSSUtmUTN6cTNRMGotd2lmQ3h5aXZ4ZXFxRm5nRm9oblI4dlo1aWpHR0ZDNWp2aUlEbS02RkxWeHRmN0Nk?oc=5"
+      "name": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-debris-falling-near-uaes-fujairah-anchorage"
+    },
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/vessels-at-uaes-fujairah-anchorage-hit-by-falling-debris-uk-military-reports-3016743"
+    },
+    {
+      "name": "ANI via Daily Prabhat",
+      "url": "https://www.dailyprabhat.com/vessels-sustain-minor-damage-after-projectile-debris-falls-at-uaes-fujairah-anchorage-ukmto/"
+    },
+    {
+      "name": "Reuters via Yahoo",
+      "url": "https://www.yahoo.com/news/world/articles/iran-hits-least-eight-oil-145038321.html"
+    },
+    {
+      "name": "Reuters via NewsNation",
+      "url": "https://www.newsnationnow.com/us-news/iran-hits-8-oil-tankers-in-a-day-sources-say/"
+    },
+    {
+      "name": "Reuters via AJOT",
+      "url": "https://www.ajot.com/news/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say"
+    },
+    {
+      "name": "Arab News (Reuters)",
+      "url": "https://www.arabnews.com/middle-east/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-3016815"
     }
   ],
   "en": {
-    "headline": "Anadolu says UKMTO confirms attack on vessels off UAE coast",
-    "dek": "The National reports Iran struck at least eight oil tankers in 24 hours, separately citing drone attacks on two tankers near Basra; no UAE official statement has been reported.",
+    "headline": "UKMTO reports projectile debris at Fujairah as tanker attacks surge",
+    "dek": "Maritime security sources told Reuters that Iran hit at least eight oil tankers across the region in 24 hours, its highest one-day total since the war began.",
     "key_points": [
-      "Anadolu Agency's headline said on Thursday that UK maritime agency UKMTO confirmed an attack on vessels off the UAE coast.",
-      "The National's live blog says Iran struck at least eight oil tankers in 24 hours, without listing the ships in available material.",
-      "No UAE authority statement, casualty figures or official attribution of blame had been reported at the time of writing."
+      "UKMTO said vessels at the Fujairah anchorage reported minor damage after debris from unknown projectiles fell on their decks.",
+      "Maritime security sources told Reuters that Iran hit at least eight oil tankers in 24 hours, six of them carrying crude.",
+      "Voom found no statement from UAE authorities, and accounts differ on how many ships were hit at Fujairah and whether anyone was hurt."
     ],
     "what_happened": [
-      "An Anadolu Agency headline published at 17:53 GMT (21:53 GST) on Thursday, 17 December 2026, said the UK Maritime Trade Operations agency (UKMTO) had confirmed an attack on vessels off the UAE coast. The full text of Anadolu's report was not available to Voom, so the vessels involved and UKMTO's latest wording could not be verified.",
-      "The National's live blog, last updated at 20:21 GST on Thursday, reported that Iran struck at least eight oil tankers in 24 hours. The newspaper said drone attacks hit two tankers near Iraq's Basra port, one of which caught fire, and that the crews of both ships were evacuated. Other updates on the blog referred to a projectile striking a tanker in the Strait of Hormuz and to projectile debris damaging vessels at the Fujairah anchorage.",
-      "On Wednesday, 16 December, UKMTO's warning 249-26 described debris from what it called unknown projectiles falling onto ships off Fujairah. It is not clear whether The National's Fujairah item refers to that incident or a new one, or whether the Fujairah ships are among the eight tankers it counted.",
-      "Accounts differ on key points. UKMTO's original warning described debris from unknown projectiles, while Anadolu's headline speaks of a confirmed attack, and no official source seen by Voom has named who was responsible for the Fujairah incident. The National attributes the wider tanker strikes to Iran; its blog also carried an update headlined \"Iran army warns US of response if it commits further aggression\", though the text was not available."
+      "UK Maritime Trade Operations (UKMTO) said it had \"received multiple reports of an attack\" in the Fujairah anchorage, according to a Middle East Eye live blog update posted at 18:40 GMT (22:40 GST) on Thursday, 17 December 2026. In a post on X, UKMTO said: \"Vessels have reported debris from unknown projectiles falling onto their deck, causing minor damage.\" It advised ships to \"transit with caution and report any suspicious activity to UKMTO, whilst authorities investigate.\"",
+      "UKMTO did not name the vessels, and reports of the timing differ. Arab News dated a debris report with the same wording to Wednesday, 16 December, while ANI said UKMTO made its statement on Thursday, so it is unclear whether a new incident occurred. In a separate warning reported by ANI, UKMTO said another tanker was hit by an unidentified projectile inside the Strait of Hormuz at 09:15 GMT, and the ship's company security officer reported no structural damage.",
+      "Accounts of the Fujairah incident vary. Reuters, citing maritime security sources, said at least two tankers were damaged off Fujairah where ship-to-ship oil transfers were under way, while Al Jazeera said a drone strike hit three tankers, including the Marshall Islands-flagged Ocean Loyalty, which it said is operated by South Korea's Sinokor, and maritime risk firm Marisks said a fire broke out on board. Splash247 reported that one drone struck Ocean Loyalty and injured a crew member, and that a second ship, Plata Singapore, suffered bow damage in a separate attack, though news aggregator Briev said no injuries were reported.",
+      "Maritime security sources told Reuters on Thursday that Iran had hit at least eight oil tankers across the region in the previous 24 hours, the most in one day since the US-Israeli war with Iran began in February, with the attacks affecting the Strait of Hormuz, the Gulf of Oman and the Gulf of Aden. Iranian officials did not immediately respond to Reuters, though the IRGC Navy said on Wednesday that four tankers were on fire in the Strait of Hormuz and declared a \"new phase of management\" of the waterway. Separately, Iraqi officials said on Wednesday that drones hit two tankers near Basra, and UKMTO confirmed that the Dominica-flagged tanker Lilac was badly damaged before it sank northeast of Djibouti, according to Splash247; Reuters' sources said Yemen's Houthis may have carried out the attack in the Gulf of Aden."
     ],
     "why_it_matters": [
-      "The incidents reported by The National span waters off Fujairah, the Strait of Hormuz and Iraq's Basra port. The newspaper's site links to a video headlined \"Hormuz attacks fuel fresh oil market fears\". Voom could not verify any oil price moves or changes in shipping insurance costs.",
-      "For UAE residents, Gulf News published an update covering tanker attacks, an Iran warning and the economic impact of the conflict, but its details were not available to Voom. No official safety advice had been reported. The National's blog also reported wider regional incidents, including India saying four people were missing after a projectile sank a Chinese-flagged ship off Djibouti."
+      "Arab News describes Fujairah, on the UAE's Gulf of Oman coast, as a key hub for tankers and for keeping oil exports flowing through the Strait of Hormuz. Maritime tracker Windward lists earlier incidents east of Fujairah on 5 December and 8 October, when vessels were struck by unknown projectiles. Voom could not verify any effect on port operations, bunkering, insurance premiums or oil prices.",
+      "Reuters reported that Washington has imposed an oil blockade on Iran to press Tehran into a deal to end the conflict, and Al Jazeera, citing Reuters, said Iran has increasingly targeted ships carrying Gulf oil through the Omani side of the strait. Corey Ranslem, chief executive of Dryad Global, told Reuters the rise in attacks suggests the blockade \"is continuing to have substantial negative effects\" on Iran's economy. A Bloomberg headline said oil flows were holding strong despite the broader attacks."
     ],
     "whats_next": [
-      "Watch for the full text of UKMTO's latest advisory, any statement from UAE authorities on the Fujairah incident, and confirmation of which eight tankers were hit and where. The National's site also links to a video headlined \"'We'll do everything we can to secure Hormuz,' UK Defence Secretary says\", though Voom could not verify its content or date."
+      "Watch for a statement from UAE authorities on the Fujairah incident, UKMTO's reference number and exact timing for Thursday's report, and confirmation of whether Ocean Loyalty and Plata Singapore are the ships it described. A verified list of the eight tankers and any official response from Iran to the Reuters report are still awaited, as is clarification of how the Lilac sinking relates to an earlier report, cited in Voom's previous coverage, that India said four people were missing after a projectile sank a Chinese-flagged ship."
     ],
-    "meta_description": "Anadolu says UKMTO confirmed an attack on vessels off the UAE coast, as The National reports Iran struck at least eight oil tankers in 24 hours.",
+    "meta_description": "UKMTO reports projectile debris damaging vessels at the Fujairah anchorage as Reuters sources say Iran hit at least eight oil tankers in 24 hours.",
     "keywords": [
-      "UAE tanker attack",
-      "Fujairah attack",
-      "UKMTO warning",
-      "Iran tanker strikes",
+      "Fujairah anchorage attack",
+      "UKMTO Fujairah",
+      "Iran tanker attacks",
+      "Fujairah tanker drone",
       "Strait of Hormuz news",
-      "Fujairah anchorage",
-      "Basra tanker drone"
+      "Ocean Loyalty tanker",
+      "UAE shipping safety"
     ]
   },
   "ar": {
-    "headline": "الأناضول: هيئة UKMTO تؤكد هجوماً على سفن قبالة سواحل الإمارات",
-    "dek": "ذكرت صحيفة ذا ناشونال أن إيران استهدفت 8 ناقلات نفط على الأقل خلال 24 ساعة، بينها ناقلتان قرب البصرة بطائرات مسيّرة، ولم يُعلن عن بيان رسمي إماراتي.",
+    "headline": "هيئة UKMTO: حطام مقذوفات يسقط على سفن في مرسى الفجيرة",
+    "dek": "قالت مصادر أمنية بحرية لرويترز إن إيران استهدفت ما لا يقل عن 8 ناقلات نفط في المنطقة خلال 24 ساعة، وهو أعلى رقم في يوم واحد منذ اندلاع الحرب.",
     "key_points": [
-      "أفاد عنوان لوكالة الأناضول يوم الخميس بأن هيئة عمليات التجارة البحرية البريطانية أكدت وقوع هجوم على سفن قبالة سواحل الإمارات.",
-      "ذكرت مدونة ذا ناشونال المباشرة أن إيران استهدفت 8 ناقلات نفط على الأقل خلال 24 ساعة، دون تحديد السفن في المواد المتاحة.",
-      "لم يُعلن حتى وقت كتابة الخبر عن أي بيان من السلطات الإماراتية أو أعداد ضحايا أو تحديد رسمي للمسؤولية."
+      "أفادت هيئة عمليات التجارة البحرية البريطانية بأن سفناً في مرسى الفجيرة أبلغت عن أضرار طفيفة جراء سقوط حطام مقذوفات مجهولة على أسطحها.",
+      "قالت مصادر أمنية بحرية لرويترز إن إيران استهدفت ما لا يقل عن 8 ناقلات نفط خلال 24 ساعة، 6 منها محمّلة بالنفط الخام.",
+      "لم تعثر Voom على بيان من السلطات الإماراتية، فيما تتباين الروايات بشأن عدد السفن المتضررة في الفجيرة ووقوع إصابات من عدمه."
     ],
     "what_happened": [
-      "نشرت وكالة الأناضول عنواناً عند الساعة 17:53 بتوقيت غرينتش (21:53 بتوقيت الإمارات) يوم الخميس 17 ديسمبر 2026، أفادت فيه بأن هيئة عمليات التجارة البحرية البريطانية (UKMTO) أكدت وقوع هجوم على سفن قبالة سواحل الإمارات. ولم يتسنَّ لـ\"فووم\" الاطلاع على النص الكامل لتقرير الأناضول، ما حال دون التحقق من هوية السفن المعنية أو الصياغة الأحدث للهيئة.",
-      "وأفادت المدونة المباشرة لصحيفة ذا ناشونال، التي حُدّثت آخر مرة عند الساعة 20:21 بتوقيت الإمارات يوم الخميس، بأن إيران استهدفت 8 ناقلات نفط على الأقل خلال 24 ساعة. وذكرت الصحيفة أن هجمات بطائرات مسيّرة أصابت ناقلتين قرب ميناء البصرة العراقي، اشتعلت النيران في إحداهما، وجرى إجلاء طاقمي السفينتين. كما أشارت تحديثات أخرى في المدونة إلى إصابة ناقلة بمقذوف في مضيق هرمز، وإلى تضرر سفن في منطقة رسو الفجيرة جراء حطام مقذوفات.",
-      "وكان تحذير الهيئة رقم 249-26 الصادر يوم الأربعاء 16 ديسمبر قد وصف سقوط حطام مما سمّته مقذوفات مجهولة على سفن قبالة الفجيرة. ولا يتضح ما إذا كان خبر ذا ناشونال بشأن الفجيرة يشير إلى تلك الحادثة أم إلى حادثة جديدة، ولا ما إذا كانت سفن الفجيرة ضمن الناقلات الثماني التي أحصتها الصحيفة.",
-      "وتتباين الروايات في نقاط أساسية؛ إذ تحدث التحذير الأصلي للهيئة عن حطام مقذوفات مجهولة، بينما يشير عنوان الأناضول إلى هجوم مؤكد، ولم يحدد أي مصدر رسمي اطلعت عليه \"فووم\" الجهة المسؤولة عن حادثة الفجيرة. في المقابل، تنسب ذا ناشونال الهجمات الأوسع على الناقلات إلى إيران، كما نشرت مدونتها تحديثاً بعنوان \"الجيش الإيراني يحذر الولايات المتحدة من الرد إذا ارتكبت مزيداً من العدوان\"، غير أن نصه لم يكن متاحاً."
+      "أعلنت هيئة عمليات التجارة البحرية البريطانية (UKMTO) أنها \"تلقت بلاغات متعددة عن هجوم\" في مرسى الفجيرة، وفقاً لتحديث نشره موقع ميدل إيست آي في تغطيته المباشرة عند الساعة 18:40 بتوقيت غرينتش (22:40 بتوقيت الإمارات) يوم الخميس 17 ديسمبر 2026. وقالت الهيئة في منشور على منصة إكس: \"أبلغت سفن عن سقوط حطام مقذوفات مجهولة على أسطحها، ما تسبب في أضرار طفيفة\"، ونصحت السفن بـ\"العبور بحذر والإبلاغ عن أي نشاط مشبوه إلى الهيئة، ريثما تجري السلطات تحقيقاتها\".",
+      "ولم تكشف الهيئة عن أسماء السفن، كما تتباين التقارير حول التوقيت؛ إذ أرّخت صحيفة عرب نيوز بلاغاً بالصياغة ذاتها بيوم الأربعاء 16 ديسمبر، بينما ذكرت وكالة ANI أن الهيئة أصدرت بيانها يوم الخميس، ما يجعل من غير الواضح ما إذا كانت حادثة جديدة قد وقعت. وفي تحذير منفصل نقلته ANI، قالت الهيئة إن ناقلة أخرى أصيبت بمقذوف مجهول داخل مضيق هرمز عند الساعة 09:15 بتوقيت غرينتش، وأفاد ضابط أمن الشركة المشغلة بعدم وجود أضرار هيكلية.",
+      "وتختلف روايات حادثة الفجيرة؛ فقد ذكرت رويترز، نقلاً عن مصادر أمنية بحرية، أن ناقلتين على الأقل تضررتا قبالة الفجيرة حيث كانت تجري عمليات نقل نفط من سفينة إلى أخرى، في حين قالت قناة الجزيرة إن هجوماً بطائرة مسيّرة أصاب 3 ناقلات، بينها الناقلة \"أوشن لويالتي\" التي ترفع علم جزر مارشال وتشغلها، بحسب القناة، شركة سينوكور الكورية الجنوبية، وأفادت شركة ماريسكس لتقييم المخاطر البحرية باندلاع حريق على متنها. وأورد موقع Splash247 أن مسيّرة ضربت \"أوشن لويالتي\" وأصابت أحد أفراد طاقمها، وأن سفينة ثانية هي \"بلاتا سنغافورة\" تعرضت لأضرار في مقدمتها في هجوم منفصل، بينما ذكر موقع بريف لتجميع الأخبار أنه لم تُسجَّل إصابات.",
+      "وقالت مصادر أمنية بحرية لرويترز يوم الخميس إن إيران استهدفت ما لا يقل عن 8 ناقلات نفط في أنحاء المنطقة خلال الساعات الـ24 السابقة، وهو العدد الأكبر في يوم واحد منذ اندلاع الحرب الأمريكية الإسرائيلية مع إيران في فبراير، وطالت الهجمات مضيق هرمز وخليج عُمان وخليج عدن. ولم يرد المسؤولون الإيرانيون على الفور على استفسارات رويترز، غير أن القوة البحرية للحرس الثوري أعلنت يوم الأربعاء أن 4 ناقلات تشتعل فيها النيران في مضيق هرمز، معلنةً \"مرحلة جديدة من إدارة\" الممر المائي. وفي سياق منفصل، قال مسؤولون عراقيون يوم الأربعاء إن مسيّرات أصابت ناقلتين قرب البصرة، فيما أكدت هيئة UKMTO أن الناقلة \"ليلك\" التي ترفع علم دومينيكا تعرضت لأضرار جسيمة قبل أن تغرق شمال شرقي جيبوتي، وفقاً لموقع Splash247، ورجّحت مصادر رويترز أن يكون الحوثيون في اليمن وراء الهجوم في خليج عدن."
     ],
     "why_it_matters": [
-      "تمتد الحوادث التي أوردتها ذا ناشونال من المياه قبالة الفجيرة إلى مضيق هرمز وميناء البصرة العراقي. ويتضمن موقع الصحيفة رابطاً لمقطع فيديو بعنوان \"هجمات هرمز تؤجج مخاوف جديدة في سوق النفط\". ولم تتمكن \"فووم\" من التحقق من أي تحركات في أسعار النفط أو تغيرات في تكاليف التأمين البحري.",
-      "وبالنسبة للمقيمين في الإمارات، نشرت صحيفة غلف نيوز تحديثاً يتناول الهجمات على الناقلات وتحذيراً إيرانياً والتداعيات الاقتصادية للنزاع، لكن تفاصيله لم تكن متاحة لـ\"فووم\". ولم يُعلن عن أي إرشادات رسمية تتعلق بالسلامة. كما أوردت مدونة ذا ناشونال حوادث إقليمية أوسع، من بينها إعلان الهند فقدان 4 أشخاص بعد أن أغرق مقذوف سفينة ترفع العلم الصيني قبالة جيبوتي."
+      "تصف صحيفة عرب نيوز الفجيرة، الواقعة على ساحل الإمارات المطل على خليج عُمان، بأنها مركز رئيسي للناقلات ولضمان استمرار تدفق صادرات النفط عبر مضيق هرمز. ويرصد موقع ويندوارد لتتبع الملاحة البحرية حوادث سابقة شرق الفجيرة في 5 ديسمبر و8 أكتوبر، أصيبت فيها سفن بمقذوفات مجهولة. ولم تتمكن Voom من التحقق من أي تأثير على عمليات الميناء أو خدمات تزويد السفن بالوقود أو أقساط التأمين أو أسعار النفط.",
+      "وأفادت رويترز بأن واشنطن فرضت حصاراً نفطياً على إيران للضغط على طهران من أجل التوصل إلى اتفاق ينهي النزاع، فيما ذكرت الجزيرة، نقلاً عن رويترز، أن إيران كثّفت استهداف السفن التي تنقل نفط الخليج عبر الجانب العُماني من المضيق. وقال كوري رانسليم، الرئيس التنفيذي لشركة دراياد غلوبال، لرويترز إن تزايد الهجمات يشير إلى أن الحصار \"لا يزال يُحدث آثاراً سلبية كبيرة\" على الاقتصاد الإيراني. وأشار عنوان لوكالة بلومبرغ إلى أن تدفقات النفط ظلت قوية رغم الهجمات الأوسع."
     ],
     "whats_next": [
-      "يُترقب صدور النص الكامل لأحدث تنبيه من هيئة عمليات التجارة البحرية البريطانية، وأي بيان من السلطات الإماراتية بشأن حادثة الفجيرة، إضافة إلى تأكيد هوية الناقلات الثماني التي تعرضت للهجوم ومواقعها. ويتضمن موقع ذا ناشونال أيضاً رابطاً لمقطع فيديو بعنوان \"وزير الدفاع البريطاني: سنبذل كل ما في وسعنا لتأمين هرمز\"، ولم تتمكن \"فووم\" من التحقق من محتواه أو تاريخه."
+      "تترقب الأوساط صدور بيان من السلطات الإماراتية بشأن حادثة الفجيرة، وإعلان هيئة UKMTO الرقم المرجعي والتوقيت الدقيق لبلاغ الخميس، وتأكيد ما إذا كانت \"أوشن لويالتي\" و\"بلاتا سنغافورة\" هما السفينتان المقصودتان. كما لا تزال قائمة موثقة بالناقلات الثماني وأي رد رسمي إيراني على تقرير رويترز قيد الانتظار، إلى جانب توضيح العلاقة بين غرق الناقلة \"ليلك\" وتقرير سابق أوردته Voom في تغطيتها، أفاد بأن الهند أعلنت فقدان 4 أشخاص بعد أن أغرق مقذوف سفينة ترفع العلم الصيني."
     ],
-    "meta_description": "الأناضول: هيئة UKMTO تؤكد هجوماً على سفن قبالة سواحل الإمارات، وذا ناشونال تفيد باستهداف إيران 8 ناقلات نفط على الأقل خلال 24 ساعة قرب هرمز والبصرة.",
+    "meta_description": "هجوم مرسى الفجيرة: هيئة UKMTO تفيد بسقوط حطام مقذوفات على سفن وأضرار طفيفة، ومصادر لرويترز تقول إن إيران استهدفت 8 ناقلات نفط على الأقل خلال 24 ساعة.",
     "keywords": [
-      "هجوم ناقلات الإمارات",
       "هجوم الفجيرة",
-      "تحذير UKMTO",
-      "استهداف ناقلات النفط إيران",
-      "أخبار مضيق هرمز",
-      "ميناء الفجيرة سفن",
-      "ناقلات البصرة مسيرة"
+      "مرسى الفجيرة",
+      "استهداف ناقلات النفط",
+      "هجمات إيران على الناقلات",
+      "مضيق هرمز اليوم",
+      "مسيرة ناقلة الفجيرة",
+      "أوشن لويالتي",
+      "أمن الملاحة الإمارات"
     ]
   },
   "social": {
-    "x": "UKMTO has confirmed an attack on vessels off the UAE coast, Anadolu reports, as The National says Iran struck at least eight oil tankers in 24 hours. No UAE statement yet. #UAE #Fujairah",
-    "telegram": "🚢 UKMTO confirms attack on vessels off the UAE coast, Anadolu reports.\nThe National says Iran struck at least eight tankers in 24 hours, two near Basra.\nNo UAE statement or casualty details yet.",
-    "facebook": "The UK maritime agency UKMTO has confirmed an attack on vessels off the UAE coast, according to Anadolu Agency. The National reports Iran struck at least eight oil tankers in 24 hours, including two hit by drones near Iraq's Basra port. UAE authorities have not commented so far.",
-    "instagram": "Tanker attacks spread across Gulf waters.\nUKMTO confirms an attack on vessels off the UAE coast, Anadolu reports.\nThe National says at least eight oil tankers were struck in 24 hours.\nTwo tankers were hit near Basra; both crews were evacuated.\nFull story: link in bio\n#UAE #Fujairah #Shipping #StraitOfHormuz #GulfNews",
-    "linkedin": "UKMTO has confirmed an attack on vessels off the UAE coast, according to Anadolu Agency, while The National reports at least eight oil tankers were struck in 24 hours. The incidents span waters near Basra, the Strait of Hormuz and the Fujairah anchorage, a key ship-to-ship transfer hub. Details on vessels, damage and responsibility remain unconfirmed, and no UAE statement has been reported. Shipping, energy and insurance teams should watch for updated UKMTO advisories.",
-    "whatsapp": "UKMTO confirms attack on vessels off UAE coast as eight tankers reported hit in 24 hours. Fujairah is a key oil transfer hub; no UAE statement yet."
+    "x": "UKMTO says vessels at the Fujairah anchorage reported debris from unknown projectiles causing minor damage, as Reuters sources say Iran hit at least eight tankers in 24 hours. No UAE statement yet. #Fujairah #UAE",
+    "telegram": "⚓ UKMTO: projectile debris caused minor damage to vessels at Fujairah anchorage.\nReuters sources: Iran hit at least eight oil tankers across the region in 24 hours.\nNo UAE official statement so far.",
+    "facebook": "The UK Maritime Trade Operations agency says ships at the Fujairah anchorage reported debris from unknown projectiles falling on their decks, causing minor damage. Maritime security sources told Reuters that Iran hit at least eight oil tankers across the region in 24 hours, the most in a day since the war began in February. UAE authorities have not yet commented.",
+    "instagram": "Tanker attacks reach the waters off Fujairah.\nUKMTO: projectile debris caused minor damage to ships at the anchorage.\nReuters sources: at least eight oil tankers hit across the region in 24 hours.\nAccounts differ on how many ships were struck at Fujairah.\nFull story: link in bio\n#Fujairah #UAE #UKMTO #StraitOfHormuz #Shipping",
+    "linkedin": "UKMTO has reported projectile debris damaging vessels at the Fujairah anchorage, a key hub for tankers and ship-to-ship oil transfers on the UAE's Gulf of Oman coast. Maritime security sources told Reuters that Iran hit at least eight oil tankers in 24 hours, the highest single-day total since the war began in February. Dryad Global's chief executive linked the rise in attacks to the US oil blockade on Iran. Shipping operators have been advised to transit with caution while authorities investigate.",
+    "whatsapp": "UKMTO reports projectile debris hitting ships at Fujairah anchorage as Iran is reported to have struck eight tankers in a day.\nShipping off the UAE coast faces rising safety risks; no UAE statement yet."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Headline stated 'UKMTO confirms attack' as Voom's own fact. It is only Anadolu's headline, the text could not be read, and it conflicts with UKMTO's original 'unknown projectiles' wording. The headline is now attributed to Anadolu.; Dek said the two Basra tankers were 'including' among the eight. The fact sheet lists which eight tankers were hit as unknown, so the dek now reports the two items separately.; Dek said 'UAE authorities have not commented'. The fact sheet only says no statement was seen, so it now says no official statement has been reported.; Paragraph 3 described UKMTO warning 249-26 with 'several vessels', 'anchored', 'minor damage' and advice to 'transit with caution while authorities investigate'. None of these details is in the fact sheet, so they were removed.; Why it matters described Fujairah as a 'major tanker hub' on the 'Gulf of Oman coast' and cited an Arab News description of ship-to-ship transfers. Neither is in the fact sheet and both were removed.; Why it matters said 'none of the available sources reported effects' on residents. This is misleading, because the Gulf News residents' update mentions economic impact but could not be read. The gap is now stated accurately.; What's next turned a video headline into a reported statement ('says Britain will do everything it can'), although the fact sheet says the video's content and date were not checked. It is now presented as a headline only.; What's next added unsupported analysis ('signalling that the security of the waterway remains under discussion among Western governments'). Removed."
+    "score": 9,
+    "notes": "Key point 1 copied 10 consecutive words from UKMTO's statement ('debris from unknown projectiles falling onto their deck(s), causing minor damage') without quotation marks. Rephrased.; What happened, paragraph 1: 'received multiple reports of an attack in the Fujairah anchorage' was copied from the source without quotation marks. The source wording is now in quotes.; Key point 3: 'No UAE authority has commented' is stated as a fact, but the fact sheet only says that no statement was found. Changed to 'Voom found no statement from UAE authorities'.; What happened, paragraph 4 said Iran hit tankers in the Gulf of Aden, while the same paragraph says Reuters' sources believe the Houthis may have carried out the Gulf of Aden attack. The regions are now attributed to Reuters as areas affected, without blaming Iran for every location.; 'UKMTO said Lilac sank' overstated the fact sheet, which says UKMTO confirmed the ship was badly damaged before it sank (per Splash247). Corrected and attributed.; The separate Hormuz warning left out the 09:15 GMT time and the source of the no-damage claim (the ship's company security officer). Both added.; Why it matters: 'pointing to repeated risks for shipping off the UAE coast' was unattributed interpretation. Removed, and Windward's listing is now stated factually.; The conflict with Voom's earlier version (India said four were missing after a projectile sank a Chinese-flagged ship; these sources name the Dominica-flagged Lilac) was not acknowledged. A note was added to What's next.; Ocean Loyalty's operator is now explicitly attributed to Al Jazeera. Al Jazeera's own spelling, 'Sinocor', is not mentioned. The fact sheet treats 'Sinokor' as correct."
   },
   "breaking": true,
   "status": "published",

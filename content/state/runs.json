@@ -1,5 +1,34 @@
 [
   {
+    "started_at": "2026-12-17T22:29:07.118Z",
+    "edition": "update",
+    "wire_items": 437,
+    "published": [
+      "uae-condemns-renewed-iranian-drone-attack-on-kuwait",
+      "putin-says-sarmat-missile-regiment-on-combat-duty-vows-new-nuclear-arms",
+      "eu-s-22nd-russia-sanctions-package-adds-three-uae-entities-to-export-curbs",
+      "israel-s-new-government-advances-3-028-settler-homes-in-west-bank",
+      "dubai-regulator-proposes-75-cut-in-base-capital-for-some-difc-dealers",
+      "dubai-s-kite-beach-to-host-first-beach-world-series-in-january-2027",
+      "fta-directive-sets-vat-treatment-for-registered-musataha-contracts",
+      "art-dubai-2027-returns-to-april-with-new-booth-fee-model-for-galleries",
+      "saudi-startup-robotat-raises-sar-360-000-to-rent-robots-to-farms"
+    ],
+    "updated": [
+      "sheikh-abdullah-hosts-israel-s-new-foreign-minister-lapid-in-abu-dhabi",
+      "debris-from-unknown-projectiles-causes-minor-damage-to-ships-off-fujairah",
+      "trump-vetoes-second-epstein-files-bill-minutes-before-deadline",
+      "un-security-council-could-vote-thursday-on-france-s-unifil-exit-plan"
+    ],
+    "held": [
+      {
+        "story": "eu-fines-tiktok-addictive-design",
+        "reason": "fact-check score 7: Sourcing caveat: the fact sheet is built only from search-result excerpts. No full page was read, including the Commission release IP/26/2854. Before publication, check the figures, quotes, Virkkunen's title and the May 2027 deadline against the full Commission release.; Why it matters: the claim that this is 'the first time the EU has used the DSA to force a major platform to rethink core design features rather than content rules' is not in the fact sheet. It is an editorial claim and has been removed.; Why it matters: 'The ruling also signals wider pressure on social media' is unsourced analysis. It has been reworded to attributed facts.; Why it matters: 'The decision applies to TikTok's EU service' is an inference the sources do not state. It has been replaced with what is unknown.; Dek: 'which TikTok will appeal' grammatically attaches to 'minors'. It has been rewritten for clarity.; What happened para 1: the 'largest DSA penalty' claim lacked attribution. It is now attributed to AFP and EUobserver.; What happened para 3: Virkkunen said 'We cannot accept...'. Rewriting 'we' as 'the EU' changed her wording, so the full quote is now used. The slot-machine quote comes from EUobserver and AP, not CNBC, so attribution has been split correctly.; What happened para 4: the fact sheet does not say the spokesperson 'told CNBC'. It now reads 'according to CNBC'.; What's next: 'further penalties' is sourced to Bloomberg and Yahoo News (AP/dpa/AFP copy), not to AP alone. Attribution has been corrected.; What's next: 'whether it will pause payment' was ambiguous. It now says whether the appeal will pause payment.; Key points: the year has been added to the date, and attribution has been added to the largest-fine claim.; Meta description was empty. One of 148 characters including the main keyword has been written."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-17T18:02:17.196Z",
     "edition": "update",
     "wire_items": 550,

@@ -1,5 +1,223 @@
 [
   {
+    "at": "2026-12-17T22:51:01.686Z",
+    "slug": "uae-condemns-renewed-iranian-drone-attack-on-kuwait",
+    "queries": [
+      "Kuwait Towers",
+      "Kuwait City skyline",
+      "military drone"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Kuwait Towers: Openverse HTTP 429",
+      "Kuwait City skyline: Openverse HTTP 429",
+      "military drone: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Kuwait City Skyline 1.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-17T22:49:59.922Z",
+    "slug": "putin-says-sarmat-missile-regiment-on-combat-duty-vows-new-nuclear-arms",
+    "queries": [
+      "Sarmat missile",
+      "Red Square",
+      "missile launcher"
+    ],
+    "found": {},
+    "errors": [
+      "Sarmat missile: Openverse HTTP 429",
+      "Red Square: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T22:48:24.655Z",
+    "slug": "israel-s-new-government-advances-3-028-settler-homes-in-west-bank",
+    "queries": [
+      "Israeli settlement",
+      "Samaria hills",
+      "housing construction"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Israeli settlement: Openverse HTTP 429",
+      "Samaria hills: Openverse HTTP 429",
+      "housing construction: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "Photo Editor chose none of 7: The photos show housing construction in India and the UK, which would mislead readers in a story about Israeli settlements in the occupied West Bank, so no honest choice exists."
+  },
+  {
+    "at": "2026-12-17T22:46:47.988Z",
+    "slug": "fta-directive-sets-vat-treatment-for-registered-musataha-contracts",
+    "queries": [
+      "Federal Tax Authority",
+      "Abu Dhabi skyline",
+      "tax invoice",
+      "Federal Tax",
+      "Abu Dhabi"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [
+      "Federal Tax Authority: Openverse HTTP 429",
+      "tax invoice: Openverse HTTP 429",
+      "Federal Tax: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "Photo Editor chose none of 8: None of the photos relates to UAE VAT or musataha contracts: they show US and Israeli officials, US tax charts, a world map, a Russian tax office and an airport road, all unrelated or ruled out as diagrams and maps."
+  },
+  {
+    "at": "2026-12-17T22:45:10.836Z",
+    "slug": "saudi-startup-robotat-raises-sar-360-000-to-rent-robots-to-farms",
+    "queries": [
+      "Al-Kharj",
+      "Riyadh",
+      "agricultural robot"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Al-Kharj: Openverse HTTP 429",
+      "Riyadh: Openverse HTTP 429",
+      "agricultural robot: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Riyadh Skyline.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T22:42:02.600Z",
+    "slug": "art-dubai-2027-returns-to-april-with-new-booth-fee-model-for-galleries",
+    "queries": [
+      "Madinat Jumeirah",
+      "Dubai skyline",
+      "art gallery"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Madinat Jumeirah: Openverse HTTP 429",
+      "art gallery: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Madinat Jumeirah-Dubai3303.JPG\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T22:41:30.608Z",
+    "slug": "dubai-s-kite-beach-to-host-first-beach-world-series-in-january-2027",
+    "queries": [
+      "Kite Beach",
+      "Dubai skyline",
+      "beach volleyball"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [
+      "Kite Beach: Openverse HTTP 429",
+      "beach volleyball: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Kite Beach in Dubai.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T22:41:16.351Z",
+    "slug": "fta-directive-sets-vat-treatment-for-registered-musataha-contracts",
+    "queries": [
+      "Dubai Land Department",
+      "Dubai skyline",
+      "construction site",
+      "Dubai Land"
+    ],
+    "found": {},
+    "errors": [
+      "construction site: Openverse HTTP 429",
+      "Dubai Land: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T22:39:39.716Z",
+    "slug": "dubai-regulator-proposes-75-cut-in-base-capital-for-some-difc-dealers",
+    "queries": [
+      "DIFC",
+      "Dubai skyline",
+      "trading screen"
+    ],
+    "found": {
+      "wikimedia": 3,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 4,
+    "result": "chose openverse \"trading screen\" (CC0)"
+  },
+  {
+    "at": "2026-12-17T22:38:55.280Z",
+    "slug": "israel-s-new-government-advances-3-028-settler-homes-in-west-bank",
+    "queries": [
+      "West Bank settlement",
+      "Jerusalem",
+      "construction crane",
+      "West Bank"
+    ],
+    "found": {
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 1,
+    "result": "Photo Editor chose none of 1: The only photo is a stylised red crane against a New York City high-rise, which has nothing to do with the West Bank and could mislead readers about a politically sensitive story."
+  },
+  {
+    "at": "2026-12-17T22:36:26.762Z",
+    "slug": "eu-s-22nd-russia-sanctions-package-adds-three-uae-entities-to-export-curbs",
+    "queries": [
+      "European Commission",
+      "Brussels",
+      "oil tanker"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T22:35:08.400Z",
+    "slug": "putin-says-sarmat-missile-regiment-on-combat-duty-vows-new-nuclear-arms",
+    "queries": [
+      "Moscow Kremlin",
+      "Moscow",
+      "ballistic missile"
+    ],
+    "found": {
+      "wikimedia": 4
+    },
+    "errors": [],
+    "previews_ok": 4,
+    "result": "Photo Editor chose none of 4: Photos 0 and 2 are diagrams with text, Photo 1 is a US missile defence test site unrelated to Russia, and Photo 3 is a 3D render of a Chinese tactical missile system, so none honestly illustrates Russia's Sarmat ICBM."
+  },
+  {
+    "at": "2026-12-17T22:32:43.411Z",
+    "slug": "uae-condemns-renewed-iranian-drone-attack-on-kuwait",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-17T18:21:45.374Z",
     "slug": "uk-s-burnham-plans-senate-to-replace-house-of-lords-palace-responds",
     "queries": [
@@ -1947,180 +2165,5 @@
     "errors": [],
     "previews_ok": 8,
     "result": "chose wikimedia \"Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T06:10:04.702Z",
-    "slug": "sharjah-ruler-returns-to-uae-after-surgery-sheikha-jawaher-says",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:59:33.868Z",
-    "slug": "nvidia-s-huang-reportedly-admitted-more-affairs-in-closed-hearing",
-    "queries": [
-      "Nvidia headquarters",
-      "Wall Street",
-      "computer chip"
-    ],
-    "found": {
-      "wikimedia": 15,
-      "openverse": 5
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"NVIDIA Headquarters.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T02:59:26.730Z",
-    "slug": "thousands-face-freezing-cold-after-gansu-earthquake-kills-at-least-62",
-    "queries": [
-      "Gansu province",
-      "Gansu mountains snow",
-      "emergency tents"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Canvas Tents.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T02:59:20.521Z",
-    "slug": "uae-new-year-2027-fireworks-al-wathba-plans-70-minute-midnight-show",
-    "queries": [
-      "Burj Khalifa fireworks",
-      "Abu Dhabi skyline",
-      "fireworks"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T02:59:12.771Z",
-    "slug": "sharjah-s-shees-named-among-un-tourism-s-best-villages-of-2026",
-    "queries": [
-      "Shees Sharjah",
-      "Hajar Mountains",
-      "mountain village"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Wadi Shees, Sharjah Emirate.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T02:59:06.312Z",
-    "slug": "botim-says-annualised-uae-transactions-top-dh50bn-eyes-tokenised-loans",
-    "queries": [
-      "smartphone app",
-      "Dubai skyline",
-      "digital banking"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T02:58:59.823Z",
-    "slug": "kuwait-bans-cash-for-online-purchases-and-eight-business-activities",
-    "queries": [
-      "Kuwaiti dinar",
-      "Kuwait City",
-      "card payment"
-    ],
-    "found": {
-      "wikimedia": 5,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose openverse \"Credit card payment, shopping\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T02:58:51.965Z",
-    "slug": "nearly-300-killed-in-haiti-anti-gang-operation-in-carrefour-un-says",
-    "queries": [
-      "Carrefour Haiti",
-      "Port-au-Prince",
-      "UN flag"
-    ],
-    "found": {
-      "wikimedia": 19,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Carrefour, Haiti.jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-16T02:58:44.636Z",
-    "slug": "woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice",
-    "queries": [
-      "Woolworths supermarket",
-      "Auckland",
-      "empty supermarket shelves",
-      "empty supermarket"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose wikimedia \"2020-03-15 Empty supermarket shelves in Australian supermarket 05.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T02:57:42.370Z",
-    "slug": "woolworths-hack-empties-some-shelves-as-new-zealand-updates-cyber-advice",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:56:12.160Z",
-    "slug": "nearly-300-killed-in-haiti-anti-gang-operation-in-carrefour-un-says",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:55:52.259Z",
-    "slug": "emirates-nbd-signs-loanbook-mou-as-adio-teams-up-with-finstreet-on-smes",
-    "queries": [
-      "Emirates NBD",
-      "Dubai skyline",
-      "bank documents"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"بنك الإمارات دبي الوطني، الرياض، الدائري.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T02:54:56.987Z",
-    "slug": "kuwait-bans-cash-for-online-purchases-and-eight-business-activities",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
   }
 ]
