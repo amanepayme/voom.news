@@ -13,101 +13,123 @@
     "AE"
   ],
   "published_at": "2026-12-17T06:45:31.497Z",
-  "updated_at": "2026-12-17T06:45:31.497Z",
-  "updates": [],
+  "updated_at": "2026-12-17T18:16:13.165Z",
+  "updates": [
+    {
+      "at": "2026-12-17T18:16:13.165Z",
+      "note": "The article now explains that the test concerns the currency of reserves, confirms there is no transition period and that VARA is unaffected, and clarifies that the DFSA approves tokens rather than regulating issuers."
+    }
+  ],
   "sources": [
     {
-      "name": "Fintech News Middle East",
-      "url": "https://fintechnews.ae/35930/crypto/dfsa-crypto-stablecoin-rules-2027/"
+      "name": "TokenPost",
+      "url": "https://www.tokenpost.com/news/regulation/77422"
+    },
+    {
+      "name": "Crypto News",
+      "url": "https://crypto.news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027/"
+    },
+    {
+      "name": "Stablecoin Insider",
+      "url": "https://stablecoininsider.org/dfsa-fiat-crypto-token-reserve-rules-2027-difc/"
+    },
+    {
+      "name": "NewsBreak",
+      "url": "https://www.newsbreak.com/news/5075340749722-dfsa-adds-a-reserve-test-for-stablecoins-in-the-difc-from-1-january-2027"
     },
     {
       "name": "RegReportingDesk",
       "url": "https://regreportingdesk.com/dfsa-token-definitions-fiat-crypto-investment/"
     },
     {
-      "name": "Lexology",
-      "url": "https://www.lexology.com/library/detail.aspx?g=fcac31d0-1a4e-4de6-83e5-2f2c2e82cbfb"
+      "name": "KuCoin News",
+      "url": "https://www.kucoin.com/news/flash/dubai-regulator-updates-stablecoin-rules-reserves-must-be-pegged-to-anchor-currency"
     },
     {
-      "name": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/01/12/dubai-bans-privacy-tokens-tightens-stablecoin-rules-in-crypto-reset"
+      "name": "Capwolf",
+      "url": "https://capwolf.com/dubai-difc-tightens-stablecoin-reserve-rules-for-2027/"
+    },
+    {
+      "name": "Bitbase",
+      "url": "https://www.bitbase.com/news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027"
     }
   ],
   "en": {
-    "headline": "DFSA tightens stablecoin definition for DIFC crypto firms from 2027",
-    "dek": "Dubai's financial free zone regulator has also dropped its privacy token definitions and revised investment token rules after a consultation that began in July 2026.",
+    "headline": "DFSA ties DIFC stablecoin status to reserve currency from 2027",
+    "dek": "The DFSA says every Fiat Crypto Token it has already approved meets the new test, so no transition period is needed before the 1 January 2027 start.",
     "key_points": [
-      "The DFSA published amended token definitions on 15 December 2026, and they take effect on 1 January 2027.",
-      "From 1 January 2027, Fiat Crypto Tokens must be backed only by reserves or assets in the currency they reference.",
-      "Privacy token definitions are deleted, but the DFSA says tokens that facilitate financial crime will remain unavailable in the DIFC."
+      "From 1 January 2027, the DFSA will treat a stablecoin as a Fiat Crypto Token only if its reserves are in its pegged currency.",
+      "The DFSA said all Fiat Crypto Tokens it has already approved meet the standard, so no transitional arrangements are needed.",
+      "The rule applies only inside the DIFC and does not change the rules of VARA, Dubai's onshore crypto regulator."
     ],
     "what_happened": [
-      "The Dubai Financial Services Authority (DFSA), which regulates the Dubai International Financial Centre (DIFC), has amended how it defines stablecoins, privacy tokens and investment tokens, according to Fintech News Middle East. The final definitions were published on 15 December 2026 and apply from 1 January 2027, RegReportingDesk reported.",
-      "The changes follow Consultation Paper 174 (CP 174), titled \"Miscellaneous Changes\", which the DFSA published on 9 July 2026 and which also covered credit rating agencies and regulatory reporting. On 15 December the regulator released a second feedback statement on the paper's crypto and investment token section, together with a notice of amendments to its legislation, RegReportingDesk said.",
-      "Under the new rules, a token qualifies as a Fiat Crypto Token only if it is backed solely by reserves in its reference currency or by financial assets denominated in that currency, Fintech News reported. Under the current rule, which runs until 31 December 2026, a crypto token is a Fiat Crypto Token if its value purports to be set by reference to a single fiat currency. Commentary published on Lexology noted that the current definition does not require reserve backing.",
-      "The DFSA has also removed its definitions of \"privacy tokens\" and \"privacy devices\" after consultation respondents raised concerns, and will rely instead on existing anti-money laundering (AML) rules and crypto token suitability requirements, Fintech News said. Investment Tokens are now defined as Security Tokens or Derivative Tokens, according to RegReportingDesk, and Fintech News said the change allows hybrid structures in which issuance, transfer and storage need not all run on distributed ledger technology (DLT)."
+      "From 1 January 2027, the Dubai Financial Services Authority (DFSA) will treat a crypto token as a Fiat Crypto Token only if it is pegged to a single fiat currency and holds reserves in that currency or in financial assets denominated in it, according to rule text quoted by RegReportingDesk. TokenPost and Stablecoin Insider reported that the DFSA said every Fiat Crypto Token it has already approved meets the new standard, so no transitional arrangements are needed. RegReportingDesk and Stablecoin Insider said the amendments were published on 15 December 2026 alongside a feedback statement on Part 2 of Consultation Paper 174, although KuCoin News, citing ME News, gave the date as 17 December.",
+      "The test looks at the currency of the reserves rather than their size, and Capwolf said a token could fail even if its reserves are worth more than the tokens in circulation. For a dollar stablecoin, dollars, dollar deposits and dollar-denominated Treasury bills would pass, TokenPost reported, while a single-currency token backed partly by reserves in another currency would fail, according to RegReportingDesk. RegReportingDesk also said the DFSA's news release and feedback statement use the word \"exclusively\".",
+      "Under the current rule, a dollar token with non-dollar reserves can still qualify because the definition does not consider reserves at all, Stablecoin Insider reported. According to law firm CMS, the DFSA does not regulate the issuance of Fiat Crypto Tokens. TokenPost said the DFSA approves which tokens can be used in the DIFC, while rules on how issuers manage reserves sit with the authorities that oversee issuance. According to Stablecoin Insider, the change applies only inside the DIFC and does not alter the rules of VARA, Dubai's onshore crypto regulator.",
+      "According to TokenPost, Crypto News and Bitbase, the DFSA is also removing its separate definitions of privacy tokens and privacy devices and will rely on existing anti-money laundering and token suitability rules instead. Crypto News reported that the regulator will drop its test of whether a token is \"substantially similar\" to a security or derivative, and that tokenised securities will be able to use hybrid systems."
     ],
     "why_it_matters": [
-      "For crypto firms in the DIFC, the stablecoin change adds a reserve-backing requirement for tokens treated as fiat-referenced. RegReportingDesk reported that the DFSA says every Fiat Crypto Token it has already approved meets the amended definition. Stablecoins that fall short stay under the regulator's wider crypto token framework, according to Fintech News.",
-      "Under the privacy token change, firms must judge whether they can obtain enough information to carry out checks such as know-your-customer procedures, Fintech News reported. The DFSA said the change does not weaken financial crime safeguards. It added that tokens and technologies that facilitate financial crime, and that would have been caught by the existing ban, will still not be available in or from the DIFC. Under the investment token change, tokenised securities and derivatives no longer need to use DLT for every stage of issuance, transfer and storage, according to Fintech News."
+      "The Fiat Crypto Token label decides who carries out the suitability check. For these tokens the DFSA itself must be satisfied that a token is suitable for use in the DIFC, while for other crypto tokens the firm makes its own assessment, Stablecoin Insider reported. Stablecoins that fail the new test can still be used in the DIFC as ordinary crypto tokens, subject to those firm-led checks, according to Crypto News, Stablecoin Insider and Bitbase.",
+      "RegReportingDesk said firms in the centre should map each stablecoin they use to the new test and to the relevant rules, including GEN Rules 3A.2.3 and 3A.2.5 and, where relevant, AMI Rule 7.2.5A. Firms using Fiat Crypto Tokens for payments can use the remaining days to review issuers' reserve disclosures and keep a record of that review, Stablecoin Insider reported. According to Kayrouz & Associates, the DFSA's approved list had three entries as of 12 January 2026: Circle's USD Coin (USDC) and Euro Coin (EURC), and Ripple USD (RLUSD). Whether that list is still current has not been confirmed."
     ],
     "whats_next": [
-      "The amended definitions take effect on 1 January 2027. The sources do not say whether there is a transition period for tokens that fail the new stablecoin test, whether any tokens will be reclassified, or whether Dubai's separate onshore regulator, VARA, plans similar changes. Watch for further DFSA guidance or statements on those points before the rules come into force."
+      "The amended definitions take effect on 1 January 2027. The sources do not say how hedged multi-currency reserves will be treated, whether any token will be reclassified, or whether VARA or the UAE Central Bank plan similar changes. Watch for an updated DFSA list of approved Fiat Crypto Tokens and any reaction from stablecoin issuers and DIFC firms before the start date."
     ],
-    "meta_description": "The DFSA has amended its stablecoin and crypto token definitions for DIFC firms, effective 1 January 2027, after the CP 174 public consultation in Dubai.",
+    "meta_description": "From 1 January 2027, DFSA stablecoin rules require DIFC Fiat Crypto Tokens to hold reserves in their pegged currency. Here is what changes for firms.",
     "keywords": [
       "DFSA stablecoin rules",
-      "DIFC crypto regulation",
-      "Dubai stablecoin 2027",
-      "DFSA privacy tokens",
+      "DIFC stablecoin reserves",
       "Fiat Crypto Token DFSA",
-      "DFSA CP 174",
-      "crypto licence Dubai DIFC"
+      "Dubai stablecoin 2027",
+      "DIFC crypto regulation",
+      "USDC DIFC",
+      "VARA vs DFSA"
     ]
   },
   "ar": {
-    "headline": "سلطة دبي للخدمات المالية تشدد تعريف العملات المستقرة اعتباراً من 2027",
-    "dek": "ألغت الجهة الرقابية في مركز دبي المالي العالمي تعريفات رموز الخصوصية وعدّلت قواعد الرموز الاستثمارية، عقب مشاورة عامة انطلقت في يوليو 2026.",
+    "headline": "سلطة دبي للخدمات المالية تربط تصنيف العملات المستقرة بعملة الاحتياطي من 2027",
+    "dek": "أكدت سلطة دبي للخدمات المالية أن جميع رموز العملات الورقية المشفرة التي اعتمدتها سابقاً تستوفي المعيار الجديد، فلا حاجة إلى فترة انتقالية قبل بدء التطبيق في 1 يناير 2027.",
     "key_points": [
-      "نشرت سلطة دبي للخدمات المالية التعريفات المعدلة للرموز في 15 ديسمبر 2026، ويبدأ سريانها في 1 يناير 2027.",
-      "اعتباراً من 1 يناير 2027، يجب أن تكون رموز العملات الورقية المشفرة مدعومة حصراً باحتياطيات أو أصول بالعملة المرجعية لها.",
-      "حُذفت تعريفات رموز الخصوصية، لكن السلطة تؤكد أن الرموز التي تسهّل الجرائم المالية ستبقى غير متاحة في المركز."
+      "اعتباراً من 1 يناير 2027، لن تعدّ السلطة العملة المستقرة رمز عملة ورقية مشفراً إلا إذا كانت احتياطياتها بالعملة المرتبطة بها.",
+      "قالت السلطة إن جميع رموز العملات الورقية المشفرة المعتمدة لديها تستوفي المعيار، ولذلك لا حاجة إلى ترتيبات انتقالية.",
+      "تسري القاعدة داخل مركز دبي المالي العالمي فقط، ولا تغيّر قواعد سلطة تنظيم الأصول الافتراضية (فارا) في دبي."
     ],
     "what_happened": [
-      "عدّلت سلطة دبي للخدمات المالية، الجهة الرقابية على مركز دبي المالي العالمي، تعريفاتها للعملات المستقرة ورموز الخصوصية والرموز الاستثمارية، بحسب موقع «فينتك نيوز ميدل إيست». وذكر موقع «ريغ ريبورتينغ ديسك» أن التعريفات النهائية نُشرت في 15 ديسمبر 2026 وتسري اعتباراً من 1 يناير 2027.",
-      "وتأتي هذه التعديلات في أعقاب ورقة التشاور رقم 174 بعنوان «تعديلات متفرقة»، التي نشرتها السلطة في 9 يوليو 2026 وتناولت أيضاً وكالات التصنيف الائتماني والتقارير التنظيمية. وأفاد «ريغ ريبورتينغ ديسك» بأن السلطة أصدرت في 15 ديسمبر بياناً ثانياً للملاحظات بشأن القسم المتعلق بالرموز المشفرة والرموز الاستثمارية في الورقة، إلى جانب إشعار بالتعديلات على تشريعاتها.",
-      "ووفقاً لـ«فينتك نيوز»، لا يُصنَّف الرمز وفق القواعد الجديدة رمزاً مشفراً للعملة الورقية إلا إذا كان مدعوماً حصراً باحتياطيات بعملته المرجعية أو بأصول مالية مقوّمة بها. أما القاعدة الحالية، السارية حتى 31 ديسمبر 2026، فتعدّ الرمز المشفر رمزاً للعملة الورقية إذا كانت قيمته يُفترض أن تتحدد بالرجوع إلى عملة ورقية واحدة، وأشار تعليق منشور على موقع «ليكسولوجي» إلى أن التعريف الحالي لا يشترط الدعم بالاحتياطيات.",
-      "وأوضحت «فينتك نيوز» أن السلطة ألغت تعريفي «رموز الخصوصية» و«أدوات الخصوصية» بعد مخاوف أبداها المشاركون في المشاورة، وستعتمد بدلاً من ذلك على قواعد مكافحة غسل الأموال القائمة ومتطلبات ملاءمة الرموز المشفرة. وبحسب «ريغ ريبورتينغ ديسك»، باتت الرموز الاستثمارية تُعرَّف بأنها رموز أوراق مالية أو رموز مشتقات، فيما ذكرت «فينتك نيوز» أن التغيير يتيح هياكل هجينة لا يُشترط فيها أن تتم عمليات الإصدار والتحويل والحفظ كلها عبر تقنية السجلات الموزعة."
+      "اعتباراً من 1 يناير 2027، ستعامل سلطة دبي للخدمات المالية الرمز المشفر بوصفه رمز عملة ورقية مشفراً فقط إذا كان مرتبطاً بعملة ورقية واحدة ويحتفظ باحتياطيات بتلك العملة أو بأصول مالية مقوّمة بها، وفق نص القاعدة الذي نقله موقع RegReportingDesk. وأفاد موقعا TokenPost وStablecoin Insider بأن السلطة أكدت أن كل رموز العملات الورقية المشفرة التي اعتمدتها سابقاً تفي بالمعيار الجديد، فلا حاجة إلى ترتيبات انتقالية. وذكر موقعا RegReportingDesk وStablecoin Insider أن التعديلات نُشرت في 15 ديسمبر 2026 مع بيان ملاحظات بشأن الجزء الثاني من ورقة الاستشارة رقم 174، في حين حدد موقع KuCoin News، نقلاً عن ME News، التاريخ بـ17 ديسمبر.",
+      "ويركّز الاختبار على عملة الاحتياطيات لا على حجمها، إذ أشار موقع Capwolf إلى أن الرمز قد يخفق في الاختبار حتى لو تجاوزت قيمة احتياطياته قيمة الرموز المتداولة. وبالنسبة إلى عملة مستقرة مرتبطة بالدولار، فإن الدولارات والودائع الدولارية وأذونات الخزانة المقوّمة بالدولار تستوفي المعيار، بحسب TokenPost، بينما يخفق رمز مرتبط بعملة واحدة إذا كان جزء من احتياطياته بعملة أخرى، وفق RegReportingDesk. وأضاف RegReportingDesk أن البيان الصحفي للسلطة وبيان الملاحظات يستخدمان كلمة \"حصرياً\".",
+      "وبموجب القاعدة الحالية، يمكن لرمز دولاري ذي احتياطيات غير دولارية أن يظل مؤهلاً لأن التعريف لا ينظر إلى الاحتياطيات إطلاقاً، بحسب Stablecoin Insider. ووفق مكتب المحاماة CMS، لا تنظّم السلطة إصدار رموز العملات الورقية المشفرة. وقال TokenPost إن السلطة توافق على الرموز المسموح باستخدامها في المركز، بينما تختص الجهات المشرفة على الإصدار بقواعد إدارة المُصدرين للاحتياطيات. وبحسب Stablecoin Insider، يقتصر التغيير على مركز دبي المالي العالمي ولا يعدّل قواعد فارا، الجهة المنظمة للأصول المشفرة في دبي خارج المركز.",
+      "ووفق TokenPost وCrypto News وBitbase، تلغي السلطة أيضاً تعريفاتها المستقلة لرموز الخصوصية وأدوات الخصوصية، وستعتمد بدلاً من ذلك على القواعد القائمة لمكافحة غسل الأموال وملاءمة الرموز. وأفاد Crypto News بأن الجهة التنظيمية ستتخلى عن اختبار ما إذا كان الرمز \"مماثلاً إلى حد كبير\" لورقة مالية أو مشتق، وبأن الأوراق المالية المرمّزة ستتمكن من استخدام أنظمة هجينة."
     ],
     "why_it_matters": [
-      "بالنسبة لشركات العملات المشفرة في مركز دبي المالي العالمي، يضيف تعديل تعريف العملات المستقرة شرط الدعم بالاحتياطيات للرموز المرتبطة بعملات ورقية. وأفاد «ريغ ريبورتينغ ديسك» بأن السلطة تؤكد أن جميع رموز العملات الورقية المشفرة التي سبق أن اعتمدتها تستوفي التعريف المعدّل، فيما تبقى العملات المستقرة غير المستوفية خاضعة للإطار الأشمل للرموز المشفرة، بحسب «فينتك نيوز».",
-      "وبموجب تعديل رموز الخصوصية، يتعين على الشركات تقدير قدرتها على الحصول على معلومات كافية لإجراء عمليات التحقق مثل إجراءات «اعرف عميلك»، وفق «فينتك نيوز». وقالت السلطة إن التعديل لا يُضعف ضمانات مكافحة الجرائم المالية، مضيفة أن الرموز والتقنيات التي تسهّل هذه الجرائم وكانت ستخضع للحظر القائم ستظل غير متاحة في المركز أو منه. أما تعديل الرموز الاستثمارية، فلم يعد يُلزم الأوراق المالية والمشتقات المرمّزة باستخدام تقنية السجلات الموزعة في كل مراحل الإصدار والتحويل والحفظ، بحسب «فينتك نيوز»."
+      "يحدد تصنيف رمز العملة الورقية المشفر الجهة التي تتولى تقييم الملاءمة؛ ففي هذه الرموز يجب أن تقتنع السلطة نفسها بملاءمة الرمز للاستخدام في المركز، أما الرموز المشفرة الأخرى فتجري الشركة تقييمها بنفسها، بحسب Stablecoin Insider. ويظل بالإمكان استخدام العملات المستقرة التي تخفق في الاختبار الجديد داخل المركز بوصفها رموزاً مشفرة عادية، مع خضوعها لتقييمات الشركات، وفق Crypto News وStablecoin Insider وBitbase.",
+      "وقال RegReportingDesk إن على الشركات في المركز مطابقة كل عملة مستقرة تستخدمها مع الاختبار الجديد والقواعد ذات الصلة، ومنها القاعدتان 3A.2.3 و3A.2.5 من قواعد GEN، والقاعدة 7.2.5A من قواعد AMI عند الاقتضاء. وأشار Stablecoin Insider إلى أن الشركات التي تستخدم هذه الرموز في المدفوعات يمكنها الاستفادة من الأيام المتبقية لمراجعة إفصاحات المُصدرين عن الاحتياطيات وتوثيق تلك المراجعة. ووفق Kayrouz & Associates، ضمّت قائمة السلطة المعتمدة ثلاثة رموز حتى 12 يناير 2026: عملتا USD Coin (USDC) وEuro Coin (EURC) من شركة Circle، وRipple USD (RLUSD). ولم يتأكد بعد ما إذا كانت القائمة لا تزال سارية."
     ],
     "whats_next": [
-      "تدخل التعريفات المعدلة حيز التنفيذ في 1 يناير 2027. ولم توضح المصادر ما إذا كانت هناك فترة انتقالية للرموز التي لا تستوفي المعيار الجديد للعملات المستقرة، أو ما إذا كان سيُعاد تصنيف أي رموز، أو ما إذا كانت سلطة تنظيم الأصول الافتراضية في دبي (فارا)، الجهة الرقابية المنفصلة خارج المناطق الحرة، تعتزم إجراء تغييرات مماثلة. ويُترقب صدور مزيد من الإرشادات أو البيانات من سلطة دبي للخدمات المالية بشأن هذه المسائل قبل بدء سريان القواعد."
+      "تدخل التعريفات المعدّلة حيز التنفيذ في 1 يناير 2027. ولا توضح المصادر كيفية التعامل مع الاحتياطيات متعددة العملات المحمية من تقلبات الصرف، ولا ما إذا كان أي رمز سيُعاد تصنيفه، ولا ما إذا كانت فارا أو مصرف الإمارات العربية المتحدة المركزي تعتزمان إجراء تغييرات مماثلة. ويُترقب صدور قائمة محدثة من السلطة لرموز العملات الورقية المشفرة المعتمدة، وأي ردود فعل من مُصدري العملات المستقرة وشركات المركز قبل موعد التطبيق."
     ],
-    "meta_description": "سلطة دبي للخدمات المالية تعدّل تعريفات العملات المستقرة والرموز المشفرة لشركات مركز دبي المالي العالمي اعتباراً من 1 يناير 2027 بعد مشاورة عامة.",
+    "meta_description": "قواعد العملات المستقرة الجديدة من سلطة دبي للخدمات المالية تلزم رموز مركز دبي المالي العالمي بالاحتفاظ باحتياطيات بعملة الربط من 1 يناير 2027.",
     "keywords": [
       "العملات المستقرة دبي",
       "سلطة دبي للخدمات المالية",
       "مركز دبي المالي العالمي العملات المشفرة",
-      "قواعد العملات المشفرة 2027",
-      "رموز الخصوصية دبي",
-      "تنظيم الكريبتو في الإمارات",
-      "ترخيص العملات الرقمية دبي"
+      "رموز العملات الورقية المشفرة",
+      "احتياطيات العملات المستقرة 2027",
+      "تنظيم العملات المشفرة في الإمارات",
+      "فارا دبي",
+      "USDC دبي"
     ]
   },
   "social": {
-    "x": "Dubai's DIFC regulator has tightened its stablecoin definition: from 1 January 2027, Fiat Crypto Tokens must be backed only by reserves in their reference currency. Privacy token definitions are dropped. #DFSA #Crypto",
-    "telegram": "🪙 DFSA amends token definitions for DIFC crypto firms, effective 1 January 2027.\nStablecoins must be backed only by reserves in their reference currency.\nPrivacy token definitions deleted; AML and suitability rules take over.",
-    "facebook": "The Dubai Financial Services Authority has updated how it defines stablecoins, privacy tokens and investment tokens in the DIFC, with the changes applying from 1 January 2027. Stablecoins treated as Fiat Crypto Tokens must now be fully backed by reserves or assets in the currency they reference. The regulator says tokens that facilitate financial crime will remain unavailable in the centre.",
-    "instagram": "New crypto token rules for Dubai's DIFC from 2027 🪙\nStablecoins must be backed only by reserves in their reference currency.\nPrivacy token definitions are deleted; AML checks take over.\nInvestment tokens can now use hybrid, part-blockchain structures.\nFull story: link in bio\n#Dubai #DIFC #DFSA #Stablecoin #Fintech",
-    "linkedin": "The DFSA has finalised amendments to its token definitions following Consultation Paper 174, effective 1 January 2027. Fiat Crypto Tokens must now be backed solely by reserves or assets denominated in their reference currency, and the regulator says all previously approved Fiat Crypto Tokens meet the new test. Privacy token definitions have been removed in favour of existing AML and suitability requirements, placing more responsibility on firms' due diligence. Investment Tokens are redefined as Security or Derivative Tokens, opening the door to hybrid tokenisation structures.",
-    "whatsapp": "DFSA tightens stablecoin definition for DIFC crypto firms from 1 January 2027. It sets a reserve-backing test and shifts privacy-token checks onto firms' AML processes."
+    "x": "From 1 January 2027, DIFC Fiat Crypto Tokens must hold reserves in the currency they are pegged to. The DFSA says all tokens it has already approved meet the test, so there is no transition period. #DFSA #Stablecoins",
+    "telegram": "💱 DFSA: DIFC stablecoins must hold reserves in their pegged currency from 1 January 2027.\nAlready-approved Fiat Crypto Tokens meet the test, so no transition period.\nThe rule is DIFC-only and does not change VARA's rules.",
+    "facebook": "Dubai's financial centre regulator, the DFSA, will only recognise stablecoins as Fiat Crypto Tokens from 1 January 2027 if their reserves are held in the currency they are pegged to. The regulator says tokens it has already approved meet the new test, and those that fail can still be used as ordinary crypto tokens under firm-led checks.",
+    "instagram": "New stablecoin test for Dubai's DIFC from 2027 💱\nReserves must be in the currency the token is pegged to.\nAlready-approved Fiat Crypto Tokens meet the test, says the DFSA.\nThe rule applies only in the DIFC, not under VARA.\nFull story: link in bio\n#Dubai #DIFC #DFSA #Stablecoins #Fintech",
+    "linkedin": "The DFSA has amended its Fiat Crypto Token definition so that, from 1 January 2027, a stablecoin qualifies only if its reserves are held in its pegged currency or assets denominated in it. The regulator says all tokens it has already approved meet the test, so no transitional arrangements are needed. Tokens that fail can still be used in the DIFC as ordinary crypto tokens, but suitability checks then fall to firms rather than the DFSA. Firms are advised to map the stablecoins they use against the new test and document their review of issuers' reserve disclosures.",
+    "whatsapp": "DIFC stablecoins must hold reserves in their pegged currency from 1 January 2027. Firms in Dubai's financial centre need to check which tokens still qualify for DFSA recognition."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Key point 2 says Fiat Crypto Tokens 'must now' be backed by reserves, but the rule takes effect on 1 January 2027 and is not yet in force. Changed to 'from 1 January 2027'.; Dek says the DFSA 'widened' investment token rules. The fact sheet says the definition was revised to cover securities or derivatives in token form and to allow hybrid structures. Changed to 'revised'.; What happened para 3 calls the Lexology piece 'law firm commentary'. The fact sheet does not identify the author or say it is a law firm. Changed to 'commentary published on Lexology'.; What happened para 3 says the current rule 'looks only at' a single fiat currency reference. Softened to reflect the GEN Rule A2.5.5 wording without the added 'only'.; What happened para 4: the Investment Token sentence was unattributed. Attribution to RegReportingDesk and Fintech News added.; Why it matters para 1 calls the reserve-backing test 'clearer', which is an evaluative adjective not in the sources. Reworded neutrally.; Why it matters para 2 drops the qualifier that the still-unavailable tokens are those that 'facilitate financial crime'. This implies every token caught by the old ban remains barred, which misstates the source. The qualifier is restored.; Why it matters para 2 links the 'existing ban' to 'the January 2026 prohibition'. The DFSA statement as reported refers to the 'existing ban'. Reworded to match the source.; Why it matters para 2: 'may make it easier to bring tokenised securities and derivatives to the centre' is unsourced speculation. Replaced with the attributed fact that issuance, transfer and storage no longer all need DLT.; Why it matters para 2: 'shifts responsibility onto firms' was unattributed interpretation. Reworded and attributed to Fintech News.; What's next says firms will be 'watching the DFSA's feedback statement', but that statement was already published on 15 December 2026. Reworded to say what to watch for."
+    "score": 9,
+    "notes": "Headline overstated the rule. 'DIFC stablecoins must hold reserves' implies all stablecoins in the DIFC face a mandatory reserve requirement. The sources say tokens that fail the test can still be used as ordinary crypto tokens, and the DFSA does not regulate issuers. Rewritten to say the test decides Fiat Crypto Token status.; Key point 1 called it 'a DIFC Fiat Crypto Token', which suggests the tokens are DIFC-issued or DIFC-regulated. Rephrased to say the test decides how the DFSA classifies a token.; What happened, paragraph 1: the 15 December 2026 publication date and the Consultation Paper 174 feedback statement were stated without attribution. Now attributed to RegReportingDesk and Stablecoin Insider, alongside the KuCoin/ME News 17 December version.; What happened, paragraph 2: the claim that the test looks at currency rather than size was unattributed. It is now tied to Capwolf.; The whole article rests on search-result snippets from secondary outlets, not the DFSA's own 15 December release. Before publishing, check the key points against the DFSA release, as the fact sheet advises.; Spot-check: headline under 75 characters, dek 27 words, 3 key points each under 25 words, meta description about 149 characters, keywords within range. No defamation, minors, victims or ruler titles involved."
   },
   "breaking": false,
   "status": "published",

@@ -1,5 +1,216 @@
 [
   {
+    "at": "2026-12-17T18:21:45.374Z",
+    "slug": "uk-s-burnham-plans-senate-to-replace-house-of-lords-palace-responds",
+    "queries": [
+      "House of Lords",
+      "Palace of Westminster",
+      "Buckingham Palace"
+    ],
+    "found": {
+      "wikimedia": 18
+    },
+    "errors": [
+      "House of Lords: Openverse HTTP 429",
+      "Palace of Westminster: Openverse HTTP 429",
+      "Buckingham Palace: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"House of Lords - November 2007.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-17T18:20:37.614Z",
+    "slug": "icp-and-mofa-launch-joint-online-service-to-issue-and-attest-documents",
+    "queries": [
+      "UAE passport",
+      "Abu Dhabi skyline",
+      "document stamp"
+    ],
+    "found": {
+      "wikimedia": 19
+    },
+    "errors": [
+      "UAE passport: Openverse HTTP 429",
+      "document stamp: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"UAE passports.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T18:18:57.014Z",
+    "slug": "ras-al-khaimah-plans-4-000-drone-new-year-s-eve-show-with-record-bid",
+    "queries": [
+      "Marjan Island",
+      "Ras Al Khaimah",
+      "drone light show"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [
+      "Marjan Island: Openverse HTTP 429",
+      "Ras Al Khaimah: Openverse HTTP 429",
+      "drone light show: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Sea view, Marjan island, Ras al Khaimah, UAE.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T18:17:49.532Z",
+    "slug": "abu-dhabi-lets-families-split-jointly-owned-land-under-unified-rules",
+    "queries": [
+      "Al Ain villas",
+      "Abu Dhabi skyline",
+      "residential land plot"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [
+      "Al Ain villas: Openverse HTTP 429",
+      "residential land plot: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T18:15:52.250Z",
+    "slug": "dewa-says-move-to-connects-new-dubai-homes-within-15-working-hours",
+    "queries": [
+      "DEWA",
+      "Dubai skyline",
+      "electricity meter"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [
+      "DEWA: Openverse HTTP 429",
+      "electricity meter: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T18:15:40.954Z",
+    "slug": "uae-grocery-ai-startup-retailhub-raises-1-2m-led-by-21-ventures",
+    "queries": [
+      "Hub71",
+      "Abu Dhabi skyline",
+      "supermarket shelves"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [
+      "Hub71: Openverse HTTP 429",
+      "supermarket shelves: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T18:13:34.087Z",
+    "slug": "ras-al-khaimah-plans-4-000-drone-new-year-s-eve-show-with-record-bid",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T18:13:33.578Z",
+    "slug": "abu-dhabi-lets-families-split-jointly-owned-land-under-unified-rules",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T18:13:18.801Z",
+    "slug": "khazna-secures-up-to-dh4-9bn-for-ai-data-centres-in-ajman-and-abu-dhabi",
+    "queries": [
+      "Ajman",
+      "Abu Dhabi skyline",
+      "data centre"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [
+      "data centre: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Ajman Nov. 2010 -24.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T18:11:17.777Z",
+    "slug": "uganda-border-district-sets-ebola-rules-for-festive-cross-border-travel",
+    "queries": [
+      "Uganda border",
+      "Kampala",
+      "protective suit"
+    ],
+    "found": {
+      "wikimedia": 6,
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Congo border with Uganda - Flickr - Dave Proffer (2).jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-17T18:08:42.571Z",
+    "slug": "dubai-ranked-world-s-cleanest-city-for-seventh-straight-year-hamdan-says",
+    "queries": [
+      "Dubai Municipality",
+      "Dubai skyline",
+      "street cleaning"
+    ],
+    "found": {
+      "wikimedia": 15,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T18:08:35.254Z",
+    "slug": "icp-and-mofa-launch-joint-online-service-to-issue-and-attest-documents",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T18:08:32.080Z",
+    "slug": "uk-s-burnham-plans-senate-to-replace-house-of-lords-palace-responds",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T18:06:26.235Z",
+    "slug": "sheikh-abdullah-hosts-israel-s-new-foreign-minister-lapid-in-abu-dhabi",
+    "queries": [
+      "UAE Israel flags",
+      "Abu Dhabi skyline",
+      "diplomatic handshake"
+    ],
+    "found": {
+      "wikimedia": 8,
+      "openverse": 4
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
     "at": "2026-12-17T14:04:27.196Z",
     "slug": "uae-mortgage-and-loan-costs-could-rise-in-2027-as-fed-signals-more-hikes",
     "queries": [
@@ -1906,180 +2117,6 @@
   {
     "at": "2026-12-16T02:54:56.987Z",
     "slug": "kuwait-bans-cash-for-online-purchases-and-eight-business-activities",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:53:59.103Z",
-    "slug": "botim-says-annualised-uae-transactions-top-dh50bn-eyes-tokenised-loans",
-    "queries": [
-      "Botim",
-      "Abu Dhabi skyline",
-      "mobile payment",
-      "Abu Dhabi"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:53:29.642Z",
-    "slug": "dubai-asking-rents-fall-7-9-while-abu-dhabi-edges-up-heading-into-2027",
-    "queries": [
-      "Jumeirah Village Circle",
-      "Business Bay Dubai",
-      "apartment building",
-      "Jumeirah Village",
-      "Business Bay"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [],
-    "previews_ok": 7,
-    "result": "chose wikimedia \"Dxbmetrostation.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T02:52:59.158Z",
-    "slug": "emaar-properties-gets-over-16-83-acceptances-in-emaar-development-bid",
-    "queries": [
-      "Burj Khalifa",
-      "Dubai skyline",
-      "residential towers"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Front view from Burj Khalifa Metro Station.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T02:51:31.244Z",
-    "slug": "sharjah-s-shees-named-among-un-tourism-s-best-villages-of-2026",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:50:44.298Z",
-    "slug": "abu-dhabi-hosts-dune-part-three-premiere-marking-liwa-s-role-as-arrakis",
-    "queries": [
-      "Yas Mall",
-      "Liwa Desert",
-      "sand dunes"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [],
-    "previews_ok": 7,
-    "result": "chose wikimedia \"Tilal Liwa Desert Reclamation.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T02:50:41.657Z",
-    "slug": "uae-backed-cairo-heart-hospital-opens-first-phase-with-free-treatment",
-    "queries": [
-      "Cairo hospital",
-      "Cairo skyline",
-      "operating theatre"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose wikimedia \"Cairo skyline, Panoramic view, Egypt.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-16T02:49:24.250Z",
-    "slug": "uae-new-year-2027-fireworks-al-wathba-plans-70-minute-midnight-show",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:48:13.940Z",
-    "slug": "thousands-face-freezing-cold-after-gansu-earthquake-kills-at-least-62",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:48:09.230Z",
-    "slug": "nvidia-s-huang-reportedly-admitted-more-affairs-in-closed-hearing",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:45:53.785Z",
-    "slug": "dubai-nol-plus-members-to-get-national-bonds-savings-rewards",
-    "queries": [
-      "Dubai Metro",
-      "Dubai skyline",
-      "metro train"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:45:41.553Z",
-    "slug": "uae-non-oil-trade-nears-dh3-trillion-as-cepa-tally-passes-40",
-    "queries": [
-      "Jebel Ali Port",
-      "Dubai skyline",
-      "cargo containers"
-    ],
-    "found": {
-      "wikimedia": 9,
-      "openverse": 3
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Jebel Ali Port 2 Imresolt.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T02:43:35.420Z",
-    "slug": "israel-strikes-hezbollah-sites-in-bekaa-first-raid-under-eisenkot",
-    "queries": [
-      "Bekaa Valley",
-      "Lebanon",
-      "fighter jet"
-    ],
-    "found": {
-      "wikimedia": 5
-    },
-    "errors": [],
-    "previews_ok": 5,
-    "result": "Photo Editor chose none of 5: None of the photos shows Israeli aircraft, the Bekaa Valley or Hezbollah sites; the options are a 1943 crash scene, a map, an apparently artificial formation image and Polish and Bangladeshi MiG-29s, any of which would mislead readers about the forces involved."
-  },
-  {
-    "at": "2026-12-16T02:43:20.414Z",
-    "slug": "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T02:43:10.497Z",
-    "slug": "trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends",
     "queries": [],
     "found": {},
     "errors": [],

@@ -15,7 +15,7 @@
     "NP"
   ],
   "published_at": "2026-12-16T17:40:35.566Z",
-  "updated_at": "2026-12-17T13:52:42.236Z",
+  "updated_at": "2026-12-17T18:11:19.230Z",
   "updates": [
     {
       "at": "2026-12-16T21:26:27.901Z",
@@ -24,117 +24,121 @@
     {
       "at": "2026-12-17T13:52:42.236Z",
       "note": "Updated with new information."
+    },
+    {
+      "at": "2026-12-17T18:11:19.230Z",
+      "note": "Updated with the Security Council's unanimous renewal of UNDOF, condemnations from the UAE and Qatar, Syria's warning on regional stability, and Guterres's condemnation; removed the outdated line that no UAE statement had been reported."
     }
   ],
   "sources": [
     {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"
+    },
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/middle-east/syria-says-israeli-attacks-threaten-regional-stability-after-un-peacekeepers-killed-3016848"
+    },
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/uae/uae-condemns-israel-strike-un-facility-syria"
+    },
+    {
+      "name": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/saudi-arabia-qatar-uae-condemn-deadly-israeli-attack-on-undof-facility-in-southern-syria-/4162293"
+    },
+    {
+      "name": "TRT World",
+      "url": "https://www.trtworld.com/article/e00c7e661919"
+    },
+    {
+      "name": "Daily Sabah",
+      "url": "https://www.dailysabah.com/world/mid-east/calls-for-probe-criticism-follow-israeli-killing-of-un-troops-in-syria"
+    },
+    {
+      "name": "Express Tribune",
+      "url": "https://tribune.com.pk/story/2646037/saudi-arabia-qatar-uae-condemn-deadly-israeli-attack-on-undof-facility-in-southern-syria"
+    },
+    {
       "name": "Arab News",
       "url": "https://www.arabnews.com/middle-east/israeli-military-strike-kills-4-peacekeepers-at-un-facility-in-syria-3016715"
-    },
-    {
-      "name": "Al Jazeera (via Yahoo News)",
-      "url": "https://www.yahoo.com/news/world/articles/israeli-strike-kills-four-un-200852098.html"
-    },
-    {
-      "name": "The Times of Israel",
-      "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
-    },
-    {
-      "name": "Ynetnews",
-      "url": "https://www.ynetnews.com/article/hyej11xez7g"
-    },
-    {
-      "name": "JFeed",
-      "url": "https://www.jfeed.com/news-israel/idf-shell-kills-un-peacekeepers-syria"
-    },
-    {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
-    },
-    {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-3016715"
-    },
-    {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/16/israeli-military-says-artillery-shell-accidentally-hits-un-facility-in-southern-syria/"
     }
   ],
   "en": {
-    "headline": "Nepal demands probe as Saudi Arabia condemns strike on UN peacekeepers",
-    "dek": "The UN confirmed all four peacekeepers killed by Israeli fire in southern Syria were Nepalese, as Nepal and India called for an investigation and accountability.",
+    "headline": "UN renews Golan peacekeeping force as UAE condemns deadly Israeli strike",
+    "dek": "The Security Council extended UNDOF until mid-2027 after Israeli fire killed four Nepalese peacekeepers, drawing condemnation from the UAE, Saudi Arabia and Qatar.",
     "key_points": [
-      "Nepal's prime minister called for an impartial and immediate investigation into the Israeli strike that killed four Nepalese UN peacekeepers in Syria.",
-      "Saudi Arabia strongly condemned the Israeli artillery strike on the UNDOF facility and said UN missions and staff must be protected.",
-      "UN Secretary-General Guterres said Israel had admitted its fire hit the UN position and that the strike was unintended."
+      "The UN Security Council unanimously renewed the Golan peacekeeping force UNDOF for six months on Thursday, 17 December.",
+      "The UAE strongly condemned the Israeli strike that killed four peacekeepers, and Saudi Arabia and Qatar also issued condemnations.",
+      "Syria's foreign minister said Israeli attacks now pose a direct threat to regional stability and the UN's credibility."
     ],
     "what_happened": [
-      "Nepal on Thursday, 17 December, demanded accountability for the deaths of four of its peacekeepers serving with the UN Disengagement Observer Force (UNDOF) in southern Syria, Arab News reported. Prime Minister Balendra Shah wrote on Facebook that \"the United Nations and the concerned parties must take concrete steps to conduct an impartial and immediate investigation to uncover the facts, and to hold those accountable in accordance with international law.\" He called the attack \"unacceptable\" and said the safety of Nepalese forces was a \"top priority\" for his government.",
-      "Nepal's Ministry of Foreign Affairs described the strike as \"heinous\", saying: \"There must be no impunity for attacks against UN peacekeepers,\" according to Arab News. Foreign Minister Shisir Khanal called it a serious violation of international law and of the protection owed to UN peacekeepers, Arab News reported. Jean-Pierre Lacroix, the UN under-secretary-general for peace operations, confirmed that all four of the dead were from Nepal, according to Arab News.",
-      "Saudi Arabia's Ministry of Foreign Affairs \"strongly condemned\" the Israeli artillery strike on the UNDOF facility in the area of separation, calling it the latest in a series of Israeli incursions and violations in Syria, Arab News reported. The Kingdom said it categorically rejects violations that undermine Syria's sovereignty and territorial integrity, as well as any targeting of UN peacekeepers, and said UN missions, facilities and staff must be protected under international law and international humanitarian law. India's Ministry of External Affairs strongly condemned the attack without naming Israel and called for a thorough investigation, The Wire reported, while the EU welcomed Israel's decision to investigate, according to Arab News.",
-      "UN Secretary-General Guterres said Israel had admitted its fire hit the position and that the strike was unintended, Arab News reported. UNDOF told JNS that four wounded peacekeepers were being treated in Israeli hospitals and seven at its Camp Faouar medical facility, though UN News reported 10 wounded and Nepali Times 12. JNS, citing Israel's Kan News, said an initial Northern Command probe found the shell was fired from the Arar battery inside Israel during a drill; neither the military nor the government has confirmed this on the record."
+      "The UN Security Council voted unanimously on Thursday, 17 December, to renew the UN Disengagement Observer Force (UNDOF) in the Golan Heights, The National reported. The resolution, sponsored by the US and Russia, extends the mission by six months beyond its scheduled end at the close of 2026, and TRT World reported a new expiry date of 30 June 2027.",
+      "The vote followed an Israeli artillery strike on a UNDOF facility near Mount Hermon, according to UN peacekeeping chief Jean-Pierre Lacroix as cited by Anadolu Agency. UNDOF said in a statement on Thursday that four personnel were killed and 11 wounded, AFP reported via Arab News. Four of the wounded are in hospitals in Israel and seven at its Camp Faouar headquarters in southern Syria. The National put the number of wounded at about a dozen.",
+      "The UAE \"strongly condemned\" the attack and restated its categorical rejection of any violation of Syria's sovereignty or threat to its security and stability, according to Khaleej Times and Daily Sabah. Khaleej Times reported that the UAE ministry statement called Israel's continued attacks on Syria a flagrant breach of the 1974 Disengagement Agreement. The statement also offered condolences to the victims' families, Nepal and the UN and wished the injured a speedy recovery. Anadolu Agency reported that Saudi Arabia and Qatar also condemned the strike on Thursday, and the Express Tribune reported that Qatar's Foreign Ministry called for \"urgent international action to hold Israel accountable for the violations\".",
+      "At the council, US alternate representative Jennifer Locetta said the incident \"only underscores the importance of the mission\". Israeli ambassador Danny Danon said Israel \"deeply regrets\" it and would share updates with the UN and Nepal's government, The National reported. Israel's military said on Wednesday the shell \"deviated from its intended target\", and Prime Minister Gadi Eisenkot ordered an investigation, according to AFP. UN Secretary-General Antonio Guterres \"strongly condemns\" the killings, his spokesman Stephane Dujarric said, adding that the circumstances had not yet been fully established."
     ],
     "why_it_matters": [
-      "Nepal is the largest contributor among the 13 countries that send troops to UNDOF, and the fifth-largest contributor to UN peacekeeping overall, with more than 5,700 personnel in over a dozen countries, according to Arab News, which noted that UN service pays much more than service at home. The deaths have prompted questions in Nepal: Sandip Pandey of Gandaki Province told Arab News the government \"should ensure peacekeepers' safety before committing to these missions.\" Saudi Arabia's is the only Gulf government reaction in the sources available so far; no statements from the UAE or other GCC states have been reported.",
-      "The strike came as Israel and Syria negotiate a long-term security agreement, and less than a week after Gadi Eisenkot took over from Benjamin Netanyahu as Israeli prime minister, Arab News reported. Syrian Foreign Minister Asaad Al-Shaibani called the strike a \"grave breach of international norms\" and repeated Damascus's call for Israel to pull back to the 1974 disengagement line, according to Arab News, which also reported Syria's accusation that Israeli troops stopped Syrian ambulances reaching the site; Israel said it flew the wounded to hospitals in Israel by helicopter. Israel's Foreign Ministry said Foreign Minister Yair Lapid spoke to his Nepalese counterpart on Wednesday evening to express \"deep sorrow\", JNS reported."
+      "Syrian Foreign Minister Asaad Al-Shaibani, speaking alongside Austria's foreign minister Beate Meinl-Reisinger, said the danger from Israeli attacks had moved beyond Syria's security to threaten peacekeeping, regional stability \"and the credibility of the UN itself\", AFP reported from Damascus. He said Syria had recorded more than 1,500 incursions and 772 airstrikes and bombardments since Bashar Assad was removed in December 2024. At the UN, Syrian envoy Ibrahim Olabi argued that Israel's expanded actions in southern Syria reflect policy rather than error, The National reported.",
+      "Daily Sabah described the strike as the deadliest incident for UNDOF in decades and reported that the mission has about 1,000 peacekeepers from 13 countries, with Nepal the largest contributor. According to AFP, Israeli troops entered the UN-patrolled buffer zone set up under the 1974 agreement after Assad's removal, and Israel has vowed to keep a \"security zone\" in southern Syria. AFP also notes that Israel seized much of the Golan in 1967 and later annexed the areas it controlled, a move most of the international community does not recognise. The UAE statement specifically cited the 1974 agreement, which it said Israel is obliged to uphold, according to Khaleej Times."
     ],
     "whats_next": [
-      "The UN Security Council was due to discuss the UNDOF mission on Thursday; it is not yet known whether the mandate was renewed or whether the strike was addressed. Watch for whether the UN opens its own inquiry as Nepal demands, when Israel's investigations report, the release of the peacekeepers' names and the repatriation of their bodies, and confirmation of an Israeli apology to Nepal, which UN News said had only \"reportedly\" been made."
+      "UNDOF now has a mandate until 30 June 2027, according to TRT World. Watch for whether the UN opens its own inquiry, as Nepal has requested, and for the timeline and findings of the investigations ordered by Eisenkot and the Israeli military. Also watch for the release of the four peacekeepers' names, the repatriation of their bodies, and whether Oman, Kuwait or Bahrain issue statements."
     ],
-    "meta_description": "Nepal demands an impartial probe after an Israeli strike killed four Nepalese UN peacekeepers in Syria, as Saudi Arabia and India condemn the attack.",
+    "meta_description": "UN Security Council unanimously renews Golan peacekeeping force UNDOF to June 2027 as UAE, Saudi Arabia and Qatar condemn Israeli strike killing four.",
     "keywords": [
-      "Nepal peacekeepers killed",
-      "UNDOF Syria strike",
-      "Saudi Arabia condemns Israel",
-      "Israeli strike UN peacekeepers",
-      "Golan UN peacekeepers",
-      "Nepal UN investigation",
-      "Balendra Shah"
+      "UAE condemns Israel strike",
+      "UNDOF renewal",
+      "Golan peacekeeping force",
+      "UN peacekeepers killed Syria",
+      "Nepal peacekeepers",
+      "UN Security Council Golan",
+      "Israel Syria strike"
     ]
   },
   "ar": {
-    "headline": "نيبال تطالب بالتحقيق والسعودية تدين قصف قوات حفظ السلام بسوريا",
-    "dek": "أكدت الأمم المتحدة أن جنود حفظ السلام الأربعة الذين قُتلوا بنيران إسرائيلية في جنوب سوريا جميعهم من نيبال، فيما طالبت نيبال والهند بالتحقيق والمحاسبة.",
+    "headline": "مجلس الأمن يمدد مهمة قوة الجولان والإمارات تدين ضربة إسرائيلية دامية",
+    "dek": "مدد مجلس الأمن الدولي ولاية قوة الأمم المتحدة لمراقبة فض الاشتباك حتى منتصف 2027 بعد مقتل 4 من حفظة السلام النيباليين بنيران إسرائيلية، وسط إدانات من الإمارات والسعودية وقطر.",
     "key_points": [
-      "طالب رئيس وزراء نيبال بتحقيق نزيه وفوري في القصف الإسرائيلي الذي أودى بحياة أربعة من جنود حفظ السلام النيباليين في سوريا.",
-      "أدانت المملكة العربية السعودية بشدة القصف المدفعي الإسرائيلي على منشأة القوة الأممية، مؤكدة وجوب حماية البعثات الأممية والعاملين فيها.",
-      "قال الأمين العام للأمم المتحدة غوتيريش إن إسرائيل أقرّت بأن نيرانها أصابت الموقع الأممي وإن القصف لم يكن مقصوداً."
+      "جدد مجلس الأمن الدولي بالإجماع يوم الخميس 17 ديسمبر ولاية قوة حفظ السلام في الجولان (أوندوف) لمدة 6 أشهر.",
+      "أدانت الإمارات بشدة الضربة الإسرائيلية التي أودت بحياة 4 من حفظة السلام، كما أصدرت السعودية وقطر بيانات إدانة.",
+      "قال وزير الخارجية السوري إن الاعتداءات الإسرائيلية باتت تشكل تهديداً مباشراً لاستقرار المنطقة ولمصداقية الأمم المتحدة."
     ],
     "what_happened": [
-      "طالبت نيبال يوم الخميس 17 ديسمبر بمحاسبة المسؤولين عن مقتل أربعة من جنودها العاملين ضمن قوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) في جنوب سوريا، بحسب ما أفادت صحيفة عرب نيوز. وكتب رئيس الوزراء بالندرا شاه على فيسبوك أن \"على الأمم المتحدة والأطراف المعنية اتخاذ خطوات ملموسة لإجراء تحقيق نزيه وفوري لكشف الحقائق، ومحاسبة المسؤولين وفقاً للقانون الدولي\"، واصفاً الهجوم بأنه \"غير مقبول\"، ومؤكداً أن سلامة القوات النيبالية \"أولوية قصوى\" لحكومته.",
-      "ووصفت وزارة الخارجية النيبالية القصف بأنه \"شنيع\"، قائلة: \"يجب ألا يكون هناك إفلات من العقاب على الهجمات ضد قوات حفظ السلام الأممية\"، وفق عرب نيوز. واعتبر وزير الخارجية شيشير خانال الهجوم انتهاكاً خطيراً للقانون الدولي وللحماية الواجبة لقوات حفظ السلام، بحسب المصدر ذاته. وأكد جان بيير لاكروا، وكيل الأمين العام للأمم المتحدة لعمليات السلام، أن القتلى الأربعة جميعهم من نيبال، وفق عرب نيوز.",
-      "وأعربت وزارة الخارجية السعودية عن \"إدانة المملكة بشدة\" للقصف المدفعي الإسرائيلي على منشأة أندوف في المنطقة العازلة، معتبرة إياه حلقة جديدة في سلسلة التوغلات والانتهاكات الإسرائيلية في سوريا، بحسب عرب نيوز. وأكدت المملكة رفضها القاطع للانتهاكات التي تمس سيادة سوريا ووحدة أراضيها، ولأي استهداف لقوات حفظ السلام، مشددة على وجوب حماية البعثات الأممية ومنشآتها وموظفيها بموجب القانون الدولي والقانون الإنساني الدولي. كما أدانت وزارة الشؤون الخارجية الهندية الهجوم بشدة دون أن تسمّي إسرائيل، ودعت إلى تحقيق شامل، وفق موقع ذا واير، في حين رحّب الاتحاد الأوروبي بقرار إسرائيل فتح تحقيق، بحسب عرب نيوز.",
-      "وقال الأمين العام للأمم المتحدة غوتيريش إن إسرائيل اعترفت بأن نيرانها أصابت الموقع وإن القصف كان غير مقصود، وفق عرب نيوز. وأفادت أندوف لموقع JNS بأن أربعة جرحى من جنود حفظ السلام يُعالجون في مستشفيات إسرائيلية وسبعة في المرفق الطبي بمعسكر الفوار، غير أن أخبار الأمم المتحدة تحدثت عن 10 جرحى وصحيفة نيبالي تايمز عن 12. ونقل JNS عن هيئة البث الإسرائيلية (كان) أن تحقيقاً أولياً للقيادة الشمالية خلص إلى أن القذيفة أُطلقت من بطارية عرعر داخل إسرائيل خلال تدريب، ولم يؤكد الجيش ولا الحكومة ذلك رسمياً."
+      "صوّت مجلس الأمن الدولي بالإجماع يوم الخميس 17 ديسمبر على تجديد ولاية قوة الأمم المتحدة لمراقبة فض الاشتباك (أوندوف) في مرتفعات الجولان، بحسب ما أفادت صحيفة ذا ناشونال. ويمدد القرار، الذي قدمته الولايات المتحدة وروسيا، عمل البعثة 6 أشهر بعد موعد انتهائها المقرر في نهاية 2026، فيما ذكرت قناة تي آر تي وورلد أن الموعد الجديد لانتهاء الولاية هو 30 يونيو 2027.",
+      "وجاء التصويت عقب قصف مدفعي إسرائيلي استهدف منشأة تابعة لأوندوف قرب جبل الشيخ، وفقاً لرئيس عمليات حفظ السلام في الأمم المتحدة جان بيير لاكروا، كما نقلت عنه وكالة الأناضول. وأفادت أوندوف في بيان يوم الخميس بمقتل 4 من أفرادها وإصابة 11 آخرين، بحسب وكالة فرانس برس عبر صحيفة عرب نيوز، يتلقى 4 منهم العلاج في مستشفيات بإسرائيل و7 في مقر القوة بمعسكر الفوار جنوبي سوريا. في المقابل، قدّرت ذا ناشونال عدد المصابين بنحو 12 شخصاً.",
+      "وأدانت دولة الإمارات \"بشدة\" الهجوم، مجددة رفضها القاطع لأي انتهاك لسيادة سوريا أو تهديد لأمنها واستقرارها، بحسب صحيفتي خليج تايمز وديلي صباح. وذكرت خليج تايمز أن بيان الوزارة وصف استمرار الاعتداءات الإسرائيلية على سوريا بأنه خرق صارخ لاتفاقية فض الاشتباك لعام 1974، وأعرب البيان عن التعازي لذوي الضحايا ولنيبال والأمم المتحدة، متمنياً الشفاء العاجل للمصابين. وأفادت الأناضول بأن السعودية وقطر أدانتا الضربة أيضاً يوم الخميس، فيما نقلت صحيفة إكسبريس تريبيون عن وزارة الخارجية القطرية دعوتها إلى \"تحرك دولي عاجل لمحاسبة إسرائيل على الانتهاكات\".",
+      "وفي جلسة المجلس، قالت الممثلة الأمريكية المناوبة جينيفر لوسيتا إن الحادثة \"لا تؤكد إلا أهمية البعثة\". وقال المندوب الإسرائيلي داني دانون إن إسرائيل \"تأسف بشدة\" لما حدث، وستطلع الأمم المتحدة وحكومة نيبال على المستجدات، بحسب ذا ناشونال. وكان الجيش الإسرائيلي قد ذكر يوم الأربعاء أن القذيفة \"انحرفت عن هدفها المقصود\"، وأمر رئيس الوزراء غادي آيزنكوت بفتح تحقيق، وفقاً لفرانس برس. وقال ستيفان دوجاريك، المتحدث باسم الأمين العام للأمم المتحدة أنطونيو غوتيريش، إن الأمين العام \"يدين بشدة\" عمليات القتل، مضيفاً أن ملابساتها لم تتضح بالكامل بعد."
     ],
     "why_it_matters": [
-      "تُعد نيبال أكبر المساهمين بين 13 دولة ترسل قوات إلى أندوف، وخامس أكبر مساهم في عمليات حفظ السلام الأممية عموماً، بأكثر من 5,700 فرد في أكثر من عشر دول، بحسب عرب نيوز التي أشارت إلى أن الخدمة الأممية تدرّ دخلاً يفوق كثيراً الخدمة داخل البلاد. وقد أثارت الوفيات تساؤلات في نيبال، إذ قال سانديب باندي من إقليم غانداكي لعرب نيوز إن على الحكومة \"ضمان سلامة جنود حفظ السلام قبل الالتزام بهذه المهام\". ويُعد الموقف السعودي الرد الخليجي الحكومي الوحيد في المصادر المتاحة حتى الآن، إذ لم تُسجَّل تصريحات من الإمارات أو دول مجلس التعاون الأخرى.",
-      "وجاء القصف في وقت تتفاوض فيه إسرائيل وسوريا على اتفاق أمني طويل الأمد، وبعد أقل من أسبوع على تولي غادي آيزنكوت رئاسة الوزراء الإسرائيلية خلفاً لبنيامين نتنياهو، وفق عرب نيوز. ووصف وزير الخارجية السوري أسعد الشيباني القصف بأنه \"خرق جسيم للأعراف الدولية\"، مجدداً مطالبة دمشق بانسحاب إسرائيل إلى خط فض الاشتباك لعام 1974، بحسب عرب نيوز التي نقلت أيضاً اتهام سوريا للقوات الإسرائيلية بمنع سيارات إسعاف سورية من الوصول إلى الموقع، فيما قالت إسرائيل إنها نقلت الجرحى بمروحية إلى مستشفيات داخلها. وذكرت وزارة الخارجية الإسرائيلية أن الوزير يائير لابيد تحدث مع نظيره النيبالي مساء الأربعاء معرباً عن \"حزن عميق\"، وفق JNS."
+      "قال وزير الخارجية السوري أسعد الشيباني، خلال مؤتمر مع وزيرة الخارجية النمساوية بياته ماينل-رايزنغر في دمشق، إن خطر الاعتداءات الإسرائيلية تجاوز أمن سوريا ليهدد عمليات حفظ السلام واستقرار المنطقة \"ومصداقية الأمم المتحدة نفسها\"، بحسب فرانس برس. وأوضح أن سوريا سجلت أكثر من 1,500 توغل و772 غارة جوية وعملية قصف منذ إزاحة بشار الأسد في ديسمبر 2024. وفي الأمم المتحدة، رأى المندوب السوري إبراهيم علبي أن توسع العمليات الإسرائيلية في جنوب سوريا يعكس سياسة ممنهجة لا خطأً، وفق ذا ناشونال.",
+      "ووصفت ديلي صباح الضربة بأنها الحادثة الأكثر دموية بالنسبة لأوندوف منذ عقود، مشيرة إلى أن البعثة تضم نحو 1,000 من حفظة السلام من 13 دولة، وتُعد نيبال أكبر المساهمين فيها. وبحسب فرانس برس، دخلت القوات الإسرائيلية المنطقة العازلة التي تراقبها الأمم المتحدة بموجب اتفاقية 1974 بعد إزاحة الأسد، وتعهدت إسرائيل بالإبقاء على \"منطقة أمنية\" في جنوب سوريا. وتشير الوكالة أيضاً إلى أن إسرائيل احتلت معظم الجولان عام 1967 ثم ضمت المناطق الخاضعة لسيطرتها، وهي خطوة لا يعترف بها معظم المجتمع الدولي. وقد استند البيان الإماراتي تحديداً إلى اتفاقية 1974، مؤكداً التزام إسرائيل بها، وفقاً لخليج تايمز."
     ],
     "whats_next": [
-      "كان من المقرر أن يناقش مجلس الأمن الدولي مهمة أندوف يوم الخميس، ولم يُعرف بعد ما إذا كان قد جُدّد تفويضها أو تناول القصف. ويُرتقب ما إذا كانت الأمم المتحدة ستفتح تحقيقها الخاص كما تطالب نيبال، وموعد صدور نتائج التحقيقات الإسرائيلية، والإعلان عن أسماء الجنود وإعادة جثامينهم، إضافة إلى تأكيد الاعتذار الإسرائيلي لنيبال، الذي قالت أخبار الأمم المتحدة إنه قُدّم \"بحسب التقارير\" فقط."
+      "باتت ولاية أوندوف ممتدة حتى 30 يونيو 2027، بحسب تي آر تي وورلد. ويُرتقب ما إذا كانت الأمم المتحدة ستفتح تحقيقاً خاصاً بها كما طلبت نيبال، إلى جانب الجدول الزمني ونتائج التحقيقات التي أمر بها آيزنكوت والجيش الإسرائيلي. كما يُنتظر الكشف عن أسماء حفظة السلام الأربعة وإعادة جثامينهم، ومعرفة ما إذا كانت سلطنة عُمان أو الكويت أو البحرين ستصدر بيانات بشأن الحادثة."
     ],
-    "meta_description": "نيبال تطالب بتحقيق نزيه بعد مقتل 4 من جنود حفظ السلام الأمميين النيباليين بقصف إسرائيلي في سوريا، والسعودية والهند تدينان الهجوم على قوة أندوف.",
+    "meta_description": "مجلس الأمن يجدد بالإجماع ولاية قوة أوندوف لحفظ السلام في الجولان حتى يونيو 2027، والإمارات والسعودية وقطر تدين ضربة إسرائيلية قتلت 4 من حفظة السلام.",
     "keywords": [
-      "مقتل جنود حفظ السلام نيبال",
-      "قصف إسرائيلي قوات أندوف",
-      "السعودية تدين قصف قوات حفظ السلام",
-      "قوات الأمم المتحدة جنوب سوريا",
-      "الجولان قوات حفظ السلام",
-      "نيبال تطالب بالتحقيق",
-      "بالندرا شاه"
+      "الإمارات تدين الضربة الإسرائيلية",
+      "تجديد ولاية أوندوف",
+      "قوة حفظ السلام في الجولان",
+      "مقتل جنود حفظ السلام في سوريا",
+      "جنود نيباليين",
+      "مجلس الأمن الجولان",
+      "قصف إسرائيلي على سوريا"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "The UN Security Council has unanimously renewed the Golan peacekeeping force UNDOF until June 2027, a day after an Israeli strike killed four Nepalese peacekeepers. The UAE, Saudi Arabia and Qatar condemned the attack. #UNDOF #UAE",
+    "telegram": "🇺🇳 UN Security Council unanimously renews Golan peacekeeping force UNDOF for six months.\nUAE, Saudi Arabia and Qatar condemn the Israeli strike that killed four Nepalese peacekeepers.\nSyria says Israeli attacks threaten regional stability.",
+    "facebook": "The UN Security Council has unanimously extended the Golan peacekeeping mission UNDOF for six months, following an Israeli strike that killed four Nepalese peacekeepers and wounded 11 others. The UAE strongly condemned the attack, joining Saudi Arabia and Qatar, while Israel says the shell hit the UN post by mistake and has opened an investigation.",
+    "instagram": "UN renews Golan peacekeepers after deadly strike.\nSecurity Council vote was unanimous, extending UNDOF to June 2027.\nFour Nepalese peacekeepers were killed and 11 wounded by Israeli fire.\nThe UAE, Saudi Arabia and Qatar condemned the attack.\nFull story: link in bio\n#UNDOF #UAE #Syria #Golan #UnitedNations",
+    "linkedin": "The UN Security Council unanimously renewed the UN Disengagement Observer Force in the Golan Heights for six months, in a resolution sponsored by both the US and Russia. The vote followed an Israeli artillery strike that killed four Nepalese peacekeepers, which the UAE, Saudi Arabia and Qatar have condemned as a breach of Syria's sovereignty. Syria's foreign minister warned the attacks threaten regional stability and the UN's credibility. Investigations ordered by Israel and calls for a UN-led probe will shape the mission's next phase.",
+    "whatsapp": "UN renews Golan peacekeeping force as UAE condemns Israeli strike that killed four peacekeepers.\nGulf states and Syria warn the attacks threaten Syria's sovereignty and regional stability."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Meta description and keywords were empty. Both are now added; the meta description is 149 characters.; Dek said 'Nepal, India and others call for an impartial investigation'. 'Impartial' is Nepal's word only: India called for a 'thorough' investigation, and the EU welcomed Israel's own investigation rather than calling for one. Reworded so it covers only Nepal and India.; What happened, paragraph 1 called the dead 'soldiers'. The fact sheet calls them peacekeepers. Changed.; What happened, paragraph 4: Guterres had no title on first mention in the body. Added 'UN Secretary-General'.; Key point 3 used the first name 'António'. It does not appear in the fact sheet, so it was removed under the sources-only rule.; Foreign Minister Shisir Khanal's comment was not attributed. Added 'according to Arab News'.; The Saudi statement was shortened to 'under international law'. The fact sheet says 'international law and international humanitarian law'. Fixed.; 'In Riyadh' presented Arab News's dateline as if it were a detail of the ministry's statement. Removed.; Why it matters said 'some people told Arab News' the government should ensure peacekeepers' safety. Only Sandip Pandey is quoted saying this. Now attributed to him by name.; 'Saudi Arabia's statement adds a leading Gulf voice to the international pressure on Israel over its military presence in Syria' is unsourced editorial judgement ('leading', 'international pressure'). Replaced with the fact-sheet point that no UAE or other GCC statements appear in the sources.; The Al-Shaibani quote and the Syrian ambulance claim had weak or missing attribution. Arab News attribution added.; Minor: 'Israel said it flew the wounded to its hospitals' was tightened to 'hospitals in Israel', matching the fact sheet."
+    "score": 8,
+    "notes": "Dek and paragraph 2 say the vote came 'a day after' the strike. The fact sheet does not give the date of the strike, only that Israel's military commented on Wednesday. Changed to 'after' and 'followed'.; Paragraph 2 credited the whole casualty account, including the four Nepalese dead, to Jean-Pierre Lacroix via Anadolu. The snippet only supports Lacroix saying the facility was near Mount Hermon. The deaths are now credited to the UNDOF statement reported by AFP.; Paragraph 3 had four sentences, above the 2–3 sentence limit. It has been condensed.; The UAE statement is attributed to 'the ministry', but which ministry is unconfirmed, and no WAM release was seen. The text now says 'a UAE ministry statement' via Khaleej Times rather than naming the Ministry of Foreign Affairs. Confirm the WAM wording before upgrading the attribution.; The UAE condolence line left out the snippet's wish for a speedy recovery of the injured. This is now included.; Qatar's line closely paraphrased a source phrase. It is now an attributed direct quote.; 'Joint condemnations' was inaccurate: the sources describe separate statements from the UAE, Saudi Arabia and Qatar.; 'Put Gulf states firmly behind calls to respect the 1974 agreement' is editorialising and not supported. Only the UAE statement cited the 1974 agreement, and Saudi Arabia's wording is unknown. Removed.; Factual error: the article said Israeli troops entered the buffer zone 'under' the 1974 agreement. AFP says the buffer zone was set up under that agreement and Israeli troops entered it after Assad's removal. Corrected.; 'Later annexed it' overstated AFP, which says Israel annexed 'the areas it controlled'. Corrected, and the background is now attributed to AFP.; The Daily Sabah attribution for the 1,000 peacekeepers from 13 countries was implicit. It is now explicit.; Why it matters relied mostly on reaction quotes. It is now tightened to the mission's scale, the buffer-zone background and the UAE's specific legal point, all sourced.; Several facts rest only on search-result snippets: the UAE, Qatar and Saudi reactions, the 30 June 2027 date, Mount Hermon and the 1,000 troops. They are attributed accordingly but should be verified against the full pages."
   },
   "breaking": false,
   "status": "published",

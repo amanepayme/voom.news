@@ -27,123 +27,127 @@
     "US"
   ],
   "published_at": "2026-12-17T06:41:17.856Z",
-  "updated_at": "2026-12-17T13:52:24.942Z",
+  "updated_at": "2026-12-17T18:06:12.163Z",
   "updates": [
     {
       "at": "2026-12-17T13:52:24.942Z",
       "note": "Speaker Mike Johnson has scheduled a House override vote for 9am on Thursday, and several Republicans including Senator Tom Cotton now back overturning the veto."
+    },
+    {
+      "at": "2026-12-17T18:06:12.163Z",
+      "note": "The House has now voted 415 to 5 to override the veto, Trump vowed to veto the bill again, and the Senate's Majority Leader said it would vote as soon as possible."
     }
   ],
   "sources": [
     {
-      "name": "Arab News (AFP)",
-      "url": "https://www.arabnews.com/world/us-house-to-vote-on-overriding-trumps-veto-of-epstein-files-transparency-bill-lawmakers-3016802"
-    },
-    {
-      "name": "The Guardian, First Thing",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures"
-    },
-    {
-      "name": "Senator Tom Cotton",
-      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-statement-on-trump-veto-of-epstein-files-transparency-act-ii/"
-    },
-    {
-      "name": "The Hill",
-      "url": "https://thehill.com/homenews/house/6286970-house-epstein-files-transparency-act-2-trump-veto-override-vote/"
-    },
-    {
-      "name": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/us/2026/12/17/us-congress-moves-to-override-trumps-veto-of-epstein-bill/"
     },
     {
       "name": "ABC News",
       "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
     },
     {
-      "name": "Axios",
-      "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+      "name": "ABC7 Los Angeles",
+      "url": "https://abc7.com/story/president-donald-trump-vetoes-2nd-epstein-files-transparency-act-shortly-before-was-set-become-law/20170860/"
     },
     {
-      "name": "MS NOW",
-      "url": "https://www.ms.now/news/trump-second-epstein-files-transparency-bill"
+      "name": "Time",
+      "url": "https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/"
+    },
+    {
+      "name": "The Hill",
+      "url": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/"
+    },
+    {
+      "name": "The Hill",
+      "url": "https://thehill.com/homenews/house/6288144-trump-epstein-bill-veto-override-5-republicans-opposed/"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    },
+    {
+      "name": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/article/trump-says-hell-veto-epstein-transparency-bill-again-and-again-as-it-returns-to-house-for-override-vote-140647847.html"
     }
   ],
   "en": {
-    "headline": "Speaker Johnson schedules House vote to override Trump's Epstein veto",
-    "dek": "The House was set to vote at 9am Washington time on Thursday 17 December, and an override needs two-thirds of those voting in both chambers to become law.",
+    "headline": "US House votes 415 to 5 to override Trump's Epstein files veto",
+    "dek": "The bill now goes to the Senate, which also needs a two-thirds majority, while Trump said he would veto it \"again and again\", which the Constitution does not allow.",
     "key_points": [
-      "House Speaker Mike Johnson scheduled a Thursday morning vote to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
-      "Several Republicans, including Senator Tom Cotton, said they back an override, joining Democrats who called for the veto to be overturned.",
-      "If the House succeeds, the Senate must also reach two-thirds, and MS NOW reported that finding time before Congress ends could be difficult."
+      "The US House voted 415 to 5 on Thursday to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
+      "All five votes against came from Republicans, according to The Hill and CBS News, while The Hill said Speaker Mike Johnson backed the override.",
+      "The Senate must also reach two-thirds, and Majority Leader John Thune said it would vote \"as soon as we can\"."
     ],
     "what_happened": [
-      "US House Speaker Mike Johnson, a Louisiana Republican, scheduled a vote for Thursday 17 December on overriding President Donald Trump's veto of the Epstein Files Transparency Act II, according to The Hill and Axios. Axios said Johnson announced the plan on Wednesday evening, and his office told ABC News the vote was expected on Thursday morning. MS NOW reported that the House agreed by unanimous consent, soon after the veto was announced, to hold the vote on Thursday.",
-      "Massie, an outgoing Kentucky Republican and Trump critic who led the push for the bill, according to UPI, wrote on X that Johnson had taken \"the best and honorable path\" by setting the override motion for 9am, AFP reported via Arab News. AFP put that time at 1400 GMT. UPI said Thursday is the House's last scheduled legislative day of the year, and the Guardian said Congress looks likely to override.",
-      "Reports differ on when the veto message reached the House. UPI said the House clerk read it at about 11:30pm, while HuffPost said it was read just before midnight; Axios said the 1,521-word written message was released publicly after midnight. Trump called the bill \"unconstitutional\", according to Axios, while MS NOW quoted the phrase \"patently unconstitutional\". The Washington Sun reported that, as read on the House floor, the message described the bill as an \"unconstitutional, anti-victim, and anti-witness disaster\".",
-      "Axios said Trump argued that allowing state and local officials to sue in federal court intrudes on executive authority, and CNBC said he cited the privacy of victims and witnesses. White House spokeswoman Lauren Bis said on Thursday the bill would \"weaken protections for victims\" and that Trump had \"done more for Epstein's victims than anyone before him\", NBC News reported. The Guardian's First Thing newsletter reported that Trump has said he was \"fully exonerated\" and \"never even a subject\" of the investigation."
+      "The US House of Representatives voted 415 to 5 on Thursday morning, 17 December, to override President Donald Trump's veto of the Epstein Files Transparency Act II, according to The National, ABC News and CBS News. The result comfortably cleared the two-thirds majority required, The Hill and CBS reported. Twelve members did not vote, according to Yahoo News.",
+      "The Hill, CBS News and C-SPAN named the five Republicans who voted no as Chuck Edwards of North Carolina, Clay Higgins of Louisiana, Tom McClintock of California, Andy Ogles of Tennessee and John Rutherford of Florida. Fox News reported a different figure of three Republican no votes, but the five named match the 415 to 5 total. The Hill said Edwards and Ogles had backed the bill when it first passed, and that two of the five are leaving Congress at the end of the year.",
+      "Speaker Mike Johnson, a Louisiana Republican, voted to override. The Hill described him as a close Trump ally who had called the bill a \"bad\" idea, and NBC News said he voted \"at the last minute\" once it was clear the override would pass. Republican Representative Nancy Mace said after the vote, \"You cannot veto an override,\" Yahoo News reported, while Democrat Ro Khanna of California, a co-author of the bill, called the result \"the end of the Trump era\", according to NBC News.",
+      "Early on Thursday, Trump posted on Truth Social that he would veto the bill \"again and again if it is resubmitted\", according to Yahoo News and The National, which both noted that the Constitution does not allow a second veto once both chambers override by two-thirds. Time reported that Trump issued his veto less than 20 minutes before the midnight deadline, saying the bill \"would not result in additional public transparency\" and would \"harm Epstein's victims and innocent witnesses\". The National said Trump also argued the bill was unconstitutional."
     ],
     "why_it_matters": [
-      "The vote will show how many lawmakers are prepared to break with Trump over the Epstein records. Senator Tom Cotton of Arkansas, the Republican chairman of the Senate Intelligence Committee, said he \"strongly disagree[d]\" with the veto and urged the House to override it \"immediately\" so the Senate could follow, according to his office. Republican Representatives Tim Burchett and Nancy Mace and Democrats Maxwell Frost and Jim McGovern also backed an override, according to AFP, NBC News and The Washington Sun. Senate Minority Leader Chuck Schumer called it \"one of the most pathetic presidential vetoes of all time\", MS NOW reported.",
-      "According to UPI, the House passed the bill 419 to 4 on 1 December, while HuffPost said it passed the day after the Senate. Reports differ on how the Senate passed it: Massie posted a 100 to 0 tally, while UPI and The Hill said it passed by unanimous consent. Axios noted that Congress last overrode a presidential veto on 1 January 2021."
+      "Veto overrides are rare. CBS News said Congress has overridden presidential vetoes just 112 times in US history, and the last successful override was of Trump's veto of a defence spending bill, voted on by the House in December 2020 and the Senate in January 2021, according to NBC News and The National. NBC said the House failed in two attempts to override Trump vetoes in January this year. The National described the override as an \"extraordinary sign\" of Trump's \"diminishing influence in Washington\".",
+      "According to ABC News, the bill would let state attorneys general and victims take the Justice Department to federal court to compel the release of more files on Jeffrey Epstein and Ghislaine Maxwell; Time said members of Congress could also sue. It follows a first Epstein act, passed last year, in November according to Time, that required the department to release almost all its Epstein documents within 30 days, after lawmakers accused it of withholding or over-redacting material, The National and Time reported. The House first passed the new bill 419 to 4 on 1 December, and the Senate also passed it unanimously, according to The National and The Hill."
     ],
     "whats_next": [
-      "The House vote was due at 9am in Washington on Thursday. Its result, including how many Republicans break with Trump, was not known at the time of writing. If the House overrides, the Senate must also reach two-thirds of those voting. The Hill said the Senate could take it up shortly afterwards, but MS NOW said finding time in the final weeks of the lame-duck session \"could prove difficult\". The 119th Congress ends in January, according to UPI."
+      "The override now moves to the Senate, which must also reach a two-thirds majority. Senate Majority Leader John Thune, a South Dakota Republican, said shortly before the House vote that the Senate would act \"as soon as we can\", and Yahoo News said it could take the bill up as early as Thursday. Minority Leader Chuck Schumer urged the Senate to move \"as urgently as possible\", ABC News reported. CBS News said time is limited before lawmakers leave Washington for the holiday recess, in what The Hill described as the final days of the 119th Congress. No date for the Senate vote had been confirmed at the time of writing."
     ],
-    "meta_description": "House Speaker Mike Johnson scheduled a vote to override Trump's veto of the Epstein files bill; an override needs two-thirds in each chamber.",
+    "meta_description": "The US House voted 415 to 5 to override Trump's veto of the Epstein Files Transparency Act II, sending the Epstein files bill to the Senate for a vote.",
     "keywords": [
       "Trump Epstein veto",
       "Epstein files override vote",
       "Epstein Files Transparency Act II",
-      "Mike Johnson Epstein vote",
-      "Massie Epstein bill",
+      "House veto override 415 to 5",
+      "Epstein files Senate vote",
       "US Congress veto override",
       "Epstein files news"
     ]
   },
   "ar": {
-    "headline": "جونسون يحدد موعد تصويت النواب لإسقاط فيتو ترامب على ملفات إبستين",
-    "dek": "كان مقرراً أن يصوّت مجلس النواب في التاسعة صباح الخميس 17 ديسمبر بتوقيت واشنطن، ويتطلب إسقاط الفيتو أغلبية ثلثي المصوّتين في المجلسين ليصبح القانون نافذاً.",
+    "headline": "مجلس النواب الأمريكي يُسقط فيتو ترامب على ملفات إبستين بـ415 صوتاً",
+    "dek": "ينتقل مشروع القانون إلى مجلس الشيوخ الذي يحتاج بدوره إلى أغلبية الثلثين، فيما قال ترامب إنه سيستخدم الفيتو \"مراراً وتكراراً\"، وهو ما لا يجيزه الدستور.",
     "key_points": [
-      "حدد رئيس مجلس النواب الأمريكي مايك جونسون صباح الخميس موعداً للتصويت على إسقاط فيتو الرئيس دونالد ترامب على قانون شفافية ملفات إبستين الثاني.",
-      "أعلن عدد من الجمهوريين، بينهم السيناتور توم كوتون، تأييدهم إسقاط الفيتو، لينضموا إلى ديمقراطيين طالبوا بإلغائه.",
-      "إذا نجح مجلس النواب فعلى مجلس الشيوخ بلوغ الثلثين أيضاً، وأفادت MS NOW بأن إيجاد وقت لذلك قبل انتهاء دورة الكونغرس قد يكون صعباً."
+      "صوّت مجلس النواب الأمريكي يوم الخميس بأغلبية 415 صوتاً مقابل 5 لإسقاط فيتو الرئيس دونالد ترامب على قانون شفافية ملفات إبستين الثاني.",
+      "جاءت الأصوات الخمسة المعارضة كلها من الجمهوريين، بحسب ذا هيل وسي بي إس نيوز، فيما أفادت ذا هيل بأن رئيس المجلس مايك جونسون أيّد إسقاط الفيتو.",
+      "يتعين على مجلس الشيوخ أيضاً بلوغ أغلبية الثلثين، وقال زعيم الأغلبية جون ثون إن المجلس سيصوّت \"في أقرب وقت ممكن\"."
     ],
     "what_happened": [
-      "حدد رئيس مجلس النواب الأمريكي مايك جونسون، الجمهوري عن ولاية لويزيانا، يوم الخميس 17 ديسمبر موعداً للتصويت على إسقاط الفيتو الذي استخدمه الرئيس دونالد ترامب ضد قانون شفافية ملفات إبستين الثاني، بحسب صحيفة ذا هيل وموقع أكسيوس. وذكر أكسيوس أن جونسون أعلن الخطة مساء الأربعاء، فيما أبلغ مكتبه شبكة ABC News بأن التصويت متوقع صباح الخميس. وأفادت MS NOW بأن المجلس وافق بالإجماع، بعد وقت قصير من الإعلان عن الفيتو، على إجراء التصويت يوم الخميس.",
-      "وكتب ماسي، النائب الجمهوري المنتهية ولايته عن كنتاكي والمنتقد لترامب والذي قاد مساعي إقرار القانون بحسب وكالة UPI، على منصة إكس أن جونسون اختار \"المسار الأفضل والمشرّف\" بتحديد التاسعة صباحاً موعداً لطرح مذكرة إسقاط الفيتو، وفق ما نقلته وكالة فرانس برس عبر صحيفة عرب نيوز. وحددت فرانس برس هذا الموعد عند الساعة 1400 بتوقيت غرينتش. وقالت UPI إن الخميس هو آخر يوم تشريعي مقرر للمجلس هذا العام، فيما رأت صحيفة الغارديان أن الكونغرس يبدو مرجحاً لإسقاط الفيتو.",
-      "وتباينت التقارير بشأن موعد وصول رسالة الفيتو إلى مجلس النواب؛ إذ ذكرت UPI أن كاتب المجلس تلاها نحو الساعة 11:30 مساءً، بينما قال موقع هافبوست إنها تُليت قبيل منتصف الليل، وأفاد أكسيوس بأن الرسالة المكتوبة المؤلفة من 1,521 كلمة نُشرت علناً بعد منتصف الليل. ووصف ترامب القانون بأنه \"غير دستوري\" بحسب أكسيوس، في حين نقلت MS NOW عبارة \"غير دستوري بشكل واضح\". وأفادت صحيفة واشنطن صن بأن الرسالة، كما تُليت في قاعة المجلس، وصفت القانون بأنه \"كارثة غير دستورية ومعادية للضحايا والشهود\".",
-      "وبحسب أكسيوس، احتج ترامب بأن السماح لمسؤولي الولايات والسلطات المحلية برفع دعاوى أمام المحاكم الفيدرالية يمثل تعدياً على صلاحيات السلطة التنفيذية، فيما ذكرت شبكة CNBC أنه استند إلى خصوصية الضحايا والشهود. وقالت المتحدثة باسم البيت الأبيض لورين بيس يوم الخميس إن القانون من شأنه \"إضعاف الحماية المقدمة للضحايا\"، وإن ترامب \"قدّم لضحايا إبستين أكثر مما قدّمه أي أحد قبله\"، بحسب NBC News. وأوردت نشرة First Thing التابعة للغارديان أن ترامب قال إنه \"بُرّئ تماماً\" و\"لم يكن حتى موضع تحقيق\"."
+      "صوّت مجلس النواب الأمريكي صباح الخميس 17 ديسمبر بأغلبية 415 صوتاً مقابل 5 لإسقاط الفيتو الذي استخدمه الرئيس دونالد ترامب ضد قانون شفافية ملفات إبستين الثاني، وفقاً لصحيفة ذا ناشونال وشبكتي إيه بي سي نيوز وسي بي إس نيوز. وتجاوزت النتيجة بفارق مريح أغلبية الثلثين المطلوبة، بحسب ذا هيل وسي بي إس، فيما لم يشارك 12 عضواً في التصويت، وفق ياهو نيوز.",
+      "وذكرت ذا هيل وسي بي إس نيوز وسي-سبان أن الجمهوريين الخمسة الذين صوّتوا بالرفض هم: تشاك إدواردز من نورث كارولاينا، وكلاي هيغينز من لويزيانا، وتوم ماكلينتوك من كاليفورنيا، وآندي أوغلز من تينيسي، وجون رذرفورد من فلوريدا. وأوردت فوكس نيوز رقماً مختلفاً يتحدث عن 3 أصوات جمهورية معارضة، غير أن الأسماء الخمسة تتطابق مع الحصيلة النهائية 415 مقابل 5. وأشارت ذا هيل إلى أن إدواردز وأوغلز كانا قد أيّدا مشروع القانون عند إقراره أول مرة، وأن اثنين من الخمسة سيغادران الكونغرس بنهاية العام.",
+      "وصوّت رئيس مجلس النواب مايك جونسون، الجمهوري عن ولاية لويزيانا، لصالح إسقاط الفيتو. ووصفته ذا هيل بأنه حليف مقرّب من ترامب سبق أن اعتبر مشروع القانون فكرة \"سيئة\"، فيما قالت إن بي سي نيوز إنه أدلى بصوته \"في اللحظة الأخيرة\" بعدما اتضح أن إسقاط الفيتو سيمرّ. وقالت النائبة الجمهورية نانسي ميس بعد التصويت: \"لا يمكنك استخدام الفيتو ضد إسقاط الفيتو\"، بحسب ياهو نيوز، بينما وصف الديمقراطي رو خانا من كاليفورنيا، أحد واضعي مشروع القانون، النتيجة بأنها \"نهاية حقبة ترامب\"، وفق إن بي سي نيوز.",
+      "وفي وقت مبكر من يوم الخميس، نشر ترامب على منصة تروث سوشيال أنه سيستخدم الفيتو ضد مشروع القانون \"مراراً وتكراراً إذا أُعيد تقديمه\"، بحسب ياهو نيوز وذا ناشونال، اللتين أشارتا إلى أن الدستور لا يتيح فيتو ثانياً بعد أن يُسقطه المجلسان بأغلبية الثلثين. وأفادت مجلة تايم بأن ترامب أصدر الفيتو قبل أقل من 20 دقيقة من انتهاء المهلة عند منتصف الليل، قائلاً إن القانون \"لن يحقق مزيداً من الشفافية للرأي العام\" وسوف \"يضرّ بضحايا إبستين والشهود الأبرياء\". وذكرت ذا ناشونال أن ترامب اعتبر كذلك أن القانون غير دستوري."
     ],
     "why_it_matters": [
-      "سيكشف التصويت عدد المشرعين المستعدين للخروج عن موقف ترامب في ما يتعلق بسجلات إبستين. فقد قال السيناتور توم كوتون عن ولاية أركنساس، الرئيس الجمهوري للجنة الاستخبارات في مجلس الشيوخ، إنه \"يعارض بشدة\" الفيتو، وحث مجلس النواب على إسقاطه \"فوراً\" ليتمكن مجلس الشيوخ من اللحاق به، بحسب مكتبه. كما أيد إسقاط الفيتو النائبان الجمهوريان تيم بورشيت ونانسي ميس والديمقراطيان ماكسويل فروست وجيم ماكغفرن، وفقاً لفرانس برس وNBC News وواشنطن صن. ووصف زعيم الأقلية في مجلس الشيوخ تشاك شومر الفيتو بأنه \"من أكثر أنواع الفيتو الرئاسي إثارة للشفقة على الإطلاق\"، بحسب MS NOW.",
-      "ووفق UPI، أقر مجلس النواب القانون بأغلبية 419 صوتاً مقابل 4 في 1 ديسمبر، بينما ذكر هافبوست أنه أُقر في اليوم التالي لإقراره في مجلس الشيوخ. وتباينت الروايات حول طريقة إقراره في مجلس الشيوخ؛ إذ نشر ماسي نتيجة 100 صوت مقابل لا شيء، في حين قالت UPI وذا هيل إنه أُقر بالإجماع. وأشار أكسيوس إلى أن آخر مرة أسقط فيها الكونغرس فيتو رئاسياً كانت في 1 يناير 2021."
+      "يُعدّ إسقاط الفيتو الرئاسي أمراً نادراً، إذ قالت سي بي إس نيوز إن الكونغرس لم يُسقط الفيتو الرئاسي سوى 112 مرة في تاريخ الولايات المتحدة. وكانت آخر مرة ناجحة، بحسب إن بي سي نيوز وذا ناشونال، ضد فيتو ترامب على قانون للإنفاق الدفاعي، إذ صوّت عليه مجلس النواب في ديسمبر 2020 ومجلس الشيوخ في يناير 2021. وذكرت إن بي سي أن مجلس النواب أخفق في محاولتين لإسقاط فيتو ترامب في يناير من هذا العام، فيما وصفت ذا ناشونال ما جرى بأنه \"مؤشر استثنائي\" على \"تراجع نفوذ\" ترامب في واشنطن.",
+      "ووفقاً لإيه بي سي نيوز، يتيح مشروع القانون للمدعين العامين في الولايات وللضحايا مقاضاة وزارة العدل أمام المحاكم الفيدرالية لإلزامها بالإفراج عن مزيد من الملفات المتعلقة بجيفري إبستين وغيسلين ماكسويل، فيما قالت تايم إن أعضاء الكونغرس يمكنهم أيضاً رفع دعاوى. ويأتي ذلك بعد قانون أول بشأن إبستين أُقرّ العام الماضي، في نوفمبر بحسب تايم، ألزم الوزارة بنشر جميع وثائقها تقريباً المتعلقة بإبستين خلال 30 يوماً، إثر اتهامات من المشرعين لها بحجب مواد أو المبالغة في تنقيحها، وفق ذا ناشونال وتايم. وكان مجلس النواب قد أقرّ مشروع القانون الجديد أول مرة بأغلبية 419 صوتاً مقابل 4 في 1 ديسمبر، كما أقرّه مجلس الشيوخ بالإجماع، بحسب ذا ناشونال وذا هيل."
     ],
     "whats_next": [
-      "كان مقرراً إجراء تصويت مجلس النواب في التاسعة صباح الخميس بتوقيت واشنطن، ولم تكن نتيجته، بما في ذلك عدد الجمهوريين الذين سيخرجون عن موقف ترامب، معروفة وقت كتابة هذا التقرير. وإذا أسقط مجلس النواب الفيتو، فيتعين على مجلس الشيوخ أيضاً بلوغ ثلثي المصوّتين. وقالت ذا هيل إن مجلس الشيوخ قد ينظر في الأمر بعد ذلك بوقت قصير، غير أن MS NOW أفادت بأن إيجاد وقت لذلك في الأسابيع الأخيرة من الدورة الانتقالية \"قد يكون صعباً\". وتنتهي ولاية الكونغرس الـ119 في يناير، بحسب UPI."
+      "ينتقل إسقاط الفيتو الآن إلى مجلس الشيوخ الذي يتعين عليه بدوره بلوغ أغلبية الثلثين. وقال زعيم الأغلبية في مجلس الشيوخ جون ثون، الجمهوري عن ولاية ساوث داكوتا، قبيل تصويت مجلس النواب إن المجلس سيتحرك \"في أقرب وقت ممكن\"، فيما ذكرت ياهو نيوز أنه قد ينظر في مشروع القانون اعتباراً من يوم الخميس. وحثّ زعيم الأقلية تشاك شومر المجلس على التحرك \"بأقصى درجات الإلحاح\"، بحسب إيه بي سي نيوز. وأشارت سي بي إس نيوز إلى ضيق الوقت قبل مغادرة المشرعين واشنطن لعطلة الأعياد، في ما وصفته ذا هيل بالأيام الأخيرة للكونغرس الـ119. ولم يُحدَّد موعد لتصويت مجلس الشيوخ حتى وقت كتابة هذا الخبر."
     ],
-    "meta_description": "حدد رئيس مجلس النواب الأمريكي مايك جونسون موعد التصويت على إسقاط فيتو ترامب على قانون ملفات إبستين، ويتطلب ذلك أغلبية الثلثين في المجلسين.",
+    "meta_description": "مجلس النواب الأمريكي يصوّت بأغلبية 415 مقابل 5 لإسقاط فيتو ترامب على قانون شفافية ملفات إبستين، ومشروع القانون ينتقل إلى مجلس الشيوخ للتصويت عليه.",
     "keywords": [
-      "فيتو ترامب ملفات إبستين",
       "ملفات إبستين",
+      "فيتو ترامب ملفات إبستين",
+      "إسقاط الفيتو مجلس النواب",
       "قانون شفافية ملفات إبستين",
-      "تصويت مجلس النواب الأمريكي إبستين",
-      "مايك جونسون إبستين",
-      "إسقاط الفيتو الكونغرس",
-      "أخبار إبستين اليوم"
+      "مجلس الشيوخ ملفات إبستين",
+      "ترامب إبستين",
+      "أخبار الكونغرس الأمريكي"
     ]
   },
   "social": {
-    "x": "Speaker Mike Johnson has scheduled a House vote to override Trump's veto of the Epstein files bill. An override needs two-thirds in both the House and Senate. #Epstein #USCongress",
-    "telegram": "🗳️ US House sets vote to override Trump's veto of the Epstein files bill.\nTwo-thirds needed in both chambers; Senator Tom Cotton backs an override.\nSenate timing is uncertain before Congress ends in January.",
-    "facebook": "US House Speaker Mike Johnson has scheduled a vote to override President Trump's veto of the Epstein Files Transparency Act II. Republicans including Senator Tom Cotton and Representative Nancy Mace say they support an override. The bill needs two-thirds of those voting in both chambers to become law.",
-    "instagram": "Congress moves to challenge Trump's Epstein files veto.\nThe House scheduled an override vote for Thursday morning.\nAn override needs two-thirds in both chambers.\nThe House first passed the bill 419 to 4.\nFull story: link in bio\n#Epstein #USCongress #Trump #WorldNews #VoomNews",
-    "linkedin": "House Speaker Mike Johnson has scheduled a vote to override President Trump's veto of the Epstein Files Transparency Act II. Trump argued the bill intrudes on executive authority by letting state and local officials sue in federal court. Several Republicans, including Senate Intelligence Committee chairman Tom Cotton, back an override, but Senate floor time before the 119th Congress ends is tight. Congress last overrode a presidential veto in January 2021.",
-    "whatsapp": "US House sets vote to override Trump's Epstein files veto.\nTwo-thirds of both chambers must agree for the bill to become law."
+    "x": "The US House has voted 415 to 5 to override Trump's veto of the Epstein Files Transparency Act II. Five Republicans voted no. The Senate now needs a two-thirds vote for the bill to become law. #Epstein #USCongress",
+    "telegram": "🗳️ US House votes 415 to 5 to override Trump's Epstein files veto\nAll five no votes were Republicans; Speaker Johnson voted yes\nThe Senate must now reach two-thirds for the bill to become law",
+    "facebook": "The US House of Representatives has voted 415 to 5 to override President Donald Trump's veto of the second Epstein files bill. The measure now goes to the Senate, where Majority Leader John Thune said a vote would come \"as soon as we can\".",
+    "instagram": "The US House has overridden Trump's Epstein files veto.\nThe vote was 415 to 5, with all five no votes from Republicans.\nSpeaker Mike Johnson voted for the override.\nThe Senate must now also reach a two-thirds majority.\nFull story: link in bio\n#Epstein #USCongress #Trump #WorldNews #VoomNews",
+    "linkedin": "The US House voted 415 to 5 to override President Trump's veto of the Epstein Files Transparency Act II, which would let state attorneys general and victims sue the Justice Department to force the release of more files. CBS News notes Congress has overridden presidential vetoes only 112 times in US history. The Senate must now reach two-thirds, with limited time before the holiday recess.",
+    "whatsapp": "US House votes 415 to 5 to override Trump's Epstein files veto. If the Senate follows with two-thirds, the bill becomes law without his signature."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Unsupported claim removed: 'Trump has denied wrongdoing in connection with the late convicted sex offender Jeffrey Epstein, NBC has reported.' Neither the denial attributed to NBC nor the 'convicted sex offender' description is in the fact sheet. It is replaced with the attributed Guardian First Thing quotes ('fully exonerated', 'never even a subject').; Unsupported claim removed: 'the bill would let victims, state prosecutors and members of Congress take the Justice Department to federal court if it fails to comply, NBC News, HuffPost and MS NOW have reported.' This is not in the fact sheet. The only related fact is Axios's account of Trump's objection to state and local officials suing in federal court, which is already used.; The first name 'Thomas' and the title 'Representative' for Massie are not in the fact sheet. He is now described as UPI does: an outgoing Kentucky Republican and Trump critic who led the push for the bill. The keyword is adjusted to match.; 'Trump vetoed the bill late on Wednesday 16 December' is an inference; no source dates the veto itself. The sentence now attributes only the reported timings of the message being read and released.; The partial quote 'anti-victim, and anti-witness disaster' began awkwardly mid-phrase. It is replaced with the full quoted phrase as reported by The Washington Sun.; 'The vote is a direct test of whether lawmakers will defy Trump' is unattributed framing. It is reworded neutrally around the unknown tally.; 'to hold the vote that day' was ambiguous and is changed to 'on Thursday', as reported by MS NOW.; The HuffPost version of the House passage date (the day after the Senate) was omitted from the vote-date conflict. It is now noted alongside UPI's 1 December date.; The meta description wrongly said the bill needs two-thirds support. It is the override that needs two-thirds in each chamber. The new meta description is 141 characters.; Still to confirm before publishing: most facts come from search extracts and summaries rather than fully read pages. Only the Arab News/AFP report was fully read."
+    "score": 9,
+    "notes": "What happened, paragraph 4: the claim that Trump called the bill unconstitutional comes from The National, not Time. The sentence merged it with Time's veto-message quotes. Attribution is now split by source.; What happened, paragraph 4: the statement that the Constitution does not allow a second veto had no attribution in the body. It is now attributed to Yahoo News and The National.; Why it matters, paragraph 2: the first Epstein act details had no attribution. These are the November date (from Time) and the 30-day release requirement and the lawmakers' accusations (from The National and Time). Attribution added.; Why it matters, paragraph 2: the wording on what the bill does closely tracked the source phrase 'sue the Justice Department in federal court to force release'. Rewritten to avoid near-verbatim copying.; Key point 2: the Johnson vote is sourced to The Hill only, while CBS supports the five Republican no votes. The combined attribution is acceptable but was tightened.; Minor: the meta description phrase 'Trump's Epstein veto on the files bill' was awkward. Reworded; length is still 140 to 155 characters."
   },
-  "breaking": false,
+  "breaking": true,
   "status": "published"
 }
