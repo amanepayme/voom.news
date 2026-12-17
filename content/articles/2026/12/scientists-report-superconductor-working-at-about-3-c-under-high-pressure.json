@@ -1,0 +1,131 @@
+{
+  "id": "4e89be1ef142",
+  "slug": "scientists-report-superconductor-working-at-about-3-c-under-high-pressure",
+  "image_queries": [
+    "diamond anvil cell",
+    "Max Planck Institute",
+    "superconductor magnet"
+  ],
+  "photo_tries": 2,
+  "story_key": "near-room-temperature-superconductor-discovery",
+  "category": "world",
+  "countries": [
+    "CN",
+    "DE"
+  ],
+  "published_at": "2026-12-17T00:52:44.978Z",
+  "updated_at": "2026-12-17T00:52:44.978Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Nature (news)",
+      "url": "https://www.nature.com/articles/d41586-026-04102-y"
+    },
+    {
+      "name": "Nature (Du et al.)",
+      "url": "https://www.nature.com/articles/s41586-026-11367-w"
+    },
+    {
+      "name": "Nature (Wu et al.)",
+      "url": "https://www.nature.com/articles/s41586-026-11437-z"
+    },
+    {
+      "name": "Science News",
+      "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+    },
+    {
+      "name": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/scientists-just-set-a-new-superconductivity-record/"
+    },
+    {
+      "name": "Max Planck Institute for Chemistry",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+    },
+    {
+      "name": "Phys.org",
+      "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+    },
+    {
+      "name": "arXiv (Song et al.)",
+      "url": "https://arxiv.org/pdf/2510.01273"
+    }
+  ],
+  "en": {
+    "headline": "Scientists report superconductor working at about –3°C under high pressure",
+    "dek": "Three laboratories, including teams in China and Germany, say in Nature papers published on 16 December that a lanthanum-scandium hydride beats the previous record, under immense pressure.",
+    "key_points": [
+      "Three teams report in Nature that a hydrogen, lanthanum and scandium compound superconducts at up to about 270 kelvin, roughly –3°C.",
+      "The effect has so far been seen only with samples squeezed between diamonds at more than two million atmospheres, ruling out practical use for now.",
+      "The result breaks the previous record held by a lanthanum-hydrogen compound, according to one of the papers and Nature."
+    ],
+    "what_happened": [
+      "Researchers at Jilin University in Changchun, China, have made a material from hydrogen, lanthanum and scandium that conducts electricity with zero resistance, according to a Nature news article. Nature said the temperature involved is seen by researchers as relatively close to room temperature, and that two further laboratories confirmed the finding before all three groups published in the journal on 16 December.",
+      "Science News reported that the material superconducts at up to about 270 kelvin, around –3°C, while compressed between two diamonds. Scientific American said this happens at more than two million atmospheres, about two-thirds of the pressure at the centre of the Earth. One paper, by Wu et al., reports an onset temperature above 270 K but a maximum zero-resistance temperature of about 236 K, at pressures from 187 GPa to 272 GPa, though its abstract also gives an upper figure of 276 GPa.",
+      "Scientific American said a third team, based in Mainz and Hamburg, Germany, repeated the result. According to a Max Planck Institute for Chemistry release, four of the German team's samples showed superconductivity at 258 to 267 K above 200 GPa, with zero resistance and a magnetic field suppressing the transition. The researchers used a focused ion beam micromanipulator to load tiny pieces of the starting material, LaSc₂, a method that an unnamed team member quoted in the release said \"gave us full control over the sample\".",
+      "Sources differ on the previous record, held by a lanthanum-hydrogen compound: Science News puts it at about 250 K (about –23°C), while Nature's news article cites 260 K, reported in 2019. Scientific American said that in 2024 a team led by Yanming Ma at Jilin University used computer simulations to predict that one arrangement of a lanthanum-scandium-hydrogen compound could superconduct above room temperature. Materials chemist Russell Hemley of the University of Illinois Chicago, who worked on that prediction, called the result \"a marvelous example of theory and experiment working together\", Science News quoted him as saying."
+    ],
+    "why_it_matters": [
+      "Superconductors carry electricity without losing energy as heat and are used in MRI machines and particle accelerators, but today they work only near absolute zero, according to Scientific American. Nature noted that commercial superconductors need complex cryogenic systems, which limits their wider use. The Max Planck release described the new result as close to 273 K, or 0°C.",
+      "The pressure required means the material has no practical use for now, and Phys.org reported that several crystal phases were present in the samples, with the superconducting one not yet identified. An earlier, non-peer-reviewed arXiv preprint from the Jilin team claimed an onset of 271 to 298 K, a higher figure that does not appear in the peer-reviewed results. The Max Planck release also said another study had earlier failed to achieve the superconducting state."
+    ],
+    "whats_next": [
+      "The main points to watch are whether researchers identify the exact chemical formula and crystal structure of the superconducting phase, and whether this lanthanum-scandium hydride, or related materials, can remain superconducting at lower pressures. That would be needed before any use in equipment such as MRI scanners."
+    ],
+    "meta_description": "Scientists report in Nature a lanthanum-scandium hydride superconductor that works at about –3°C under extreme pressure, a new superconductivity record.",
+    "keywords": [
+      "superconductor record",
+      "room temperature superconductor",
+      "lanthanum scandium hydride",
+      "Nature superconductivity study",
+      "superconductor near 0°C",
+      "Jilin University superconductor",
+      "high pressure hydride"
+    ]
+  },
+  "ar": {
+    "headline": "علماء يرصدون موصلاً فائقاً يعمل عند نحو 3 درجات تحت الصفر بضغط هائل",
+    "dek": "ثلاثة مختبرات، بينها فرق في الصين وألمانيا، تعلن في أبحاث نشرتها مجلة Nature في 16 ديسمبر أن هيدريد اللانثانوم والسكانديوم يتجاوز الرقم القياسي السابق تحت ضغط هائل.",
+    "key_points": [
+      "أفادت ثلاثة فرق في مجلة Nature بأن مركباً من الهيدروجين واللانثانوم والسكانديوم يصبح فائق التوصيل حتى نحو 270 كلفن، أي قرابة 3 درجات تحت الصفر.",
+      "لم تُرصد الظاهرة حتى الآن إلا في عينات مضغوطة بين ماستين بأكثر من مليوني ضغط جوي، ما يستبعد استخدامها عملياً في الوقت الراهن.",
+      "تحطم النتيجة الرقم القياسي السابق الذي سجله مركب من اللانثانوم والهيدروجين، وفقاً لأحد الأبحاث ولمجلة Nature."
+    ],
+    "what_happened": [
+      "تمكن باحثون في جامعة جيلين بمدينة تشانغتشون الصينية من صنع مادة من الهيدروجين واللانثانوم والسكانديوم توصل الكهرباء بمقاومة صفرية، بحسب مقال إخباري نشرته مجلة Nature. وذكرت المجلة أن الباحثين يرون درجة الحرارة المسجلة قريبة نسبياً من درجة حرارة الغرفة، مشيرة إلى أن مختبرين آخرين أكدا النتيجة قبل أن تنشر المجموعات الثلاث أبحاثها في المجلة في 16 ديسمبر.",
+      "وأفاد موقع Science News بأن المادة تبلغ حالة التوصيل الفائق حتى نحو 270 كلفن، أي قرابة 3 درجات مئوية تحت الصفر، أثناء ضغطها بين ماستين. وقالت مجلة Scientific American إن ذلك يحدث عند أكثر من مليوني ضغط جوي، أي نحو ثلثي الضغط في مركز الأرض. ويشير بحث أعده وو وزملاؤه إلى درجة بدء تتجاوز 270 كلفن، فيما تبلغ أعلى درجة حرارة للمقاومة الصفرية نحو 236 كلفن، عند ضغوط تتراوح بين 187 و272 غيغاباسكال، وإن كان ملخص البحث يذكر أيضاً حداً أعلى يبلغ 276 غيغاباسكال.",
+      "وذكرت Scientific American أن فريقاً ثالثاً مقره مدينتا ماينز وهامبورغ الألمانيتان كرر النتيجة. ووفقاً لبيان صادر عن معهد ماكس بلانك للكيمياء، أظهرت أربع من عينات الفريق الألماني توصيلاً فائقاً عند 258 إلى 267 كلفن فوق 200 غيغاباسكال، مع مقاومة صفرية وتثبيط المجال المغناطيسي للتحول. واستخدم الباحثون أداة تحكم دقيق بالحزمة الأيونية المركزة لتحميل قطع صغيرة جداً من مادة البداية LaSc₂، وهي طريقة قال عنها أحد أعضاء الفريق، الذي لم يُذكر اسمه في البيان، إنها \"منحتنا سيطرة كاملة على العينة\".",
+      "وتتباين المصادر بشأن الرقم القياسي السابق الذي سجله مركب من اللانثانوم والهيدروجين، إذ يحدده Science News بنحو 250 كلفن (قرابة 23 درجة تحت الصفر)، بينما يذكر مقال Nature الإخباري 260 كلفن سُجلت عام 2019. وقالت Scientific American إن فريقاً بقيادة يانمينغ ما من جامعة جيلين استخدم عام 2024 محاكاة حاسوبية للتنبؤ بأن أحد ترتيبات مركب اللانثانوم والسكانديوم والهيدروجين قد يصبح فائق التوصيل فوق درجة حرارة الغرفة. ونقل Science News عن عالم كيمياء المواد راسل هيملي من جامعة إلينوي في شيكاغو، الذي شارك في ذلك التنبؤ، وصفه النتيجة بأنها \"مثال رائع على تكامل النظرية والتجربة\"."
+    ],
+    "why_it_matters": [
+      "تنقل الموصلات الفائقة الكهرباء دون فقدان الطاقة على شكل حرارة، وتُستخدم في أجهزة التصوير بالرنين المغناطيسي ومسرّعات الجسيمات، لكنها لا تعمل حالياً إلا قرب الصفر المطلق، بحسب Scientific American. وأشارت Nature إلى أن الموصلات الفائقة التجارية تحتاج إلى أنظمة تبريد معقدة، ما يحد من انتشار استخدامها. ووصف بيان معهد ماكس بلانك النتيجة الجديدة بأنها قريبة من 273 كلفن، أي صفر درجة مئوية.",
+      "ويعني الضغط المطلوب أن المادة لا تصلح للاستخدام العملي حالياً، فيما أفاد موقع Phys.org بوجود عدة أطوار بلورية في العينات، دون أن يُحدد بعد الطور المسؤول عن التوصيل الفائق. وكانت مسودة بحثية سابقة لفريق جيلين على منصة arXiv، لم تخضع لتحكيم الأقران، قد زعمت درجة بدء تتراوح بين 271 و298 كلفن، وهو رقم أعلى لا يرد في النتائج المحكّمة. كما ذكر بيان ماكس بلانك أن دراسة أخرى أخفقت في وقت سابق في تحقيق حالة التوصيل الفائق."
+    ],
+    "whats_next": [
+      "تتركز الأنظار على ما إذا كان الباحثون سيتمكنون من تحديد الصيغة الكيميائية الدقيقة والبنية البلورية للطور فائق التوصيل، وما إذا كان هيدريد اللانثانوم والسكانديوم أو مواد مشابهة قادرة على الحفاظ على التوصيل الفائق عند ضغوط أقل، وهو شرط ضروري قبل أي استخدام في معدات مثل أجهزة التصوير بالرنين المغناطيسي."
+    ],
+    "meta_description": "علماء يعلنون في مجلة Nature رقماً قياسياً جديداً لموصل فائق من هيدريد اللانثانوم والسكانديوم يعمل عند نحو 3 درجات تحت الصفر تحت ضغط هائل.",
+    "keywords": [
+      "موصل فائق",
+      "رقم قياسي للتوصيل الفائق",
+      "الموصلات الفائقة في درجة حرارة الغرفة",
+      "هيدريد اللانثانوم والسكانديوم",
+      "دراسة مجلة Nature",
+      "جامعة جيلين الصينية",
+      "التوصيل الفائق تحت الضغط العالي"
+    ]
+  },
+  "social": {
+    "x": "Three labs in China and Germany report in Nature a lanthanum-scandium hydride that superconducts at about –3°C, a new record. The catch: it needs more than two million atmospheres of pressure. #Superconductor #Science",
+    "telegram": "🔬 New superconductivity record reported in Nature\nA lanthanum-scandium hydride works at about –3°C, confirmed by three labs\nIt still needs over two million atmospheres of pressure",
+    "facebook": "Scientists in China and Germany say a compound of hydrogen, lanthanum and scandium carries current with zero resistance at about –3°C, a new temperature record. The material only works under more than two million atmospheres, so practical use is still some way off.",
+    "instagram": "A superconductor that works near freezing point 🔬\nA lanthanum-scandium hydride superconducts at about –3°C.\nThree labs in China and Germany confirmed it in Nature.\nIt needs over two million atmospheres of pressure.\nFull story: link in bio\n#Superconductor #Science #Physics #Nature #Research",
+    "linkedin": "Three research groups in China and Germany have reported in Nature a lanthanum-scandium hydride that superconducts at up to about 270 kelvin, roughly –3°C, beating the previous record. Superconductors already underpin MRI machines and particle accelerators, but the need for cryogenic cooling limits wider commercial use. The new material requires more than two million atmospheres of pressure, so it has no immediate application. The result nonetheless shows theory-led materials design delivering measurable progress towards room-temperature superconductivity.",
+    "whatsapp": "Scientists report a superconductor working at about –3°C under extreme pressure. It moves research closer to room-temperature superconductors, though practical use is still far off."
+  },
+  "factcheck": {
+    "score": 8,
+    "notes": "Dek says the three laboratories are 'in China and Germany', but the fact sheet does not say which institution the Wu et al. team is from. Reworded to 'including teams in China and Germany'.; Key point 2 says the material 'only works' above two million atmospheres. The fact sheet says only that it has been shown at that pressure; whether it works at lower pressure is listed as unknown. Reworded to 'so far seen only'.; Wu et al. pressure range given as 187 to 272 GPa without noting that the abstract also gives 187 to 276 GPa (a flagged conflict). Both figures now included.; Sources say the Yanming Ma team in 2024 predicted that one atomic arrangement could superconduct above room temperature. The draft blended this with the separate Science News line about adding scandium. Now attributed accurately to Scientific American.; 'Told Science News' implies a direct interview that the fact sheet does not confirm. Changed to 'quoted by Science News'. Added Hemley's role in the prediction, which is in the fact sheet.; Why it matters, para 1: the unattributed interpretive sentence ('moves the field closer to the long-sought goal') is not in the sources and is evaluative. Replaced with attributed descriptions from Nature and the Max Planck release.; Earlier preprint claim needed clearer attribution: it is a non-peer-reviewed arXiv preprint with an onset of 271 to 298 K. Added the Max Planck release's note on an earlier failed replication.; What's next: 'Scientists will now try to pin down...' asserts plans that are not in the sources, and 'power grids' is not in the fact sheet. Rewritten as what to watch for.; Unattributed quote 'gave us full control over the sample': the speaker is unnamed in the extract, so the attribution is made explicit to the Max Planck release.; Light rewording to avoid echoing fact sheet phrasing in What happened, para 1.; Verification warning: the fact sheet was built from partial search extracts and no full source pages were opened. The Nature papers, the previous-record figure (250 K vs 260 K) and the Song et al. DOI should be checked against the full pages before publication."
+  },
+  "breaking": false,
+  "status": "published"
+}

@@ -1,5 +1,342 @@
 [
   {
+    "at": "2026-12-17T00:54:03.136Z",
+    "slug": "abu-dhabi-nye-70-minutes-of-fireworks-and-7-000-drones-at-al-wathba",
+    "queries": [
+      "Al Wathba",
+      "drone light show",
+      "Abu Dhabi skyline"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T00:53:56.543Z",
+    "slug": "outgoing-un-chief-guterres-blames-major-powers-for-starting-wars",
+    "queries": [
+      "UN Security Council",
+      "United Nations headquarters",
+      "press conference microphones"
+    ],
+    "found": {
+      "wikimedia": 8,
+      "openverse": 6
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"United Nations Security Council.jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-17T00:53:49.552Z",
+    "slug": "philippine-senate-to-rule-on-vice-president-sara-duterte-s-impeachment",
+    "queries": [
+      "Philippine Senate",
+      "Manila skyline",
+      "gavel"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Philippine Senate Session Hall.jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-17T00:53:41.702Z",
+    "slug": "dubai-reef-hits-15-000-modules-as-surveys-record-25-fish-species",
+    "queries": [
+      "artificial reef",
+      "Dubai coast",
+      "coral reef fish"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Artificial islands built on the Persian Gulf coast of Dubai, United Arab Emirates (iss073e0247372).jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-17T00:53:34.130Z",
+    "slug": "special-olympics-mena-games-open-in-al-ain-with-191-athletes",
+    "queries": [
+      "Special Olympics",
+      "Al Ain",
+      "athletics stadium"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Al-ain.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T00:53:28.866Z",
+    "slug": "scientists-report-superconductor-working-at-about-3-c-under-high-pressure",
+    "queries": [
+      "diamond anvil cell",
+      "Max Planck Institute",
+      "superconductor magnet"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [],
+    "previews_ok": 5,
+    "result": "Photo Editor chose none of 5: None of the photos shows a laboratory named in the story or a superconductor or high-pressure experiment; they are unrelated Max Planck buildings or signage, and a logo-only sign is not allowed."
+  },
+  {
+    "at": "2026-12-17T00:53:06.909Z",
+    "slug": "scientists-report-superconductor-working-at-about-3-c-under-high-pressure",
+    "queries": [
+      "Jilin University",
+      "Changchun",
+      "laboratory equipment"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T00:52:59.821Z",
+    "slug": "special-olympics-mena-games-open-in-al-ain-with-191-athletes",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T00:52:33.983Z",
+    "slug": "dubai-s-engagex-pay-says-it-raised-seven-figure-seed-round-from-fin-com",
+    "queries": [
+      "Meydan Dubai",
+      "Dubai skyline",
+      "currency exchange"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T00:50:46.216Z",
+    "slug": "pay10-announces-jaywan-prepaid-card-for-uae-wallet-and-wps-users",
+    "queries": [
+      "Central Bank UAE",
+      "Dubai skyline",
+      "payment card"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T00:50:39.819Z",
+    "slug": "adgm-bars-al-daar-al-mihania-from-operating-without-a-licence",
+    "queries": [
+      "Abu Dhabi Global Market",
+      "Abu Dhabi skyline",
+      "accounting documents"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T00:49:55.456Z",
+    "slug": "construction-begins-on-mohammed-bin-rashid-endowment-district-in-dubai",
+    "queries": [
+      "Dubai construction site",
+      "Dubai skyline",
+      "construction crane"
+    ],
+    "found": {
+      "openverse": 2,
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"View Construction Building Site Dubai\" (CC0)"
+  },
+  {
+    "at": "2026-12-17T00:48:36.477Z",
+    "slug": "dubai-property-prices-stable-for-fourth-month-valustrat-index-shows",
+    "queries": [
+      "Jumeirah Village Circle",
+      "Dubai skyline",
+      "apartment building",
+      "Jumeirah Village"
+    ],
+    "found": {
+      "wikimedia": 3
+    },
+    "errors": [],
+    "previews_ok": 3,
+    "result": "chose wikimedia \"Highway in Dubai Jumeiran Village - panoramio.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T00:48:16.766Z",
+    "slug": "dubai-reef-hits-15-000-modules-as-surveys-record-25-fish-species",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T00:47:46.656Z",
+    "slug": "global-village-to-host-avengers-doomsday-drone-show-on-thursday-at-9pm",
+    "queries": [
+      "Global Village Dubai",
+      "Dubai skyline",
+      "drone show"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [],
+    "previews_ok": 5,
+    "result": "chose wikimedia \"Global village Dubai6.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T00:46:07.780Z",
+    "slug": "toronto-synagogue-us-consulate-shootings-bear-iran-hallmarks-csis-says",
+    "queries": [
+      "US Consulate Toronto",
+      "Toronto skyline",
+      "police car"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"US Consulate in Toronto.JPG\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T00:46:02.485Z",
+    "slug": "un-security-council-could-vote-thursday-on-france-s-unifil-exit-plan",
+    "queries": [
+      "UN Security Council",
+      "southern Lebanon",
+      "UN peacekeepers",
+      "UN Security"
+    ],
+    "found": {
+      "wikimedia": 3
+    },
+    "errors": [],
+    "previews_ok": 3,
+    "result": "chose wikimedia \"United Nations Security Council.jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-17T00:45:53.051Z",
+    "slug": "iraq-s-pmf-orders-disbanded-kataib-hezbollah-brigades-to-move-to-camps",
+    "queries": [
+      "Popular Mobilisation Forces",
+      "Baghdad",
+      "military checkpoint"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Sunset in Baghdad, Iraq.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T00:43:50.493Z",
+    "slug": "philippine-senate-to-rule-on-vice-president-sara-duterte-s-impeachment",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T00:43:49.789Z",
+    "slug": "eu-invites-zelensky-to-brussels-summit-after-trump-s-g20-criticism",
+    "queries": [
+      "Elysee Palace",
+      "Brussels",
+      "missile launcher"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Secretary Pompeo Arrives to Meet with French Foreign Minister Le Drian in Paris (50610423656) (cropped).jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-17T00:43:23.730Z",
+    "slug": "outgoing-un-chief-guterres-blames-major-powers-for-starting-wars",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T00:41:20.932Z",
+    "slug": "uae-and-us-broker-second-russia-ukraine-swap-502-prisoners-freed-each",
+    "queries": [
+      "Belarus Ukraine border",
+      "Abu Dhabi skyline",
+      "barbed wire"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T00:40:59.438Z",
+    "slug": "gargash-renews-call-for-gulf-unity-to-rebuild-regional-security",
+    "queries": [
+      "GCC headquarters",
+      "Abu Dhabi skyline",
+      "Gulf flags"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T00:40:50.455Z",
+    "slug": "abu-dhabi-nye-70-minutes-of-fireworks-and-7-000-drones-at-al-wathba",
+    "queries": [
+      "Sheikh Zayed Festival",
+      "Abu Dhabi",
+      "fireworks",
+      "Sheikh Zayed"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-16T21:37:19.162Z",
     "slug": "debris-from-unknown-projectiles-causes-minor-damage-to-ships-off-fujairah",
     "queries": [
@@ -1730,364 +2067,5 @@
     "errors": [],
     "previews_ok": 0,
     "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T14:32:34.832Z",
-    "slug": "almost-one-in-three-online-frauds-in-uae-uses-ai-survey-finds",
-    "queries": [
-      "mobile banking app",
-      "Dubai skyline",
-      "smartphone security",
-      "mobile banking"
-    ],
-    "found": {
-      "openverse": 1,
-      "wikimedia": 5
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose openverse \"Free mobile phone image\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T14:30:48.734Z",
-    "slug": "russia-and-ukraine-begin-largest-prisoner-swap-of-the-war-in-belarus",
-    "queries": [
-      "Gomel Belarus",
-      "Belarus Ukraine border",
-      "border checkpoint",
-      "Belarus Ukraine"
-    ],
-    "found": {
-      "wikimedia": 3
-    },
-    "errors": [],
-    "previews_ok": 3,
-    "result": "chose wikimedia \"Centraĺny District, Gomel, Belarus - panoramio.jpg\" (CC BY 3.0)"
-  },
-  {
-    "at": "2026-12-15T14:30:17.983Z",
-    "slug": "dubai-approves-record-dh403-5bn-budget-for-2027-to-2029",
-    "queries": [
-      "Dubai Executive Council",
-      "Dubai skyline",
-      "government building",
-      "Dubai Executive"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T10:38:02.806Z",
-    "slug": "putin-tells-g20-russia-is-open-to-peace-as-european-leaders-blame-moscow",
-    "queries": [
-      "Kremlin Moscow",
-      "Red Square",
-      "video conference"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Red Square - Moscow 2024.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-15T10:37:06.341Z",
-    "slug": "trump-signs-india-trade-deal-he-values-at-500bn-tariffs-still-pending",
-    "queries": [
-      "White House",
-      "New Delhi",
-      "cargo containers"
-    ],
-    "found": {
-      "wikimedia": 10,
-      "openverse": 3
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Free cargo container ship image\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T10:36:26.302Z",
-    "slug": "uae-central-bank-lifts-rate-to-4-15-what-it-means-for-dubai-mortgages",
-    "queries": [
-      "UAE Central Bank",
-      "Dubai Marina apartments",
-      "house keys",
-      "UAE Central",
-      "Dubai Marina"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [],
-    "previews_ok": 7,
-    "result": "Photo Editor chose none of 7: The two photos tied to the UAE Central Bank show past governors or officials in unrelated meetings years ago, which would mislead readers, and the others are maps, diagrams or unrelated scenes with no link to interest rates or Dubai mortgages."
-  },
-  {
-    "at": "2026-12-15T10:35:41.389Z",
-    "slug": "pave-bank-gets-in-principle-approval-for-abu-dhabi-branch-in-adgm",
-    "queries": [
-      "Al Maryah Island",
-      "Abu Dhabi",
-      "bank building"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Al Mariah Island- Abudhabi.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T10:33:26.537Z",
-    "slug": "abu-dhabi-begins-home-visits-to-about-2-000-families-for-childhood-index",
-    "queries": [
-      "UAE University",
-      "Abu Dhabi skyline",
-      "children playing"
-    ],
-    "found": {
-      "wikimedia": 17
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T10:32:15.164Z",
-    "slug": "pave-bank-gets-in-principle-approval-for-abu-dhabi-branch-in-adgm",
-    "queries": [
-      "Abu Dhabi Global Market",
-      "Abu Dhabi skyline",
-      "bank office"
-    ],
-    "found": {
-      "wikimedia": 4
-    },
-    "errors": [],
-    "previews_ok": 4,
-    "result": "Photo Editor chose none of 4: The options are two maps, which the rules exclude, and two photos of a private individual at a North Pole marathon, none of which relate to Pave Bank, ADGM or Abu Dhabi."
-  },
-  {
-    "at": "2026-12-15T10:30:54.095Z",
-    "slug": "uae-central-bank-and-abu-dhabi-pension-fund-to-link-it-systems",
-    "queries": [
-      "UAE Central Bank",
-      "Abu Dhabi skyline",
-      "server room"
-    ],
-    "found": {
-      "wikimedia": 3,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 4,
-    "result": "chose openverse \"Free computer server room image\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T10:30:34.485Z",
-    "slug": "trump-says-turkey-will-get-f-35-jets-after-deal-to-give-up-russian-s-400s",
-    "queries": [
-      "F-35 fighter jet",
-      "Ankara",
-      "missile defence system"
-    ],
-    "found": {
-      "wikimedia": 7,
-      "openverse": 5
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Lockheed-Martin Lightning II ‘ZM137’ (35558725496).jpg\" (CC BY-SA 2.0)"
-  },
-  {
-    "at": "2026-12-15T10:30:11.754Z",
-    "slug": "uae-central-bank-lifts-rate-to-4-15-what-it-means-for-dubai-mortgages",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T10:28:46.027Z",
-    "slug": "dubai-s-top-court-upholds-joint-custody-in-muslim-family-dispute",
-    "queries": [
-      "Dubai Courts",
-      "Dubai skyline",
-      "gavel"
-    ],
-    "found": {
-      "wikimedia": 20
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-15T10:28:07.679Z",
-    "slug": "trump-signs-india-trade-deal-he-values-at-500bn-tariffs-still-pending",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T10:27:39.585Z",
-    "slug": "india-coal-mine-blast-kills-two-traps-more-than-50-in-west-bengal",
-    "queries": [
-      "Asansol",
-      "West Bengal",
-      "coal mine"
-    ],
-    "found": {
-      "wikimedia": 19
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Asansol Stadium located at Asansol 10.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-15T10:26:14.447Z",
-    "slug": "putin-tells-g20-russia-is-open-to-peace-as-european-leaders-blame-moscow",
-    "queries": [
-      "Trump National Doral",
-      "Miami skyline",
-      "world flags"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "Photo Editor chose none of 8: All the photos show Doral or Miami, and the story never names a G20 venue, so using any of them would suggest a location the sources do not confirm and would not illustrate Putin, the G20 or the war."
-  },
-  {
-    "at": "2026-12-15T10:24:53.305Z",
-    "slug": "ajman-public-transport-to-go-cashless-from-january-15-2027",
-    "queries": [
-      "Ajman bus",
-      "Ajman skyline",
-      "contactless payment"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [],
-    "previews_ok": 7,
-    "result": "chose wikimedia \"Betaalpas en logo contactloos betalen - 8966256167.jpg\" (CC BY-SA 2.0)"
-  },
-  {
-    "at": "2026-12-15T03:06:05.790Z",
-    "slug": "iran-says-five-tankers-hit-mines-in-hormuz-as-us-rejects-the-claim",
-    "queries": [
-      "Strait of Hormuz",
-      "Khasab Oman",
-      "oil tanker"
-    ],
-    "found": {
-      "wikimedia": 11
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"تابش آفتاب از بین ابرها - panoramio.jpg\" (CC BY 3.0)"
-  },
-  {
-    "at": "2026-12-15T03:05:59.783Z",
-    "slug": "dubai-police-service-paid-in-crypto-for-first-time-dubai-finance-says",
-    "queries": [
-      "Dubai Police car",
-      "Dubai Marina",
-      "bitcoin smartphone",
-      "Dubai Police"
-    ],
-    "found": {
-      "wikimedia": 1
-    },
-    "errors": [],
-    "previews_ok": 1,
-    "result": "chose wikimedia \"Bitcoin Cash wallets on mobile phones.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T03:05:48.768Z",
-    "slug": "uae-s-1-4tn-us-investment-plan-beat-first-year-targets-envoy-says",
-    "queries": [
-      "Miami skyline",
-      "Washington DC",
-      "UAE flag"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [],
-    "previews_ok": 7,
-    "result": "chose wikimedia \"Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg\" (Public domain)"
-  },
-  {
-    "at": "2026-12-15T03:05:41.341Z",
-    "slug": "anirudh-ravichander-to-play-abu-dhabi-s-etihad-arena-on-april-4",
-    "queries": [
-      "Etihad Arena",
-      "Yas Island Abu Dhabi",
-      "concert crowd"
-    ],
-    "found": {
-      "wikimedia": 5,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose openverse \"Music Concert Crowd\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T03:05:33.164Z",
-    "slug": "prypco-picks-abu-dhabi-s-adi-chain-for-uae-tokenised-property-push",
-    "queries": [
-      "Abu Dhabi Global Market",
-      "Abu Dhabi skyline",
-      "blockchain"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T03:05:10.762Z",
-    "slug": "morocco-names-zineb-bentahila-as-its-first-ambassador-to-israel",
-    "queries": [
-      "Royal Palace Rabat",
-      "Rabat Morocco",
-      "Moroccan flag"
-    ],
-    "found": {
-      "wikimedia": 4,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 5,
-    "result": "chose wikimedia \"Bab al Soufara, Remparts of Almohad, Rabat (باب السفراء، باب السفارة - الرباط).jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T03:04:46.932Z",
-    "slug": "guterres-leaves-un-with-a-heavy-heart-as-he-warns-of-impunity",
-    "queries": [
-      "United Nations headquarters",
-      "New York City",
-      "UN flag"
-    ],
-    "found": {
-      "wikimedia": 11,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg\" (CC BY 4.0)"
   }
 ]
