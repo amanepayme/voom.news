@@ -1,5 +1,214 @@
 [
   {
+    "at": "2026-12-17T14:04:27.196Z",
+    "slug": "uae-mortgage-and-loan-costs-could-rise-in-2027-as-fed-signals-more-hikes",
+    "queries": [
+      "Federal Reserve building",
+      "Dubai residential towers",
+      "UAE dirham banknotes",
+      "Federal Reserve",
+      "Dubai residential",
+      "UAE dirham"
+    ],
+    "found": {},
+    "errors": [
+      "Federal Reserve building: Openverse HTTP 429",
+      "Dubai residential towers: Openverse HTTP 429",
+      "UAE dirham banknotes: Openverse HTTP 429",
+      "Federal Reserve: Openverse HTTP 429",
+      "Dubai residential: Openverse HTTP 429",
+      "UAE dirham: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T14:02:45.658Z",
+    "slug": "shah-rukh-khan-in-dubai-where-to-see-him-on-december-19-and-20",
+    "queries": [
+      "The Dubai Mall",
+      "Dubai Hills Mall",
+      "cinema hall"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "The Dubai Mall: Openverse HTTP 429",
+      "Dubai Hills Mall: Openverse HTTP 429",
+      "cinema hall: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Hills Mall Arcade.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T14:02:37.520Z",
+    "slug": "etihad-rail-dresses-train-as-dune-sandworm-to-mark-liwa-station-opening",
+    "queries": [
+      "Liwa Oasis",
+      "Abu Dhabi desert",
+      "freight train"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Liwa oasis camels.jpg\" (CC BY-SA 1.0)"
+  },
+  {
+    "at": "2026-12-17T14:02:34.070Z",
+    "slug": "etihad-rail-dresses-train-as-dune-sandworm-to-mark-liwa-station-opening",
+    "queries": [
+      "Etihad Rail train",
+      "Liwa Desert",
+      "sand dunes",
+      "Etihad Rail"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T14:00:19.969Z",
+    "slug": "aldar-and-arada-to-build-100-bed-hospital-on-abu-dhabi-s-yas-island",
+    "queries": [
+      "Yas Island",
+      "Abu Dhabi skyline",
+      "hospital building"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Golf club, Yas island, Abu Dhabi city, UAE.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T13:59:23.175Z",
+    "slug": "shah-rukh-khan-in-dubai-where-to-see-him-on-december-19-and-20",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T13:57:35.551Z",
+    "slug": "fuze-finance-gets-uae-central-bank-nod-and-dfsa-in-principle-approval",
+    "queries": [
+      "DIFC",
+      "Abu Dhabi skyline",
+      "contactless payment"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T13:57:28.340Z",
+    "slug": "crypto-exchange-whitebit-gets-dubai-vara-licence-eyes-2027-launch",
+    "queries": [
+      "Dubai Future Foundation",
+      "Dubai skyline",
+      "cryptocurrency coins"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T13:56:46.763Z",
+    "slug": "mohre-fees-and-fines-how-instalments-work-via-eight-banks-and-tabby",
+    "queries": [
+      "First Abu Dhabi Bank",
+      "Abu Dhabi skyline",
+      "credit card"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T13:55:35.983Z",
+    "slug": "dubai-to-fly-medicines-and-lab-samples-by-drone-between-health-facilities",
+    "queries": [
+      "Al Jalila Hospital",
+      "Dubai skyline",
+      "medical drone"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T13:55:33.057Z",
+    "slug": "uae-mortgage-and-loan-costs-could-rise-in-2027-as-fed-signals-more-hikes",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T13:53:18.711Z",
+    "slug": "saudi-linked-tanker-sinks-off-djibouti-as-brent-climbs-for-second-day",
+    "queries": [
+      "Port of Djibouti",
+      "Strait of Hormuz",
+      "oil tanker"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Djibouti Port.JPG\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T13:49:49.558Z",
+    "slug": "dubai-to-scrap-20kph-speed-buffer-and-revise-limits-from-march-1-2027",
+    "queries": [
+      "Sheikh Zayed Road",
+      "Dubai skyline",
+      "speed camera"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T13:49:43.088Z",
+    "slug": "uae-sets-fines-of-up-to-dh1-million-for-fictitious-companies",
+    "queries": [
+      "MoHRE",
+      "Dubai skyline",
+      "office building"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Skyline mit Burj Khalifa (18241030269).jpg\" (CC BY 2.0)"
+  },
+  {
     "at": "2026-12-17T06:49:11.596Z",
     "slug": "uae-new-year-holiday-on-friday-1-january-giving-many-a-3-day-weekend",
     "queries": [
@@ -1871,198 +2080,6 @@
   {
     "at": "2026-12-16T02:43:10.497Z",
     "slug": "trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T20:07:30.434Z",
-    "slug": "saudi-arabia-expected-to-host-2030-g20-summit-sources-say",
-    "queries": [
-      "Kingdom Centre Riyadh",
-      "Riyadh skyline",
-      "Saudi flag"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T20:07:20.788Z",
-    "slug": "dubai-logs-dh5-8-billion-in-property-deals-in-a-day-led-by-land-gift",
-    "queries": [
-      "Al Wasl Dubai",
-      "Dubai skyline",
-      "residential towers"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai Skyline mit Burj Khalifa (18241030269).jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-15T20:07:11.484Z",
-    "slug": "blackrock-s-tokenised-buidl-fund-launches-on-abu-dhabi-built-adi-chain",
-    "queries": [
-      "BlackRock headquarters",
-      "Abu Dhabi skyline",
-      "blockchain"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T20:06:53.021Z",
-    "slug": "ras-al-khaimah-residents-can-now-apply-to-host-family-and-friends",
-    "queries": [
-      "Ras Al Khaimah",
-      "Jebel Jais",
-      "airport arrivals"
-    ],
-    "found": {
-      "wikimedia": 17
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Ras al-Khaimah December 2015 by Vincent Eisfeld.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T20:06:40.832Z",
-    "slug": "venezuela-s-rodriguez-pardons-about-1-200-people-rubio-welcomes-move",
-    "queries": [
-      "Venezuela National Assembly",
-      "Caracas",
-      "prison bars"
-    ],
-    "found": {
-      "wikimedia": 18,
-      "openverse": 2
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"PFLCaracas.jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-15T20:06:20.747Z",
-    "slug": "wrestlemania-43-confirmed-for-riyadh-on-10-and-11-april-2027",
-    "queries": [
-      "Riyadh Season",
-      "Riyadh skyline",
-      "wrestling ring"
-    ],
-    "found": {
-      "wikimedia": 15,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Riyadh North Skyline .jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T20:04:14.338Z",
-    "slug": "uae-weather-fair-skies-on-wednesday-lows-of-10-c-in-al-wathba",
-    "queries": [
-      "Al Wathba",
-      "Abu Dhabi skyline",
-      "desert morning"
-    ],
-    "found": {
-      "wikimedia": 15,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Fossil Dunes - Abu Dhabi.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T20:04:10.348Z",
-    "slug": "mashreq-offers-bitcoin-trading-in-app-signs-hashkey-mena-crypto-mou",
-    "queries": [
-      "Mashreq bank",
-      "Dubai skyline",
-      "bitcoin coin"
-    ],
-    "found": {
-      "wikimedia": 15,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Dark Bitcoin Coins\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T20:02:36.037Z",
-    "slug": "ras-al-khaimah-residents-can-now-apply-to-host-family-and-friends",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T20:02:30.344Z",
-    "slug": "blackrock-s-tokenised-buidl-fund-launches-on-abu-dhabi-built-adi-chain",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T20:00:24.060Z",
-    "slug": "dubai-logs-dh5-8-billion-in-property-deals-in-a-day-led-by-land-gift",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T20:00:06.140Z",
-    "slug": "modon-says-equinox-residences-abu-dhabi-sold-out-in-hours-for-dh1bn",
-    "queries": [
-      "Abu Dhabi Global Market",
-      "Abu Dhabi skyline",
-      "residential tower"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Sukhii Ubuntu (Hyderabad) - High-rise residential towers with rooftop sky bridges.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T19:57:02.806Z",
-    "slug": "sheikh-mansour-launches-plan-to-restore-150-sq-km-of-uae-fishing-grounds",
-    "queries": [
-      "UAE fishing dhow",
-      "Abu Dhabi coastline",
-      "fishing boat",
-      "UAE fishing",
-      "Abu Dhabi"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Fishing boats in Umm suqeim port.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-15T19:57:01.807Z",
-    "slug": "saudi-arabia-expected-to-host-2030-g20-summit-sources-say",
     "queries": [],
     "found": {},
     "errors": [],

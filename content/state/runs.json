@@ -1,5 +1,31 @@
 [
   {
+    "started_at": "2026-12-17T13:46:08.577Z",
+    "edition": "update",
+    "wire_items": 488,
+    "published": [
+      "uae-sets-fines-of-up-to-dh1-million-for-fictitious-companies",
+      "dubai-to-scrap-20kph-speed-buffer-and-revise-limits-from-march-1-2027",
+      "uae-mortgage-and-loan-costs-could-rise-in-2027-as-fed-signals-more-hikes",
+      "dubai-to-fly-medicines-and-lab-samples-by-drone-between-health-facilities",
+      "mohre-fees-and-fines-how-instalments-work-via-eight-banks-and-tabby",
+      "crypto-exchange-whitebit-gets-dubai-vara-licence-eyes-2027-launch",
+      "fuze-finance-gets-uae-central-bank-nod-and-dfsa-in-principle-approval",
+      "shah-rukh-khan-in-dubai-where-to-see-him-on-december-19-and-20",
+      "aldar-and-arada-to-build-100-bed-hospital-on-abu-dhabi-s-yas-island",
+      "etihad-rail-dresses-train-as-dune-sandworm-to-mark-liwa-station-opening"
+    ],
+    "updated": [
+      "philippine-senate-to-rule-on-vice-president-sara-duterte-s-impeachment",
+      "trump-vetoes-second-epstein-files-bill-minutes-before-deadline",
+      "israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria",
+      "saudi-linked-tanker-sinks-off-djibouti-as-brent-climbs-for-second-day",
+      "iraq-s-pmf-orders-disbanded-kataib-hezbollah-brigades-to-move-to-camps"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-17T06:34:55.078Z",
     "edition": "update",
     "wire_items": 287,

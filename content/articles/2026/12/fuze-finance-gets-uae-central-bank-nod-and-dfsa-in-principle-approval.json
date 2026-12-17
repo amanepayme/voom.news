@@ -1,0 +1,128 @@
+{
+  "id": "101bea897ebb",
+  "slug": "fuze-finance-gets-uae-central-bank-nod-and-dfsa-in-principle-approval",
+  "image": {
+    "file": "/images/2026/12/fuze-finance-gets-uae-central-bank-nod-and-dfsa-in-principle-approval.jpg",
+    "thumb": "/images/2026/12/fuze-finance-gets-uae-central-bank-nod-and-dfsa-in-principle-approval-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Abu Dhabi skyline of high-rise towers across blue water under a clear sky, with small sailing boats",
+    "alt_ar": "أفق أبوظبي بأبراجه الشاهقة عبر مياه زرقاء تحت سماء صافية مع قوارب شراعية صغيرة",
+    "caption": "File photo: Abu Dhabi's skyline, seen in December 2014.",
+    "caption_ar": "صورة أرشيفية: أفق أبوظبي في ديسمبر 2014.",
+    "credit": "Wadiia / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "DIFC",
+    "Abu Dhabi skyline",
+    "contactless payment"
+  ],
+  "photo_tries": 1,
+  "story_key": "fuze-finance-cbuae-dfsa-payments-approvals",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-17T13:57:14.947Z",
+  "updated_at": "2026-12-17T13:57:14.947Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Fintech News UAE",
+      "url": "https://fintechnews.ae/35972/payments/fuze-finance-uae-licence-payments-cbuae-dfsa/"
+    },
+    {
+      "name": "WAM (Emirates News Agency)",
+      "url": "https://www.wam.ae/en/article/c3spuj0-fuze-finance-secures-regulatory-approvals-from"
+    },
+    {
+      "name": "Fintech News UAE (April 2025)",
+      "url": "https://fintechnews.ae/25822/abudhabi/fuze-uae-payment-services-license/"
+    },
+    {
+      "name": "Arabian Business",
+      "url": "https://www.arabianbusiness.com/industries/banking-finance/fuze-secures-retail-payment-and-card-schemes-license-from-uae-central-bank"
+    }
+  ],
+  "en": {
+    "headline": "Fuze Finance gets UAE central bank nod and DFSA in-principle approval",
+    "dek": "The digital assets and payments firm adds Category III retail payments approval and a DFSA in-principle nod to its Dubai VARA licence, and launches an AI compliance tool.",
+    "key_points": [
+      "The Central Bank of the UAE has approved Fuze Finance to provide Category III Retail Payment Services, according to WAM and Fintech News UAE.",
+      "The Dubai Financial Services Authority has given the firm in-principle approval for money services, which is not yet a final licence.",
+      "Fuze Finance also launched Athena, an AI-powered compliance engine for customer and transaction checks, according to Fintech News UAE."
+    ],
+    "what_happened": [
+      "Fuze Finance, which WAM describes as a digital assets and payments infrastructure provider, has received two regulatory approvals in the UAE, according to a WAM report datelined Abu Dhabi on 17 December 2026. The Central Bank of the UAE (CBUAE) has approved the firm to provide Category III Retail Payment Services. The Dubai Financial Services Authority (DFSA) has granted it in-principle approval, not yet a final licence, to provide money services.",
+      "The approvals add to the virtual asset service provider (VASP) licence Fuze Finance holds from Dubai's Virtual Assets Regulatory Authority (VARA), Fintech News UAE said. Outside the UAE, the firm holds licences and registrations in the US, Canada and Europe, according to the same report.",
+      "Fuze Finance runs an API platform offering payments, multi-currency accounts and money movement with built-in compliance tools, according to Fintech News UAE. The company says it serves more than 500 clients in over 65 markets across the Middle East, Africa and Asia. It also launched Athena, which handles on-chain and off-chain customer and transaction checks in one workspace and which the company says is designed to support 'Know-Your-Agent' checks and payments made by AI agents.",
+      "Mohammed Ali Yusuf, Co-Founder and CEO of Fuze Finance, said: \"Our new UAE approvals let us double down on payments and launch what comes next, from new products to AI-enabled payments.\" In April 2025 the company, then called Fuze, received a CBUAE Retail Payment Services and Card Schemes licence through its subsidiary Niobe Payment Services LLC SPC, according to Fintech News UAE, Arabian Business and TechAfrica News. The 2026 reports do not say how the new approval relates to that licence."
+    ],
+    "why_it_matters": [
+      "Coverage of the approvals focuses on business clients rather than individual consumers. According to Fintech News UAE, they allow banks, fintechs and businesses to access more financial services through a single integration, which the firm says includes moving money across traditional and digital systems. The reports do not mention any retail products, fees in dirhams or direct services for UAE residents.",
+      "WAM linked the news to the fast growth of the UAE's fintech sector and to efforts to make the country a global hub for fintech and the digital economy, including the CBUAE's Financial Infrastructure Transformation (FIT) Programme, which aims to modernise the UAE's financial and payments infrastructure. Faisal Al Hammadi, Managing Partner at Further Ventures, said the team was building infrastructure \"that financial institutions around the world can rely on\". The sources do not explain Further Ventures' link to Fuze."
+    ],
+    "whats_next": [
+      "The key step to watch is whether the DFSA's in-principle approval becomes a full licence. No timeline has been given. Readers should also watch for clarification on what the Category III approval allows and which Fuze entity holds it. Further details may come on take-up of Athena and on any AI-enabled payment products the company brings to clients."
+    ],
+    "meta_description": "Fuze Finance gets UAE Central Bank approval for Category III retail payments and DFSA in-principle approval, adding to its VARA licence in Dubai.",
+    "keywords": [
+      "Fuze Finance",
+      "Fuze Finance UAE licence",
+      "CBUAE retail payment services",
+      "DFSA in-principle approval",
+      "VARA licensed companies",
+      "UAE fintech news",
+      "digital asset payments UAE"
+    ]
+  },
+  "ar": {
+    "headline": "«فيوز فايننس» تحصل على موافقة المصرف المركزي وموافقة مبدئية من سلطة دبي",
+    "dek": "شركة الأصول الرقمية والمدفوعات تضيف موافقة على خدمات الدفع للتجزئة من الفئة الثالثة وموافقة مبدئية من سلطة دبي للخدمات المالية إلى ترخيصها من «فارا»، وتطلق أداة امتثال بالذكاء الاصطناعي.",
+    "key_points": [
+      "وافق مصرف الإمارات العربية المتحدة المركزي على تقديم «فيوز فايننس» خدمات الدفع للتجزئة من الفئة الثالثة، بحسب «وام» و«فينتك نيوز الإمارات».",
+      "منحت سلطة دبي للخدمات المالية الشركة موافقة مبدئية لتقديم خدمات تحويل الأموال، وهي ليست ترخيصاً نهائياً بعد.",
+      "أطلقت «فيوز فايننس» كذلك «أثينا»، وهي محرك امتثال مدعوم بالذكاء الاصطناعي لفحص العملاء والمعاملات، وفقاً لـ«فينتك نيوز الإمارات»."
+    ],
+    "what_happened": [
+      "حصلت شركة «فيوز فايننس»، التي وصفتها وكالة أنباء الإمارات «وام» بأنها مزوّد للبنية التحتية للأصول الرقمية والمدفوعات، على موافقتين تنظيميتين في دولة الإمارات، وذلك بحسب تقرير للوكالة صادر من أبوظبي بتاريخ 17 ديسمبر 2026. وقد وافق مصرف الإمارات العربية المتحدة المركزي على تقديم الشركة خدمات الدفع للتجزئة من الفئة الثالثة، فيما منحتها سلطة دبي للخدمات المالية موافقة مبدئية، لم ترقَ بعد إلى ترخيص نهائي، لتقديم خدمات تحويل الأموال.",
+      "وتُضاف هاتان الموافقتان إلى ترخيص مزوّد خدمات الأصول الافتراضية الذي تحمله الشركة من سلطة تنظيم الأصول الافتراضية في دبي «فارا»، بحسب «فينتك نيوز الإمارات». وأفاد التقرير ذاته بأن الشركة تحمل تراخيص وتسجيلات خارج الإمارات في الولايات المتحدة وكندا وأوروبا.",
+      "وتدير «فيوز فايننس» منصة قائمة على واجهات برمجة التطبيقات تتيح المدفوعات والحسابات متعددة العملات وتحويل الأموال مع أدوات امتثال مدمجة، وفقاً لـ«فينتك نيوز الإمارات». وتقول الشركة إنها تخدم أكثر من 500 عميل في أكثر من 65 سوقاً في الشرق الأوسط وأفريقيا وآسيا. كما أطلقت «أثينا» التي تجري فحوصات العملاء والمعاملات داخل سلسلة الكتل وخارجها ضمن مساحة عمل واحدة، وتقول الشركة إنها مصممة لدعم فحوصات «اعرف وكيلك» والمدفوعات التي تنفذها وكلاء الذكاء الاصطناعي.",
+      "وقال محمد علي يوسف، الشريك المؤسس والرئيس التنفيذي لـ«فيوز فايننس»: «تتيح لنا موافقاتنا الجديدة في الإمارات مضاعفة تركيزنا على المدفوعات وإطلاق ما هو قادم، من منتجات جديدة إلى المدفوعات المدعومة بالذكاء الاصطناعي». وكانت الشركة، التي كانت تُعرف حينها باسم «فيوز»، قد حصلت في أبريل 2025 على ترخيص من المصرف المركزي لخدمات الدفع للتجزئة وأنظمة البطاقات عبر شركتها التابعة «نيوبي لخدمات الدفع ذ.م.م – شركة الشخص الواحد»، بحسب «فينتك نيوز الإمارات» و«أرابيان بزنس» و«تك أفريكا نيوز». ولم توضح تقارير 2026 علاقة الموافقة الجديدة بذلك الترخيص."
+    ],
+    "why_it_matters": [
+      "تركز التغطية على عملاء الشركات لا على الأفراد، إذ تتيح الموافقات للبنوك وشركات التكنولوجيا المالية والمؤسسات الوصول إلى مزيد من الخدمات المالية عبر تكامل واحد، يشمل بحسب الشركة نقل الأموال بين الأنظمة التقليدية والرقمية، وفقاً لـ«فينتك نيوز الإمارات». ولم تتطرق التقارير إلى أي منتجات للأفراد أو رسوم بالدرهم أو خدمات مباشرة لسكان الدولة.",
+      "وربطت «وام» الخبر بالنمو المتسارع لقطاع التكنولوجيا المالية في الإمارات وبالجهود الرامية إلى ترسيخ مكانة الدولة مركزاً عالمياً للتكنولوجيا المالية والاقتصاد الرقمي، ومنها برنامج تحويل البنية التحتية المالية التابع للمصرف المركزي الذي يهدف إلى تحديث البنية التحتية المالية وأنظمة الدفع في الدولة. وقال فيصل الحمادي، الشريك الإداري في «فيرذر فنتشرز»، إن الفريق يبني بنية تحتية «يمكن للمؤسسات المالية حول العالم الاعتماد عليها». ولم توضح المصادر طبيعة علاقة «فيرذر فنتشرز» بالشركة."
+    ],
+    "whats_next": [
+      "تبقى الخطوة الأبرز المرتقبة تحويل الموافقة المبدئية من سلطة دبي للخدمات المالية إلى ترخيص كامل، من دون أن يُعلن أي جدول زمني لذلك. ويُترقب أيضاً توضيح ما تسمح به موافقة الفئة الثالثة والجهة التابعة لـ«فيوز» التي تحملها، إلى جانب تفاصيل محتملة عن مدى الإقبال على «أثينا» وأي منتجات دفع مدعومة بالذكاء الاصطناعي تطرحها الشركة لعملائها."
+    ],
+    "meta_description": "فيوز فايننس تحصل على موافقة مصرف الإمارات المركزي لخدمات الدفع للتجزئة من الفئة الثالثة وموافقة مبدئية من سلطة دبي للخدمات المالية إلى جانب ترخيص فارا.",
+    "keywords": [
+      "فيوز فايننس",
+      "ترخيص فيوز فايننس الإمارات",
+      "المصرف المركزي خدمات الدفع للتجزئة",
+      "سلطة دبي للخدمات المالية موافقة مبدئية",
+      "شركات مرخصة من فارا",
+      "التكنولوجيا المالية الإمارات",
+      "مدفوعات الأصول الرقمية الإمارات"
+    ]
+  },
+  "social": {
+    "x": "Fuze Finance has received UAE Central Bank approval for Category III retail payment services and DFSA in-principle approval for money services, adding to its VARA licence. #UAEfintech #Payments",
+    "telegram": "💳 Fuze Finance gets CBUAE approval for Category III retail payment services.\nThe DFSA has also granted in-principle approval for money services, not yet a final licence.\nThe firm launched Athena, an AI compliance engine.",
+    "facebook": "Digital assets and payments firm Fuze Finance has received approval from the Central Bank of the UAE for Category III retail payment services and an in-principle approval from the DFSA. The approvals add to its Dubai VARA licence and target banks, fintechs and businesses rather than consumers.",
+    "instagram": "Another UAE fintech expands its licences.\nCBUAE approves Fuze Finance for Category III retail payments.\nDFSA grants in-principle approval for money services.\nFirm launches Athena, an AI compliance engine.\nFull story: link in bio\n#UAEfintech #Fintech #Payments #DigitalAssets #Dubai",
+    "linkedin": "Fuze Finance, a digital assets and payments infrastructure provider, has received Central Bank of the UAE approval for Category III Retail Payment Services and in-principle approval from the DFSA to provide money services. The approvals sit alongside its VARA virtual asset service provider licence and, according to Fintech News UAE, let banks, fintechs and businesses access more services through one integration. The firm also launched Athena, an AI-powered compliance engine for on-chain and off-chain checks. The DFSA approval remains in-principle, with no timeline given for a final licence.",
+    "whatsapp": "Fuze Finance wins UAE Central Bank payments approval and DFSA in-principle nod.\nIt adds to the firm's VARA licence and targets banks and businesses with a single payments integration."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Why it matters: 'The approvals are aimed at business clients rather than individual consumers' is an editorial inference. The sources only show that coverage focuses on business clients. Reworded and attributed to the reports.; Why it matters: 'No retail products, fees in dirhams or direct services for UAE residents have been announced' asserts a negative the sources cannot confirm. Reworded to say the reports do not mention any.; Why it matters: 'adds another firm combining digital assets and payments under multiple local regulators' implies comparison with other firms that is not in the fact sheet. Removed.; What happened: 'The firm already received ... in April 2025' has the wrong tense and does not note that the firm was then called Fuze. Fixed, and cited all three background sources.; What happened paragraph 2 repeated the in-principle point already made in paragraph 1. Tightened.; Key point 3 lacked attribution for the Athena launch. Added 'according to Fintech News UAE'.; What's next: Athena has already launched, so 'how quickly Athena ... reach clients' was rephrased to focus on take-up and further products.; Editorial note (not a copy issue): the WAM text was only partly read. The desk should check the full WAM article before publishing, especially for any regulator statement or timeline."
+  },
+  "breaking": false,
+  "status": "published"
+}
