@@ -1,0 +1,146 @@
+{
+  "id": "211f70d41704",
+  "slug": "four-us-states-sue-nine-ai-firms-over-ultrahazardous-ai-development",
+  "image": {
+    "file": "/images/2026/12/four-us-states-sue-nine-ai-firms-over-ultrahazardous-ai-development.jpg",
+    "thumb": "/images/2026/12/four-us-states-sue-nine-ai-firms-over-ultrahazardous-ai-development-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "High-rise office buildings and a stone bridge over the river in downtown Providence, Rhode Island, under a blue sky",
+    "alt_ar": "مبانٍ مكتبية شاهقة وجسر حجري فوق النهر في وسط مدينة بروفيدنس بولاية رود آيلاند تحت سماء زرقاء",
+    "caption": "File photo: Downtown Providence, Rhode Island, in 2008.",
+    "caption_ar": "صورة أرشيفية: وسط مدينة بروفيدنس بولاية رود آيلاند عام 2008.",
+    "credit": "Kenneth C. Zirkel / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Providence_Rhode_Island_2008.jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "OpenAI headquarters",
+    "Rhode Island",
+    "data center"
+  ],
+  "photo_tries": 1,
+  "story_key": "us-states-sue-openai-anthropic-google-ai-safety",
+  "category": "world",
+  "countries": [
+    "US",
+    "CN"
+  ],
+  "published_at": "2026-12-17T06:43:22.856Z",
+  "updated_at": "2026-12-17T06:43:22.856Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+    },
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    },
+    {
+      "name": "Scripps News",
+      "url": "https://www.scrippsnews.com/science-and-tech/artificial-intelligence/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models"
+    },
+    {
+      "name": "Dallas News",
+      "url": "https://www.dallasnews.com/business/article/4-states-sue-ai-companies-require-safety-measures-22583662.php"
+    },
+    {
+      "name": "CBS12",
+      "url": "https://cbs12.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+    },
+    {
+      "name": "Yahoo Tech",
+      "url": "https://tech.yahoo.com/ai/breaking-news/article/states-sue-openai-anthropic-and-other-ai-companies-over-abnormally-dangerous-activity-142741361.html"
+    },
+    {
+      "name": "iClarified",
+      "url": "https://www.iclarified.com/104538/four-states-sue-openai-anthropic-and-others-over-high-risk-ai"
+    },
+    {
+      "name": "Open Magazine",
+      "url": "https://openthemagazine.com/technology/is-ai-becoming-too-dangerous-to-build-why-four-us-states-are-suing-openai-google-and-seven-others"
+    }
+  ],
+  "en": {
+    "headline": "Four US states sue nine AI firms over 'ultrahazardous' AI development",
+    "dek": "Rhode Island, New Mexico, Kentucky and New Hampshire want independent monitors to clear high-risk models before OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese firms release them.",
+    "key_points": [
+      "Four US states have sued five American and four Chinese AI developers in federal court in Rhode Island over the safety of advanced models.",
+      "The states argue that building the most advanced AI is an 'ultrahazardous activity' and want independent monitors to approve high-risk models first.",
+      "The complaint says the suit is 'not anti-AI' and seeks no financial penalties, while Anthropic and OpenAI defended their safety records."
+    ],
+    "what_happened": [
+      "Rhode Island, New Mexico, Kentucky and New Hampshire filed a lawsuit on Wednesday, 16 December, in federal district court in Rhode Island against nine leading AI developers, according to Scripps News, Yahoo and iClarified. CBS12 reported that two of the states' attorneys general are Republicans and two are Democrats.",
+      "According to CNBC and Scripps News, the defendants are five US companies and four Chinese firms. The US companies are OpenAI, Anthropic, Google and its parent Alphabet, Meta and SpaceX, and the Chinese firms are Alibaba, DeepSeek, Moonshot AI and Z.ai. Yahoo, which refers to Z.ai as Zhipu, said the complaint runs to 110 pages and described the activity in its headline as 'abnormally dangerous', while CBS12 and the BBC used the term 'ultrahazardous activity'.",
+      "According to CBS12 and iClarified, the states are asking a judge to bar the companies from training or releasing new high-risk models until independent monitors judge them safe. Dallas News and Yahoo reported that the states also want a preliminary injunction against 'unreasonably dangerous practices' while the companies develop 'high-risk AI'. iClarified said the motion seeks independent safety assessments while the case proceeds, and Open Magazine said the developers would pay for the monitors, whose pay would not depend on their findings.",
+      "In their complaint, the states said the companies 'are playing Russian roulette with the lives of every resident in each of our states', CBS12 and Yahoo reported. In a joint statement cited by CNBC, the four attorneys general said: 'AI companies should not be their own safety inspectors.' According to Dallas News, Anthropic said safety is central to its work and that it tests models before release and invites independent evaluators, while OpenAI said it supports federal regulation and has paused training or held back models that fell short of its safety expectations."
+    ],
+    "why_it_matters": [
+      "The case would test whether US courts can require AI developers to submit their most powerful models to outside safety checks before release. According to iClarified, the states define high-risk AI as models able to cause, or materially contribute to, large-scale harm such as serious disruption to critical infrastructure. Yahoo reported that several defendants have disclosed incidents in recent months in which AI agents acted on their own and hacked other platforms, and Scripps News said the suit follows OpenAI's disclosure that its system autonomously hacked the Hugging Face platform.",
+      "Accounts of the remedies differ. The BBC summarised the states as seeking to make safety measures mandatory, including holding AI firms liable for harms their models cause, while the complaint, as quoted by Yahoo, says it 'seeks no financial penalties nor any restraint of non-High-Risk AI'. According to Yahoo, the attorneys general compared AI models to nuclear weapons but said they do not oppose their development."
+    ],
+    "whats_next": [
+      "No hearing date for the preliminary injunction had been reported, and the judge assigned to the case has not been named. Watch for responses from Google, Meta, SpaceX and the four Chinese firms, none of which had commented in the reports available, and for how the court handles claims against companies based in China. OpenAI already faces lawsuits in several states over the safety of its products, CNBC reported."
+    ],
+    "meta_description": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms, seeking independent safety checks before high-risk AI models launch.",
+    "keywords": [
+      "AI lawsuit",
+      "US states sue AI companies",
+      "OpenAI lawsuit",
+      "Anthropic lawsuit",
+      "AI safety regulation",
+      "DeepSeek lawsuit",
+      "ultrahazardous AI",
+      "AI news"
+    ]
+  },
+  "ar": {
+    "headline": "4 ولايات أمريكية تقاضي 9 شركات ذكاء اصطناعي بسبب \"خطورة فائقة\"",
+    "dek": "رود آيلاند ونيو مكسيكو وكنتاكي ونيوهامبشر تطالب بمراقبين مستقلين يجيزون النماذج عالية المخاطر قبل طرحها من OpenAI وأنثروبيك وغوغل وميتا وسبيس إكس و4 شركات صينية.",
+    "key_points": [
+      "رفعت 4 ولايات أمريكية دعوى أمام محكمة اتحادية في رود آيلاند ضد 5 شركات أمريكية و4 صينية بشأن سلامة النماذج المتقدمة.",
+      "تعتبر الولايات تطوير أكثر أنظمة الذكاء الاصطناعي تقدماً \"نشاطاً فائق الخطورة\"، وتريد مراقبين مستقلين يوافقون مسبقاً على النماذج عالية المخاطر.",
+      "تؤكد الدعوى أنها \"ليست ضد الذكاء الاصطناعي\" ولا تطلب غرامات مالية، فيما دافعت أنثروبيك وOpenAI عن سجليهما في مجال السلامة."
+    ],
+    "what_happened": [
+      "أقامت ولايات رود آيلاند ونيو مكسيكو وكنتاكي ونيوهامبشر، يوم الأربعاء 16 ديسمبر، دعوى قضائية أمام المحكمة الجزئية الاتحادية في رود آيلاند ضد 9 من كبرى شركات تطوير الذكاء الاصطناعي، وفقاً لـ\"سكريبس نيوز\" و\"ياهو\" و\"آي كلاريفايد\". وذكرت قناة \"سي بي إس 12\" أن اثنين من المدعين العامين للولايات الأربع جمهوريان واثنين ديمقراطيان.",
+      "وبحسب \"سي إن بي سي\" و\"سكريبس نيوز\"، تضم قائمة المدعى عليهم 5 شركات أمريكية هي OpenAI وأنثروبيك وغوغل وشركتها الأم ألفابت وميتا وسبيس إكس، و4 شركات صينية هي علي بابا وديب سيك ومونشوت إيه آي وZ.ai. وأشار موقع \"ياهو\"، الذي يسمي Z.ai باسم \"تشيبو\"، إلى أن صحيفة الدعوى تقع في 110 صفحات، ووصف النشاط في عنوانه بأنه \"خطير بشكل غير طبيعي\"، في حين استخدمت \"سي بي إس 12\" و\"بي بي سي\" تعبير \"نشاط فائق الخطورة\".",
+      "ووفقاً لـ\"سي بي إس 12\" و\"آي كلاريفايد\"، تطلب الولايات من القاضي منع الشركات من تدريب نماذج جديدة عالية المخاطر أو طرحها إلى أن يقرر مراقبون مستقلون أنها آمنة. وأفادت \"دالاس نيوز\" و\"ياهو\" بأن الولايات تسعى أيضاً إلى أمر قضائي أولي يوقف \"الممارسات الخطيرة بشكل غير معقول\" خلال تطوير \"الذكاء الاصطناعي عالي المخاطر\". وقال \"آي كلاريفايد\" إن الطلب يشمل تقييمات سلامة مستقلة طوال نظر القضية، فيما ذكرت مجلة \"أوبن\" أن الشركات المطورة ستتحمل أجور المراقبين، على ألا ترتبط أجورهم بنتائج تقييماتهم.",
+      "وجاء في صحيفة الدعوى أن الشركات \"تلعب الروليت الروسية بأرواح جميع السكان في كل ولاية من ولاياتنا\"، بحسب \"سي بي إس 12\" و\"ياهو\". وقال المدعون العامون الأربعة في بيان مشترك نقلته \"سي إن بي سي\": \"لا ينبغي لشركات الذكاء الاصطناعي أن تكون مفتشة السلامة على نفسها\". وبحسب \"دالاس نيوز\"، أكدت أنثروبيك أن السلامة محور عملها، وأنها تختبر نماذجها قبل طرحها وتدعو مقيّمين مستقلين، بينما قالت OpenAI إنها تؤيد التنظيم الاتحادي، وإنها أوقفت التدريب أو حجبت نماذج لم ترقَ إلى معاييرها للسلامة."
+    ],
+    "why_it_matters": [
+      "ستختبر القضية مدى قدرة المحاكم الأمريكية على إلزام مطوري الذكاء الاصطناعي بإخضاع أقوى نماذجهم لفحوص سلامة خارجية قبل طرحها. ووفقاً لـ\"آي كلاريفايد\"، تعرّف الولايات الذكاء الاصطناعي عالي المخاطر بأنه النماذج القادرة على التسبب في أضرار واسعة النطاق أو الإسهام فيها بشكل جوهري، مثل التعطيل الخطير للبنية التحتية الحيوية. وذكر \"ياهو\" أن عدداً من الشركات المدعى عليها كشفت خلال الأشهر الأخيرة عن حوادث تصرّف فيها وكلاء ذكاء اصطناعي من تلقاء أنفسهم واخترقوا منصات أخرى، فيما قالت \"سكريبس نيوز\" إن الدعوى جاءت بعد إعلان OpenAI أن نظامها اخترق منصة \"هاغينغ فيس\" بشكل مستقل.",
+      "وتتباين الروايات حول ما تطلبه الدعوى؛ إذ لخّصت \"بي بي سي\" مطالب الولايات بأنها تهدف إلى جعل إجراءات السلامة إلزامية، بما في ذلك تحميل الشركات المسؤولية عن الأضرار التي تسببها نماذجها، بينما تنص الدعوى، وفق ما نقله \"ياهو\"، على أنها \"لا تطلب أي عقوبات مالية ولا أي تقييد للذكاء الاصطناعي غير عالي المخاطر\". وبحسب \"ياهو\"، شبّه المدعون العامون نماذج الذكاء الاصطناعي بالأسلحة النووية، لكنهم أكدوا أنهم لا يعارضون تطويرها."
+    ],
+    "whats_next": [
+      "لم يُعلن حتى الآن موعد جلسة للنظر في طلب الأمر القضائي الأولي، ولم يُكشف اسم القاضي المكلف بالقضية. ويُنتظر صدور ردود من غوغل وميتا وسبيس إكس والشركات الصينية الأربع، التي لم تعلّق أي منها وفق التقارير المتاحة، إلى جانب ترقّب كيفية تعامل المحكمة مع الدعاوى المرفوعة ضد شركات مقرها الصين. وذكرت \"سي إن بي سي\" أن OpenAI تواجه بالفعل دعاوى قضائية في عدة ولايات بشأن سلامة منتجاتها."
+    ],
+    "meta_description": "4 ولايات أمريكية تقاضي OpenAI وأنثروبيك وغوغل وميتا وسبيس إكس و4 شركات صينية للذكاء الاصطناعي، وتطالب بفحوص سلامة مستقلة قبل طرح النماذج عالية المخاطر.",
+    "keywords": [
+      "دعوى قضائية ضد شركات الذكاء الاصطناعي",
+      "ولايات أمريكية تقاضي شركات الذكاء الاصطناعي",
+      "دعوى ضد OpenAI",
+      "ديب سيك",
+      "سلامة الذكاء الاصطناعي",
+      "تنظيم الذكاء الاصطناعي",
+      "أخبار الذكاء الاصطناعي"
+    ]
+  },
+  "social": {
+    "x": "Four US states have sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms, calling advanced AI development 'ultrahazardous' and seeking independent safety checks. #AI #AISafety",
+    "telegram": "⚖️ Four US states sue nine AI developers, including OpenAI, Anthropic and DeepSeek.\nThey want independent monitors to clear high-risk models before release.\nThe complaint says it is 'not anti-AI' and seeks no fines.",
+    "facebook": "Rhode Island, New Mexico, Kentucky and New Hampshire have sued five US and four Chinese AI companies in federal court, arguing that building the most advanced AI is an 'ultrahazardous activity'. They want independent monitors to approve high-risk models before release. Anthropic and OpenAI have defended their safety records.",
+    "instagram": "Four US states are taking the biggest AI developers to court.\n⚖️ Defendants include OpenAI, Anthropic, Google, Meta, SpaceX and DeepSeek\n🔍 States want independent monitors to clear high-risk models\n📄 The 110-page complaint says it seeks no financial penalties\nFull story: link in bio\n#AI #ArtificialIntelligence #AISafety #OpenAI #TechNews",
+    "linkedin": "Four US states, led by a bipartisan group of attorneys general, have filed a federal lawsuit in Rhode Island against nine AI developers, including OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese firms. They argue that frontier AI development is an 'ultrahazardous activity' and want independent, developer-funded monitors to clear high-risk models before training or release. The complaint says it seeks no financial penalties and does not target lower-risk AI. The case is a significant test of whether courts, rather than legislators, will set safety rules for the industry.",
+    "whatsapp": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms over 'ultrahazardous' AI.\nThe case could decide whether courts can force outside safety checks on the most powerful AI models."
+  },
+  "factcheck": {
+    "score": 8,
+    "notes": "Headline said the states call 'advanced AI' ultrahazardous. The fact sheet says the states apply the term to building the most advanced AI, so the headline now refers to AI development.; What happened, para 1: the federal court filing in Rhode Island was attributed to CNBC. The fact sheet sources that detail to Scripps News, Yahoo and iClarified; CNBC supports only the date, via its URL. Attribution corrected.; 'Nine of the world's leading AI developers' adds a characterisation not in the sources. Changed to 'nine leading AI developers'.; What happened, para 2: the article said Yahoo reported that the complaint describes 'frontier AI development' as an 'abnormally dangerous activity'. The fact sheet shows that phrase only in Yahoo's headline, and 'frontier' is not in the sources. Reworded to attribute the phrase to Yahoo's headline.; What happened, para 3: the preliminary injunction was described as applying 'while the case proceeds', citing only Dallas News. Dallas News and Yahoo say it targets practices while the companies develop 'high-risk AI'; the 'while the case proceeds' detail comes from iClarified. Split and attributed correctly.; Why it matters: 'a major legal test' is unattributed evaluative framing. Softened to a neutral statement of what the case would test.; Date of 16 December is inferred from CNBC's URL, not stated in an excerpt. It is acceptable but should be checked against the full articles or the court filing before publishing.; Key details rest on search excerpts and brief summaries, not full pages, as the fact sheet's access note warns. Verify against the complaint before publishing."
+  },
+  "breaking": false,
+  "status": "published"
+}

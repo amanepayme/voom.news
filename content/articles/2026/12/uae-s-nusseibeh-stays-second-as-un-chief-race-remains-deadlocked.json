@@ -28,101 +28,124 @@
     "CR"
   ],
   "published_at": "2026-12-16T21:28:11.846Z",
-  "updated_at": "2026-12-16T21:28:11.846Z",
-  "updates": [],
+  "updated_at": "2026-12-17T06:43:40.990Z",
+  "updates": [
+    {
+      "at": "2026-12-17T06:43:40.990Z",
+      "note": "Updated with Reuters' account of the 11th straw poll, planned permanent-member and council meetings on a possible caretaker, and Human Rights Watch's criticism of Nusseibeh's candidacy."
+    }
+  ],
   "sources": [
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/2026/12/16/race-to-succeed-antonio-guterres-remains-deadlocked-amid-security-council-divisions/"
+      "name": "Khaleej Times (Reuters)",
+      "url": "https://www.khaleejtimes.com/world/un-chief-poll-no-agreement-lana-nusseibeh-rebeca-grynspan"
+    },
+    {
+      "name": "DW via Yahoo News UK",
+      "url": "https://uk.news.yahoo.com/security-council-continues-deadlock-over-034100139.html"
+    },
+    {
+      "name": "Newser",
+      "url": "https://newser.com/story/401808/after-11-votes-security-council-cant-agree-on-next-leader.html"
+    },
+    {
+      "name": "GMA News (Reuters)",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1012897/un-security-council-fails-to-break-deadlock-over-un-chief/story/"
     },
     {
       "name": "The National",
-      "url": "https://www.thenationalnews.com/news/us/2026/12/01/uaes-nusseibeh-makes-gains-in-race-to-become-next-un-leader/"
+      "url": "https://www.thenationalnews.com/news/2026/12/16/un-secretary-general-race/"
     },
     {
-      "name": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/un-leadership-vacuum-looms-nusseibeh-grynspan-fail-break-deadlock"
+      "name": "Human Rights Watch, 28 October",
+      "url": "https://www.hrw.org/news/2026/10/28/uae-un-secretary-general-candidate-whitewashed-abuses"
     },
     {
-      "name": "Security Council Report",
-      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php"
+      "name": "Human Rights Watch, 3 December",
+      "url": "https://www.hrw.org/news/2026/12/03/un-uae-secretary-general-candidate-whitewashes-abuses"
+    },
+    {
+      "name": "The Hill",
+      "url": "https://thehill.com/policy/international/6276116-un-secretary-general-deadlock"
     }
   ],
   "en": {
-    "headline": "UAE's Nusseibeh stays second as UN chief race remains deadlocked",
-    "dek": "Costa Rica's Rebeca Grynspan kept her lead in the Security Council's 11th straw poll, but neither front-runner won all five permanent members' backing, Al-Monitor said.",
+    "headline": "UAE's Nusseibeh still in UN chief race as 11th straw poll ends in deadlock",
+    "dek": "An 11th Security Council straw poll produced no winner, Reuters reported, as permanent members prepared to discuss options including a possible interim UN chief.",
     "key_points": [
-      "The UAE's Lana Nusseibeh received 8 'encourage', 5 'discourage' and 2 'no opinion' votes in the Security Council's 11th straw poll.",
-      "Rebeca Grynspan of Costa Rica stayed ahead with 10 'encourage' votes, but two permanent members opposed her, according to The National.",
-      "Antonio Guterres's term ends on 31 December, and a UN diplomat said the council will meet on Friday to decide next steps."
+      "The Security Council's 11th straw poll left the race for the next UN Secretary-General unresolved, Reuters reported, citing four diplomatic sources.",
+      "The UAE's Lana Nusseibeh again drew one 'discourage' vote from a permanent member, while Rebeca Grynspan drew two, according to Reuters.",
+      "The council has until 31 December to avoid leaving the UN leaderless, and permanent members were due to discuss options including a possible caretaker."
     ],
     "what_happened": [
-      "The UN Security Council held its 11th informal straw poll on Wednesday, 16 December, in the race to choose the next Secretary-General, and the contest remained unresolved, according to The National and Al-Monitor. Rebeca Grynspan, a former vice president of Costa Rica who heads the UN's trade and development agency, kept her lead with 10 'encourage' and 5 'discourage' votes.",
-      "Lana Nusseibeh, a former UAE ambassador to the UN, received 8 'encourage', 5 'discourage' and 2 'no opinion' votes, a result unchanged from the previous round, The National reported. One permanent member again opposed her, while three permanent members backed Grynspan and two opposed her. The National described Grynspan as having the broadest support on the council and Nusseibeh as facing less opposition from the permanent members, calling her the second most favoured candidate.",
-      "Grynspan lost some support compared with the 10th poll, when she recorded 11 'encourage' and 4 'discourage' votes, according to The National. Al-Monitor said neither woman secured the backing of all five permanent members and described the 11 rounds as the longest contest for the post in recent years. For this round, ballots were colour-coded so that votes from the five permanent members could be distinguished from those of the 10 elected members, The National said.",
-      "Speaking at his final media briefing before the poll, UN Secretary-General Antonio Guterres said he \"sincerely\" hoped the vote would end the impasse. \"If it doesn't happen, it is very likely that a caretaker is chosen by the Security Council and the General Assembly for a period that I hope will be as short as possible,\" he said, according to The National."
+      "The UN Security Council failed to agree on a new Secretary-General after its 11th informal straw poll, according to Reuters as published by Khaleej Times. Citing four diplomatic sources, Reuters said Lana Nusseibeh of the UAE again received one 'discourage' vote from a permanent member, while Rebeca Grynspan received two. Khaleej Times said the outcome was similar to the previous poll at the end of November.",
+      "None of the seven candidates has the backing of all five permanent members (Britain, China, France, Russia and the US), DW reported. Because the ballot is secret, individual votes cannot be confirmed. The other contenders are Rafael Grossi of Argentina, Carolyn Rodrigues-Birkett of Guyana, Ivonne Baki of Ecuador, Olara Otunnu of Uganda and Feridun Sinirlioglu of Turkey, according to Reuters.",
+      "Human Rights Watch published a report on 28 October, a week after the UAE formally nominated Nusseibeh. The report alleged she had a long record of denying and \"whitewashing\" what it described as UAE abuses in Sudan and Yemen. In a follow-up statement on 3 December, the group said her statements raised \"serious concerns\" about her moral standing for the post. Asked about allegations that the UAE arms Sudan's Rapid Support Forces, Nusseibeh said they were \"categorically untrue\", according to Truthout, and the UAE denies the claims, Newser reported.",
+      "Newser and The Hill, citing diplomats and media reports, said Britain is reported to be the permanent member opposing Nusseibeh over claims that the UAE backs forces in Sudan's war. Newser also said diplomats named Russia and the US as opposing Grynspan. The ballot is officially secret, and no official statement on how these countries voted has been reported. \"The UK has dug itself in very deep now. With each vote it becomes harder for London to backtrack,\" Richard Gowan of the International Crisis Group told Reuters, according to GMA News."
     ],
     "why_it_matters": [
-      "Nusseibeh's candidacy puts an Emirati diplomat in the running for the top post at the UN, an organisation The National says faces a financial crisis, sharper divisions among major powers and questions over its influence on conflicts. She served as president of the Security Council during the UAE's elected term in 2022 to 2023 and led the UN Women Executive Board, according to Al-Monitor. Her support has grown since the 7th to 9th polls, when she scored 7-6-2 each time, and opposition to her from permanent members fell from three to one in the 10th round, according to Security Council Report and The National.",
-      "Under the UN Charter, the General Assembly appoints the Secretary-General on the council's recommendation, and a candidate needs at least nine of the 15 council votes and no veto from the US, China, Russia, France or the UK, The National reported. A 'discourage' from a permanent member in a straw poll is not a formal veto but signals a likely obstacle, the newspaper said. All nine Secretaries-General since 1945 have been men, so either front-runner would be the first woman to hold the job."
+      "If no successor is chosen by 31 December, the UN could need an interim Secretary-General for the first time in 65 years, according to DW and The National. The UN has been without a leader only once in its 81 years, in 1961, after Dag Hammarskjold died in a plane crash, Reuters reported. The UN Charter offers no guidance on appointing a temporary chief, according to Reuters. Under a caretaker the bureaucracy would keep running, but behind-the-scenes diplomacy, new initiatives and appointments would stop, according to AP as cited by Newser.",
+      "For the UAE, the stalemate keeps an Emirati diplomat in contention for the UN's top job while Human Rights Watch and its former head Kenneth Roth press objections to her candidacy. Nusseibeh headed the UAE's UN mission from 2013 to April 2024, according to Human Rights Watch. The Hill reported she was most recently Minister of State for Foreign Affairs before taking leave to run. She has said the war in Sudan \"is horrific and would be a priority for me as secretary-general\", according to The Hill."
     ],
     "whats_next": [
-      "A UN diplomat told The National the Security Council will meet on Friday, 18 December, to decide what to do next, with just over two weeks left before Guterres's second term ends on 31 December. It is not yet known whether the council will hold a 12th straw poll, move to a formal vote or turn to an interim appointment. After the 10th poll, US Ambassador to the UN Mike Waltz said that if the council cannot reach consensus, caretaker or interim options would have to be considered, adding: \"The goal is to resolve it this year.\" Guterres has also suggested member states later review whether the selection process is adequate."
+      "The five permanent members were due to meet on Thursday, 17 December, to discuss the leadership problem, diplomats told Reuters, and Newser said they would look for a way out, including a possible interim chief. Separately, The National reported the full council was expected to meet behind closed doors on Friday to discuss next steps, including a possible caretaker. According to DW, Guterres has said a caretaker would probably be chosen by the Security Council and the General Assembly and would take over from 1 January. UN spokesperson Stephane Dujarric said the organisation had been preparing for a handover since the summer: \"We are ready to hand over files and memos and critical information that needs to be passed on. But we need to hand that over to someone.\" It is not yet known whether there will be a 12th straw poll, a formal vote or a caretaker appointment."
     ],
-    "meta_description": "UAE's Lana Nusseibeh stays in the UN Secretary-General race after an 11th Security Council straw poll left Rebeca Grynspan ahead but short of consensus.",
+    "meta_description": "UAE's Lana Nusseibeh remains in the UN Secretary-General race after an 11th Security Council straw poll ended in deadlock ahead of a 31 December deadline.",
     "keywords": [
       "Lana Nusseibeh",
       "UN Secretary-General race",
       "UAE UN Secretary-General candidate",
-      "Rebeca Grynspan",
       "Security Council straw poll",
       "next UN Secretary-General",
-      "Antonio Guterres successor"
+      "Rebeca Grynspan",
+      "UN interim Secretary-General",
+      "Human Rights Watch Nusseibeh"
     ]
   },
   "ar": {
-    "headline": "نسيبة تحافظ على المركز الثاني واستمرار الجمود في سباق الأمين العام",
-    "dek": "حافظت الكوستاريكية ريبيكا غرينسبان على صدارتها في الاقتراع التمهيدي الحادي عشر لمجلس الأمن، غير أن أياً من المرشحتين الأوفر حظاً لم تنل تأييد الأعضاء الخمسة الدائمين، بحسب موقع المونيتور.",
+    "headline": "نسيبة تواصل السباق على قيادة الأمم المتحدة بعد جولة اقتراع 11 دون حسم",
+    "dek": "لم تُسفر جولة الاقتراع التمهيدية الحادية عشرة في مجلس الأمن عن فائز، بحسب رويترز، فيما يستعد الأعضاء الدائمون لبحث خيارات بينها تعيين أمين عام مؤقت للأمم المتحدة.",
     "key_points": [
-      "حصلت الإماراتية لانا نسيبة على 8 أصوات \"تشجيع\" و5 \"عدم تشجيع\" و2 \"بلا رأي\" في الاقتراع التمهيدي الحادي عشر لمجلس الأمن.",
-      "بقيت ريبيكا غرينسبان من كوستاريكا في الصدارة بـ10 أصوات \"تشجيع\"، لكن عضوين دائمين عارضاها، وفقاً لصحيفة ذا ناشونال.",
-      "تنتهي ولاية أنطونيو غوتيريش في 31 ديسمبر، وأفاد دبلوماسي أممي بأن المجلس سيجتمع يوم الجمعة لتحديد الخطوات التالية."
+      "أبقت جولة الاقتراع التمهيدية الحادية عشرة في مجلس الأمن سباق الأمين العام المقبل للأمم المتحدة دون حسم، وفق رويترز نقلاً عن أربعة مصادر دبلوماسية.",
+      "حصلت الإماراتية لانا نسيبة مجدداً على صوت \"عدم تشجيع\" واحد من عضو دائم، مقابل صوتين لريبيكا غرينسبان، بحسب رويترز.",
+      "أمام المجلس حتى 31 ديسمبر لتفادي بقاء الأمم المتحدة دون قيادة، وكان الأعضاء الدائمون بصدد بحث خيارات منها تعيين أمين عام مؤقت."
     ],
     "what_happened": [
-      "عقد مجلس الأمن الدولي يوم الأربعاء 16 ديسمبر اقتراعه التمهيدي غير الرسمي الحادي عشر ضمن سباق اختيار الأمين العام المقبل للأمم المتحدة، من دون أن يُحسم التنافس، بحسب صحيفة ذا ناشونال وموقع المونيتور. واحتفظت ريبيكا غرينسبان، النائبة السابقة لرئيس كوستاريكا التي ترأس وكالة الأمم المتحدة للتجارة والتنمية، بالصدارة بعد حصولها على 10 أصوات \"تشجيع\" و5 أصوات \"عدم تشجيع\".",
-      "ونالت لانا نسيبة، المندوبة الدائمة السابقة لدولة الإمارات لدى الأمم المتحدة، 8 أصوات \"تشجيع\" و5 \"عدم تشجيع\" و2 \"بلا رأي\"، وهي النتيجة ذاتها التي حققتها في الجولة السابقة، وفق ما أوردته ذا ناشونال. وعارضها مجدداً عضو دائم واحد، في حين أيّد ثلاثة أعضاء دائمين غرينسبان وعارضها اثنان. ووصفت الصحيفة غرينسبان بأنها تحظى بأوسع تأييد داخل المجلس، فيما تواجه نسيبة معارضة أقل من الأعضاء الدائمين، معتبرةً إياها ثاني أكثر المرشحين حظوة.",
-      "وتراجع التأييد لغرينسبان مقارنة بالاقتراع العاشر الذي سجلت فيه 11 صوت \"تشجيع\" و4 \"عدم تشجيع\"، بحسب ذا ناشونال. وذكر موقع المونيتور أن أياً من المرشحتين لم تحصل على دعم الأعضاء الخمسة الدائمين، واصفاً الجولات الإحدى عشرة بأنها أطول منافسة على هذا المنصب في السنوات الأخيرة. وأوضحت ذا ناشونال أن بطاقات الاقتراع في هذه الجولة مُيّزت بالألوان للتفريق بين أصوات الأعضاء الخمسة الدائمين وأصوات الأعضاء العشرة المنتخبين.",
-      "وقال الأمين العام للأمم المتحدة أنطونيو غوتيريش، في آخر إحاطة إعلامية له قبل الاقتراع، إنه يأمل \"بصدق\" أن ينهي التصويت حالة الجمود، مضيفاً: \"إن لم يحدث ذلك، فمن المرجح جداً أن يختار مجلس الأمن والجمعية العامة أميناً عاماً مؤقتاً لفترة آمل أن تكون أقصر ما يمكن\"، بحسب ذا ناشونال."
+      "أخفق مجلس الأمن الدولي في التوافق على أمين عام جديد للأمم المتحدة بعد جولته الحادية عشرة من الاقتراع التمهيدي غير الرسمي، بحسب ما نشرته صحيفة خليج تايمز نقلاً عن رويترز. وذكرت رويترز، استناداً إلى أربعة مصادر دبلوماسية، أن لانا نسيبة من دولة الإمارات حصلت مجدداً على صوت \"عدم تشجيع\" واحد من عضو دائم، بينما حصلت ريبيكا غرينسبان على صوتين. وأشارت خليج تايمز إلى أن النتيجة جاءت مماثلة لجولة الاقتراع السابقة في أواخر نوفمبر.",
+      "وأفادت دويتشه فيله بأن أياً من المرشحين السبعة لا يحظى بتأييد الأعضاء الخمسة الدائمين، وهم بريطانيا والصين وفرنسا وروسيا والولايات المتحدة. ونظراً لسرية الاقتراع، يتعذر التحقق من الأصوات الفردية. ويضم السباق أيضاً، وفق رويترز، رافاييل غروسي من الأرجنتين، وكارولين رودريغز-بيركيت من غيانا، وإيفون باكي من الإكوادور، وأولارا أوتونو من أوغندا، وفريدون سينيرلي أوغلو من تركيا.",
+      "ونشرت منظمة هيومن رايتس ووتش تقريراً في 28 أكتوبر، بعد أسبوع من الترشيح الرسمي لنسيبة من قبل دولة الإمارات، زعمت فيه أن لها سجلاً طويلاً في إنكار و\"تبييض\" ما وصفته المنظمة بانتهاكات إماراتية في السودان واليمن. وفي بيان لاحق صدر في 3 ديسمبر، قالت المنظمة إن تصريحاتها تثير \"مخاوف جدية\" بشأن أهليتها الأخلاقية للمنصب. وعند سؤالها عن الاتهامات بأن الإمارات تسلّح قوات الدعم السريع في السودان، وصفت نسيبة هذه الاتهامات بأنها \"غير صحيحة على الإطلاق\"، بحسب موقع تروث أوت، فيما تنفي دولة الإمارات هذه المزاعم، وفق موقع نيوزر.",
+      "وذكر موقع نيوزر وصحيفة ذا هيل، نقلاً عن دبلوماسيين وتقارير إعلامية، أن بريطانيا هي على ما يُعتقد العضو الدائم المعارض لنسيبة بسبب مزاعم دعم الإمارات لقوات في حرب السودان، كما أفاد نيوزر بأن دبلوماسيين سمّوا روسيا والولايات المتحدة معارضتين لغرينسبان. ويبقى الاقتراع سرياً رسمياً، ولم يُعلن عن أي بيان رسمي بشأن تصويت هذه الدول. ونقلت شبكة جي إم إيه نيوز عن ريتشارد غوان من مجموعة الأزمات الدولية قوله لرويترز: \"لقد تورطت المملكة المتحدة بعمق شديد الآن، ومع كل تصويت يصبح تراجع لندن أصعب\"."
     ],
     "why_it_matters": [
-      "يضع ترشيح نسيبة دبلوماسية إماراتية في المنافسة على أرفع منصب في الأمم المتحدة، وهي منظمة تقول ذا ناشونال إنها تواجه أزمة مالية وانقسامات أشد بين القوى الكبرى وتساؤلات حول تأثيرها في النزاعات. وقد تولت نسيبة رئاسة مجلس الأمن خلال العضوية المنتخبة لدولة الإمارات في الفترة 2022-2023، وترأست المجلس التنفيذي لهيئة الأمم المتحدة للمرأة، وفقاً للمونيتور. وارتفع التأييد لها منذ الاقتراعات من السابع إلى التاسع، حين سجلت النتيجة 7-6-2 في كل مرة، كما انخفضت معارضة الأعضاء الدائمين لها من ثلاثة إلى واحد في الجولة العاشرة، بحسب موقع سكيوريتي كاونسل ريبورت وذا ناشونال.",
-      "وبموجب ميثاق الأمم المتحدة، تعيّن الجمعية العامة الأمين العام بناءً على توصية مجلس الأمن، ويحتاج المرشح إلى 9 أصوات على الأقل من أصل 15 صوتاً في المجلس، مع عدم استخدام أي من الولايات المتحدة أو الصين أو روسيا أو فرنسا أو المملكة المتحدة حق النقض، وفق ما أوردته ذا ناشونال. وأشارت الصحيفة إلى أن صوت \"عدم التشجيع\" من عضو دائم في الاقتراع التمهيدي لا يُعد نقضاً رسمياً، لكنه يؤشر إلى عقبة محتملة. وبما أن جميع الأمناء العامين التسعة منذ عام 1945 كانوا رجالاً، فإن فوز أي من المرشحتين الأوفر حظاً سيجعلها أول امرأة تتولى المنصب."
+      "في حال عدم اختيار خلف بحلول 31 ديسمبر، قد تحتاج الأمم المتحدة إلى أمين عام مؤقت للمرة الأولى منذ 65 عاماً، بحسب دويتشه فيله وصحيفة ذا ناشيونال. وأفادت رويترز بأن المنظمة لم تبقَ دون قيادة سوى مرة واحدة خلال 81 عاماً من تاريخها، وذلك عام 1961 إثر وفاة داغ همرشولد في حادث تحطم طائرة، مضيفة أن ميثاق الأمم المتحدة لا يتضمن إرشادات بشأن تعيين أمين عام مؤقت. ووفق وكالة أسوشيتد برس كما نقل عنها نيوزر، سيستمر الجهاز الإداري في العمل في ظل قيادة مؤقتة، لكن الدبلوماسية غير المعلنة والمبادرات الجديدة والتعيينات ستتوقف.",
+      "وبالنسبة لدولة الإمارات، يُبقي هذا الجمود دبلوماسية إماراتية في المنافسة على أرفع منصب في الأمم المتحدة، في وقت تواصل فيه هيومن رايتس ووتش ومديرها السابق كينيث روث الاعتراض على ترشيحها. وبحسب المنظمة، ترأست نسيبة بعثة الإمارات لدى الأمم المتحدة من عام 2013 حتى أبريل 2024، فيما ذكرت ذا هيل أنها شغلت مؤخراً منصب وزيرة دولة للشؤون الخارجية قبل أن تحصل على إجازة لخوض السباق. وقالت نسيبة إن الحرب في السودان \"مروعة وستكون أولوية بالنسبة لي بصفتي أمينة عامة\"، بحسب ذا هيل."
     ],
     "whats_next": [
-      "أفاد دبلوماسي أممي لصحيفة ذا ناشونال بأن مجلس الأمن سيجتمع يوم الجمعة 18 ديسمبر لتحديد الخطوة التالية، في ظل بقاء ما يزيد قليلاً على أسبوعين قبل انتهاء الولاية الثانية لغوتيريش في 31 ديسمبر. ولم يتضح بعد ما إذا كان المجلس سيجري اقتراعاً تمهيدياً ثانياً عشر، أو ينتقل إلى تصويت رسمي، أو يلجأ إلى تعيين مؤقت. وكان المندوب الأمريكي لدى الأمم المتحدة مايك والتز قد قال بعد الاقتراع العاشر إنه في حال تعذّر توصل المجلس إلى توافق، فسيتعين النظر في خيارات التعيين المؤقت أو الانتقالي، مضيفاً: \"الهدف هو حسم الأمر هذا العام\". كما اقترح غوتيريش أن تراجع الدول الأعضاء لاحقاً مدى ملاءمة آلية الاختيار."
+      "كان من المقرر أن يجتمع الأعضاء الخمسة الدائمون يوم الخميس 17 ديسمبر لبحث أزمة القيادة، وفق ما أفاد به دبلوماسيون لرويترز، فيما ذكر نيوزر أنهم سيبحثون عن مخرج يشمل احتمال تعيين أمين عام مؤقت. وفي سياق منفصل، أفادت ذا ناشيونال بأنه كان من المتوقع أن يعقد المجلس بكامل أعضائه اجتماعاً مغلقاً يوم الجمعة لمناقشة الخطوات التالية، ومنها تعيين قائم بالأعمال. وبحسب دويتشه فيله، قال غوتيريش إن الأمين العام المؤقت سيُختار على الأرجح من قبل مجلس الأمن والجمعية العامة، وسيتسلم مهامه اعتباراً من 1 يناير. وقال المتحدث باسم الأمم المتحدة ستيفان دوجاريك إن المنظمة تستعد لعملية التسليم منذ الصيف، مضيفاً: \"نحن مستعدون لتسليم الملفات والمذكرات والمعلومات الحيوية التي يجب نقلها، لكننا بحاجة إلى تسليمها إلى شخص ما\". ولم يُعرف بعد ما إذا كانت ستُعقد جولة اقتراع تمهيدية ثانية عشرة، أو تصويت رسمي، أو سيُعيَّن أمين عام مؤقت."
     ],
-    "meta_description": "لانا نسيبة تحافظ على المركز الثاني في سباق الأمين العام للأمم المتحدة بعد الاقتراع الحادي عشر لمجلس الأمن، وغرينسبان في الصدارة دون توافق.",
+    "meta_description": "لانا نسيبة مرشحة الإمارات لمنصب الأمين العام للأمم المتحدة تواصل السباق بعد جولة اقتراع حادية عشرة في مجلس الأمن انتهت دون حسم قبل مهلة 31 ديسمبر.",
     "keywords": [
       "لانا نسيبة",
       "الأمين العام للأمم المتحدة",
       "مرشحة الإمارات للأمم المتحدة",
-      "ريبيكا غرينسبان",
       "اقتراع مجلس الأمن",
-      "خليفة غوتيريش",
-      "انتخاب الأمين العام للأمم المتحدة"
+      "الأمين العام المقبل للأمم المتحدة",
+      "ريبيكا غرينسبان",
+      "أمين عام مؤقت للأمم المتحدة",
+      "هيومن رايتس ووتش نسيبة"
     ]
   },
   "social": {
-    "x": "UAE's Lana Nusseibeh holds at 8 'encourage' votes in the 11th UN Security Council straw poll. Costa Rica's Rebeca Grynspan leads on 10, but no one has all five permanent members. Council meets Friday. #UN #UAE",
-    "telegram": "🇺🇳 11th UN straw poll: Grynspan 10 encourage, Nusseibeh 8 encourage.\nNeither has backing from all five permanent members.\nGuterres's term ends 31 December; council meets Friday on next steps.",
-    "facebook": "The race to become the next UN Secretary-General is still deadlocked after the Security Council's 11th straw poll. The UAE's Lana Nusseibeh held steady with 8 'encourage' votes, while Costa Rica's Rebeca Grynspan stayed ahead with 10. With Antonio Guterres's term ending on 31 December, a caretaker appointment is now possible.",
-    "instagram": "The UN's top job is still up for grabs.\nThe UAE's Lana Nusseibeh: 8 encourage, 5 discourage, 2 no opinion.\nCosta Rica's Rebeca Grynspan leads with 10 encourage votes.\nGuterres's term ends 31 December, and a caretaker may be needed.\nFull story: link in bio\n#UAE #UnitedNations #LanaNusseibeh #UNSecretaryGeneral #SecurityCouncil",
-    "linkedin": "The Security Council's 11th straw poll for the next UN Secretary-General ended without a breakthrough, with Costa Rica's Rebeca Grynspan on 10 'encourage' votes and the UAE's Lana Nusseibeh on 8. Neither candidate has secured all five permanent members, the condition for avoiding a veto. With Antonio Guterres's term ending on 31 December, the council is weighing next steps, including a possible interim appointment. The outcome will shape the leadership of an organisation facing financial strain and deep divisions among major powers.",
-    "whatsapp": "UAE's Nusseibeh stays second in deadlocked UN chief race after 11th straw poll.\nWith Guterres leaving on 31 December, a caretaker UN chief is now a real possibility."
+    "x": "No winner after an 11th Security Council straw poll: the UAE's Lana Nusseibeh and Costa Rica's Rebeca Grynspan both still face permanent-member opposition, with Guterres leaving on 31 December. #UN #UAE",
+    "telegram": "🗳️ UN Security Council deadlocked after 11th straw poll for next Secretary-General.\nUAE's Lana Nusseibeh drew one permanent-member 'discourage' vote, Grynspan two.\nCaretaker talks loom as Guterres's term ends 31 December.",
+    "facebook": "The race to lead the UN is still stuck after an 11th Security Council straw poll, with the UAE's Lana Nusseibeh and Costa Rica's Rebeca Grynspan both facing opposition from permanent members. With Antonio Guterres leaving on 31 December, the council is weighing a possible interim chief for the first time in 65 years.",
+    "instagram": "The UN still has no successor lined up for Antonio Guterres.\nThe 11th Security Council straw poll ended without a winner.\nThe UAE's Lana Nusseibeh drew one permanent-member 'discourage' vote.\nA caretaker could take over from 1 January.\nFull story: link in bio\n#UN #UAE #UnitedNations #SecurityCouncil #VoomNews",
+    "linkedin": "The Security Council's 11th straw poll has left the race for the next UN Secretary-General unresolved, with no candidate backed by all five permanent members. The UAE's Lana Nusseibeh remains in contention despite one permanent-member 'discourage' vote and criticism from Human Rights Watch, which she and the UAE reject. With Guterres's term ending on 31 December and the UN Charter silent on interim appointments, a caretaker would keep the bureaucracy running but halt new initiatives and appointments.",
+    "whatsapp": "UN chief race still deadlocked after 11th vote, UAE's Nusseibeh remains in contention.\nThe UN may need its first interim leader in 65 years from 1 January."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Dek: 'neither candidate' implies a two-person race, but the field size in the 11th poll is unknown (Waltz cited eight candidates after the 10th poll). Al-Monitor said 'neither woman'. Changed to 'neither front-runner' and attributed to Al-Monitor.; Key point 3 stated the Friday meeting as fact. It comes only from an anonymous UN diplomat quoted by The National, so it is now attributed.; What happened, paragraph 3: 'held at the end of November' quietly settles an unresolved date conflict (30 November vs 1 December, per The National's own two articles). The date was removed.; 'Slipped slightly' replaced with neutral, attributed wording ('lost some support', according to The National).; Antonio Guterres had no title on first mention in the body. Added 'UN Secretary-General'.; Mike Waltz's title was incomplete ('US Ambassador'). Corrected to 'US Ambassador to the UN'. Added that his remarks came after the 10th poll, for context.; Why it matters: the recommendation rules (nine votes, no veto) and the 'discourage' explanation were unattributed. Now attributed to The National and the UN Charter.; Minor: the 7-6-2 results for the 7th to 9th polls come only from a Security Council Report snippet. They are kept with attribution but should be checked against the full page if possible."
+    "score": 8,
+    "notes": "Poll date 'Wednesday, 16 December' (key point 1 and What happened) is not in the fact sheet, which gives no date for the 11th poll. Removed.; 'Costa Rica' as Rebeca Grynspan's country is not in the fact sheet. Removed from the key points and the body.; Vote tallies attributed to The National (Grynspan 10 encourage/5 discourage; Nusseibeh 8/5/2 'unchanged') are not in the fact sheet. They are invented and also contradict the reported 'discourage' counts. Removed.; 'Two weeks before Antonio Guterres leaves office' (dek) and 'Guterres exits in two weeks' (meta) depend on a poll date that is not in the fact sheet. The first name 'Antonio' is also not in the sheet. Replaced with the sourced 31 December deadline.; 'Guterres's term ending on 31 December' is not stated in the fact sheet. Reworded to the sourced fact that the council has until 31 December to keep the UN from being leaderless.; 'Including a possible interim chief' was attributed to Reuters, but that detail comes from Newser. Attribution split accordingly.; Guterres's comment on how a caretaker would be chosen lacked attribution. Added 'according to DW'.; Nusseibeh's quote on Sudan lacked attribution. Added 'according to The Hill'.; 'UAE abuses' in the HRW paragraph read as a statement of fact. Reframed as 'what it described as' UAE abuses so the allegation is clearly HRW's, given legal sensitivity.; 'None of these governments has officially confirmed its votes' asserts more than the fact sheet supports (only that no statements were found). Softened to 'no official statement has been reported'.; 'Rights groups press their objections' overgeneralised. Specified Human Rights Watch and its former head Kenneth Roth, as sourced.; The UAE's denial lacked attribution. Attributed to Newser.; Headline led with the older rights-scrutiny angle rather than the news (the deadlocked 11th poll). Rewritten to lead with the deadlock.; Caution: most sources are search-result extracts only, and the OWP piece was not read. Verify the HRW and diplomat-sourced vote details before publishing."
   },
   "breaking": false,
   "status": "published"

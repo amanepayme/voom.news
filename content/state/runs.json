@@ -1,5 +1,33 @@
 [
   {
+    "started_at": "2026-12-17T06:34:55.078Z",
+    "edition": "update",
+    "wire_items": 287,
+    "published": [
+      "uae-new-year-holiday-on-friday-1-january-giving-many-a-3-day-weekend",
+      "sheikh-mohammed-approves-record-dh403-5bn-dubai-budget-for-2027-2029",
+      "us-house-rejects-1-15tn-defence-bill-amid-dispute-over-iran-war",
+      "trump-vetoes-second-epstein-files-bill-minutes-before-deadline",
+      "four-us-states-sue-nine-ai-firms-over-ultrahazardous-ai-development",
+      "emaar-properties-meets-takeover-conditions-settlement-due-22-december",
+      "dfsa-tightens-stablecoin-definition-for-difc-crypto-firms-from-2027",
+      "shorooq-backs-codebase-technologies-with-5m-shariah-compliant-financing",
+      "air-arabia-launches-daily-direct-flights-between-sharjah-and-frankfurt"
+    ],
+    "updated": [
+      "uae-s-nusseibeh-stays-second-as-un-chief-race-remains-deadlocked",
+      "dubai-property-prices-stable-for-fourth-month-valustrat-index-shows",
+      "etihad-rail-turns-passenger-train-into-dune-sandworm-in-liwa-desert"
+    ],
+    "held": [
+      {
+        "story": "gulf-tanker-attacks-saudi-power-plant-oil-rises",
+        "reason": "fact-check score 6: Headline says oil 'gains 5.5%' as a precise figure; the fact sheet says Brent gained 'about' 5.5 per cent over two sessions, and the figure applies to Brent, not oil in general. Headline rewritten.; Dek states a Houthi projectile cut power without attribution; it comes from the Saudi-led coalition spokesman and the Saudi Ministry of Energy. Dek now attributes the claim.; What happened para 1 attributes the 'afternoon of Wednesday, 16 December' timing to UKMTO; that detail comes from Splash247 and DataPortuaria. Re-attributed, and the Bab al-Mandab location was added.; The 5,581 gross tonnes and 2009 build year are from Splash247 only, not Seatrade. Attribution is now separated.; What happened para 2 had five sentences, beyond the 2-to-3 sentence limit. Tightened to three.; Hormuz paragraph implied Khaleej Times said crew were safe; that is UKMTO's statement via the Khaleej Times summary. Fixed.; Jazan paragraph presented 'no casualties reported' as part of the Ministry of Energy statement; sources [2][7] report it, not the ministry. Reworded.; Why it matters: 'touching shipping routes that carry much of the region's trade' is not in the fact sheet. Removed.; Why it matters: 'oil markets reacted' asserted causation flatly. Reworded to The National's framing that prices rose as attacks spread.; What's next juxtaposed the coalition's 'will be met with a response' warning with 'Houthi-affiliated media have already reported' air strikes. This implies the coalition carried them out, which no one has stated (speculation/attribution risk). Reworded to keep the two separate and to note the strikes are unverified and unattributed.; Meta description was empty (required 140-155 characters).; Keywords were empty (required 5-8)."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-17T00:37:00.392Z",
     "edition": "morning",
     "wire_items": 744,

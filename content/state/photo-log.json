@@ -1,5 +1,190 @@
 [
   {
+    "at": "2026-12-17T06:49:11.596Z",
+    "slug": "uae-new-year-holiday-on-friday-1-january-giving-many-a-3-day-weekend",
+    "queries": [
+      "Burj Khalifa fireworks",
+      "Dubai skyline",
+      "calendar"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T06:49:06.269Z",
+    "slug": "sheikh-mohammed-approves-record-dh403-5bn-dubai-budget-for-2027-2029",
+    "queries": [
+      "Dubai Government building",
+      "Dubai skyline",
+      "Dubai Metro"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T06:48:58.093Z",
+    "slug": "dfsa-tightens-stablecoin-definition-for-difc-crypto-firms-from-2027",
+    "queries": [
+      "DIFC Gate Building",
+      "Dubai business district",
+      "bitcoin",
+      "DIFC Gate",
+      "Dubai business"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Dubai Water Canal Business Bay.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T06:48:47.088Z",
+    "slug": "etihad-rail-turns-passenger-train-into-dune-sandworm-in-liwa-desert",
+    "queries": [
+      "Etihad Rail",
+      "Liwa desert",
+      "passenger train"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"NSW XPT passenger train Galong, NSW.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-17T06:46:47.716Z",
+    "slug": "air-arabia-launches-daily-direct-flights-between-sharjah-and-frankfurt",
+    "queries": [
+      "Frankfurt Airport",
+      "Sharjah",
+      "Airbus A320neo"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Sharjah city skyline in 2015.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T06:46:10.469Z",
+    "slug": "shorooq-backs-codebase-technologies-with-5m-shariah-compliant-financing",
+    "queries": [
+      "Abu Dhabi skyline",
+      "Dubai skyline",
+      "data centre"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T06:45:51.928Z",
+    "slug": "dfsa-tightens-stablecoin-definition-for-difc-crypto-firms-from-2027",
+    "queries": [
+      "Dubai International Financial Centre",
+      "Dubai skyline",
+      "cryptocurrency coins"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "Photo Editor chose none of 7: Photos 0 to 5 show a Danang fireworks competition, which only shares the DIFC acronym and has nothing to do with the story, and photo 6 is a logo-only image, which the rules exclude."
+  },
+  {
+    "at": "2026-12-17T06:44:31.835Z",
+    "slug": "emaar-properties-meets-takeover-conditions-settlement-due-22-december",
+    "queries": [
+      "Emaar Properties",
+      "Dubai skyline",
+      "stock exchange"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Mohamed Alabbar - World Economic Forum Summit on the Global Agenda 2008.jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-17T06:43:46.185Z",
+    "slug": "four-us-states-sue-nine-ai-firms-over-ultrahazardous-ai-development",
+    "queries": [
+      "OpenAI headquarters",
+      "Rhode Island",
+      "data center"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Downtown Providence Rhode Island 2008.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-17T06:41:44.020Z",
+    "slug": "trump-vetoes-second-epstein-files-bill-minutes-before-deadline",
+    "queries": [
+      "US Capitol",
+      "Washington DC",
+      "congress gavel"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"US Capitol east side.JPG\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T06:41:21.700Z",
+    "slug": "us-house-rejects-1-15tn-defence-bill-amid-dispute-over-iran-war",
+    "queries": [
+      "US Capitol",
+      "Washington DC",
+      "fighter jet"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"US Capitol east side.JPG\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-17T06:40:48.183Z",
+    "slug": "sheikh-mohammed-approves-record-dh403-5bn-dubai-budget-for-2027-2029",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-17T06:38:41.859Z",
+    "slug": "uae-new-year-holiday-on-friday-1-january-giving-many-a-3-day-weekend",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-17T00:54:03.136Z",
     "slug": "abu-dhabi-nye-70-minutes-of-fireworks-and-7-000-drones-at-al-wathba",
     "queries": [
@@ -1879,190 +2064,6 @@
     "at": "2026-12-15T19:57:01.807Z",
     "slug": "saudi-arabia-expected-to-host-2030-g20-summit-sources-say",
     "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T19:55:16.290Z",
-    "slug": "trump-and-xi-due-to-meet-at-miami-g20-as-trade-truce-nears-expiry",
-    "queries": [
-      "Trump National Doral",
-      "Miami skyline",
-      "conference flags"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Miami skyline across Biscayne Bay 01.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T14:41:13.030Z",
-    "slug": "dubai-approves-record-dh403-5bn-budget-for-2027-to-2029",
-    "queries": [
-      "Dubai Metro",
-      "Sheikh Zayed Road",
-      "construction crane"
-    ],
-    "found": {
-      "wikimedia": 8,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Sheikh Zayed Road on 10 January 2008.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-15T14:40:03.534Z",
-    "slug": "trump-and-xi-due-to-meet-at-miami-g20-as-trade-truce-nears-expiry",
-    "queries": [
-      "Trump National Doral",
-      "Miami Beach",
-      "US China flags",
-      "Trump National",
-      "US China"
-    ],
-    "found": {
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 1,
-    "result": "Photo Editor chose none of 1: The only photo is a coloured historical engraving of Chinese irrigation machinery with a text caption; it has nothing to do with a Trump-Xi meeting or the G20 in Miami."
-  },
-  {
-    "at": "2026-12-15T14:39:48.306Z",
-    "slug": "dubai-home-prices-hold-steady-for-fourth-month-still-6-8-down-on-year",
-    "queries": [
-      "Dubai villas",
-      "Dubai skyline",
-      "apartment building"
-    ],
-    "found": {
-      "openverse": 1,
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-15T14:39:12.160Z",
-    "slug": "shah-rukh-khan-to-visit-dubai-on-19-and-20-december-before-king-opens",
-    "queries": [
-      "Burj Khalifa lights",
-      "Dubai Mall",
-      "movie theatre",
-      "Burj Khalifa"
-    ],
-    "found": {
-      "openverse": 2
-    },
-    "errors": [],
-    "previews_ok": 2,
-    "result": "chose openverse \"Dubai Fountain Burj Khalifa sunset\" (CC0)"
-  },
-  {
-    "at": "2026-12-15T14:38:28.458Z",
-    "slug": "critics-get-first-look-inside-guggenheim-abu-dhabi-on-saadiyat-island",
-    "queries": [
-      "Guggenheim Abu Dhabi",
-      "Saadiyat Island",
-      "art museum"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose wikimedia \"Maquetas de edificios-abu dhabi-2011 (3).JPG\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-15T14:38:26.955Z",
-    "slug": "critics-get-first-look-inside-guggenheim-abu-dhabi-on-saadiyat-island",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T14:37:45.626Z",
-    "slug": "shah-rukh-khan-to-visit-dubai-on-19-and-20-december-before-king-opens",
-    "queries": [
-      "Burj Khalifa",
-      "Downtown Dubai",
-      "cinema screen"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T14:35:51.355Z",
-    "slug": "nakheel-unveils-palm-springs-phase-two-with-aliso-townhouses",
-    "queries": [
-      "Palm Jebel Ali",
-      "Dubai skyline",
-      "townhouse"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-15T14:35:23.402Z",
-    "slug": "pay10-launches-jaywan-only-prepaid-card-for-uae-wallet-and-wps-users",
-    "queries": [
-      "UAE Central Bank",
-      "Dubai skyline",
-      "payment card"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-15T14:35:07.501Z",
-    "slug": "tern-deal-lets-uae-tenants-earn-etihad-guest-miles-on-rent",
-    "queries": [
-      "Etihad Airways",
-      "Dubai skyline",
-      "credit card"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-15T14:33:36.592Z",
-    "slug": "dubai-home-prices-hold-steady-for-fourth-month-still-6-8-down-on-year",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-15T14:32:44.245Z",
-    "slug": "trump-and-xi-due-to-meet-at-miami-g20-as-trade-truce-nears-expiry",
-    "queries": [
-      "Mar-a-Lago",
-      "Miami skyline",
-      "shipping containers"
-    ],
     "found": {},
     "errors": [],
     "previews_ok": 0,
