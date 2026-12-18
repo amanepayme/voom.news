@@ -1,5 +1,43 @@
 [
   {
+    "at": "2026-12-18T17:56:10.440Z",
+    "slug": "zelenskyy-says-next-ukraine-us-russia-talks-could-be-in-abu-dhabi",
+    "queries": [
+      "Abu Dhabi skyline",
+      "Abu Dhabi",
+      "conference table"
+    ],
+    "found": {
+      "wikimedia": 11,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-18T17:55:48.240Z",
+    "slug": "new-uae-laws-in-2027-what-changes-on-roads-menus-rent-and-tax",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-18T17:55:30.614Z",
+    "slug": "magnitude-7-2-earthquake-strikes-off-hokkaido-japan-no-tsunami-alert",
+    "queries": [
+      "Nemuro",
+      "Hokkaido",
+      "seismograph"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-18T13:47:05.824Z",
     "slug": "uae-breaks-up-drug-network-with-39-suspects-seizes-or-freezes-dh90m",
     "queries": [
@@ -2196,45 +2234,5 @@
     "errors": [],
     "previews_ok": 0,
     "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T11:59:30.516Z",
-    "slug": "uae-federal-staff-get-year-long-maternity-hours-and-new-marriage-leave",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T11:59:29.978Z",
-    "slug": "uae-cuts-prices-of-97-medicines-by-up-to-67-per-cent",
-    "queries": [
-      "UAE pharmacy",
-      "Abu Dhabi skyline",
-      "medicine pills"
-    ],
-    "found": {
-      "wikimedia": 14,
-      "openverse": 4
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Free medicine pill packs photo\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T09:04:03.104Z",
-    "slug": "abu-dhabi-to-add-6-850-branded-homes-as-sales-value-jumps-316",
-    "queries": [
-      "Saadiyat Island",
-      "Abu Dhabi skyline",
-      "luxury apartment building"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu Dhabi Skyline fron Corniche Rd.JPG\" (CC BY-SA 3.0)"
   }
 ]

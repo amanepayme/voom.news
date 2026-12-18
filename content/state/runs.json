@@ -1,5 +1,67 @@
 [
   {
+    "started_at": "2026-12-18T17:52:10.693Z",
+    "edition": "update",
+    "wire_items": 512,
+    "published": [
+      "magnitude-7-2-earthquake-strikes-off-hokkaido-japan-no-tsunami-alert",
+      "new-uae-laws-in-2027-what-changes-on-roads-menus-rent-and-tax",
+      "zelenskyy-says-next-ukraine-us-russia-talks-could-be-in-abu-dhabi"
+    ],
+    "updated": [],
+    "held": [],
+    "errors": [
+      {
+        "story": "mangione-sentencing-unitedhealthcare-ceo",
+        "error": "Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d3mpq7sMm6yLUBDacc, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "epstein-files-law-survivors-sue",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4YZ9BMeydUo13nZ3y, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "burnham-lords-king-intervention",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4ZRymPS8iyEapQmH2, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "uae-banks-ai-agent-card-controls",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4Zzi8ujoCNDRgJds1, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "dubai-police-car-horn-fines",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4aYCSgeH4vgwiUF5x, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "adnoc-comera-supplier-financing-expansion",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4b7vsnQMcV1s2BqFe, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "equinox-hotels-abu-dhabi-debut-residences",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4bwHnZmu9eat96cf2, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "dubai-studio-vs-one-bedroom-investment",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4cZVet9mrPz8zbLfC, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "anirudh-xv-tour-etihad-arena",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4d8DtURoDPiTzAEk7, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "guggenheim-new-york-cuts-after-abu-dhabi-opening",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d4diwntXFmVA55e6BY, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "berlin-eight-nation-shipping-talks",
+        "error": "Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d2ssSAJoGYRjNSS6mC, path: /v1/messages, type: invalid_request_error)"
+      },
+      {
+        "story": "lapid-uae-visit-negev-forum-gaza-housing",
+        "error": "Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9d1gSKt8JVrU8iGPQ5c, path: /v1/messages, type: invalid_request_error)"
+      }
+    ]
+  },
+  {
     "started_at": "2026-12-18T13:22:47.773Z",
     "edition": "update",
     "wire_items": 513,
