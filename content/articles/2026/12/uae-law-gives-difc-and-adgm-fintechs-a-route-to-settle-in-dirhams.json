@@ -1,0 +1,120 @@
+{
+  "id": "dd68fe1292c0",
+  "slug": "uae-law-gives-difc-and-adgm-fintechs-a-route-to-settle-in-dirhams",
+  "image": {
+    "file": "/images/2026/12/uae-law-gives-difc-and-adgm-fintechs-a-route-to-settle-in-dirhams.jpg",
+    "thumb": "/images/2026/12/uae-law-gives-difc-and-adgm-fintechs-a-route-to-settle-in-dirhams-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Aerial view of Downtown Dubai skyscrapers with Burj Khalifa rising above the city",
+    "alt_ar": "منظر جوي لناطحات السحاب في وسط مدينة دبي مع برج خليفة",
+    "caption": "File photo: The skyline of Downtown Dubai with Burj Khalifa, seen from a helicopter.",
+    "caption_ar": "صورة أرشيفية: أفق وسط مدينة دبي وبرج خليفة كما يظهر من طائرة مروحية.",
+    "credit": "Tim.Reckmann / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_(crop).jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "DIFC",
+    "Dubai skyline",
+    "dirham banknotes"
+  ],
+  "photo_tries": 1,
+  "story_key": "adgm-difc-firms-allowed-aed-business",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-18T06:02:57.305Z",
+  "updated_at": "2026-12-18T06:02:57.305Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/business/economy/2026/11/29/uae-eases-rules-for-financial-free-zones-to-do-business-on-mainland/"
+    },
+    {
+      "name": "International Finance",
+      "url": "https://internationalfinance.com/fintech/uae-opens-financial-free-zones-to-mainland-businesses-boosting-difc-and-adgm-prospects/"
+    }
+  ],
+  "en": {
+    "headline": "UAE law gives DIFC and ADGM fintechs a route to settle in dirhams",
+    "dek": "Banks in the two financial free zones get only a conditional path to dirham business, limited to regional treasury activities and pending a further regulatory decision.",
+    "key_points": [
+      "A federal decree-law issued on 29 November gives fintechs in financial free zones a route to settle customer transactions in dirhams.",
+      "They must use designated accounts with Central Bank-licensed banks, which may only hold customer funds, process transactions and return money to clients.",
+      "Free-zone banks may later handle dirham business for regional treasury centres, but only after a separate regulatory decision."
+    ],
+    "what_happened": [
+      "The UAE Government issued a Federal Decree-Law Regarding Financial Free Zones on Sunday, 29 November 2026, according to the state news agency WAM, which quoted the UAE Government Media Office. The law covers financial free zones including the Dubai International Financial Centre (DIFC) and Abu Dhabi Global Market (ADGM). Its aim is to link the zones more closely with the domestic economy while they keep their own legal and regulatory systems, the government said.",
+      "The main dirham change concerns fintech firms established or licensed in the free zones, which may process and settle client transactions in UAE dirhams using designated accounts at banks licensed by the Central Bank of the UAE, according to The National and International Finance. Those accounts are restricted to holding client money, processing transactions and returning funds to customers, and the Central Bank's requirements and controls apply to them. The National said fintechs can now do this while International Finance said they will be able to, and the reports did not give the law's effective date.",
+      "Banks licensed in the free zones face a narrower change. Both outlets reported that these banks may be permitted to handle dirham transactions and take deposits from mainland customers solely for regional treasury centre activities, once a further regulatory decision sets out how that work will be regulated. International Finance called this a limited right rather than an immediate or unrestricted one, and said no additional licences would be needed.",
+      "Free-zone companies may also operate on the UAE mainland, subject to regulatory approvals and conditions and possibly without a physical presence there, according to The National and International Finance. International Finance said this is not unrestricted market access and does not remove licensing requirements. It also reported that the law sets out which federal laws apply inside the zones and broadens the rules for securities offerings, listings and trading between the mainland and the zones."
+    ],
+    "why_it_matters": [
+      "For fintechs, International Finance said the change offers a clearer way to provide dirham services from DIFC or ADGM without duplicating operations, while account safeguards and regulatory requirements remain. The Central Bank's detailed requirements for the designated accounts, such as eligibility, caps and safeguarding rules, are not set out in the reports, so it is not yet clear which firms will qualify or when.",
+      "The treasury provisions target multinational groups that use regional treasury centres to manage cash, liquidity, financing and payments across markets, and are meant to make such centres easier to use for groups inside and outside the UAE, according to The National and International Finance. Financial adviser Mike Coady, quoted by The National, said an approved route to serve the mainland without another physical base could make expansion \"more affordable and easier to test\", but added that \"a predictable approval process can be just as valuable\". In its analysis, International Finance linked the law to the UAE's effort to remain a regional financial gateway as Saudi Arabia works to attract international banks, investment managers and corporate headquarters."
+    ],
+    "whats_next": [
+      "The next step is the regulatory decision that will set out how free-zone banks can carry out dirham business for regional treasury centres; no date has been announced. Readers should also watch for the decree-law's effective date and the Central Bank's requirements for the fintech accounts. Any guidance from the Central Bank, the DFSA, ADGM's Financial Services Regulatory Authority or the Capital Market Authority on how the new mainland routes will work in practice is also expected to matter."
+    ],
+    "meta_description": "A new UAE decree-law lets DIFC and ADGM fintechs settle customer payments in dirhams via Central Bank-licensed banks. Free-zone banks face tighter limits.",
+    "keywords": [
+      "DIFC fintech dirham",
+      "ADGM dirham business",
+      "UAE financial free zones law",
+      "free zone banks dirham deposits",
+      "regional treasury centre UAE",
+      "Central Bank UAE fintech accounts",
+      "DIFC ADGM mainland access"
+    ]
+  },
+  "ar": {
+    "headline": "قانون إماراتي يتيح لشركات التقنية المالية في DIFC وADGM التسوية بالدرهم",
+    "dek": "البنوك في المنطقتين الحرتين الماليتين تحصل على مسار مشروط فقط للتعامل بالدرهم، يقتصر على أنشطة مراكز الخزينة الإقليمية ويتوقف على قرار تنظيمي لاحق.",
+    "key_points": [
+      "مرسوم بقانون اتحادي صدر في 29 نوفمبر يمنح شركات التقنية المالية في المناطق الحرة المالية مساراً لتسوية معاملات العملاء بالدرهم.",
+      "يشترط القانون استخدام حسابات مخصصة لدى بنوك مرخصة من المصرف المركزي، تقتصر على حفظ أموال العملاء ومعالجة المعاملات وإعادة الأموال إليهم.",
+      "قد يُسمح لبنوك المناطق الحرة لاحقاً بأعمال الدرهم لمراكز الخزينة الإقليمية، لكن فقط بعد صدور قرار تنظيمي منفصل."
+    ],
+    "what_happened": [
+      "أصدرت حكومة دولة الإمارات مرسوماً بقانون اتحادي بشأن المناطق الحرة المالية يوم الأحد 29 نوفمبر 2026، بحسب وكالة أنباء الإمارات (وام) نقلاً عن المكتب الإعلامي لحكومة الإمارات. ويشمل القانون المناطق الحرة المالية ومنها مركز دبي المالي العالمي وسوق أبوظبي العالمي. وقالت الحكومة إن هدفه ربط هذه المناطق بشكل أوثق بالاقتصاد المحلي مع احتفاظها بأنظمتها القانونية والتنظيمية الخاصة.",
+      "ويتعلق التغيير الرئيسي في ما يخص الدرهم بشركات التقنية المالية المؤسسة أو المرخصة في المناطق الحرة، إذ يمكنها معالجة معاملات عملائها وتسويتها بالدرهم الإماراتي عبر حسابات مخصصة لدى بنوك مرخصة من مصرف الإمارات العربية المتحدة المركزي، وفقاً لصحيفة ذا ناشونال ومجلة إنترناشونال فاينانس. وتقتصر هذه الحسابات على حفظ أموال العملاء ومعالجة المعاملات وإعادة الأموال إليهم، وتخضع لمتطلبات المصرف المركزي وضوابطه. وذكرت ذا ناشونال أن الشركات باتت قادرة على ذلك الآن، بينما قالت إنترناشونال فاينانس إنها ستتمكن منه، ولم يحدد التقريران تاريخ سريان القانون.",
+      "أما البنوك المرخصة في المناطق الحرة فتواجه تغييراً أضيق نطاقاً. وأفادت المطبوعتان بأنه قد يُسمح لهذه البنوك بإجراء معاملات بالدرهم وقبول ودائع من عملاء البر الرئيسي حصراً لأنشطة مراكز الخزينة الإقليمية، وذلك بعد صدور قرار تنظيمي آخر يحدد آلية تنظيم هذا النشاط. ووصفت إنترناشونال فاينانس ذلك بأنه حق محدود لا فوري ولا مطلق، مشيرة إلى أنه لن تكون هناك حاجة إلى تراخيص إضافية.",
+      "كما يمكن لشركات المناطق الحرة مزاولة أعمالها في البر الرئيسي للدولة، رهناً بالموافقات والشروط التنظيمية وربما دون وجود فعلي هناك، بحسب ذا ناشونال وإنترناشونال فاينانس. وأوضحت إنترناشونال فاينانس أن ذلك لا يعني دخولاً غير مقيد إلى السوق ولا يلغي متطلبات الترخيص. وأفادت أيضاً بأن القانون يحدد القوانين الاتحادية المطبقة داخل المناطق الحرة، ويوسع قواعد طرح الأوراق المالية وإدراجها وتداولها بين البر الرئيسي والمناطق الحرة."
+    ],
+    "why_it_matters": [
+      "بالنسبة لشركات التقنية المالية، قالت إنترناشونال فاينانس إن التغيير يوفر طريقاً أوضح لتقديم خدمات بالدرهم من مركز دبي المالي العالمي أو سوق أبوظبي العالمي دون ازدواجية في العمليات، مع بقاء ضمانات الحسابات والمتطلبات التنظيمية. ولم تتضمن التقارير المتطلبات التفصيلية للمصرف المركزي بشأن الحسابات المخصصة، مثل شروط الأهلية والسقوف وقواعد حماية الأموال، لذا لم يتضح بعد أي الشركات ستكون مؤهلة ولا متى.",
+      "وتستهدف أحكام الخزينة المجموعات متعددة الجنسيات التي تعتمد على مراكز الخزينة الإقليمية لإدارة النقد والسيولة والتمويل والمدفوعات عبر الأسواق، وتهدف إلى تسهيل استخدام هذه المراكز للمجموعات داخل الدولة وخارجها، وفقاً لذا ناشونال وإنترناشونال فاينانس. وقال المستشار المالي مايك كودي، في تصريح نقلته ذا ناشونال، إن وجود مسار معتمد لخدمة البر الرئيسي دون مقر فعلي إضافي قد يجعل التوسع \"أقل تكلفة وأسهل في الاختبار\"، مضيفاً أن \"عملية موافقة يمكن التنبؤ بها قد تكون بالقيمة نفسها\". وفي تحليلها، ربطت إنترناشونال فاينانس القانون بسعي الإمارات إلى الحفاظ على مكانتها بوابةً مالية إقليمية، في وقت تعمل فيه السعودية على استقطاب البنوك الدولية ومديري الاستثمار والمقار الإقليمية للشركات."
+    ],
+    "whats_next": [
+      "الخطوة التالية هي القرار التنظيمي الذي سيحدد كيفية مزاولة بنوك المناطق الحرة أعمال الدرهم لمراكز الخزينة الإقليمية، ولم يُعلن أي موعد له. ويُنتظر أيضاً تحديد تاريخ سريان المرسوم بقانون، ومتطلبات المصرف المركزي الخاصة بحسابات شركات التقنية المالية. كما يُتوقع أن تكون لأي إرشادات تصدر عن المصرف المركزي أو سلطة دبي للخدمات المالية أو سلطة تنظيم الخدمات المالية في سوق أبوظبي العالمي أو هيئة سوق رأس المال بشأن التطبيق العملي لمسارات البر الرئيسي الجديدة أهمية في هذا الشأن."
+    ],
+    "meta_description": "مرسوم بقانون اتحادي جديد بشأن المناطق الحرة المالية يتيح لشركات التقنية المالية في مركز دبي المالي العالمي وسوق أبوظبي العالمي التسوية بالدرهم عبر بنوك مرخصة.",
+    "keywords": [
+      "قانون المناطق الحرة المالية الإمارات",
+      "مركز دبي المالي العالمي الدرهم",
+      "سوق أبوظبي العالمي التقنية المالية",
+      "شركات التقنية المالية التسوية بالدرهم",
+      "مراكز الخزينة الإقليمية الإمارات",
+      "المصرف المركزي الإماراتي حسابات مخصصة",
+      "مرسوم بقانون اتحادي المناطق الحرة"
+    ]
+  },
+  "social": {
+    "x": "New UAE decree-law: fintechs in DIFC and ADGM can settle customer transactions in dirhams via designated accounts at Central Bank-licensed banks. Free-zone banks get only a conditional, treasury-only path. #UAE #fintech",
+    "telegram": "💳 DIFC and ADGM fintechs get a route to settle customer payments in dirhams under a new UAE decree-law.\nFunds must sit in designated accounts with Central Bank-licensed banks.\nFree-zone banks: dirham business only for treasury centres, after a further decision.",
+    "facebook": "A federal decree-law issued on 29 November gives fintechs in DIFC and ADGM a way to process and settle customer transactions in dirhams through designated accounts at Central Bank-licensed banks. Banks in the free zones get a narrower, conditional path limited to regional treasury activities, which still needs a separate regulatory decision.",
+    "instagram": "Dirhams come to DIFC and ADGM fintechs 💳\nFree-zone fintechs can settle customer transactions in dirhams.\nFunds go through designated accounts at Central Bank-licensed banks.\nFree-zone banks wait for a separate decision, limited to treasury activities.\nFull story: link in bio\n#UAE #Fintech #DIFC #ADGM #Dubai",
+    "linkedin": "The UAE's new Federal Decree-Law Regarding Financial Free Zones gives fintechs licensed in DIFC and ADGM a route to process and settle customer transactions in dirhams, using designated accounts with Central Bank-licensed banks. Free-zone banks receive a more limited right: dirham transactions and mainland deposits for regional treasury centre activities only, subject to a further regulatory decision. The law also opens conditional mainland access for free-zone firms, possibly without a physical presence. The Central Bank's detailed account rules and the pending decision for banks will determine how far the changes reach in practice.",
+    "whatsapp": "DIFC and ADGM fintechs can settle customer payments in dirhams under a new UAE law. It could let free-zone platforms serve dirham-paying customers without duplicating operations, while banks wait for further rules."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "What happened paragraph 2 had four sentences, which breaks the Voom limit of 2 to 3 sentences per paragraph.; Why it matters opened with an unattributed claim ('Until now, the legal set-up kept free-zone financial firms largely outside the dirham market'). It rests only on an unverified Lexology snippet [5], which covered banks and not all financial firms. Removed.; 'Payment and investment platforms ... serving customers who pay in dirhams' comes from a Lexology snippet whose page could not be opened [5], and it was not attributed. 'Through a single regulated structure' is not in the fact sheet at all. Removed.; 'Have not yet been made public' asserts something the fact sheet lists only as unknown. Reworded to say the reports do not set those requirements out.; Several sentences closely mirrored source wording, risking copying more than 8 consecutive words. These included 'carry out and settle customers' transactions in UAE dirhams through designated accounts held with banks licensed by the Central Bank of the UAE', 'bring the financial free zones closer to the domestic economy while keeping their separate legal and regulatory frameworks' and 'conduct dirham transactions and accept deposits from mainland customers'. All rephrased.; 'Mike Coady told The National' implies an interview that the fact sheet does not confirm. Changed to 'quoted by The National'.; The sentence on the purpose of the treasury provisions in Why it matters was unattributed. Attribution to The National and International Finance added.; International Finance's Saudi Arabia comparison is analysis, not an official claim. It is now labelled as analysis.; Key point 1 said the law 'lets' fintechs settle in dirhams, which glosses over the sources' conflict on whether the provision is in force. Softened to 'gives ... a route'.; What's next did not mention the unknown effective date or the Central Bank as a source of guidance. Both added."
+  },
+  "breaking": false,
+  "status": "published"
+}

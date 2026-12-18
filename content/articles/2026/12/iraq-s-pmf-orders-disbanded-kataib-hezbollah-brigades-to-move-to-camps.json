@@ -27,14 +27,38 @@
     "IQ"
   ],
   "published_at": "2026-12-17T00:45:34.158Z",
-  "updated_at": "2026-12-17T13:59:50.977Z",
+  "updated_at": "2026-12-18T05:57:58.481Z",
   "updates": [
     {
       "at": "2026-12-17T13:59:50.977Z",
       "note": "Kataib Hezbollah fighters have started leaving Jurf Al Sakhar and Syrian border positions, the army was ordered to advance on the town, and Iraqi forces seized 181 drones near Baghdad."
+    },
+    {
+      "at": "2026-12-18T05:57:58.481Z",
+      "note": "Iraq's official news agency now says the withdrawal from Jurf Al Sakhar is completed, the PMF chief of staff has entered the town and The National reports government forces have taken control, though Kataib Hezbollah has not confirmed it has left."
     }
   ],
   "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/18/iraqi-forces-take-jurf-al-sakhar-israels-lapid-visits-abu-dhabi-and-peacekeeping-extended-in-golan-heights/"
+    },
+    {
+      "name": "The New Arab",
+      "url": "https://www.newarab.com/news/iraq-seizes-kataib-hezbollah-drones-fighters-withdraw"
+    },
+    {
+      "name": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-says-kataib-hezbollah-begins-pullback-key-strongholds-what-know"
+    },
+    {
+      "name": "Alhurra/MBN",
+      "url": "https://alhurra.com/en/62771"
+    },
+    {
+      "name": "The New Arab",
+      "url": "https://www.newarab.com/news/kataib-hezbollah-begins-withdrawal-iraqi-army-surrounds-town"
+    },
     {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/17/kataib-hezbollah-starts-withdrawal-after-iraqi-pms-order-to-dissolve-brigades/"
@@ -46,99 +70,83 @@
     {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/16/iraqs-counter-terrorism-service-seizes-six-iranian-made-hadid-110-drones/"
-    },
-    {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/16/iraqs-pmf-orders-disbanded-kataib-hezbollah-linked-brigades-to-relocate-to-camps/"
-    },
-    {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/can-al-zaidi-disarm-kataeb-hezbollah-without-tipping-iraq-into-armed-confrontation-3016683"
-    },
-    {
-      "name": "Arab News (AFP)",
-      "url": "https://www.arabnews.com/middle-east/who-are-kataeb-hezbollah-the-group-iraqs-prime-minister-ordered-disbanded-3016741"
-    },
-    {
-      "name": "Jerusalem Post",
-      "url": "http://www.jpost.com/middle-east/article-918332"
     }
   ],
   "en": {
-    "headline": "Kataib Hezbollah fighters start leaving Jurf Al Sakhar, official says",
-    "dek": "Iraq separately says counter-terrorism forces seized 181 drones from warehouses outside Baghdad, without saying who owned them, as a Friday deadline approaches for the group.",
+    "headline": "Iraq says Kataib Hezbollah withdrawal from Jurf Al Sakhar completed",
+    "dek": "The PMF chief of staff entered the town on Thursday and Prime Minister Ali Al Zaidi is expected on Friday, but Kataib Hezbollah has not confirmed it has left.",
     "key_points": [
-      "Kataib Hezbollah fighters have started leaving Jurf Al Sakhar and positions near the Syrian border, a security official told The National.",
-      "Iraq's commander in chief's office said on Thursday that counter-terrorism forces had seized 181 drones from three warehouses outside Baghdad.",
-      "Iraqi sources say the deadline for the group to leave Jurf Al Sakhar expires on Friday, 18 December."
+      "Iraq's official news agency said on Thursday that Kataib Hezbollah fighters had completed their withdrawal from Jurf Al Sakhar and two border areas.",
+      "A podcast summary from The National says government forces have taken control of the town, but it cites no official source or details.",
+      "Prime Minister Ali Al Zaidi is expected in Jurf Al Sakhar on Friday, while Kataib Hezbollah has not confirmed it has left."
     ],
     "what_happened": [
-      "Fighters from Kataib Hezbollah have begun pulling out of Jurf Al Sakhar and positions near the Syrian border, a security official told The National on Thursday, 17 December. The official said the dissolved brigades had shown \"clear commitment\" to reporting to the new camps chosen by Popular Mobilisation Forces (PMF) authorities, and that the Federal Police were taking the fighters there.",
-      "The National said it remains unclear how many fighters have responded, whether the process is complete and what the group's final position on the town will be. There has been no new official government statement on the withdrawal; confirmation so far comes only from unnamed security officials.",
-      "Separately, the office of Iraq's commander in chief said on Thursday that counter-terrorism forces had seized 181 drones and other military equipment from three large warehouses on the outskirts of Baghdad, according to Reuters via Arab News. The statement did not say who owned the drones or what they were intended for. Reuters reported that the announcement coincided with a security operation in Jurf Al Sakhar and followed two days of attacks on oil tankers.",
-      "On Wednesday, government spokesman Haider Al Aboudi said about 4,000 members of the dissolved brigades had already joined other PMF formations, The National reported. Later that day, Iraqi Prime Minister Ali Al Zaidi ordered the army's 9th Armoured Division to advance on Jurf Al Sakhar. Security forces blocked routes into the area, and Kataib Hezbollah supporters gathered to protest and demand that the dissolution be reversed, according to The National."
+      "The official Iraqi News Agency (INA) reported on Thursday, 17 December, that an unspecified number of Kataib Hezbollah fighters had left Jurf Al Sakhar, as well as Akashat and Al Qaim near the Syrian border, and called the withdrawal \"completed\", according to Al-Monitor. Al-Monitor also reported that the government said the group's members had pulled out of several areas in line with a government order. A podcast summary from The National dated 18 December said government forces have taken control of Jurf Al Sakhar, though it gave no time, details or official source.",
+      "Abdul Aziz Al Muhammadawi, chief of staff of the Popular Mobilisation Forces (PMF), arrived in Jurf Al Sakhar on Thursday to oversee the rotation of fighters from the PMF's 45th, 46th and 47th brigades, which are linked to Kataib Hezbollah, INA reported. An unnamed source told Alhurra's MBN that the brigades' withdrawal from the district \"had been completed\". Other unnamed Iraqi sources told MBN that the pullout follows a new six-point agreement, whereas Al-Monitor reported a government order; MBN's headline says the deal sets a weapons deadline in 2027, but neither that deadline nor the six points were specified. As of Thursday evening in Iraq, Kataib Hezbollah had not issued a statement confirming its members had left, MBN said.",
+      "The New Arab described a more gradual process on Thursday, with large numbers of fighters leaving after the army's Ninth Armoured Division and five combat brigades deployed around the town, backed by helicopters and surveillance drones. It said the army and the Counter-Terrorism Service supervised the pullout, and sources told it the fighters left their weapons and military vehicles behind, were searched at government checkpoints and travelled in Federal Police vehicles, with no clashes reported. The fighters were heading to registration centres in Karbala, Salah Al Din and Diyala provinces to join other PMF brigades, according to The New Arab.",
+      "Separately, The New Arab reported that the Counter-Terrorism Service had seized 181 drones of various types, along with missiles, warheads and explosives, in a raid on three large warehouses on the outskirts of Baghdad that the service said was based on \"precise intelligence\". The New Arab said the equipment belonged to Kataib Hezbollah, though the part of the statement it quoted did not name the group, and Reuters had earlier reported that the commander in chief's office did not say who owned it. A senior Interior Ministry officer told The New Arab that security forces had raided several of the group's headquarters in and around Baghdad, and the outlet said the army had expanded its deployment around the Green Zone and Baghdad International Airport."
     ],
     "why_it_matters": [
-      "Jurf Al Sakhar, in Babil province about 60km from Baghdad, has been under the group's de facto control since it was retaken from ISIS in 2014, and thousands of mostly Sunni displaced families have been prevented from returning, The National said. The current standoff began last month when the government opened an investigation into alleged oil smuggling and sent federal forces into parts of the town for the first time in more than a decade; Kataib Hezbollah denies any role in smuggling. Its military spokesman, named Jaafar Al Hussaini by The National, said the prime minister's order went against understandings within the ruling Coordination Framework to form a four-party committee to settle the dispute.",
-      "The developments come amid a series of incidents involving ships in regional waters. On 16 December, two foreign oil tankers were hit by drones about 8km west of Basra port, according to Iraq's Security Media Cell, which did not say who was responsible. The same day, the UK Maritime Trade Operations agency said several vessels at the Fujairah anchorage in the UAE reported debris falling on their decks, The National reported. No source links these incidents to Kataib Hezbollah or to the drones seized near Baghdad. Also on 16 December, Iraq's Counter-Terrorism Service seized six Iranian-made Hadid-110 jet-powered drones in Al Muthana province, which borders Saudi Arabia, the Security Media Cell said."
+      "Jurf Al Sakhar lies in northern Babil province, about 60km south of Baghdad, according to The New Arab, and The National's podcast summary describes Kataib Hezbollah as having controlled it for more than a decade. Security researcher Mohammed Al Jubouri told The New Arab that the town housed the group's largest military base and could hold larger weapons stocks. He said the Baghdad seizures mark the start of the state's effort to take control of the group's camps and headquarters. Al-Monitor reported that Al Zaidi's government has also dismissed the head of the state oil company as part of efforts to limit oil smuggling.",
+      "The pressure on the group has drawn political pushback, according to The New Arab. Leaders of the Shia Coordination Framework and armed factions failed to persuade Al Zaidi to extend the deadline or restore the three dissolved brigades, Kataib Hezbollah has called an open-ended sit-in near the Green Zone, and Harakat Al Nujaba urged an internal settlement while criticising the brigades' dissolution and warning against US and Israeli interference. The New Arab added, without naming a source, that Esmail Qaani, commander of the Quds Force of Iran's Islamic Revolutionary Guard Corps, has reportedly intervened to try to calm tensions and prevent military action against the group."
     ],
     "whats_next": [
-      "Friday, 18 December is the key date. Iraqi sources told The National it is the deadline for the group to leave Jurf Al Sakhar, and The National also reported that the prime minister gave members 72 hours to report, cut ties and hand over weapons; these may describe the same deadline. Still unknown are how many fighters have reached the camps in Balad, Khalis and Karbala, whether weapons and buildings have been handed over, whether the 9th Armoured Division has entered the town, and whether leader Abu Hussein Al Hamidawi will comment."
+      "The 72-hour deadline, set after an earlier one lapsed on Tuesday without a withdrawal, expires on Friday, 18 December. Sources told The New Arab that Al Zaidi plans to visit Jurf Al Sakhar once it passes, to oversee the final stage of the pullout and announce reconstruction and the return of displaced residents. According to sources, he has warned that any fighters still there after the deadline will be dealt with under Iraq's anti-terrorism law. Readers should watch for whether the visit takes place, any statement from Kataib Hezbollah, official confirmation of the reported six-point agreement, the number of fighters and weapons handed over, and the fate of the Green Zone sit-in."
     ],
-    "meta_description": "Kataib Hezbollah fighters begin leaving Jurf Al Sakhar, a security official says, as Iraq separately reports seizing 181 drones outside Baghdad.",
+    "meta_description": "Iraq's official news agency says Kataib Hezbollah's withdrawal from Jurf Al Sakhar is complete; PM Ali Al Zaidi is expected to visit the town on Friday.",
     "keywords": [
       "Kataib Hezbollah",
       "Jurf Al Sakhar",
-      "Iraq drones seized",
+      "Iraq militia withdrawal",
       "Popular Mobilisation Forces",
       "Ali Al Zaidi",
-      "Iraq militias disarm",
+      "Iraq drones seized",
       "Iraq news"
     ]
   },
   "ar": {
-    "headline": "مسؤول أمني: مقاتلو كتائب حزب الله يبدأون مغادرة جرف الصخر",
-    "dek": "وأعلن العراق في سياق منفصل أن قوات مكافحة الإرهاب ضبطت 181 طائرة مسيّرة في مستودعات خارج بغداد دون تحديد مالكها، مع اقتراب مهلة الجمعة الممنوحة للكتائب.",
+    "headline": "العراق يعلن اكتمال انسحاب كتائب حزب الله من جرف الصخر",
+    "dek": "رئيس أركان الحشد الشعبي دخل البلدة الخميس ويُنتظر وصول رئيس الوزراء علي الزيدي الجمعة، فيما لم تؤكد كتائب حزب الله مغادرتها حتى الآن.",
     "key_points": [
-      "بدأ مقاتلو كتائب حزب الله مغادرة جرف الصخر ومواقع قرب الحدود السورية، وفق ما أفاد مسؤول أمني صحيفة ذا ناشونال.",
-      "أعلن مكتب القائد العام للقوات المسلحة العراقية يوم الخميس أن قوات مكافحة الإرهاب ضبطت 181 طائرة مسيّرة في ثلاثة مستودعات خارج بغداد.",
-      "تقول مصادر عراقية إن المهلة الممنوحة للكتائب لمغادرة جرف الصخر تنتهي يوم الجمعة 18 ديسمبر."
+      "أفادت وكالة الأنباء العراقية الرسمية الخميس بأن مقاتلي كتائب حزب الله أتموا انسحابهم من جرف الصخر ومنطقتين حدوديتين.",
+      "ذكر ملخص بودكاست لصحيفة ذا ناشونال أن القوات الحكومية بسطت سيطرتها على البلدة، من دون أن يستند إلى مصدر رسمي أو يقدم تفاصيل.",
+      "يُتوقع أن يزور رئيس الوزراء علي الزيدي جرف الصخر الجمعة، في حين لم تؤكد كتائب حزب الله مغادرة عناصرها."
     ],
     "what_happened": [
-      "بدأ مقاتلون من كتائب حزب الله الانسحاب من جرف الصخر ومن مواقع قريبة من الحدود السورية، بحسب ما ذكره مسؤول أمني لصحيفة ذا ناشونال يوم الخميس 17 ديسمبر. وأوضح المسؤول أن الألوية المنحلة أبدت \"التزاماً واضحاً\" بالالتحاق بالمعسكرات الجديدة التي حددتها سلطات هيئة الحشد الشعبي، مشيراً إلى أن الشرطة الاتحادية تتولى نقل المقاتلين إليها.",
-      "وأشارت ذا ناشونال إلى أنه لا يزال من غير الواضح عدد المقاتلين الذين استجابوا، وما إذا كانت العملية قد اكتملت، وما سيكون موقف الكتائب النهائي من البلدة. ولم يصدر أي بيان حكومي رسمي جديد بشأن الانسحاب، إذ يقتصر التأكيد حتى الآن على مسؤولين أمنيين لم تُكشف أسماؤهم.",
-      "وفي سياق منفصل، أعلن مكتب القائد العام للقوات المسلحة العراقية يوم الخميس أن قوات مكافحة الإرهاب ضبطت 181 طائرة مسيّرة ومعدات عسكرية أخرى في ثلاثة مستودعات كبيرة بضواحي بغداد، وفق ما نقلته عرب نيوز عن رويترز. ولم يحدد البيان الجهة المالكة للطائرات أو الغرض منها. وذكرت رويترز أن الإعلان تزامن مع عملية أمنية في جرف الصخر، وجاء بعد يومين من الهجمات على ناقلات نفط.",
-      "ويوم الأربعاء، قال المتحدث باسم الحكومة حيدر العبودي إن نحو 4,000 عنصر من الألوية المنحلة انضموا بالفعل إلى تشكيلات أخرى في الحشد الشعبي، بحسب ذا ناشونال. وفي وقت لاحق من اليوم ذاته، أمر رئيس الوزراء العراقي علي الزيدي الفرقة المدرعة التاسعة في الجيش بالتقدم نحو جرف الصخر. وأغلقت القوات الأمنية الطرق المؤدية إلى المنطقة، فيما تجمّع أنصار كتائب حزب الله احتجاجاً مطالبين بالتراجع عن قرار الحل، وفقاً للصحيفة."
+      "نقل موقع المونيتور أن وكالة الأنباء العراقية (واع) أفادت الخميس 17 ديسمبر بأن عدداً غير محدد من مقاتلي كتائب حزب الله غادروا جرف الصخر، إضافة إلى عكاشات والقائم قرب الحدود السورية، ووصفت الانسحاب بأنه \"مكتمل\". وأورد المونيتور كذلك أن الحكومة أعلنت انسحاب عناصر الجماعة من عدة مناطق تنفيذاً لأمر حكومي. أما ملخص بودكاست ذا ناشونال المؤرخ في 18 ديسمبر فذكر أن القوات الحكومية سيطرت على جرف الصخر، لكنه لم يحدد توقيتاً أو تفاصيل أو مصدراً رسمياً.",
+      "وبحسب وكالة الأنباء العراقية، وصل عبد العزيز المحمداوي، رئيس أركان هيئة الحشد الشعبي، إلى جرف الصخر الخميس للإشراف على تبديل مقاتلي الألوية 45 و46 و47 التابعة للحشد والمرتبطة بكتائب حزب الله. وقال مصدر لم يُكشف اسمه لموقع الحرة (MBN) إن انسحاب الألوية من القضاء \"اكتمل\"، فيما أفادت مصادر عراقية أخرى غير مسماة للموقع بأن الانسحاب جاء وفق اتفاق جديد من ست نقاط، بينما تحدث المونيتور عن أمر حكومي. وأشار عنوان تقرير الحرة إلى أن الاتفاق يحدد مهلة لتسليم السلاح في عام 2027، غير أن هذه المهلة والنقاط الست لم تُوضَّح. وحتى مساء الخميس بتوقيت العراق، لم تصدر كتائب حزب الله بياناً يؤكد خروج عناصرها، وفق الحرة.",
+      "في المقابل، وصف موقع العربي الجديد الخميس عملية أكثر تدرجاً، إذ غادرت أعداد كبيرة من المقاتلين بعد انتشار الفرقة المدرعة التاسعة في الجيش وخمسة ألوية قتالية حول البلدة، بإسناد من مروحيات وطائرات مسيّرة للمراقبة. وذكر الموقع أن الجيش وجهاز مكافحة الإرهاب أشرفا على الانسحاب، ونقل عن مصادر أن المقاتلين تركوا أسلحتهم وآلياتهم العسكرية، وخضعوا للتفتيش عند نقاط التفتيش الحكومية، واستقلوا مركبات الشرطة الاتحادية، من دون تسجيل أي اشتباكات. وأضاف أن المقاتلين توجهوا إلى مراكز تسجيل في محافظات كربلاء وصلاح الدين وديالى للالتحاق بألوية أخرى في الحشد.",
+      "وفي سياق منفصل، أفاد العربي الجديد بأن جهاز مكافحة الإرهاب ضبط 181 طائرة مسيّرة من أنواع مختلفة، إلى جانب صواريخ ورؤوس حربية ومتفجرات، خلال مداهمة ثلاثة مستودعات كبيرة في أطراف بغداد، قال الجهاز إنها نُفذت بناءً على \"معلومات استخبارية دقيقة\". وقال الموقع إن المعدات تعود لكتائب حزب الله، رغم أن الجزء الذي نقله من البيان لم يسمِّ الجماعة، وكانت رويترز قد أفادت في وقت سابق بأن مكتب القائد العام لم يحدد الجهة المالكة لها. ونقل العربي الجديد عن ضابط رفيع في وزارة الداخلية أن قوات الأمن داهمت عدة مقار للجماعة في بغداد ومحيطها، مضيفاً أن الجيش وسّع انتشاره حول المنطقة الخضراء ومطار بغداد الدولي."
     ],
     "why_it_matters": [
-      "تخضع جرف الصخر، الواقعة في محافظة بابل على بعد نحو 60 كيلومتراً من بغداد، لسيطرة الكتائب الفعلية منذ استعادتها من تنظيم داعش عام 2014، ومُنعت آلاف العائلات النازحة، ومعظمها من السنة، من العودة إليها، بحسب ذا ناشونال. وبدأت المواجهة الحالية الشهر الماضي حين فتحت الحكومة تحقيقاً في عمليات تهريب نفط مزعومة وأرسلت قوات اتحادية إلى أجزاء من البلدة للمرة الأولى منذ أكثر من عقد، فيما تنفي الكتائب أي دور لها في التهريب. وقال متحدثها العسكري، الذي سمّته ذا ناشونال جعفر الحسيني، إن أمر رئيس الوزراء يخالف تفاهمات داخل الإطار التنسيقي الحاكم بشأن تشكيل لجنة رباعية لتسوية الخلاف.",
-      "وتأتي هذه التطورات في ظل سلسلة من الحوادث التي طالت سفناً في المياه الإقليمية. ففي 16 ديسمبر، أصيبت ناقلتا نفط أجنبيتان بطائرات مسيّرة على بعد نحو 8 كيلومترات غرب ميناء البصرة، وفق خلية الإعلام الأمني العراقية التي لم تحدد الجهة المسؤولة. وفي اليوم نفسه، أفادت هيئة عمليات التجارة البحرية البريطانية بأن عدة سفن في منطقة الرسو بالفجيرة في دولة الإمارات أبلغت عن سقوط حطام على أسطحها، بحسب ذا ناشونال. ولا يربط أي مصدر هذه الحوادث بكتائب حزب الله أو بالطائرات المضبوطة قرب بغداد. وفي 16 ديسمبر أيضاً، ضبط جهاز مكافحة الإرهاب العراقي ست طائرات مسيّرة نفاثة من طراز حديد-110 إيرانية الصنع في محافظة المثنى المحاذية للسعودية، بحسب خلية الإعلام الأمني."
+      "تقع جرف الصخر في شمال محافظة بابل، على بعد نحو 60 كيلومتراً جنوب بغداد، بحسب العربي الجديد، ويصف ملخص بودكاست ذا ناشونال كتائب حزب الله بأنها سيطرت عليها لأكثر من عقد. وقال الباحث الأمني محمد الجبوري للعربي الجديد إن البلدة كانت تضم أكبر قاعدة عسكرية للجماعة وقد تحوي مخزونات أسلحة أكبر، معتبراً أن مضبوطات بغداد تمثل بداية مسعى الدولة لبسط سيطرتها على معسكرات الجماعة ومقارها. وأفاد المونيتور بأن حكومة الزيدي أقالت أيضاً رئيس شركة النفط الحكومية ضمن جهود الحد من تهريب النفط.",
+      "وبحسب العربي الجديد، أثارت الضغوط على الجماعة ردود فعل سياسية؛ إذ أخفق قادة في الإطار التنسيقي الشيعي وفصائل مسلحة في إقناع الزيدي بتمديد المهلة أو إعادة الألوية الثلاثة المنحلّة، فيما دعت كتائب حزب الله إلى اعتصام مفتوح قرب المنطقة الخضراء، وحثت حركة النجباء على تسوية داخلية منتقدةً حل الألوية ومحذرةً من تدخل أمريكي وإسرائيلي. وأضاف الموقع، من دون ذكر مصدر، أن إسماعيل قاآني، قائد فيلق القدس في الحرس الثوري الإيراني، تدخل على ما يبدو لمحاولة تهدئة التوتر ومنع أي عمل عسكري ضد الجماعة."
     ],
     "whats_next": [
-      "يبقى يوم الجمعة 18 ديسمبر الموعد الحاسم، إذ أبلغت مصادر عراقية ذا ناشونال أنه آخر مهلة لمغادرة الكتائب جرف الصخر، كما أفادت الصحيفة بأن رئيس الوزراء منح العناصر 72 ساعة للالتحاق وقطع الارتباط وتسليم السلاح، وقد يشير الأمران إلى المهلة ذاتها. ولا يزال مجهولاً عدد المقاتلين الذين وصلوا إلى معسكرات بلد والخالص وكربلاء، وما إذا سُلّمت الأسلحة والمباني، وما إذا دخلت الفرقة المدرعة التاسعة البلدة، وما إذا كان الأمين العام للكتائب أبو حسين الحميداوي سيدلي بتعليق."
+      "تنتهي الجمعة 18 ديسمبر مهلة الـ72 ساعة التي حُددت بعد انقضاء مهلة سابقة يوم الثلاثاء من دون انسحاب. ونقل العربي الجديد عن مصادر أن الزيدي يعتزم زيارة جرف الصخر فور انتهائها للإشراف على المرحلة الأخيرة من الانسحاب والإعلان عن إعادة الإعمار وعودة النازحين، وبحسب المصادر فقد حذر من أن أي مقاتلين يبقون بعد المهلة سيُعامَلون وفق قانون مكافحة الإرهاب العراقي. وتبقى الأنظار على إتمام الزيارة، وأي بيان من كتائب حزب الله، وتأكيد رسمي للاتفاق المؤلف من ست نقاط، وأعداد المقاتلين والأسلحة المسلَّمة، ومصير اعتصام المنطقة الخضراء."
     ],
-    "meta_description": "مسؤول أمني: مقاتلو كتائب حزب الله يبدأون مغادرة جرف الصخر، فيما يعلن العراق ضبط 181 طائرة مسيّرة في مستودعات خارج بغداد قبل انتهاء مهلة الجمعة للكتائب.",
+    "meta_description": "وكالة الأنباء العراقية تعلن اكتمال انسحاب كتائب حزب الله من جرف الصخر، ورئيس الوزراء علي الزيدي يُنتظر أن يزور البلدة الجمعة. تفاصيل وآخر المستجدات.",
     "keywords": [
       "كتائب حزب الله",
       "جرف الصخر",
-      "ضبط طائرات مسيرة العراق",
+      "انسحاب كتائب حزب الله",
       "الحشد الشعبي",
       "علي الزيدي",
-      "حل الفصائل المسلحة العراق",
-      "أخبار العراق اليوم"
+      "ضبط طائرات مسيرة بغداد",
+      "أخبار العراق"
     ]
   },
   "social": {
-    "x": "Kataib Hezbollah fighters have started leaving Jurf Al Sakhar and Syrian border positions, a security official says. Separately, Iraqi forces seized 181 drones from warehouses near Baghdad. Friday is the deadline. #Iraq #KataibHezbollah",
-    "telegram": "🇮🇶 Kataib Hezbollah fighters begin leaving Jurf Al Sakhar, security official says\nIraqi forces seize 181 drones from three warehouses near Baghdad\nDeadline to leave the town expires Friday",
-    "facebook": "Kataib Hezbollah fighters have started leaving Jurf Al Sakhar and positions near the Syrian border, a security official told The National. Separately, Iraqi counter-terrorism forces seized 181 drones from warehouses outside Baghdad, with no owner named. Iraqi sources say the deadline to leave the town runs out on Friday.",
-    "instagram": "Iraq's standoff with Kataib Hezbollah is shifting.\nFighters have started leaving Jurf Al Sakhar, a security official says.\nIraqi forces seized 181 drones from three warehouses near Baghdad.\nThe deadline to leave the town expires Friday, 18 December.\nFull story: link in bio\n#Iraq #KataibHezbollah #Baghdad #MiddleEast #VoomNews",
-    "linkedin": "Iraq's push to bring armed factions under state control reached a new stage this week, as Kataib Hezbollah fighters began leaving Jurf Al Sakhar, according to a security official. The government says about 4,000 members of the dissolved brigades have joined other PMF units, and the army's 9th Armoured Division was ordered to advance on the town. Separately, counter-terrorism forces seized 181 drones near Baghdad, with no owner identified. The outcome matters for security and investor confidence across a region already watching attacks on tankers in Gulf waters.",
-    "whatsapp": "Kataib Hezbollah starts leaving Jurf Al Sakhar; Iraq seizes 181 drones near Baghdad. Friday's deadline will show whether Baghdad's push to rein in armed factions holds."
+    "x": "Iraq's official news agency says Kataib Hezbollah's withdrawal from Jurf Al Sakhar is \"completed\". The PMF chief of staff is in the town and PM Ali Al Zaidi is expected Friday. The group has not confirmed it left. #Iraq #KataibHezbollah",
+    "telegram": "🇮🇶 Iraq's official news agency says Kataib Hezbollah's withdrawal from Jurf Al Sakhar is complete.\nThe PMF chief of staff arrived Thursday; PM Ali Al Zaidi is expected Friday.\nKataib Hezbollah has not confirmed it has left.",
+    "facebook": "Iraq's official news agency says Kataib Hezbollah fighters have completed their withdrawal from Jurf Al Sakhar, a town south of Baghdad the group has held for more than a decade. Prime Minister Ali Al Zaidi is expected to visit on Friday, but the group itself has not confirmed it has left.",
+    "instagram": "Iraq says Kataib Hezbollah has left Jurf Al Sakhar.\nOfficial news agency calls the withdrawal \"completed\".\nArmy units surrounded the town before fighters pulled out.\nPM Ali Al Zaidi expected in the town on Friday.\nFull story: link in bio\n#Iraq #KataibHezbollah #Baghdad #MiddleEast #VoomNews",
+    "linkedin": "Iraq's official news agency says Kataib Hezbollah fighters have completed their withdrawal from Jurf Al Sakhar, a strategic town south of Baghdad held by the group for more than a decade. The standoff grew out of a government investigation into alleged oil smuggling, and Al-Monitor reports the state oil company's head has also been dismissed as part of anti-smuggling efforts. Prime Minister Ali Al Zaidi is expected to announce reconstruction plans on Friday, a key signal for the state's authority over armed factions and for Iraq's oil governance.",
+    "whatsapp": "Iraq says Kataib Hezbollah's withdrawal from Jurf Al Sakhar is complete. It tests the state's control over armed groups as PM Al Zaidi visits Friday."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Key point 2 and What happened paragraph 3 date the drone seizure to Thursday. The fact sheet says only that the commander in chief's office announced it on Thursday; the seizure date is not given. Key point 2 also lacked attribution. Both now attribute the Thursday announcement to the office.; Headline and dek paired the pullout and the drone seizure with a semicolon and 'as', which could suggest a link. The fact sheet says the drones must not be linked to Kataib Hezbollah. The headline now covers only the pullout, with attribution, since confirmation comes only from an unnamed official; the dek presents the seizure as separate and notes the owner is unknown.; Why it matters paragraph 2 said the Hadid-110 seizure happened 'a day earlier'. The fact sheet dates it to 16 December, the same day as the tanker incidents. Changed to 'On 16 December'.; Why it matters paragraph 2 called the incidents 'maritime incidents in Gulf waters'. Fujairah is on the Gulf of Oman, so this is inaccurate. Reworded to 'in regional waters'.; Basra tanker attack was attributed only to The National. The fact sheet says it came from the Security Media Cell, as reported by The National, and that the cell named no one responsible. Attribution fixed; the 8km distance from the sheet was added.; What's next stated the 72-hour order without attribution. It is now attributed to The National.; What happened paragraph 2 used internal newsroom phrasing ('has been found'). Reworded neutrally.; Meta description stated the pullout as fact without attribution and paired it with the drone seizure. Rewritten with attribution and 'separately'; length is 144 characters."
+    "score": 8,
+    "notes": "Why it matters: 'under the group's de facto control since it was retaken from ISIS in 2014' is not in the fact sheet. The sheet only supports 'more than a decade of control' (The National podcast summary). Removed.; Why it matters: 'thousands of mostly Sunni displaced families unable to return, The National has reported' is not in the fact sheet and is falsely attributed to The National. Removed.; Why it matters: 'The standoff grew out of a government investigation into alleged oil smuggling, which Kataib Hezbollah denies' is not in the fact sheet. It is an unsourced link to alleged criminal activity and a legal risk. Removed.; Why it matters: 'housed Kataib Hezbollah's largest military base' was presented as fact. It comes from security researcher Mohammed Al Jubouri via The New Arab. Now attributed.; Why it matters: 'The move is a test of the Iraqi state's authority over armed factions' is unattributed editorial analysis. Replaced with Al Jubouri's attributed assessment.; Key point 2: The National's 'taken control' claim comes only from an AI-assisted podcast summary with no official source, as the fact sheet cautions. Now identified as a podcast summary and flagged as unsourced.; What happened: 'the terms have not been published' is not supported. The fact sheet only says the MBN excerpt did not give the deadline or the six points. Reworded.; What happened: the conflict between Al-Monitor's 'government order' and MBN's 'six-point agreement' was not made explicit. Both versions are now attributed side by side.; What happened: the drone-ownership attribution did not note that the part of the CTS statement The New Arab quoted does not name Kataib Hezbollah. Added.; What happened: the Baghdad headquarters raids (senior Interior Ministry officer) and the army's expanded deployment (The New Arab) were merged under one attribution. Separated.; Why it matters: Harakat Al Nujaba's criticism of the brigades' dissolution and its warning against US and Israeli interference were omitted. Added. Also added that The New Arab names no source for the Qaani report.; Meta description: 'prepares to visit' overstated the sheet's 'is expected to visit'. Reworded; length is now 153 characters.; What's next: added whether Al Zaidi makes the visit as an item to watch, and lightly rephrased text close to the sheet's wording."
   },
   "breaking": false,
   "status": "published"

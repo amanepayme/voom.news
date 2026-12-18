@@ -1,5 +1,236 @@
 [
   {
+    "at": "2026-12-18T06:15:52.333Z",
+    "slug": "iran-hit-at-least-eight-tankers-in-a-day-two-near-fujairah-reuters",
+    "queries": [
+      "Fujairah port",
+      "Strait of Hormuz",
+      "oil tanker"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [
+      "Fujairah port: Openverse HTTP 429",
+      "Strait of Hormuz: Openverse HTTP 429",
+      "oil tanker: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Oil tanks, Fujairah Port.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-18T06:13:44.750Z",
+    "slug": "coalmine-blast-in-eastern-india-kills-42-as-toxic-gases-slow-rescue",
+    "queries": [
+      "Asansol",
+      "West Bengal coal",
+      "coal mine",
+      "West Bengal"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "Asansol: Openverse HTTP 429",
+      "West Bengal coal: Openverse HTTP 429",
+      "coal mine: Openverse HTTP 429",
+      "West Bengal: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "Photo Editor chose none of 6: All photos show insects and a bird in West Bengal wildlife settings, which have no connection to a deadly coalmine explosion and would trivialise the story."
+  },
+  {
+    "at": "2026-12-18T06:12:04.011Z",
+    "slug": "zelensky-says-trump-is-taking-russia-s-side-as-eu-leaders-back-kyiv",
+    "queries": [
+      "UN General Assembly",
+      "Kyiv",
+      "Ukrainian flag"
+    ],
+    "found": {
+      "wikimedia": 16
+    },
+    "errors": [
+      "UN General Assembly: Openverse HTTP 429",
+      "Kyiv: Openverse HTTP 429",
+      "Ukrainian flag: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"United Nations General Assembly 2024.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-18T06:10:55.915Z",
+    "slug": "saudi-workforce-housing-startup-mnzil-raises-61-4m-in-series-b",
+    "queries": [
+      "worker accommodation",
+      "Jeddah skyline",
+      "apartment building"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [
+      "Jeddah skyline: Openverse HTTP 429",
+      "apartment building: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Jeddah skyline February 2020.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-18T06:09:17.762Z",
+    "slug": "dubai-s-new-year-2027-plans-cirque-du-soleil-katy-perry-and-fireworks",
+    "queries": [
+      "Burj Khalifa fireworks",
+      "Dubai skyline night",
+      "fireworks"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [
+      "Burj Khalifa fireworks: Openverse HTTP 429",
+      "Dubai skyline night: Openverse HTTP 429",
+      "fireworks: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyscrapers at night 2011.jpg\" (CC0)"
+  },
+  {
+    "at": "2026-12-18T06:07:08.269Z",
+    "slug": "abl-corporation-to-build-dh147m-aviation-facility-at-dubai-south",
+    "queries": [
+      "Al Maktoum Airport",
+      "Dubai South",
+      "passenger jet",
+      "Al Maktoum"
+    ],
+    "found": {
+      "wikimedia": 4
+    },
+    "errors": [
+      "Al Maktoum Airport: Openverse HTTP 429",
+      "Dubai South: Openverse HTTP 429",
+      "passenger jet: Openverse HTTP 429",
+      "Al Maktoum: Openverse HTTP 429"
+    ],
+    "previews_ok": 4,
+    "result": "chose wikimedia \"United Airlines B777-200 N780UA.jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-18T06:06:00.846Z",
+    "slug": "dubai-s-new-year-2027-plans-cirque-du-soleil-katy-perry-and-fireworks",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-18T06:05:17.036Z",
+    "slug": "saudi-workforce-housing-startup-mnzil-raises-61-4m-in-series-b",
+    "queries": [
+      "Riyadh",
+      "Saudi Arabia",
+      "construction site"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "construction site: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "Photo Editor chose none of 6: None of the photos relate to worker housing or startups: two are maps, one shows a private pilgrim at a religious site, and the rest (air show, camel herder, oryx) would mislead or be irrelevant."
+  },
+  {
+    "at": "2026-12-18T06:04:58.953Z",
+    "slug": "vienna-philharmonic-lang-lang-and-dimash-lead-abu-dhabi-festival-2027",
+    "queries": [
+      "Emirates Palace",
+      "Abu Dhabi skyline",
+      "concert hall"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Image-Disney Concert Hall by Carol Highsmith edit.jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-18T06:03:19.839Z",
+    "slug": "uae-law-gives-difc-and-adgm-fintechs-a-route-to-settle-in-dirhams",
+    "queries": [
+      "DIFC",
+      "Dubai skyline",
+      "dirham banknotes"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-18T06:02:54.502Z",
+    "slug": "zelensky-says-trump-is-taking-russia-s-side-as-eu-leaders-back-kyiv",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-18T06:02:43.941Z",
+    "slug": "coalmine-blast-in-eastern-india-kills-42-as-toxic-gases-slow-rescue",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-18T06:00:45.468Z",
+    "slug": "uae-could-go-six-months-without-a-weekday-public-holiday-in-2027",
+    "queries": [
+      "Dubai airport",
+      "Dubai skyline",
+      "calendar"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-18T06:00:22.794Z",
+    "slug": "uae-weekend-weather-rain-falling-temperatures-and-rough-seas-forecast",
+    "queries": [
+      "Arabian Gulf",
+      "Dubai skyline",
+      "rain clouds"
+    ],
+    "found": {
+      "wikimedia": 13,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Skyline on 10 January 2008.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-18T05:57:59.251Z",
+    "slug": "iran-hit-at-least-eight-tankers-in-a-day-two-near-fujairah-reuters",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-17T22:51:01.686Z",
     "slug": "uae-condemns-renewed-iranian-drone-attack-on-kuwait",
     "queries": [
@@ -1957,213 +2188,5 @@
     "errors": [],
     "previews_ok": 8,
     "result": "chose wikimedia \"Lebanon, Baalbek, The Propylaea (Roman Heliopolis).jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-16T06:23:28.003Z",
-    "slug": "dubai-nol-plus-members-to-get-national-bonds-savings-rewards",
-    "queries": [
-      "Nol card",
-      "Dubai tram",
-      "savings coins"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose wikimedia \"-finance -wealth -savings -security -coin.jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-16T06:23:18.874Z",
-    "slug": "sharjah-ruler-returns-to-uae-after-surgery-sheikha-jawaher-says",
-    "queries": [
-      "Sharjah Ruler's Office",
-      "Sharjah skyline",
-      "UAE flag"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose wikimedia \"Flag of the United Arab Emirates.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T06:23:09.194Z",
-    "slug": "triple-a-gets-full-vara-broker-dealer-licence-in-dubai-firm-says",
-    "queries": [
-      "Dubai International Financial Centre",
-      "Dubai skyline",
-      "cryptocurrency coins"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai Skyline on 10 January 2008.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T06:23:01.427Z",
-    "slug": "uae-central-bank-and-cyber-council-prepare-banks-for-post-quantum-era",
-    "queries": [
-      "UAE Central Bank",
-      "Abu Dhabi skyline",
-      "quantum computer"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T06:22:54.947Z",
-    "slug": "etihad-rail-turns-passenger-train-into-dune-sandworm-in-liwa-desert",
-    "queries": [
-      "Etihad Rail",
-      "Liwa desert",
-      "passenger train"
-    ],
-    "found": {
-      "wikimedia": 3
-    },
-    "errors": [],
-    "previews_ok": 3,
-    "result": "Photo Editor chose none of 3: All three photos show the Etihad Campus tram stop in Manchester, UK, which is unrelated to Etihad Rail in Abu Dhabi and would mislead readers."
-  },
-  {
-    "at": "2026-12-16T06:22:53.250Z",
-    "slug": "etihad-rail-turns-passenger-train-into-dune-sandworm-in-liwa-desert",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T06:20:47.928Z",
-    "slug": "kerala-artist-wins-60-000-richard-mille-art-prize-at-louvre-abu-dhabi",
-    "queries": [
-      "Louvre Abu Dhabi",
-      "Abu Dhabi skyline",
-      "clay pots"
-    ],
-    "found": {
-      "wikimedia": 21
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"LouvreAD tree.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T06:20:21.869Z",
-    "slug": "uae-central-bank-and-cyber-council-prepare-banks-for-post-quantum-era",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T06:18:26.834Z",
-    "slug": "triple-a-gets-full-vara-broker-dealer-licence-in-dubai-firm-says",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T06:18:20.237Z",
-    "slug": "dubai-air-taxi-completes-first-piloted-flight-between-certified-vertiports",
-    "queries": [
-      "Joby Aviation",
-      "Dubai Marina",
-      "air taxi"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Joby Aviation S4 experimental eVTOL aircraft at Edwards AFB.jpg\" (Public domain)"
-  },
-  {
-    "at": "2026-12-16T06:18:06.924Z",
-    "slug": "ad-ports-group-delists-from-adx-after-l-imad-completes-full-takeover",
-    "queries": [
-      "Abu Dhabi Securities Exchange",
-      "Abu Dhabi skyline",
-      "container port"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T06:13:32.846Z",
-    "slug": "russian-missile-strike-kills-seven-in-kyiv-ending-two-day-lull",
-    "queries": [
-      "Kyiv",
-      "Ukraine",
-      "air defence missile"
-    ],
-    "found": {
-      "wikimedia": 11
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"2017 - Київ - Світанок над Дніпром.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T06:13:25.858Z",
-    "slug": "singapore-airlines-extends-dubai-flight-suspension-to-april-30-2027",
-    "queries": [
-      "Singapore Airlines",
-      "Dubai airport",
-      "passenger jet"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Singapore Airlines Airbus A380 at Sydney Airport room added.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T06:10:53.176Z",
-    "slug": "trump-says-putin-wants-a-deal-and-zelensky-does-not-as-g20-summit-ends",
-    "queries": [
-      "Trump National Doral",
-      "Kyiv",
-      "national flags"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"DoralGolfResortNovember2010.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T06:10:42.068Z",
-    "slug": "houthis-claim-six-attacks-on-saudi-targets-including-riyadh-jeddah-port",
-    "queries": [
-      "Al Faisaliah Tower",
-      "Riyadh skyline",
-      "cargo port"
-    ],
-    "found": {
-      "wikimedia": 14,
-      "openverse": 2
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg\" (CC BY-SA 4.0)"
   }
 ]

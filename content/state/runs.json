@@ -1,5 +1,29 @@
 [
   {
+    "started_at": "2026-12-18T05:54:00.813Z",
+    "edition": "update",
+    "wire_items": 255,
+    "published": [
+      "iran-hit-at-least-eight-tankers-in-a-day-two-near-fujairah-reuters",
+      "uae-weekend-weather-rain-falling-temperatures-and-rough-seas-forecast",
+      "uae-could-go-six-months-without-a-weekday-public-holiday-in-2027",
+      "coalmine-blast-in-eastern-india-kills-42-as-toxic-gases-slow-rescue",
+      "zelensky-says-trump-is-taking-russia-s-side-as-eu-leaders-back-kyiv",
+      "uae-law-gives-difc-and-adgm-fintechs-a-route-to-settle-in-dirhams",
+      "vienna-philharmonic-lang-lang-and-dimash-lead-abu-dhabi-festival-2027",
+      "saudi-workforce-housing-startup-mnzil-raises-61-4m-in-series-b",
+      "dubai-s-new-year-2027-plans-cirque-du-soleil-katy-perry-and-fireworks",
+      "abl-corporation-to-build-dh147m-aviation-facility-at-dubai-south"
+    ],
+    "updated": [
+      "trump-vetoes-second-epstein-files-bill-minutes-before-deadline",
+      "iraq-s-pmf-orders-disbanded-kataib-hezbollah-brigades-to-move-to-camps",
+      "dubai-to-scrap-20kph-speed-buffer-and-revise-limits-from-march-1-2027"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-17T22:29:07.118Z",
     "edition": "update",
     "wire_items": 437,
