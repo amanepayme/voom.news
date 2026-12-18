@@ -1,5 +1,232 @@
 [
   {
+    "at": "2026-12-18T13:47:05.824Z",
+    "slug": "uae-breaks-up-drug-network-with-39-suspects-seizes-or-freezes-dh90m",
+    "queries": [
+      "UAE courthouse",
+      "Abu Dhabi skyline",
+      "handcuffs"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "UAE courthouse: Openverse HTTP 429",
+      "Abu Dhabi skyline: Openverse HTTP 429",
+      "handcuffs: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-18T13:45:27.451Z",
+    "slug": "ukraine-strikes-kerch-bridge-halting-crimea-trains-days-before-truce",
+    "queries": [
+      "Crimean Bridge",
+      "Kerch Strait",
+      "railway bridge"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [
+      "Crimean Bridge: Openverse HTTP 429",
+      "Kerch Strait: Openverse HTTP 429",
+      "railway bridge: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Крымский мост 13 сентября 2019 года (1).jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-18T13:43:22.794Z",
+    "slug": "guggenheim-abu-dhabi-opens-on-saadiyat-island-after-about-20-years",
+    "queries": [
+      "Guggenheim Abu Dhabi",
+      "Saadiyat Island",
+      "art museum",
+      "Guggenheim Abu"
+    ],
+    "found": {},
+    "errors": [
+      "Guggenheim Abu Dhabi: Openverse HTTP 429",
+      "Saadiyat Island: Openverse HTTP 429",
+      "art museum: Openverse HTTP 429",
+      "Guggenheim Abu: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-18T13:40:24.210Z",
+    "slug": "dubai-luxury-villa-resale-median-holds-at-dh16m-as-sales-drop",
+    "queries": [
+      "Dubai Land Department",
+      "Dubai skyline",
+      "luxury villa"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [
+      "Dubai Land Department: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "luxury villa: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-18T13:40:10.625Z",
+    "slug": "aldar-estates-to-add-122-robots-taking-abu-dhabi-fleet-to-330",
+    "queries": [
+      "Aldar headquarters",
+      "Abu Dhabi skyline",
+      "cleaning robot"
+    ],
+    "found": {
+      "wikimedia": 9
+    },
+    "errors": [
+      "Aldar headquarters: Openverse HTTP 429",
+      "Abu Dhabi skyline: Openverse HTTP 429",
+      "cleaning robot: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-18T13:36:25.734Z",
+    "slug": "mashreq-adds-crypto-trading-to-its-mobile-app-through-aquanow",
+    "queries": [
+      "Mashreq",
+      "Dubai skyline",
+      "mobile banking"
+    ],
+    "found": {
+      "wikimedia": 9
+    },
+    "errors": [
+      "Mashreq: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "mobile banking: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Banca móvil.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-18T13:36:23.315Z",
+    "slug": "bitget-says-it-has-full-dubai-vara-licence-plans-mena-hub-in-city",
+    "queries": [
+      "Dubai World Trade Centre",
+      "Dubai skyline",
+      "cryptocurrency trading"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [
+      "Dubai World Trade Centre: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "cryptocurrency trading: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai World Trade Centre and skyline.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-18T13:34:11.020Z",
+    "slug": "guggenheim-abu-dhabi-opens-on-saadiyat-island-after-about-20-years",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-18T13:32:29.282Z",
+    "slug": "japan-approves-record-411bn-defence-plan-keeps-china-as-top-challenge",
+    "queries": [
+      "National Diet Building",
+      "Tokyo",
+      "submarine"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [
+      "National Diet Building: Openverse HTTP 429",
+      "Tokyo: Openverse HTTP 429",
+      "submarine: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Diet of Japan Kokkai 2009.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-18T13:32:23.784Z",
+    "slug": "eight-nations-including-saudi-arabia-meet-in-berlin-on-shipping-threats",
+    "queries": [
+      "Strait of Hormuz",
+      "Berlin",
+      "oil tanker"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Strait of Hormuz: Openverse HTTP 429",
+      "Berlin: Openverse HTTP 429",
+      "oil tanker: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"تابش آفتاب از بین ابرها - panoramio.jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-18T13:29:55.602Z",
+    "slug": "ukraine-strikes-kerch-bridge-halting-crimea-trains-days-before-truce",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-18T13:26:50.072Z",
+    "slug": "uae-extends-victim-data-confidentiality-to-all-crimes-in-law-update",
+    "queries": [
+      "Public Prosecution",
+      "Abu Dhabi",
+      "gavel"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Public Prosecution: Openverse HTTP 429",
+      "Abu Dhabi: Openverse HTTP 429",
+      "gavel: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Legal Gavel (27571702173).jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-18T13:26:08.963Z",
+    "slug": "uae-breaks-up-drug-network-with-39-suspects-seizes-or-freezes-dh90m",
+    "queries": [
+      "Dubai Police",
+      "Dubai skyline",
+      "police car"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "Dubai Police: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "police car: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "Photo Editor chose none of 6: Every photo shows a clearly marked foreign police force (Thai, Swedish, Scottish, Amtrak, Bulgarian, French), so any of them would wrongly suggest that force was involved in a UAE operation by the National Drug Enforcement Authority."
+  },
+  {
     "at": "2026-12-18T06:15:52.333Z",
     "slug": "iran-hit-at-least-eight-tankers-in-a-day-two-near-fujairah-reuters",
     "queries": [
@@ -2009,184 +2236,5 @@
     "errors": [],
     "previews_ok": 8,
     "result": "chose wikimedia \"Abu Dhabi Skyline fron Corniche Rd.JPG\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T09:03:54.692Z",
-    "slug": "saudi-worker-housing-firm-mnzil-raises-61-4m-in-series-b-reports-say",
-    "queries": [
-      "worker accommodation",
-      "Riyadh skyline",
-      "construction workers"
-    ],
-    "found": {
-      "wikimedia": 11,
-      "openverse": 3
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Construction Worker\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T09:03:46.145Z",
-    "slug": "abu-dhabi-factory-to-make-lipitor-and-celebrex-locally-under-viatris-deal",
-    "queries": [
-      "pharmaceutical factory",
-      "Abu Dhabi skyline",
-      "medicine pills"
-    ],
-    "found": {
-      "wikimedia": 8,
-      "openverse": 4
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Free white capsule medicine pills\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T09:03:37.468Z",
-    "slug": "gaza-documentary-naza-and-four-arab-directed-films-make-oscars-shortlists",
-    "queries": [
-      "Venice Film Festival",
-      "Los Angeles",
-      "cinema screen"
-    ],
-    "found": {
-      "wikimedia": 5
-    },
-    "errors": [],
-    "previews_ok": 5,
-    "result": "chose wikimedia \"LA Skyline Mountains2.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T09:02:35.906Z",
-    "slug": "new-york-s-the-carlyle-hotel-to-open-in-dubai-s-difc-in-2029",
-    "queries": [
-      "DIFC Dubai",
-      "Dubai skyline",
-      "hotel suite"
-    ],
-    "found": {
-      "wikimedia": 10
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"DIFC - Dubai - United Arab Emirates - panoramio (1).jpg\" (CC BY 3.0)"
-  },
-  {
-    "at": "2026-12-16T09:01:46.753Z",
-    "slug": "uae-leaders-congratulate-bahrain-s-king-hamad-on-national-day",
-    "queries": [
-      "Bahrain flag",
-      "Manama skyline",
-      "national flags"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose wikimedia \"Official flag of Bahrain.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T09:00:57.688Z",
-    "slug": "abu-dhabi-factory-to-make-lipitor-and-celebrex-locally-under-viatris-deal",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T09:00:12.359Z",
-    "slug": "emirates-islamic-and-dubai-land-department-sign-cash-management-deal",
-    "queries": [
-      "Dubai Land Department",
-      "Dubai skyline",
-      "bank office"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T08:59:23.845Z",
-    "slug": "saudi-worker-housing-firm-mnzil-raises-61-4m-in-series-b-reports-say",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T08:58:22.831Z",
-    "slug": "wio-bank-brings-instalment-plans-to-apple-pay-checkout-in-the-uae",
-    "queries": [
-      "Apple Pay",
-      "Dubai skyline",
-      "credit card"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Apple-payment-square.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-16T08:56:33.303Z",
-    "slug": "abu-dhabi-to-add-6-850-branded-homes-as-sales-value-jumps-316",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T08:56:12.866Z",
-    "slug": "uk-inflation-holds-at-3-6-in-november-as-fuel-prices-fall",
-    "queries": [
-      "Bank of England",
-      "London",
-      "petrol pump"
-    ],
-    "found": {
-      "wikimedia": 5
-    },
-    "errors": [],
-    "previews_ok": 5,
-    "result": "chose wikimedia \"Bank of England Building, London, UK - Diliff.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T08:54:01.443Z",
-    "slug": "uae-stays-in-global-top-five-capital-exporters-for-second-year",
-    "queries": [
-      "DIFC Dubai",
-      "Dubai skyline",
-      "stock exchange"
-    ],
-    "found": {
-      "wikimedia": 2
-    },
-    "errors": [],
-    "previews_ok": 2,
-    "result": "chose wikimedia \"DIFC - Dubai - United Arab Emirates - panoramio (1).jpg\" (CC BY 3.0)"
-  },
-  {
-    "at": "2026-12-16T06:23:36.930Z",
-    "slug": "israel-strikes-hezbollah-sites-in-bekaa-first-raid-under-eisenkot",
-    "queries": [
-      "Baalbek",
-      "Lebanon mountains",
-      "Israeli Air Force"
-    ],
-    "found": {
-      "wikimedia": 9
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Lebanon, Baalbek, The Propylaea (Roman Heliopolis).jpg\" (CC BY 4.0)"
   }
 ]

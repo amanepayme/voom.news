@@ -1,5 +1,37 @@
 [
   {
+    "started_at": "2026-12-18T13:22:47.773Z",
+    "edition": "update",
+    "wire_items": 513,
+    "published": [
+      "uae-breaks-up-drug-network-with-39-suspects-seizes-or-freezes-dh90m",
+      "uae-extends-victim-data-confidentiality-to-all-crimes-in-law-update",
+      "ukraine-strikes-kerch-bridge-halting-crimea-trains-days-before-truce",
+      "eight-nations-including-saudi-arabia-meet-in-berlin-on-shipping-threats",
+      "guggenheim-abu-dhabi-opens-on-saadiyat-island-after-about-20-years",
+      "japan-approves-record-411bn-defence-plan-keeps-china-as-top-challenge",
+      "bitget-says-it-has-full-dubai-vara-licence-plans-mena-hub-in-city",
+      "mashreq-adds-crypto-trading-to-its-mobile-app-through-aquanow",
+      "aldar-estates-to-add-122-robots-taking-abu-dhabi-fleet-to-330",
+      "dubai-luxury-villa-resale-median-holds-at-dh16m-as-sales-drop"
+    ],
+    "updated": [
+      "dubai-to-scrap-20kph-speed-buffer-and-revise-limits-from-march-1-2027",
+      "shah-rukh-khan-in-dubai-where-to-see-him-on-december-19-and-20"
+    ],
+    "held": [
+      {
+        "story": "iran-hormuz-tanker-attacks-uae-stocks-oil",
+        "reason": "fact-check score 7: Meta description and keywords were empty. Both are now added: the meta description is 146 characters and includes the main keyword, and there are 8 keywords.; Publication risk: the fact sheet says sources 2 to 11 are search excerpts only and must be checked before publication. That covers the ADX and DFM figures, FAB's 2.7% fall, Diamond Shine, Mooni, the Goldman Sachs warning, Araghchi's remarks and the IRGC statements. The key points rely on these. Verify them against the full Reuters, Finimize, Euronews and Splash247 pages before publishing.; What happened, paragraph 2, said the Ras Al Khafji hit was 'including' the transfer-hub attacks. The fact sheet lists these as separate facts and does not say that tanker was at a transfer hub. Separated.; What happened, paragraph 2, had four sentences; the format allows 2 to 3. Restructured.; The Diamond Shine was attributed only to Splash247. The fact sheet says UKMTO confirmed the strike and Vanguard Tech named the ship, as reported by Splash247. Attribution chain fixed.; 'Finimize reported, without saying whether these were closing figures' claimed to know what Finimize did not say, but this comes from our own UNKNOWN note on an excerpt. Changed to 'it was not clear whether these were closing or intraday figures'.; FAB's 2.7% fall appeared only in the key points and not in the body. Added to What happened.; Why it matters called the Fujairah strike part of 'the campaign', which implicitly blames Iran. The fact sheet says Iran has not claimed the Fujairah or Basra strikes. Reworded neutrally.; 'Analysts disagree' wrongly cast the IEA as an analyst and implied direct disagreement. Changed to 'Assessments of the impact on supply differ'.; Norbert Rucker's full title was missing. Added: head of economics and next generation research at Julius Baer.; 'Diplomacy appears stalled' was unattributed editorial judgement. Removed.; The dek mixed 'about 5.5 per cent' with '%' elsewhere, and 'about' was vague when the source gives 5.5%. Made precise and consistent.; Reworded the 'Iran hit at least eight oil tankers across the Middle East' phrasing to reduce the risk of copying the Reuters wire verbatim."
+      },
+      {
+        "story": "israel-approves-uae-funded-gaza-zone-after-lapid-visit",
+        "reason": "fact-check score 7: Core news hook rests on a Bloomberg headline that nobody has read. The fact sheet warns not to present it as a confirmed new approval. The corrected copy attributes it to the headline only and flags the uncertainty, but an editor should read the Bloomberg article before publication.; Dek: 'first trip abroad' is not in the fact sheet, and Lapid visited the UAE as foreign minister in 2021. Replaced with 'unannounced visit'.; Meta description was empty. Written at 144 characters.; What happened, para 4: 'which ended on 17 December' is not stated. The fact sheet only says Israel's Foreign Ministry made its statement on 17 December. Fixed.; First body mentions of Lapid and Netanyahu lacked full name and title. Fixed.; What happened, para 2: the Netanyahu authorisation was attributed to both The New Arab and Baba News, but only Baba News (summarising Haaretz) names Netanyahu. Attribution separated.; Copying: the Reuters sentence reused about 13 consecutive source words ('to build an Emirati-funded compound for tens of thousands of displaced Palestinians in'). Rewritten.; Copying: 'the deployment of a foreign stabilisation force in Gaza' (10 words) and 'regional developments and efforts to promote peace and stability' (9 words) exceeded the 8-word limit. Rewritten.; Why it matters: 'one of the first large shelter projects for displaced Palestinians in southern Gaza' is unsupported. Removed.; Why it matters: flood deaths were placed in 'southern Gaza', but the source says only Gaza. Fixed.; Why it matters: 'puts Emirati funding at the centre of Gaza's early recovery' and 'signals a renewed push' are editorial interpretation. Removed.; I2U2 membership (India, Israel, UAE, US) is not stated in the fact sheet. Removed.; What's next: 'Nasser' (Bourita's first name) is not in the fact sheet. Removed.; Key point 1 implied the approval was confirmed. Clarified that it comes from Bloomberg's headline.; Key point 3 rephrased to make clear the forum agreement is Israel's account only."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-18T05:54:00.813Z",
     "edition": "update",
     "wire_items": 255,

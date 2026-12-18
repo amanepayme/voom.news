@@ -27,118 +27,126 @@
     "AE"
   ],
   "published_at": "2026-12-17T13:49:30.354Z",
-  "updated_at": "2026-12-18T06:00:07.079Z",
+  "updated_at": "2026-12-18T13:29:39.670Z",
   "updates": [
     {
       "at": "2026-12-18T06:00:07.079Z",
       "note": "Updated with old and new limits for each road showing the highest effective speed falls from 140kph to 130kph, plus radar and red-marking details and road safety experts' reaction."
+    },
+    {
+      "at": "2026-12-18T13:29:39.670Z",
+      "note": "Updated with the 100km/h cap for commercial delivery motorcycles, the 80km/h cap for buses and heavy vehicles, official confirmation that fine amounts are unchanged, and the full list of new road limits."
     }
   ],
   "sources": [
     {
-      "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/uae/dubai-maximum-speed-130kmph-limits-buffer-removal"
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/18/speed-limit-of-130kph-on-sheikh-zayed-road-dubai-to-update-rules-as-buffer-removed/"
     },
     {
-      "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/uae/transport/dubai-scrap-speed-buffer-experts-welcome-decision"
+      "name": "Emirates 24|7",
+      "url": "https://www.emirates247.com/uae/dubai-rta-new-maximum-speed-limit-applies-to-commercial-motorcycles-excludes-private-motorcycles/8959"
+    },
+    {
+      "name": "Emirates 24|7",
+      "url": "https://www.emirates247.com/uae/dubai-speed-buffer-removal-how-speeding-fines-will-be-calculated-from-march-1-2027/8962"
+    },
+    {
+      "name": "WAM",
+      "url": "https://www.wam.ae/en/article/c3spu6j-rta-dubai-police-announce-updated-speed-management"
     },
     {
       "name": "Gulf News",
-      "url": "https://gulfnews.com/living-in-uae/transport/dubai-speed-buffer-removal-red-road-markings-to-alert-drivers-when-to-slow-down-1.500787649"
+      "url": "https://gulfnews.com/living-in-uae/transport/dubai-clarifies-100kmh-speed-limit-applies-only-to-commercial-delivery-motorcycles-1.500788747"
+    },
+    {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/living-in-uae/transport/3000-new-road-signs-no-speed-buffer-what-dubai-motorists-need-to-know-1.500788793"
+    },
+    {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/living-in-uae/transport/dubai-speed-buffer-removal-motorists-face-dh300-fines-for-exceeding-posted-limits-1.500788770"
     },
     {
       "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/uae/dubai-20kmph-speed-limit-buffer-to-be-scrapped-march-1-2027"
-    },
-    {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/17/dubais-20kph-speed-buffer-to-be-removed-from-march-1/"
-    },
-    {
-      "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/uae/dubai-new-speed-limits-20-roads-march-1-2027-full-list"
-    },
-    {
-      "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/uae/dubai-new-speed-limits-school-zones-delivery-bikes-buses-heavy-vehicles"
+      "url": "https://www.khaleejtimes.com/uae/dubai-maximum-speed-130kmph-limits-buffer-removal"
     }
   ],
   "en": {
-    "headline": "Dubai's top effective speed falls to 130kph as buffer ends on March 1",
-    "dek": "Posted limits rise on several roads, but drivers who use today's 20kph buffer will need to slow down by 10 to 20kph on some roads, experts say the change is welcome.",
+    "headline": "Dubai caps delivery motorbikes at 100km/h as speed buffer ends",
+    "dek": "Private motorcycles are exempt, buses and heavy vehicles face an 80km/h cap, and authorities say speeding fine amounts will not change from March 1, 2027.",
     "key_points": [
-      "From March 1, 2027, Dubai's highest effective speed drops from 140kph to 130kph as the 20kph buffer is scrapped.",
-      "Many posted limits rise, including Sheikh Zayed Road to 130kph on some sections, but radars will flag violations at the posted figure.",
-      "Fine amounts are not changing, though fines will start sooner, and road safety experts have welcomed the move."
+      "From March 1, 2027, commercial delivery motorcycles in Dubai may not exceed 100km/h on any road, while private motorcycles are exempt.",
+      "All buses and heavy vehicles will be limited to 80km/h across Dubai under the same updated system, according to WAM.",
+      "Speeding fines stay the same, authorities say, but radars will measure from the posted limit once the 20km/h buffer is removed."
     ],
     "what_happened": [
-      "Dubai's highest effective driving speed will fall from 140kph to 130kph on March 1, 2027, when the 20kph margin above posted limits is removed, Khaleej Times reported. The highest posted limit listed by Dubai Police is now 120kph, with violations generally recorded from 141kph; under the new system the top posted limit rises to 130kph with no buffer. The Dubai Media Office said on X on December 17, 2026 that the update aims \"to enhance road safety and improve traffic flow\".",
-      "Comparing Dubai Police's speed limits directory with the revised limits, Khaleej Times found that Sheikh Zayed Road and Dubai-Al Ain Road move from 120kph and 100kph sections to 130kph and 110kph, while Dubai-Hatta Road goes from 120kph and 80kph to 130kph on the affected stretch. Emirates Road and Sheikh Mohammed bin Zayed Road rise from 110kph to 130kph, in effect folding the old buffer into the posted limit. Al Yalayis Road keeps its 120kph and 100kph limits on the official map but loses the buffer.",
-      "Al Khail Road, Expo Road, Ras Al Khor Road and Al Qudra Road go from 100kph to 110kph, Airport Road from 80kph to 90kph and Umm Suqeim Street from 90kph to 100kph, the newspaper reported. Because the buffer disappears, drivers now doing 120kph on those 100kph roads must slow by 10kph, and those used to 100kph on Airport Road must drop to 90kph. The report did not cover previous limits for the other roads among the 20 being revised, such as Oud Metha Road and Future Bridge.",
-      "The Roads and Transport Authority (RTA) and Dubai Police will set radars to match the new limits from March 1, taking into account \"how radar devices operate and their technical requirements\", Gulf News reported. Red road markings in transition zones show where limits drop, for example from a 130kph to a 110kph section on Sheikh Zayed Road. The RTA first tested red asphalt in June 2017 on Oud Metha Street near Bu Kadrah Interchange, the newspaper said."
+      "Delivery motorcycles will be limited to 100km/h across Dubai's road network from March 1, 2027, WAM reported. The cap is part of an updated speed management system that the Roads and Transport Authority (RTA) and Dubai Police announced on December 17, according to Emirates 24|7. The authorities said the cap applies only to commercial motorcycles fitted with rear-mounted delivery boxes, not to motorcycles used for personal purposes, Gulf News reported, citing Emarat Al Youm.",
+      "Delivery riders must also keep to lower posted limits, so on an 80km/h road they may not go above 80km/h, the RTA said, according to Gulf News. The maximum speed for all buses and heavy vehicles will fall to 80km/h across Dubai, WAM reported. Emirates 24|7 said the RTA confirmed the limit covers all trucks and buses, both light and heavy, while WAM's wording refers to buses and heavy vehicles, leaving it unclear whether light trucks are included.",
+      "Hussain Al Banna, CEO of the Traffic and Roads Agency at the RTA, told Emirates 24|7 the system places particular emphasis on commercial transport vehicles because of the way they operate, and described the delivery sector as a vital contributor to Dubai's economy. The RTA and Dubai Police also confirmed that fine values and speeding penalties will not change, and that the only change is the removal of the 20km/h buffer above posted limits, according to Emirates 24|7 and Gulf News. The posted limit will become the maximum permitted speed and the reference point for radars, WAM said, and the RTA said a driver on a 100km/h road must keep to 100km/h, Gulf News reported.",
+      "Under the new limits listed by The National, Emirates Road, Sheikh Mohamed bin Zayed Road and Dubai-Hatta Road go to 130km/h, Sheikh Zayed Road and Dubai-Al Ain Road range from 110 to 130km/h by section, and Lehbab Road from 110 to 120km/h. Expo Road, Al Khail Road, Ras Al Khor Road, Al Qudra Road and Al Khawaneej Street are set at 110km/h; Umm Suqeim Street, Al Rebat Street and Sheikh Zayed bin Hamdan Al Nahyan Street at 100km/h; Oud Metha Road, Airport Road, Al Manama Street and Al Jamayel Street at 90km/h; and Al Mustaqbal Bridge, formerly Al Saada, at 80km/h. The National also reported that the new rules set a maximum of 30km/h in school zones, a figure Voom has not been able to confirm in WAM's report."
     ],
     "why_it_matters": [
-      "Speeding fines are not going up, but they will start sooner. On a 100kph road a fine now begins above 120kph and from March 1 will begin above 100kph, according to Khaleej Times, which said no change to fine amounts has been announced. The RTA expects the changes to cut traffic deaths by 5 per cent and serious accidents by 20 per cent, The National reported earlier.",
-      "Road safety experts welcomed the decision, Khaleej Times reported. Dr Mustafa Aldah said it would mean \"less speed differential between different cars, which can be a contributor to serious crashes\" and would bring Dubai into line with Abu Dhabi, which removed its buffer on August 12, 2018. Thomas Edelmann, founder of RoadSafetyUAE, called it \"a step in the right direction\", while Steve Burnell, CEO of STS Group, said: \"A speed limit should be exactly that: a maximum, not a target.\""
+      "About 76,000 delivery motorcycles operate in Dubai, according to Emirates 24|7 and Gulf News, so the cap applies to a large commercial fleet on the emirate's roads. Gulf News noted the 100km/h limit is not entirely new, as the RTA and Dubai Police announced enforcement against delivery riders exceeding it in October 2025, along with limits on their use of high-speed lanes. The RTA has also set out plans to use cameras and smart sensors to track riders' speed, location and driving behaviour, The National reported.",
+      "For car drivers, the main change is that fines will apply to any speed above the posted limit, with no 20km/h allowance. On Sheikh Zayed Road fines currently begin at 141km/h, The National said. Fines will continue to follow federal traffic regulations, which rise in steps depending on how far a limit is exceeded, and no new violations are being introduced, the authorities said. They said removing the buffer is meant to improve road safety and reduce speed-related accidents, not to raise violations, and the RTA expects the changes to cut traffic deaths by 5 per cent and serious accidents by 20 per cent, according to The National. Thomas Edelmann, founder and managing director of RoadSafetyUAE, told The National it was a \"long-overdue change and a step in the right direction\"."
     ],
     "whats_next": [
-      "Road signs and radar settings will be updated to show the revised limits from March 1, 2027, according to Khaleej Times. No details have been given on how variable speed limits might work in Dubai, though Abu Dhabi already lowers highway limits in fog, or on whether black points will change. Burnell has called for a 20kph limit at school entrances at peak hours and a black points review, which has drawn no official response, and Edelmann wants road rules set at federal level. It is not yet known whether other emirates will drop their buffers or whether a grace period or awareness campaign is planned."
+      "The RTA and Dubai Police General Command will align radar settings with the new limits from March 1, 2027, and will announce affected roads, new limits and effective dates through official channels, WAM reported. Gulf News headings refer to 3,000 new road signs and an impact assessment within three to six months, but no further detail has been published so far. Still to be clarified are how the motorcycle cap will be enforced and what fine applies, when and where the school-zone limit will start, and the federal fine brackets in dirhams and black points. Separately, The National reported that a new federal traffic law taking effect on January 1, without specifying the year, will bar delivery riders from carrying passengers while delivering or using backpacks for orders."
     ],
-    "meta_description": "Dubai speed buffer ends March 1, 2027: the top effective speed falls from 140kph to 130kph. See old and new limits on Sheikh Zayed Road and other roads.",
+    "meta_description": "Dubai speed limit update: delivery motorcycles capped at 100km/h, buses at 80km/h, and fines unchanged when the 20km/h buffer ends on March 1, 2027.",
     "keywords": [
-      "Dubai speed buffer",
-      "Dubai new speed limits 2027",
-      "Sheikh Zayed Road speed limit 130",
-      "Dubai speed limit 130kmph",
-      "Emirates Road speed limit",
-      "Dubai radar speed fine",
-      "RTA speed limit change"
+      "Dubai speed limit delivery motorcycles",
+      "Dubai 100km/h delivery bike limit",
+      "Dubai speed buffer removal",
+      "Dubai speeding fines 2027",
+      "Dubai bus truck speed limit 80",
+      "RTA new speed limits",
+      "Sheikh Zayed Road speed limit"
     ]
   },
   "ar": {
-    "headline": "دبي: إلغاء هامش السرعة في 1 مارس وأقصى سرعة فعلية 130 كم/س",
-    "dek": "ترتفع السرعات المحددة على عدد من الطرق، لكن السائقين المعتادين على هامش الـ20 كم/س سيضطرون إلى خفض سرعتهم بين 10 و20 كم/س على بعضها، فيما رحّب خبراء بالقرار.",
+    "headline": "دبي تحدد سرعة دراجات التوصيل بـ100 كم/ساعة مع إلغاء هامش السرعة",
+    "dek": "الدراجات النارية الخاصة مستثناة، والحافلات والمركبات الثقيلة بحد أقصى 80 كم/ساعة، فيما تؤكد السلطات أن قيمة مخالفات السرعة لن تتغير اعتباراً من 1 مارس 2027.",
     "key_points": [
-      "اعتباراً من 1 مارس 2027، تنخفض أعلى سرعة فعلية في دبي من 140 إلى 130 كم/س مع إلغاء هامش الـ20 كم/س.",
-      "ترتفع سرعات محددة كثيرة، منها شارع الشيخ زايد إلى 130 كم/س في بعض أجزائه، لكن الرادارات سترصد المخالفة عند الرقم المعلن.",
-      "قيم المخالفات لن تتغير، لكنها ستبدأ عند سرعة أقل، وقد رحّب خبراء السلامة المرورية بالخطوة."
+      "اعتباراً من 1 مارس 2027، لا يجوز لدراجات التوصيل التجارية في دبي تجاوز 100 كم/ساعة على أي طريق، مع استثناء الدراجات الخاصة.",
+      "ستُحدَّد سرعة جميع الحافلات والمركبات الثقيلة بـ80 كم/ساعة في أنحاء دبي ضمن المنظومة المحدّثة نفسها، بحسب وكالة أنباء الإمارات (وام).",
+      "تقول السلطات إن قيمة المخالفات باقية كما هي، لكن الرادارات ستقيس من السرعة المعلنة بعد إلغاء هامش الـ20 كم/ساعة."
     ],
     "what_happened": [
-      "ذكرت صحيفة خليج تايمز أن أعلى سرعة قيادة فعلية في دبي ستنخفض من 140 إلى 130 كم/س في 1 مارس 2027، مع إلغاء هامش الـ20 كم/س الذي يُضاف حالياً إلى السرعات المحددة. ووفق دليل شرطة دبي، يبلغ أعلى حد معلن حالياً 120 كم/س، وتُسجَّل المخالفات عادة ابتداءً من 141 كم/س، أما في النظام الجديد فيرتفع أعلى حد معلن إلى 130 كم/س من دون أي هامش. وقال المكتب الإعلامي لحكومة دبي عبر منصة إكس في 17 ديسمبر 2026 إن التحديث يهدف إلى \"تعزيز السلامة المرورية وتحسين انسيابية الحركة\".",
-      "وبمقارنة دليل السرعات لدى شرطة دبي بالحدود المعدّلة، وجدت خليج تايمز أن شارع الشيخ زايد وطريق دبي - العين ينتقلان من مقاطع بسرعة 120 و100 كم/س إلى 130 و110 كم/س، فيما يرتفع طريق دبي - حتا من 120 و80 كم/س إلى 130 كم/س في المقطع المعني. كما يرتفع شارع الإمارات وشارع الشيخ محمد بن زايد من 110 إلى 130 كم/س، أي أن الهامش السابق دُمج فعلياً في السرعة المعلنة. ويحتفظ شارع اليلايس بحدّي 120 و100 كم/س على الخريطة الرسمية لكنه يفقد الهامش.",
-      "وأفادت الصحيفة بأن شارع الخيل وطريق إكسبو وشارع رأس الخور وطريق القدرة ترتفع من 100 إلى 110 كم/س، وشارع المطار من 80 إلى 90 كم/س، وشارع أم سقيم من 90 إلى 100 كم/س. ومع زوال الهامش، سيتعين على من يقودون حالياً بسرعة 120 كم/س على تلك الطرق المحددة بـ100 كم/س خفض سرعتهم 10 كم/س، وعلى المعتادين على 100 كم/س في شارع المطار النزول إلى 90 كم/س. ولم يتناول التقرير الحدود السابقة لبقية الطرق ضمن العشرين طريقاً المشمولة بالتعديل، مثل شارع عود ميثاء وجسر المستقبل.",
-      "وذكرت صحيفة غلف نيوز أن هيئة الطرق والمواصلات وشرطة دبي ستضبطان الرادارات وفق الحدود الجديدة اعتباراً من 1 مارس، مع مراعاة \"آلية عمل أجهزة الرادار ومتطلباتها الفنية\". وتشير العلامات الحمراء على الطريق في مناطق الانتقال إلى مواضع انخفاض السرعة، كالانتقال من مقطع 130 كم/س إلى مقطع 110 كم/س في شارع الشيخ زايد. وأضافت الصحيفة أن الهيئة جرّبت الأسفلت الأحمر لأول مرة في يونيو 2017 على شارع عود ميثاء قرب تقاطع بوكدرة."
+      "أفادت وكالة أنباء الإمارات (وام) بأن سرعة دراجات التوصيل النارية ستُحدَّد بـ100 كم/ساعة على شبكة طرق دبي اعتباراً من 1 مارس 2027. ويأتي ذلك ضمن منظومة محدّثة لإدارة السرعات أعلنتها هيئة الطرق والمواصلات وشرطة دبي في 17 ديسمبر، وفق موقع \"الإمارات 24|7\". وبحسب ما نقلته صحيفة \"غلف نيوز\" عن \"الإمارات اليوم\"، أوضحت السلطات أن هذا الحد يقتصر على الدراجات التجارية المزوّدة بصناديق توصيل خلفية، ولا يشمل الدراجات المستخدمة لأغراض شخصية.",
+      "وقالت الهيئة، بحسب \"غلف نيوز\"، إن على سائقي التوصيل الالتزام أيضاً بالسرعات المعلنة الأدنى، فلا يجوز لهم تجاوز 80 كم/ساعة على طريق سرعته 80 كم/ساعة. وذكرت \"وام\" أن السرعة القصوى لجميع الحافلات والمركبات الثقيلة ستنخفض إلى 80 كم/ساعة في أنحاء دبي. وأشار موقع \"الإمارات 24|7\" إلى أن الهيئة أكدت شمول الحد لجميع الشاحنات والحافلات الخفيفة والثقيلة، في حين تتحدث صياغة \"وام\" عن الحافلات والمركبات الثقيلة، ما يترك الغموض قائماً بشأن شمول الشاحنات الخفيفة.",
+      "وقال حسين البنا، المدير التنفيذي لمؤسسة المرور والطرق في هيئة الطرق والمواصلات، لموقع \"الإمارات 24|7\"، إن المنظومة تولي اهتماماً خاصاً بمركبات النقل التجاري نظراً لطبيعة تشغيلها، واصفاً قطاع التوصيل بأنه رافد حيوي لاقتصاد دبي. وأكدت الهيئة وشرطة دبي أيضاً أن قيم المخالفات وعقوبات السرعة لن تتغير، وأن التغيير الوحيد هو إلغاء هامش الـ20 كم/ساعة فوق السرعة المعلنة، بحسب \"الإمارات 24|7\" و\"غلف نيوز\". وذكرت \"وام\" أن السرعة المعلنة ستصبح الحد الأقصى المسموح به والمرجع المعتمد للرادارات، فيما نقلت \"غلف نيوز\" عن الهيئة أن السائق على طريق سرعته 100 كم/ساعة عليه الالتزام بـ100 كم/ساعة.",
+      "ووفق السرعات الجديدة التي نشرتها صحيفة \"ذا ناشيونال\"، تُحدَّد سرعة شارع الإمارات وشارع الشيخ محمد بن زايد وطريق دبي-حتا بـ130 كم/ساعة، وتتراوح سرعة شارع الشيخ زايد وطريق دبي-العين بين 110 و130 كم/ساعة بحسب المقطع، وطريق لهباب بين 110 و120 كم/ساعة. وتُحدَّد سرعة شارع إكسبو وشارع الخيل وشارع رأس الخور وشارع القدرة وشارع الخوانيج بـ110 كم/ساعة، وشارع أم سقيم وشارع الربط وشارع الشيخ زايد بن حمدان آل نهيان بـ100 كم/ساعة، وشارع عود ميثاء وشارع المطار وشارع المنامة وشارع الجميل بـ90 كم/ساعة، وجسر المستقبل (السعادة سابقاً) بـ80 كم/ساعة. كما أفادت \"ذا ناشيونال\" بأن القواعد الجديدة تحدد سرعة قصوى قدرها 30 كم/ساعة في مناطق المدارس، وهو رقم لم تتمكن \"فوم\" من تأكيده في تقرير \"وام\"."
     ],
     "why_it_matters": [
-      "لن ترتفع قيمة مخالفات السرعة، لكنها ستُحتسب عند سرعة أدنى؛ فعلى طريق محدد بـ100 كم/س تبدأ المخالفة حالياً بعد 120 كم/س، وستبدأ من 1 مارس بعد 100 كم/س، بحسب خليج تايمز التي أشارت إلى عدم الإعلان عن أي تغيير في قيم المخالفات. وكانت صحيفة ذا ناشونال قد ذكرت سابقاً أن الهيئة تتوقع أن تسهم التغييرات في خفض الوفيات المرورية بنسبة 5% والحوادث الخطيرة بنسبة 20%.",
-      "ونقلت خليج تايمز ترحيب خبراء السلامة المرورية بالقرار، إذ قال الدكتور مصطفى الداه إنه سيعني \"فارقاً أقل في السرعة بين المركبات، وهو ما قد يسهم في الحوادث الخطيرة\"، وسيجعل دبي متوافقة مع أبوظبي التي ألغت الهامش في 12 أغسطس 2018. ووصف توماس إيدلمان، مؤسس مبادرة RoadSafetyUAE، القرار بأنه \"خطوة في الاتجاه الصحيح\"، فيما قال ستيف بيرنيل، الرئيس التنفيذي لمجموعة STS: \"يجب أن يكون حد السرعة كما هو تماماً: حداً أقصى، لا هدفاً\"."
+      "تعمل في دبي نحو 76 ألف دراجة توصيل، بحسب \"الإمارات 24|7\" و\"غلف نيوز\"، ما يعني أن الحد يطال أسطولاً تجارياً كبيراً على طرق الإمارة. وأشارت \"غلف نيوز\" إلى أن حد الـ100 كم/ساعة ليس جديداً كلياً، إذ أعلنت الهيئة وشرطة دبي في أكتوبر 2025 تطبيق الرقابة على سائقي التوصيل الذين يتجاوزونه، إلى جانب تقييد استخدامهم للمسارات السريعة. وذكرت \"ذا ناشيونال\" أن الهيئة وضعت خططاً لاستخدام الكاميرات والمستشعرات الذكية لرصد سرعة السائقين ومواقعهم وسلوكهم في القيادة.",
+      "أما بالنسبة لسائقي السيارات، فالتغيير الأبرز أن المخالفات ستُطبَّق على أي سرعة تتجاوز الحد المعلن، دون هامش الـ20 كم/ساعة. وقالت \"ذا ناشيونال\" إن المخالفات على شارع الشيخ زايد تبدأ حالياً عند 141 كم/ساعة. وأوضحت السلطات أن المخالفات ستظل وفق اللوائح المرورية الاتحادية التي تتدرج بحسب مقدار تجاوز الحد، وأنه لن تُستحدث مخالفات جديدة، مؤكدة أن إلغاء الهامش يهدف إلى تعزيز السلامة المرورية وخفض الحوادث المرتبطة بالسرعة لا إلى زيادة المخالفات. وتتوقع الهيئة أن تسهم التغييرات في خفض الوفيات المرورية بنسبة 5% والحوادث البليغة بنسبة 20%، بحسب \"ذا ناشيونال\". ووصف توماس إيدلمان، مؤسس \"رود سيفتي الإمارات\" ومديرها العام، القرار في حديثه لـ\"ذا ناشيونال\" بأنه \"تغيير طال انتظاره وخطوة في الاتجاه الصحيح\"."
     ],
     "whats_next": [
-      "ستُحدَّث اللافتات المرورية وإعدادات الرادارات لتعكس الحدود المعدّلة اعتباراً من 1 مارس 2027، وفق خليج تايمز. ولم تُعلن تفاصيل حول آلية تطبيق السرعات المتغيرة في دبي، علماً أن أبوظبي تخفض السرعات على الطرق السريعة أثناء الضباب، ولا حول ما إذا كانت النقاط السوداء ستتغير. ودعا بيرنيل إلى تحديد سرعة 20 كم/س عند مداخل المدارس في أوقات الذروة ومراجعة نظام النقاط السوداء، من دون رد رسمي حتى الآن، فيما يطالب إيدلمان بتوحيد قواعد المرور على المستوى الاتحادي. ولم يتضح بعد ما إذا كانت إمارات أخرى ستلغي الهامش، أو ما إذا كانت هناك فترة سماح أو حملة توعية مرتقبة."
+      "أفادت \"وام\" بأن هيئة الطرق والمواصلات والقيادة العامة لشرطة دبي ستعملان على مواءمة إعدادات الرادارات مع السرعات الجديدة اعتباراً من 1 مارس 2027، وستعلنان الطرق المشمولة والسرعات الجديدة ومواعيد سريانها عبر القنوات الرسمية. وتشير عناوين في \"غلف نيوز\" إلى 3,000 لافتة طرق جديدة وتقييم للأثر خلال ثلاثة إلى ستة أشهر، دون نشر تفاصيل إضافية حتى الآن. ولا يزال من غير الواضح كيف سيُطبَّق حد سرعة الدراجات وما المخالفة المترتبة عليه، ومتى وأين سيبدأ تطبيق حد مناطق المدارس، وما هي فئات المخالفات الاتحادية بالدرهم والنقاط السوداء. وفي سياق منفصل، ذكرت \"ذا ناشيونال\" أن قانون السير الاتحادي الجديد الذي يدخل حيز التنفيذ في 1 يناير، دون تحديد السنة، سيحظر على سائقي التوصيل نقل ركاب أثناء التوصيل أو استخدام حقائب الظهر للطلبات."
     ],
-    "meta_description": "إلغاء هامش السرعة في دبي من 1 مارس 2027: أقصى سرعة فعلية تنخفض من 140 إلى 130 كم/س. تعرّف إلى السرعات الجديدة على شارع الشيخ زايد وطرق دبي الأخرى.",
+    "meta_description": "السرعات الجديدة في دبي: 100 كم/ساعة لدراجات التوصيل و80 للحافلات والمركبات الثقيلة، مع إلغاء هامش الـ20 كم وبقاء المخالفات كما هي من 1 مارس 2027.",
     "keywords": [
+      "السرعات الجديدة في دبي",
+      "سرعة دراجات التوصيل دبي",
       "إلغاء هامش السرعة دبي",
-      "السرعات الجديدة في دبي 2027",
-      "سرعة شارع الشيخ زايد 130",
-      "مخالفات السرعة دبي",
-      "سرعة شارع الإمارات",
-      "هيئة الطرق والمواصلات تعديل السرعات",
-      "رادارات دبي الجديدة"
+      "مخالفات السرعة دبي 2027",
+      "سرعة الحافلات والشاحنات 80 دبي",
+      "هيئة الطرق والمواصلات السرعات الجديدة",
+      "سرعة شارع الشيخ زايد"
     ]
   },
   "social": {
-    "x": "Dubai's highest effective speed drops from 140kph to 130kph on March 1, 2027, when the 20kph buffer goes. Sheikh Zayed Road rises to 130kph, but radars will flag the posted limit. #Dubai #RoadSafety",
-    "telegram": "🚗 Dubai's top effective speed falls from 140kph to 130kph on March 1, 2027.\nPosted limits rise on many roads, but the 20kph buffer disappears.\nFine amounts stay the same; they just start sooner.",
-    "facebook": "From March 1, 2027, Dubai drivers can no longer count on the 20kph buffer, so the highest effective speed falls from 140kph to 130kph. Many posted limits are rising, including Sheikh Zayed Road to 130kph, and road safety experts have welcomed the change.",
-    "instagram": "Dubai's speed buffer ends on March 1, 2027 🚦\nTop effective speed: 140kph down to 130kph\nSheikh Zayed Road and Emirates Road: posted at 130kph\nAirport Road: 90kph, with fines from 91kph\nFull story: link in bio\n#Dubai #UAE #RoadSafety #DubaiTraffic #RTA",
-    "linkedin": "Dubai will remove its 20kph speed buffer on March 1, 2027, cutting the emirate's highest effective speed from 140kph to 130kph even as posted limits rise on several major roads. Fine amounts are unchanged, but violations will be recorded at the posted limit, a shift fleet operators and commuters will need to plan for. Road safety experts say the move simplifies driving and aligns Dubai with Abu Dhabi, while calls for federal rules and a black-points review remain unanswered.",
-    "whatsapp": "Dubai's top effective speed drops to 130kph on March 1, 2027 as the 20kph buffer ends.\nDrivers used to the buffer will need to slow down by 10 to 20kph on several roads."
+    "x": "From March 1, 2027, Dubai delivery motorcycles are capped at 100km/h, buses and heavy vehicles at 80km/h. Private bikes are exempt. Fine amounts stay the same, but the 20km/h buffer goes. #Dubai #RTA",
+    "telegram": "🛵 Dubai delivery motorcycles capped at 100km/h from March 1, 2027; private bikes exempt.\nBuses and heavy vehicles limited to 80km/h.\nFines unchanged, but radars will measure from the posted limit.",
+    "facebook": "Dubai's delivery riders will face a 100km/h maximum on every road from March 1, 2027, while private motorcycles are exempt and buses and heavy vehicles are capped at 80km/h. The RTA and Dubai Police say fine amounts are not changing, but the 20km/h buffer above posted limits is being removed.",
+    "instagram": "Big changes for Dubai's roads from March 1, 2027 🚦\nDelivery motorcycles: 100km/h maximum, private bikes exempt.\nBuses and heavy vehicles: 80km/h cap.\nFines unchanged, but the 20km/h buffer is gone.\nFull story: link in bio\n#Dubai #DubaiRoads #RTA #DubaiPolice #UAE",
+    "linkedin": "Dubai's RTA and Dubai Police will cap commercial delivery motorcycles at 100km/h and buses and heavy vehicles at 80km/h from March 1, 2027. With about 76,000 delivery bikes on Dubai's roads, delivery platforms and fleet operators will need to align rider training and routing with the new rules. Authorities confirmed fine amounts are unchanged, but radar enforcement will start at the posted limit once the 20km/h buffer is removed. The RTA has also outlined plans to track riders' speed and behaviour through cameras and smart sensors.",
+    "whatsapp": "Dubai caps delivery motorbikes at 100km/h and buses at 80km/h from March 1, 2027.\nFines stay the same, but speeding is counted from the posted limit with no 20km/h buffer."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Why it matters: '30kph school zones and an 80kph cap for buses and heavy vehicles, still apply' is not in the fact sheet. Removed.; What's next: 'Road signs and radar settings will be updated...' had no attribution. Now attributed to Khaleej Times.; What's next: saying Edelmann's call for federal road rules has 'drawn no official response' goes beyond the fact sheet. The sheet only records that no move toward a federal standard is known, and that Burnell's black-points call has had no response. Reworded.; RTA was not spelled out on first mention. Expanded to Roads and Transport Authority (RTA).; Dek implied that all buffer users must slow by 10 to 20kph. Source [1] ties this to drivers doing 140kph on 120kph roads, so the dek now says 'on some roads'.; Key point 2 gave Sheikh Zayed Road as 130kph only. Source [1] says 130kph or 110kph depending on section, so 'on some sections' was added.; RTA casualty projections (5% fewer deaths, 20% fewer serious accidents) come only from our earlier published version citing The National. They are kept with explicit attribution, as the fact sheet allows."
+    "notes": "What happened, para 1: the rear-mounted delivery box detail comes from Gulf News (citing Emarat Al Youm), not WAM or Emirates 24|7. The sentence attributed it to WAM and Emirates 24|7. Attribution has been split.; What happened, para 1: the 80km/h-road example is an RTA statement carried by Gulf News. The source is now named.; What happened, para 3: the example of a driver on a 100km/h road keeping to 100km/h was attributed to WAM. The fact sheet sources it to the RTA via Gulf News [6]. Fixed.; Dek: said 'the RTA says' fines will not change. The confirmation came from both the RTA and Dubai Police. Fixed.; Key point 3 was unattributed. Added 'authorities say'.; Why it matters, para 1: 'a large workforce that serves residents every day' is an unsupported inference. The source counts about 76,000 motorcycles, not riders. Reworded.; Why it matters, para 2: 'fines will start at the posted limit' is imprecise. Fines apply to speeds above the posted limit. Reworded.; What's next: the federal law bars carrying passengers 'while delivering'. That qualifier was dropped and has been restored.; What's next: the year of the 1 January start is not stated in the source. This is now flagged instead of left ambiguous.; What's next: '3,000 new road signs' and the three-to-six-month impact assessment appear only in Gulf News headings. They are now described as such.; School-zone line: 'not yet seen' overstated the verification. Only search extracts of WAM were read. Reworded to say Voom could not confirm the figure in WAM's report."
   },
   "breaking": false,
   "status": "published"
