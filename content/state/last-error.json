@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-24T14:22:36.209Z",
+  "at": "2026-12-24T19:13:41.395Z",
   "name": "BadRequestError",
   "status": 400,
-  "message": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiLhcCr8GNaap6QUCta9Z, path: /v1/messages, type: invalid_request_error)"
+  "message": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiM5oe7XgeTvcfmDfPBwX, path: /v1/messages, type: invalid_request_error)"
 }
