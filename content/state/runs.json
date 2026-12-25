@@ -1,5 +1,28 @@
 [
   {
+    "started_at": "2026-12-25T23:12:22.318Z",
+    "edition": "update",
+    "wire_items": 302,
+    "published": [
+      "uae-sick-leave-licensed-facilities-now-file-attestation-requests",
+      "qatar-accuses-iran-at-un-of-targeting-lng-carrier-al-shamal",
+      "china-vows-countermeasures-as-trump-says-he-will-sign-ai-chip-export-bill",
+      "uae-tells-entities-to-raise-cyber-alert-irgc-threatens-us-ai-assets",
+      "serbia-s-poll-frontrunner-says-too-soon-to-blame-russia-for-deadly-blast",
+      "sudan-s-army-says-rsf-fighters-crossed-from-ethiopia-and-attacked",
+      "sheikh-mohamed-and-azerbaijan-s-aliyev-discuss-widening-economic-ties",
+      "uae-cheque-use-falls-4-8-as-electronic-transfers-grow-data-shows",
+      "abu-dhabi-grand-prix-to-stay-on-f1-calendar-until-2040",
+      "uae-ministry-launches-nabd-al-maskan-to-unify-citizens-housing-services"
+    ],
+    "updated": [
+      "kuwait-says-drone-attacks-came-from-iraq-as-uae-condemns-strikes",
+      "finland-says-downed-object-was-likely-an-armed-russian-cruise-missile"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-25T18:58:10.194Z",
     "edition": "update",
     "wire_items": 390,

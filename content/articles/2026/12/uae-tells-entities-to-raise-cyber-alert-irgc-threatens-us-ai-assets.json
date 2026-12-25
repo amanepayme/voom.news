@@ -1,0 +1,145 @@
+{
+  "id": "a0e96de7f741",
+  "slug": "uae-tells-entities-to-raise-cyber-alert-irgc-threatens-us-ai-assets",
+  "image": {
+    "file": "/images/2026/12/uae-tells-entities-to-raise-cyber-alert-irgc-threatens-us-ai-assets.jpg",
+    "thumb": "/images/2026/12/uae-tells-entities-to-raise-cyber-alert-irgc-threatens-us-ai-assets-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Aerial view of Downtown Dubai skyscrapers with the Burj Khalifa rising above the city",
+    "alt_ar": "منظر جوي لناطحات السحاب في وسط مدينة دبي مع برج خليفة الشاهق فوق المدينة",
+    "caption": "File photo: The Downtown Dubai skyline with the Burj Khalifa, seen from a helicopter.",
+    "caption_ar": "صورة أرشيفية: أفق وسط مدينة دبي مع برج خليفة، كما يظهر من طائرة مروحية.",
+    "credit": "Tim.Reckmann / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_(crop).jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "Abu Dhabi",
+    "Dubai skyline",
+    "server room"
+  ],
+  "photo_tries": 1,
+  "story_key": "uae-urges-cyber-attack-readiness",
+  "category": "uae",
+  "countries": [
+    "AE",
+    "IR",
+    "US"
+  ],
+  "published_at": "2026-12-25T23:18:38.542Z",
+  "updated_at": "2026-12-25T23:18:38.542Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "Emirates 24|7 (WAM)",
+      "url": "https://www.emirates247.com/uae/cyber-security-council-stresses-importance-of-raising-cyber-readiness-protecting-vital-sectors/9248"
+    },
+    {
+      "name": "WAM (Arabic)",
+      "url": "https://www.wam.ae/ar/article/c3xh3me-مجلس-الأمن-السيبراني-يؤكد-أهمية-رفع-الجاهزية"
+    },
+    {
+      "name": "Emarat Al Youm",
+      "url": "https://www.emaratalyoum.com/local-section/RPCMD3XBW5LDNFRTRWCVV7E4AI/"
+    },
+    {
+      "name": "Dubai Eye 103.8",
+      "url": "https://www.dubaieye1038.com/news/local/cyber-security-council-urges-heightened-alert-over-potential-cyberattacks/"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+    },
+    {
+      "name": "Al Jazeera live blog",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+    },
+    {
+      "name": "Fox News",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+    },
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/09/uae-cyber-security-hub-reveals-almost-500000-attacks-in-14-hours/"
+    }
+  ],
+  "en": {
+    "headline": "UAE tells entities to raise cyber alert; IRGC threatens US AI assets",
+    "dek": "The UAE council gave no reason, but its call came the same day an IRGC spokesman threatened US artificial intelligence infrastructure in the region if fighting resumes.",
+    "key_points": [
+      "The UAE Cyber Security Council asked government and private entities to raise cyber alert and readiness against attacks on vital sectors.",
+      "The council named government, energy, education, finance, health, telecommunications and transport, but did not mention Iran or give a reason.",
+      "Separately on Friday, an IRGC spokesman said Iran would target US AI infrastructure in the region if US military action resumes."
+    ],
+    "what_happened": [
+      "The UAE Cyber Security Council on Friday, 25 December 2026, called on all government and private entities in the country to raise their level of cyber alert and readiness for possible attacks on vital sectors, according to a statement carried by WAM from Abu Dhabi. The sectors listed were government, energy, education, finance, health, telecommunications and transport.",
+      "The council said organisations should activate their incident response plans and increase monitoring of systems and networks, according to WAM. It said any cyberattack or suspicious activity must be reported immediately through approved official channels. It described cybersecurity as \"a shared responsibility\" and said early reporting protects institutions across the country. The statement did not refer to Iran, any war or AI infrastructure, and no official was quoted by name.",
+      "On the same day, Brigadier General Hossein Mohebbi, spokesman for Iran's Islamic Revolutionary Guard Corps (IRGC), warned that Iran would target US artificial intelligence infrastructure in the region if US military action resumes, according to Al Jazeera and Fox News. Both outlets reported that he said Iran would turn it \"into ashes\". Fox News said he spoke at a press conference in Tehran and warned that hundreds of billions of dollars in US AI and cloud investment would be at risk. Al Jazeera described the remarks as an address to the US public and said the IRGC tied the threat to renewed military action \"in the new year\".",
+      "The reports available did not indicate that Mohebbi named specific sites, firms or Gulf countries. Fox News, in its own reporting, said US-linked AI and cloud infrastructure in the Middle East is concentrated in the UAE, Bahrain, Saudi Arabia and Qatar, as well as Israel. Iranian Foreign Minister Abbas Araghchi, visiting Uzbekistan, said Tehran cannot be isolated or besieged, and that reopening the Strait of Hormuz depends on the US halting \"aggression\" and ending the war, according to Al Jazeera."
+    ],
+    "why_it_matters": [
+      "For businesses and public bodies in the UAE, the council's call means activating incident response plans, stepping up monitoring of systems and networks, and reporting suspicious activity quickly. Hospitals, banks, schools, telecoms operators, energy firms and transport providers all fall within the sectors named, and these provide many of the daily services residents rely on.",
+      "The UAE has reported large numbers of cyber attacks in recent months. The National reported on 9 December that the country had repelled almost 500,000 attacks within 14 hours, and that it faced around 800,000 a day at the height of the Iran conflict. The region is also a growing AI hub. According to Al Jazeera, consulting firm Kearney counts 283 data centres across 17 Middle East countries, a market expected to double by 2030."
+    ],
+    "whats_next": [
+      "The council has not said how long the heightened alert will last, which reporting channels entities should use, or whether its call is linked to the IRGC remarks. Watch for further guidance from the council and WAM, any official UAE, GCC or US response to Mohebbi's threat, and developments in the wider conflict as the new year approaches."
+    ],
+    "meta_description": "UAE Cyber Security Council urges government and private entities to raise cyber readiness; separately, Iran's IRGC threatens US AI infrastructure.",
+    "keywords": [
+      "UAE Cyber Security Council",
+      "UAE cyber attack warning",
+      "cyber readiness UAE",
+      "Iran threat AI infrastructure",
+      "IRGC Mohebbi AI threat",
+      "UAE cybersecurity news"
+    ]
+  },
+  "ar": {
+    "headline": "الإمارات ترفع التأهب السيبراني والحرس الثوري يهدد منشآت الذكاء الاصطناعي",
+    "dek": "لم يذكر مجلس الأمن السيبراني سبباً لدعوته، التي جاءت في اليوم نفسه الذي هدد فيه متحدث باسم الحرس الثوري البنية الأمريكية للذكاء الاصطناعي في المنطقة إذا استؤنف القتال.",
+    "key_points": [
+      "دعا مجلس الأمن السيبراني لدولة الإمارات الجهات الحكومية والخاصة إلى رفع مستوى التأهب والجاهزية لمواجهة هجمات تستهدف القطاعات الحيوية.",
+      "حدد المجلس قطاعات الحكومة والطاقة والتعليم والمال والصحة والاتصالات والنقل، من دون أن يذكر إيران أو يوضح سبب الدعوة.",
+      "وفي سياق منفصل يوم الجمعة، قال متحدث باسم الحرس الثوري إن إيران ستستهدف البنية الأمريكية للذكاء الاصطناعي في المنطقة إذا استؤنف العمل العسكري الأمريكي."
+    ],
+    "what_happened": [
+      "دعا مجلس الأمن السيبراني لدولة الإمارات، يوم الجمعة 25 ديسمبر 2026، جميع الجهات الحكومية والخاصة في الدولة إلى رفع مستوى التأهب والجاهزية السيبرانية تحسباً لهجمات محتملة على القطاعات الحيوية، وفقاً لبيان نقلته وكالة أنباء الإمارات (وام) من أبوظبي. وشملت القطاعات المذكورة الحكومة والطاقة والتعليم والمال والصحة والاتصالات والنقل.",
+      "وأوضح المجلس، بحسب وام، أن على المؤسسات تفعيل خطط الاستجابة للحوادث وتكثيف مراقبة الأنظمة والشبكات، مشدداً على ضرورة الإبلاغ الفوري عن أي هجوم سيبراني أو نشاط مشبوه عبر القنوات الرسمية المعتمدة. ووصف الأمن السيبراني بأنه \"مسؤولية مشتركة\"، مؤكداً أن الإبلاغ المبكر يحمي المؤسسات في أنحاء الدولة. ولم يتطرق البيان إلى إيران أو إلى أي حرب أو إلى البنية التحتية للذكاء الاصطناعي، ولم يُنسب إلى أي مسؤول بالاسم.",
+      "وفي اليوم ذاته، حذر العميد حسين محبي، المتحدث باسم الحرس الثوري الإيراني، من أن إيران ستستهدف البنية الأمريكية للذكاء الاصطناعي في المنطقة إذا استؤنف العمل العسكري الأمريكي، بحسب قناة الجزيرة وشبكة فوكس نيوز، اللتين نقلتا عنه قوله إن إيران ستحولها \"إلى رماد\". وذكرت فوكس نيوز أنه تحدث في مؤتمر صحفي في طهران، محذراً من أن استثمارات أمريكية بمئات المليارات من الدولارات في الذكاء الاصطناعي والحوسبة السحابية ستكون في خطر، فيما وصفت الجزيرة تصريحاته بأنها خطاب موجه إلى الرأي العام الأمريكي، وقالت إن الحرس الثوري ربط التهديد باستئناف العمل العسكري \"في العام الجديد\".",
+      "ولم تشر التقارير المتاحة إلى أن محبي سمّى مواقع أو شركات أو دولاً خليجية بعينها. وذكرت فوكس نيوز، في تقريرها الخاص، أن البنية الأمريكية المرتبطة بالذكاء الاصطناعي والحوسبة السحابية في الشرق الأوسط تتركز في الإمارات والبحرين والسعودية وقطر، إضافة إلى إسرائيل. من جهته، قال وزير الخارجية الإيراني عباس عراقجي، خلال زيارته أوزبكستان، إن طهران لا يمكن عزلها أو محاصرتها، وإن إعادة فتح مضيق هرمز مرهونة بوقف الولايات المتحدة \"العدوان\" وإنهاء الحرب، وفقاً للجزيرة."
+    ],
+    "why_it_matters": [
+      "بالنسبة للشركات والجهات العامة في الإمارات، تعني دعوة المجلس تفعيل خطط الاستجابة للحوادث وتعزيز مراقبة الأنظمة والشبكات والإبلاغ السريع عن أي نشاط مشبوه. وتندرج المستشفيات والبنوك والمدارس ومشغلو الاتصالات وشركات الطاقة ومزودو خدمات النقل ضمن القطاعات المذكورة، وهي جهات تقدم كثيراً من الخدمات اليومية التي يعتمد عليها السكان.",
+      "وقد أعلنت الإمارات عن أعداد كبيرة من الهجمات السيبرانية خلال الأشهر الأخيرة، إذ أفادت صحيفة ذا ناشيونال في 9 ديسمبر بأن الدولة تصدت لنحو 500 ألف هجوم خلال 14 ساعة، وبأنها واجهت قرابة 800 ألف هجوم يومياً في ذروة النزاع مع إيران. كما تتحول المنطقة إلى مركز متنامٍ للذكاء الاصطناعي، إذ تحصي شركة كيرني للاستشارات 283 مركز بيانات في 17 دولة في الشرق الأوسط، في سوق يُتوقع أن يتضاعف حجمها بحلول 2030، بحسب الجزيرة."
+    ],
+    "whats_next": [
+      "لم يحدد المجلس مدة استمرار حالة التأهب المرتفعة، ولا قنوات الإبلاغ التي يتعين على الجهات استخدامها، ولا ما إذا كانت دعوته مرتبطة بتصريحات الحرس الثوري. ويُترقب صدور توجيهات إضافية من المجلس عبر وام، وأي رد رسمي إماراتي أو خليجي أو أمريكي على تهديد محبي، إلى جانب تطورات النزاع الأوسع مع اقتراب العام الجديد."
+    ],
+    "meta_description": "مجلس الأمن السيبراني الإماراتي يدعو الجهات الحكومية والخاصة لرفع التأهب السيبراني، والحرس الثوري الإيراني يهدد البنية الأمريكية للذكاء الاصطناعي بالمنطقة.",
+    "keywords": [
+      "مجلس الأمن السيبراني الإمارات",
+      "تحذير هجمات سيبرانية الإمارات",
+      "التأهب السيبراني",
+      "الحرس الثوري الذكاء الاصطناعي",
+      "تهديد إيران مراكز البيانات",
+      "الأمن السيبراني الإمارات أخبار",
+      "حسين محبي"
+    ]
+  },
+  "social": {
+    "x": "UAE Cyber Security Council asks government and private entities to raise cyber alert across seven vital sectors. Same day, Iran's IRGC threatens US AI infrastructure in the region if war resumes. #UAE #CyberSecurity",
+    "telegram": "🔐 UAE Cyber Security Council calls on all entities to raise cyber alert and readiness.\nGovernment, energy, finance, health, education, telecoms and transport named.\nSeparately, Iran's IRGC threatened US AI infrastructure in the region.",
+    "facebook": "The UAE Cyber Security Council has asked government and private entities to raise their cyber readiness and report suspicious activity immediately. On the same day, an IRGC spokesman warned Iran would target US AI infrastructure in the region if US military action resumes. The council's statement did not mention Iran.",
+    "instagram": "UAE raises the cyber alert 🔐\nCouncil urges all entities to boost readiness for attacks on vital sectors.\nIncident response plans and closer network monitoring requested.\nSame day, Iran's IRGC threatened US AI infrastructure in the region.\nFull story: link in bio\n#UAE #CyberSecurity #AbuDhabi #Dubai #AI",
+    "linkedin": "The UAE Cyber Security Council has asked government and private organisations to raise cyber alert levels, activate incident response plans and step up monitoring across government, energy, education, finance, health, telecoms and transport. Any suspicious activity must be reported immediately through official channels. The call came on the same day Iran's IRGC warned it would target US AI infrastructure in the region if hostilities resume, though the council's statement did not reference Iran. For operators of critical systems and data centres, it is a prompt to review readiness now.",
+    "whatsapp": "UAE Cyber Security Council urges all entities to raise cyber alert for vital sectors.\nIt comes as Iran's IRGC threatens US AI infrastructure in the region if war resumes."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Headline used 'as', which can read as cause and effect. The council's statement does not mention Iran, so the two items should be presented as separate developments. Changed to a semicolon (68 characters).; Dek did not make clear that the council gave no reason for its call. Reworded to state this (27 words).; What happened paragraph 3: the IRGC threat in the opening sentence was not attributed. Added 'according to Al Jazeera and Fox News'.; What happened paragraph 4: the flat claim that Mohebbi 'did not name specific sites, firms or Gulf countries' rests only on the researcher's reading of snippets, not full transcripts. Reworded to say the available reports did not indicate any.; Araghchi quote was simplified and dropped 'besieged' and halting 'aggression'. Restored to match the fact sheet.; Why it matters: 'preparing incident response teams' is not in the source, which says activate incident response plans. Corrected.; Why it matters: 'heavy cyber pressure' was an unattributed, evaluative framing. Replaced with attributed figures from The National.; Meta description used 'as', implying a link between the two stories. Reworded with 'separately' (146 characters).; Keyword 'IRGC Gulf data centres' implies Mohebbi named the Gulf, which the sources do not support. Replaced it.; Note for the desk: all Iran-related facts come from search snippets, not full reads. Verify the Al Jazeera and Fox wording before publishing. Confirm the council's reporting channels with WAM if they become available."
+  },
+  "breaking": false,
+  "status": "published"
+}

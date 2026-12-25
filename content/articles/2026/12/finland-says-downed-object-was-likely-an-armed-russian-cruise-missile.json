@@ -28,114 +28,123 @@
     "RU"
   ],
   "published_at": "2026-12-25T19:03:47.584Z",
-  "updated_at": "2026-12-25T19:03:47.584Z",
-  "updates": [],
+  "updated_at": "2026-12-25T23:21:00.049Z",
+  "updates": [
+    {
+      "at": "2026-12-25T23:21:00.049Z",
+      "note": "Updated to lead with Finland's report of a separate suspected Russian military aircraft violation over the Gulf of Finland on 25 December, and to add Rutte's quote, Valtonen's statement and France's reaction."
+    }
+  ],
   "sources": [
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/finland-says-airspace-violated-suspects-russian-military-aircraft-3017799"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+    },
+    {
+      "name": "RTÉ",
+      "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+      "name": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/93989"
+    },
+    {
+      "name": "LB.ua",
+      "url": "https://en.lb.ua/news/2026/12/25/56224_russian_military_aircraft.html"
+    },
+    {
+      "name": "Sweden Herald",
+      "url": "https://swedenherald.com/article/russian-military-aircraft-suspected-of-violating-finnish-airspace-on-christmas-eve"
+    },
+    {
+      "name": "Daily Sabah",
+      "url": "https://www.dailysabah.com/world/europe/finland-reports-suspected-airspace-breach-by-russian-military-plane"
+    },
     {
       "name": "Arab News (Reuters)",
       "url": "https://www.arabnews.com/world/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile-3017756"
-    },
-    {
-      "name": "Arab News (Reuters)",
-      "url": "https://www.arabnews.com/world/nato-says-it-will-strengthen-defenses-after-finland-airspace-violation-3017763"
-    },
-    {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
-    },
-    {
-      "name": "The Hill (AP)",
-      "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/"
-    },
-    {
-      "name": "NBC News",
-      "url": "https://www.nbcnews.com/world/europe/object-shot-finland-was-likely-russian-cruise-missile-president-says-rcna616394"
-    },
-    {
-      "name": "PBS NewsHour (AP)",
-      "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
-    },
-    {
-      "name": "CTV News (AP)",
-      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/finland-says-highly-likely-it-downed-russian-cruise-missile/"
     }
   ],
   "en": {
-    "headline": "Finland says downed object was likely an armed Russian cruise missile",
-    "dek": "President Alexander Stubb said the object was suspected to be an air-launched Kh-101, and Nato pledged to keep strengthening defences along its eastern flank.",
+    "headline": "Finland reports suspected Russian aircraft violation after missile downing",
+    "dek": "The defence ministry said the intrusion was over the Gulf of Finland off Porvoo on 25 December, two days after Finland downed a suspected Russian cruise missile.",
     "key_points": [
-      "Finland says an object its air force shot down on 23 December was highly likely a Russian cruise missile carrying explosives.",
-      "President Alexander Stubb said it was suspected to be a Kh-101, but there was no reason so far to believe it was deliberate.",
-      "Nato Secretary General Mark Rutte said the alliance stands with Finland and will keep strengthening defences on its eastern flank."
+      "Finland says a suspected Russian military aircraft violated its airspace over the Gulf of Finland, off Porvoo, late on 25 December.",
+      "Defence Minister Antti Häkkänen said Finland takes the suspected violation seriously and an investigation began immediately.",
+      "Kyiv Post called it Finland's second airspace incident in three days, after the 23 December downing of a likely Russian cruise missile."
     ],
     "what_happened": [
-      "Finland's air force shot down an object that entered the country's airspace from Russia on Wednesday, 23 December, according to Reuters, Al Jazeera and AP. Officials had tracked it as it approached and crossed Finland's eastern border, AP and NBC News reported, before it came down over a forest in a remote part of central Finland. An Al Jazeera photo caption placed the interception near Pihtipudas, and Al Jazeera said no one was hurt.",
-      "At a news conference in Helsinki on Friday, 25 December, President Alexander Stubb said the object was \"highly likely\" a Russian cruise missile carrying explosives, according to Reuters and AP. Reuters reported that he said it was suspected to be a Kh-101 fired from an aircraft, a weapon AP says Russia has used widely against Ukrainian cities and energy infrastructure. AP quoted Stubb as saying there was \"no reason to believe\" it was a \"deliberate directed act against Finland, at least not so far\", while Reuters reported the phrase as \"deliberate act against Finland\".",
-      "According to Reuters, the object was shot down about 30 km from the Haapajärvi depot, where Finland stores artillery and mortar ammunition. Stubb said being near the depot was one factor in the air force's decision to fire, but that \"this was only one reason\" and \"we are not yet drawing conclusions from that.\" He said the investigation is still under way.",
-      "Foreign Minister Elina Valtonen said her ministry had summoned the Russian ambassador and repeated Finland's demand for an explanation from the Russian authorities, AP reported. Moscow had not commented by Friday, and the Russian embassy in Helsinki, closed for Christmas, did not immediately respond to Reuters."
+      "Finland's defence ministry said it had detected what appeared to be a violation of Finnish airspace by a suspected Russian military aircraft late on Friday, 25 December, according to AFP reports carried by Arab News and RTÉ. The suspected intrusion took place over the Gulf of Finland, off Porvoo, which Kyiv Post, citing AFP, places east of Helsinki. A headline in Sweden Herald dated the incident to Christmas Eve, but most reports, including LB.ua, put it on 25 December.",
+      "\"We take the suspected territorial violation seriously and an investigation has been initiated immediately,\" Defence Minister Antti Häkkänen said in a short statement, as reported by AFP; other outlets translated his words slightly differently. The ministry announced the incident in a press release, and LB.ua reported that the Finnish Border Guard is investigating and will release more details later. The reports did not give the aircraft type, the exact time, how long it stayed in Finnish airspace or whether Finnish jets responded.",
+      "The announcement came two days after Finland's air force shot down an object on 23 December that Finnish authorities believe was likely a Russian cruise missile. Foreign Minister Elina Valtonen said on social media that she had summoned Russia's ambassador to demand \"an explanation from the Russian authorities regarding the serious and exceptional violation of Finnish airspace\", RTÉ reported.",
+      "Nato said it would \"continue to strengthen\" its eastern defences, according to the Guardian, which quoted Secretary General Mark Rutte as saying: \"While Finland's air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia's war on Ukraine.\" France's foreign ministry issued a statement condemning the violation of Finnish airspace, pledging stronger support for Ukraine and reaffirming its commitment to collective defence within Nato, Kyiv Post reported. Kyiv Post said Poland also voiced support for Helsinki, without detailing its comments."
     ],
     "why_it_matters": [
-      "Reuters described it as the first cruise missile reported intercepted in the Nordic and Baltic region during the Ukraine war, while Al Jazeera said it would be the first such interception in the region since Russia's full-scale invasion in February 2022, if confirmed. NBC News said it is believed to be the first time Finland has fired on a hostile target inside its borders since the Second World War. Finland, which has a 1,340 km border with Russia, joined Nato in 2023, ending decades of neutrality.",
-      "The incident follows Russian cruise missiles crashing in Poland in July and November 2026, as well as repeated military drone incursions in the Nordic and Baltic countries this year, many of which Kyiv says were Ukrainian drones pushed off course by Russian jamming, according to Reuters. Stubb said Finland faces no direct military threat but called the incident \"very serious and exceptional\", adding that Russia's war \"has reached our neighborhood\" and that \"Europe must act together to end this war.\" European Commission President Ursula von der Leyen praised Finland's \"swift and decisive response\", EU foreign policy chief Kaja Kallas called it the latest in a series of \"reckless provocations by Moscow\", and a joint Nordic-Baltic statement posted by Swedish Prime Minister Ulf Kristersson expressed full solidarity with Finland. Reuters said that group blamed Russia alone for security incidents resulting from its war against Ukraine."
+      "The aircraft report follows Nato's pledge to keep strengthening its eastern defences after the missile incident. Finland shares a 1,340 km border with Russia, according to RTÉ, which noted that Finland has complained before about Russian drones entering its airspace, but not missiles.",
+      "The Gulf of Finland, the easternmost arm of the Baltic Sea, is an important shipping route for Russia, RTÉ said, and has already seen incidents linked to the war. In November, a Ukrainian drone struck a Russian warship there, and another hit the Russian cargo ship Sparta II, which was under Ukrainian and US sanctions and believed to be carrying military equipment, according to RTÉ."
     ],
     "whats_next": [
-      "Stubb said the investigation is still under way, and no timeline has been given. Watch for any response from Moscow to the summons of its ambassador, findings on where the object was launched from and what it was aimed at, and whether Nato turns Rutte's general pledge into specific new measures on its eastern flank. Whether Finland seeks formal Nato consultations under Article 4 is another point to watch."
+      "The Border Guard is expected to release more details on the 25 December incident, but no date has been given. Watch for any response from Moscow to either incident or to the summons of its ambassador, and for whether Finland protests again over the aircraft. Also watch for findings on where the 23 December missile was launched from and what it was aimed at, and for whether Nato turns its pledge into specific measures or Finland seeks consultations under Article 4."
     ],
-    "meta_description": "Finland says an object its air force shot down on 23 December was highly likely a Russian cruise missile carrying explosives, as Nato pledges solidarity.",
+    "meta_description": "Finland airspace violation: a suspected Russian military aircraft entered over the Gulf of Finland, two days after a likely Russian missile was shot down.",
     "keywords": [
+      "Finland airspace violation",
+      "Russian military aircraft Finland",
       "Finland Russian cruise missile",
-      "Finland shoots down missile",
-      "Kh-101 missile Finland",
       "Nato eastern flank",
-      "Alexander Stubb Russia",
-      "Russia Ukraine war Nato",
-      "Finland airspace violation"
+      "Gulf of Finland Porvoo",
+      "Russia Nato tensions",
+      "Mark Rutte Finland"
     ]
   },
   "ar": {
-    "headline": "فنلندا: الجسم الذي أُسقط صاروخ كروز روسي مسلح على الأرجح",
-    "dek": "قال الرئيس ألكسندر ستوب إن الجسم يُشتبه في أنه صاروخ Kh-101 أُطلق من الجو، فيما تعهد الناتو بمواصلة تعزيز الدفاعات على جناحه الشرقي.",
+    "headline": "فنلندا تعلن اشتباهها في اختراق طائرة روسية أجواءها بعد إسقاط صاروخ",
+    "dek": "قالت وزارة الدفاع الفنلندية إن الاختراق وقع فوق خليج فنلندا قبالة بورفو في 25 ديسمبر، بعد يومين من إسقاط فنلندا صاروخ كروز يُشتبه بأنه روسي.",
     "key_points": [
-      "تقول فنلندا إن الجسم الذي أسقطه سلاحها الجوي في 23 ديسمبر كان على الأرجح بدرجة كبيرة صاروخ كروز روسياً محملاً بالمتفجرات.",
-      "قال الرئيس ألكسندر ستوب إنه يُشتبه في أنه صاروخ Kh-101، لكن لا يوجد حتى الآن ما يدعو للاعتقاد بأنه متعمد.",
-      "قال الأمين العام لحلف الناتو مارك روته إن الحلف يقف إلى جانب فنلندا وسيواصل تعزيز الدفاعات على جناحه الشرقي."
+      "تقول فنلندا إن طائرة عسكرية يُشتبه بأنها روسية اخترقت مجالها الجوي فوق خليج فنلندا قبالة بورفو في وقت متأخر من 25 ديسمبر.",
+      "أكد وزير الدفاع أنتي هاكانن أن بلاده تتعامل بجدية مع الاختراق المشتبه به، وأن تحقيقاً بدأ على الفور.",
+      "وصفت صحيفة كييف بوست الحادثة بأنها الثانية في الأجواء الفنلندية خلال ثلاثة أيام، بعد إسقاط صاروخ كروز روسي مرجّح في 23 ديسمبر."
     ],
     "what_happened": [
-      "أسقط سلاح الجو الفنلندي يوم الأربعاء 23 ديسمبر جسماً دخل المجال الجوي للبلاد قادماً من روسيا، بحسب رويترز والجزيرة وأسوشيتد برس. وأفادت أسوشيتد برس وإن بي سي نيوز بأن المسؤولين تتبعوا الجسم أثناء اقترابه من الحدود الشرقية لفنلندا وعبورها، قبل أن يسقط فوق غابة في منطقة نائية وسط البلاد. وأشار تعليق على صورة نشرتها الجزيرة إلى أن الاعتراض جرى قرب بيهتيبوداس، وذكرت الجزيرة أنه لم يُصب أحد بأذى.",
-      "وفي مؤتمر صحفي عُقد في هلسنكي يوم الجمعة 25 ديسمبر، قال الرئيس ألكسندر ستوب إن الجسم كان \"على الأرجح بدرجة كبيرة\" صاروخ كروز روسياً يحمل متفجرات، وفقاً لرويترز وأسوشيتد برس. وذكرت رويترز أنه قال إنه يُشتبه في أنه صاروخ Kh-101 أُطلق من طائرة، وهو سلاح تقول أسوشيتد برس إن روسيا استخدمته على نطاق واسع ضد المدن الأوكرانية والبنية التحتية للطاقة. ونقلت أسوشيتد برس عن ستوب قوله إنه \"لا يوجد سبب للاعتقاد\" بأنه \"عمل متعمد وموجه ضد فنلندا، على الأقل حتى الآن\"، في حين أوردت رويترز العبارة بصيغة \"عمل متعمد ضد فنلندا\".",
-      "وبحسب رويترز، أُسقط الجسم على بعد نحو 30 كيلومتراً من مستودع هابايارفي، حيث تخزن فنلندا ذخائر المدفعية وقذائف الهاون. وقال ستوب إن القرب من المستودع كان أحد العوامل التي دفعت سلاح الجو إلى إطلاق النار، لكنه أضاف أن \"هذا كان سبباً واحداً فقط\" وأننا \"لا نستخلص استنتاجات من ذلك بعد\"، مشيراً إلى أن التحقيق لا يزال جارياً.",
-      "وقالت وزيرة الخارجية إلينا فالتونن إن وزارتها استدعت السفير الروسي وجددت مطالبة فنلندا للسلطات الروسية بتقديم تفسير، بحسب أسوشيتد برس. ولم تعلق موسكو حتى يوم الجمعة، ولم ترد السفارة الروسية في هلسنكي، المغلقة بمناسبة عيد الميلاد، على الفور على استفسار رويترز."
+      "أعلنت وزارة الدفاع الفنلندية أنها رصدت ما بدا أنه اختراق للمجال الجوي الفنلندي من قبل طائرة عسكرية يُشتبه بأنها روسية، في وقت متأخر من يوم الجمعة 25 ديسمبر، وفق تقارير لوكالة فرانس برس نقلتها صحيفة عرب نيوز وهيئة الإذاعة الأيرلندية (RTÉ). ووقع الاختراق المشتبه به فوق خليج فنلندا قبالة مدينة بورفو، التي تقع شرق هلسنكي بحسب كييف بوست نقلاً عن فرانس برس. وأرّخ عنوانٌ في موقع سويدن هيرالد الحادثة بليلة عيد الميلاد، غير أن معظم التقارير، ومنها موقع LB.ua، تضعها في 25 ديسمبر.",
+      "وقال وزير الدفاع أنتي هاكانن في بيان مقتضب نقلته فرانس برس: \"نتعامل بجدية مع الانتهاك الإقليمي المشتبه به، وقد بدأ التحقيق على الفور\"، فيما أوردت وسائل إعلام أخرى ترجمات مختلفة قليلاً لتصريحه. وأعلنت الوزارة الحادثة في بيان صحفي، وذكر موقع LB.ua أن حرس الحدود الفنلندي يتولى التحقيق وسيكشف مزيداً من التفاصيل لاحقاً. ولم تحدد التقارير طراز الطائرة أو التوقيت الدقيق أو مدة بقائها في الأجواء الفنلندية، ولا ما إذا كانت مقاتلات فنلندية قد تصدّت لها.",
+      "وجاء الإعلان بعد يومين من إسقاط سلاح الجو الفنلندي، في 23 ديسمبر، جسماً تعتقد السلطات الفنلندية أنه على الأرجح صاروخ كروز روسي. وقالت وزيرة الخارجية إلينا فالتونen عبر وسائل التواصل الاجتماعي إنها استدعت السفير الروسي لمطالبة \"السلطات الروسية بتقديم تفسير بشأن الانتهاك الخطير والاستثنائي للمجال الجوي الفنلندي\"، بحسب هيئة الإذاعة الأيرلندية.",
+      "وأفادت صحيفة الغارديان بأن حلف شمال الأطلسي (ناتو) تعهد بـ\"مواصلة تعزيز\" دفاعاته الشرقية، ونقلت عن أمينه العام مارك روته قوله: \"رغم أن سلاح الجو الفنلندي اعترض التهديد بأمان ونجاح، فإن هذه حادثة خطيرة أخرى ناجمة عن حرب روسيا على أوكرانيا\". وذكرت كييف بوست أن وزارة الخارجية الفرنسية أصدرت بياناً يدين انتهاك الأجواء الفنلندية، وتعهدت بتعزيز دعمها لأوكرانيا، وجددت التزامها بالدفاع الجماعي داخل الناتو. وأضافت الصحيفة أن بولندا أعربت كذلك عن دعمها لهلسنكي، من دون تفاصيل عن تصريحاتها."
     ],
     "why_it_matters": [
-      "وصفت رويترز الحادثة بأنها أول اعتراض معلن لصاروخ كروز في منطقة دول الشمال الأوروبي والبلطيق خلال الحرب في أوكرانيا، فيما قالت الجزيرة إنه سيكون، في حال تأكيده، أول اعتراض من نوعه في المنطقة منذ بدء الغزو الروسي الشامل في فبراير 2022. وذكرت إن بي سي نيوز أنه يُعتقد أنها المرة الأولى التي تطلق فيها فنلندا النار على هدف معادٍ داخل حدودها منذ الحرب العالمية الثانية. وانضمت فنلندا، التي تمتد حدودها مع روسيا على 1340 كيلومتراً، إلى حلف الناتو عام 2023، منهيةً عقوداً من الحياد.",
-      "وتأتي الحادثة بعد تحطم صواريخ كروز روسية في بولندا في يوليو ونوفمبر 2026، إلى جانب توغلات متكررة لطائرات مسيّرة عسكرية في دول الشمال الأوروبي والبلطيق هذا العام، تقول كييف إن كثيراً منها كانت مسيّرات أوكرانية انحرفت عن مسارها بفعل التشويش الروسي، وفقاً لرويترز. وقال ستوب إن فنلندا لا تواجه تهديداً عسكرياً مباشراً، لكنه وصف الحادثة بأنها \"خطيرة جداً واستثنائية\"، مضيفاً أن حرب روسيا \"وصلت إلى جوارنا\" وأن \"على أوروبا أن تتحرك معاً لإنهاء هذه الحرب\". وأشادت رئيسة المفوضية الأوروبية أورسولا فون دير لاين بـ\"الاستجابة السريعة والحاسمة\" لفنلندا، ووصفت مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس الحادثة بأنها الأحدث في سلسلة من \"الاستفزازات المتهورة من موسكو\"، فيما أعرب بيان مشترك لدول الشمال الأوروبي والبلطيق نشره رئيس الوزراء السويدي أولف كريسترسون عن التضامن الكامل مع فنلندا. وذكرت رويترز أن هذه المجموعة حمّلت روسيا وحدها مسؤولية الحوادث الأمنية الناجمة عن حربها على أوكرانيا."
+      "يأتي الإعلان عن الطائرة بعد تعهد الناتو بمواصلة تعزيز دفاعاته الشرقية إثر حادثة الصاروخ. وتشترك فنلندا مع روسيا في حدود يبلغ طولها 1,340 كيلومتراً، بحسب هيئة الإذاعة الأيرلندية، التي أشارت إلى أن فنلندا اشتكت سابقاً من دخول مسيّرات روسية أجواءها، لكن ليس صواريخ.",
+      "ويُعد خليج فنلندا، وهو الذراع الأقصى شرقاً لبحر البلطيق، مساراً ملاحياً مهماً لروسيا، وفق الهيئة ذاتها، وقد شهد بالفعل حوادث مرتبطة بالحرب. ففي نوفمبر، أصابت مسيّرة أوكرانية سفينة حربية روسية هناك، فيما أصابت أخرى سفينة الشحن الروسية \"سبارتا 2\" الخاضعة لعقوبات أوكرانية وأمريكية، والتي يُعتقد أنها كانت تنقل معدات عسكرية، بحسب الهيئة."
     ],
     "whats_next": [
-      "قال ستوب إن التحقيق لا يزال جارياً، ولم يُعلن أي جدول زمني لاستكماله. ويُترقب أي رد من موسكو على استدعاء سفيرها، ونتائج التحقيق بشأن مكان إطلاق الجسم والهدف الذي كان متجهاً إليه، وما إذا كان الناتو سيحوّل تعهد روته العام إلى إجراءات جديدة محددة على جناحه الشرقي. كما يبقى من المسائل المرتقبة ما إذا كانت فنلندا ستطلب مشاورات رسمية داخل الحلف بموجب المادة 4."
+      "يُنتظر أن يكشف حرس الحدود مزيداً من التفاصيل عن حادثة 25 ديسمبر، من دون تحديد موعد لذلك. وتتجه الأنظار إلى أي رد من موسكو على الحادثتين أو على استدعاء سفيرها، وإلى ما إذا كانت فنلندا ستحتج مجدداً بشأن الطائرة. كما يُترقب ما ستكشفه التحقيقات عن مكان إطلاق صاروخ 23 ديسمبر وهدفه، وما إذا كان الناتو سيحوّل تعهده إلى إجراءات محددة، أو ستطلب فنلندا مشاورات بموجب المادة الرابعة."
     ],
-    "meta_description": "فنلندا تعلن أن الجسم الذي أسقطه سلاحها الجوي في 23 ديسمبر كان على الأرجح صاروخ كروز روسياً محملاً بالمتفجرات، والناتو يؤكد تضامنه مع هلسنكي.",
+    "meta_description": "اختراق الأجواء الفنلندية: طائرة عسكرية يُشتبه بأنها روسية دخلت فوق خليج فنلندا، بعد يومين من إسقاط صاروخ كروز روسي مرجّح، والناتو يتعهد بتعزيز دفاعاته.",
     "keywords": [
-      "فنلندا صاروخ كروز روسي",
-      "فنلندا تسقط صاروخ",
-      "صاروخ Kh-101",
-      "الناتو الجناح الشرقي",
-      "ألكسندر ستوب روسيا",
-      "الحرب الروسية الأوكرانية والناتو",
-      "اختراق المجال الجوي الفنلندي"
+      "اختراق الأجواء الفنلندية",
+      "طائرة روسية فنلندا",
+      "فنلندا تسقط صاروخ روسي",
+      "الناتو روسيا",
+      "خليج فنلندا",
+      "التوتر بين روسيا والناتو",
+      "مارك روته فنلندا"
     ]
   },
   "social": {
-    "x": "Finland says the object it shot down over a central forest on 23 December was highly likely a Russian Kh-101 cruise missile. Nato pledges to strengthen its eastern flank. #Finland #Nato",
-    "telegram": "🚀 Finland says the object it downed on 23 December was highly likely a Russian cruise missile.\nPresident Stubb sees no sign so far of a deliberate act against Finland.\nNato vows to strengthen its eastern defences.",
-    "facebook": "Finland says an object its air force shot down over central Finland on 23 December was highly likely a Russian Kh-101 cruise missile carrying explosives. No one was hurt, and the investigation continues. Nato says it will keep strengthening defences along its eastern flank.",
-    "instagram": "Finland says it likely shot down a Russian cruise missile.\nThe suspected Kh-101 entered from Russia on 23 December.\nIt came down in a remote forest in central Finland; no one was hurt.\nNato pledges stronger defences on its eastern flank.\nFull story: link in bio\n#Finland #Nato #Russia #Ukraine #WorldNews",
-    "linkedin": "Finland says an object downed in its airspace on 23 December was highly likely a Russian Kh-101 cruise missile, reportedly the first such interception in the Nordic-Baltic region during the Ukraine war. President Alexander Stubb said Finland faces no direct military threat but called the incident very serious. Nato Secretary General Mark Rutte pledged to keep strengthening defences on the alliance's eastern flank. The episode adds to security concerns across Europe's border with Russia following missile crashes in Poland this year.",
-    "whatsapp": "Finland says object it shot down was likely a Russian cruise missile.\nIt is reportedly the first such interception in the Nordic-Baltic region during the Ukraine war, and Nato vows stronger eastern defences."
+    "x": "Finland says a suspected Russian military aircraft violated its airspace over the Gulf of Finland on 25 December, two days after it shot down a likely Russian cruise missile. Nato pledges to strengthen its eastern flank. #Finland #Nato",
+    "telegram": "✈️ Finland reports a suspected Russian military aircraft violation over the Gulf of Finland, off Porvoo.\nIt comes two days after jets downed a likely Russian cruise missile.\nNato says it will keep strengthening its eastern defences.",
+    "facebook": "Finland's defence ministry says a suspected Russian military aircraft violated its airspace over the Gulf of Finland late on 25 December. It is the second incident in three days, after the air force shot down a likely Russian cruise missile on 23 December. Nato says it will continue to strengthen its eastern flank.",
+    "instagram": "Second suspected Russian airspace violation in three days for Finland.\nA suspected Russian military aircraft entered over the Gulf of Finland, off Porvoo, on 25 December.\nOn 23 December, Finnish jets shot down a likely Russian cruise missile.\nNato says it will keep strengthening its eastern defences.\nFull story: link in bio\n#Finland #Nato #Russia #GulfOfFinland #WorldNews",
+    "linkedin": "Finland has reported a suspected Russian military aircraft violation over the Gulf of Finland, two days after its air force shot down what it believes was likely a Russian cruise missile. Nato Secretary General Mark Rutte called the missile incident another dangerous consequence of Russia's war on Ukraine, and the alliance has pledged to keep strengthening its eastern flank. The Gulf of Finland is a key Russian shipping route that has already seen conflict-linked incidents this year. Investigations by Finnish authorities are ongoing.",
+    "whatsapp": "Finland reports suspected Russian aircraft airspace violation, days after downing a likely Russian missile.\nIt adds pressure on Nato's eastern flank, which the alliance says it will keep strengthening."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Meta description was empty. The format requires 140 to 155 characters including the main keyword; one has been added (153 characters).; Headline copied 8 consecutive words from the Reuters/Arab News headline ('Finland says object it shot down was likely'), the maximum allowed. Rewritten as an original headline.; Dek and key point 2 attributed the object's entry 'from Russia' to Stubb. The fact sheet sources that detail to Reuters, Al Jazeera and AP reporting, not to Stubb's statement. Reworded.; What happened paragraph 3 had 4 sentences (limit is 2 to 3) and referred to 'the missile' as established fact. Restructured, and 'the object' used for the depot distance as Reuters reported it.; Why it matters said von der Leyen 'condemned' the incident. She commended Finland's response and spoke of 'provocations', so the word overstates her statement. Reworded with accurate quotes.; Von der Leyen and Kallas appeared without titles. Added European Commission President and EU foreign policy chief.; Drone incursion background left out Kyiv's position that many were Ukrainian drones pushed off course by Russian jamming. Without it, readers could assume Russian origin. Context added, attributed to Reuters.; Joint Nordic-Baltic statement was not attributed to Swedish Prime Minister Ulf Kristersson, who posted it. Attribution added, plus Reuters' note that the group blamed Russia alone.; What's next used newsroom wording ('No source has reported'). Rephrased as a point to watch on Article 4."
+    "score": 8,
+    "notes": "Paragraph 3 of 'What happened' adds facts not in the fact sheet: President Alexander Stubb's news conference, the Kh-101 missile type and the 'no reason to believe it was deliberate' remark, attributed to 'our earlier reporting, citing Reuters and AP'. These were removed.; 'Why it matters' claims, via 'our earlier reporting' citing Reuters, that the 23 December interception was the first cruise missile downing in the Nordic and Baltic region. This is not in the fact sheet and was removed.; The dek says 'jets downed' the missile. The fact sheet says only that the air force shot down the object, so jets are not confirmed. Reworded.; 'What's next' states that Moscow 'had not publicly responded'. The fact sheet lists any Russian response as unknown, so this cannot be asserted. Reworded as something to watch for.; 'Ukrainian drones struck a Russian warship there and hit ... Sparta II' merges two separate November incidents, each described by RTÉ as a single drone strike. Corrected.; 'Two suspected Russian violations within three days put fresh pressure on Nato's eastern flank' is unattributed analysis. Replaced with attributed facts.; Key point 3 ('second airspace incident in three days') was unattributed. It is Kyiv Post's characterisation, so it is now attributed.; The Nato pledge and Rutte quote come only from a summary of a Guardian page that could not be read. They are kept with clear Guardian attribution, but this is a residual verification risk that the desk should confirm."
   },
-  "breaking": true,
+  "breaking": false,
   "status": "published"
 }

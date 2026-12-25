@@ -29,9 +29,34 @@
     "AE"
   ],
   "published_at": "2026-12-25T19:01:11.134Z",
-  "updated_at": "2026-12-25T19:01:11.134Z",
-  "updates": [],
+  "updated_at": "2026-12-25T23:16:06.979Z",
+  "updates": [
+    {
+      "at": "2026-12-25T23:16:06.979Z",
+      "note": "Kataib Hezbollah has now claimed the attack as targeting a US base in Kuwait, and Saudi Arabia, Bahrain and Egypt have joined the UAE in condemning it."
+    }
+  ],
   "sources": [
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-drone-attacks-on-kuwait-3017800"
+    },
+    {
+      "name": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait"
+    },
+    {
+      "name": "Iran International",
+      "url": "https://iranintl.com/en/liveblog/202612223424"
+    },
+    {
+      "name": "Political.org",
+      "url": "https://political.org/2026/12/25/iran-backed-kataib-hezbollah-claims-it-targeted-a-u-s-base-in-kuwait-after-deadly-strike-in-iraq/"
+    },
+    {
+      "name": "Israel.com (citing AFP)",
+      "url": "https://www.israel.com/news/kataib-hezbollah-says-it-hit-a-us-base-in-kuwait-with-thursday-drone-attack"
+    },
     {
       "name": "Arab News",
       "url": "https://www.arabnews.com/middle-east/drone-attacks-on-kuwait-were-launched-from-iraq-says-foreign-ministry-3017771"
@@ -43,92 +68,84 @@
     {
       "name": "WAM",
       "url": "https://www.wam.ae/en/article/c3xhbq0-uae-strongly-condemns-targeting-kuwait-using"
-    },
-    {
-      "name": "Gulf News",
-      "url": "https://gulfnews.com/uae/government/uae-condemns-drone-strikes-launched-from-iraq-at-kuwait-1.500796358"
-    },
-    {
-      "name": "Al Ain",
-      "url": "https://al-ain.com/article/uae-kuwait-condemn-attack"
     }
   ],
   "en": {
-    "headline": "Kuwait says drone attacks came from Iraq as UAE condemns strikes",
-    "dek": "Kuwait's Foreign Ministry blamed armed factions from Iraqi territory for Thursday evening's drone attacks and urged Baghdad to act immediately, while Abu Dhabi voiced its full solidarity.",
+    "headline": "Iraq's Kataib Hezbollah says it targeted US base in Kuwait",
+    "dek": "The group, described by AP and Reuters as Iran-backed, called Thursday's drone attack on Kuwait retaliation for a US strike, as Saudi Arabia, Bahrain and Egypt condemned the attacks.",
     "key_points": [
-      "Kuwait's Foreign Ministry said Thursday evening's drone attacks came from Iraqi territory and were carried out by \"armed factions, militias and groups\".",
-      "The ministry urged Iraqi authorities to stop the attacks at once and restated Kuwait's right to self-defence.",
-      "The UAE condemned the attacks in the strongest terms and said it supports all measures to safeguard Kuwait's security."
+      "Kataib Hezbollah said on Friday it carried out Thursday's drone attack and that its target was a US base in Kuwait.",
+      "The group called it a response to a US strike on Iraq that it said was launched from that base; the claim is unverified.",
+      "Saudi Arabia and Bahrain condemned the attacks on Friday, and Egypt also condemned them, according to an Egyptian Gazette headline."
     ],
     "what_happened": [
-      "Kuwait's Foreign Ministry said on Friday, 25 December, that the drone attacks on the country on Thursday evening were \"carried out by armed factions, militias and groups from Iraqi territory\", according to Arab News. The ministry did not name any specific group, and no faction has been reported as claiming the attacks.",
-      "The ministry described the attacks as \"a dangerous escalation that undermines regional security and stability\" and \"a flagrant violation of Kuwait's sovereignty\", Arab News reported. It called on Iraqi authorities to act immediately and to ensure Iraqi territory does not become \"a launchpad for hostile acts\" against Kuwait. It also restated Kuwait's right to take all necessary measures to protect its sovereignty, territory and vital infrastructure. The National reported that the ministry praised Iraqi Prime Minister Ali Al Zaidi's efforts to \"strengthen the authority of the state and confine weapons to its hands\".",
-      "On Thursday, Kuwait's military said its air defences were intercepting hostile drones, according to Arab News. The military said the explosions heard across the country came from those interceptions. The army gave no details of damage or casualties, The National said. Reports differ slightly on scale: The National referred to a single drone attack, while Arab News, WAM and the Kuwaiti statement referred to several attacks and drones.",
-      "On Friday, the UAE Ministry of Foreign Affairs condemned \"in the strongest terms\" the attacks on Kuwait, carried out with \"several drones launched from Iraqi territory\", according to a statement carried by WAM. The ministry said the \"hostile attacks constitute a flagrant violation of the sovereignty of the State of Kuwait and a threat to its security and stability\". It reaffirmed the UAE's \"full solidarity\" with Kuwait."
+      "Iraq's Kataib Hezbollah said on Friday, 25 December, that it was behind Thursday's drone attack on Kuwait and that it had targeted a US base there, according to Middle East Eye. \"Our fighters carried out yesterday an operation targeting a US base in Kuwait... in response to the latest American aggression on Iraq that was launched from there,\" the group said. Iran International reported that the statement was posted on Telegram, and AP, Reuters and Iran International all describe the group as Iran-backed.",
+      "Middle East Eye said the group framed the attack as retaliation for a US strike that killed four people this week, though it did not say where. AFP, as cited by Israel.com, reported the strike was in southern Iraq and that one of the four was reportedly a senior Kataib Hezbollah figure, while Political.org quoted two Iraqi militia officials as saying a strike hit the group's vehicles southwest of Baghdad. The group did not name the base it targeted, its claim that \"the operation achieved its objectives\" has not been independently verified, and no US confirmation of the strike was reported in the sources available.",
+      "Kuwait's statements on the attacks did not name any group or mention a US facility, according to Arab News and Middle East Eye. Kuwait's military said the explosions heard across the country were its air defences bringing down drones, Arab News reported. No damage or casualty figures from the base have been reported, according to AFP as cited by Israel.com.",
+      "Saudi Arabia's Foreign Ministry on Friday expressed its \"strong condemnation and denunciation of the heinous drone attacks\", which it said were launched by armed groups from Iraqi territory, Arab News reported. The ministry called them \"a flagrant violation of the sovereignty of the brotherly State of Kuwait\" and said Kuwait's security is \"an integral part of the security of the Arab Gulf states\". Bahrain's Foreign Ministry called them \"terrorist attacks\", according to Iran International, and Egypt also condemned the attacks, according to an Egyptian Gazette headline."
     ],
     "why_it_matters": [
-      "The statement is a direct public call by Kuwait on Baghdad to stop attacks from its soil. It comes as Iraq's government says it is trying to bring weapons under state control. For people living in Kuwait, it follows a run of incidents. According to Arab News, the military reported missile and drone threats on Tuesday, 22 December, and a drone strike in late November killed two Italian nationals. No information has been released on any effect on flights, oil facilities or residents from Thursday's attacks.",
-      "The UAE's condemnation follows earlier statements of support for Kuwait that WAM published on 1 June, 26 November and 14 December. Gulf Arab states have faced repeated attacks since the war involving Iran began earlier this year, according to The National."
+      "Kataib Hezbollah's claim presents the attacks on Kuwait as retaliation against the US over a strike in Iraq, a link that does not appear in Kuwait's own statements. The group is part of the Popular Mobilization Units, an umbrella of mostly Shia armed factions formally within Iraq's state security apparatus, according to Political.org. That is relevant to Iraqi Prime Minister Ali Al Zaidi's stated aim of bringing all weapons in Iraq under state control within six months, according to Arab News.",
+      "For people living in Kuwait, the attack is the latest in a series. Kuwait has accused armed groups of attacking it from Iraqi territory since February, when the US and Israel started the war with Iran, according to Middle East Eye. None of the available reports describe any effect on flights, oil facilities or residents from Thursday's attack."
     ],
     "whats_next": [
-      "No reply from the Iraqi government to Kuwait's statement had been reported. On Friday, Al Zaidi said his government aims to bring all weapons under state control within six months, separate armed factions from the Popular Mobilization Forces and deploy security forces across the country, according to the Iraqi News Agency as cited by Arab News. Watch for Baghdad's response, any claim of responsibility, further details from Kuwait on damage, and possible statements from other GCC states."
+      "No reaction from Iraq's government to Kuwait's position or to the group's claim has been reported. In the sources available, neither the US military nor Kuwait had commented on the claim, the base involved or the strike in Iraq the group cited. Watch for statements from Washington, Kuwait and Baghdad, the full wording of Egypt's condemnation and any reaction from Qatar, Oman or the GCC Secretariat."
     ],
-    "meta_description": "Kuwait says drone attacks were launched by armed groups from Iraqi territory and urges Baghdad to act, as the UAE condemns them in the strongest terms.",
+    "meta_description": "Iraq's Kataib Hezbollah says its drone attack on Kuwait targeted a US base, as Saudi Arabia, Bahrain and Egypt condemn Thursday's attacks on Kuwait.",
     "keywords": [
       "Kuwait drone attack",
-      "Kuwait Iraq drones",
-      "UAE condemns attack on Kuwait",
-      "Kuwait Foreign Ministry statement",
-      "Kuwait air defence",
-      "GCC security news",
-      "Iraq armed factions Kuwait"
+      "Kataib Hezbollah Kuwait",
+      "US base Kuwait attack",
+      "Saudi Arabia condemns Kuwait attack",
+      "Bahrain condemns Kuwait attack",
+      "Egypt condemns Kuwait drone attack",
+      "Kuwait Iraq drones"
     ]
   },
   "ar": {
-    "headline": "الكويت: الهجمات بالمسيّرات انطلقت من العراق والإمارات تدينها",
-    "dek": "حمّلت وزارة الخارجية الكويتية فصائل مسلحة من الأراضي العراقية مسؤولية الهجمات بالطائرات المسيّرة مساء الخميس، وطالبت بغداد بالتحرك الفوري، فيما أعربت أبوظبي عن تضامنها الكامل.",
+    "headline": "كتائب حزب الله العراقية تعلن استهداف قاعدة أمريكية في الكويت",
+    "dek": "وصفت أسوشيتد برس ورويترز الجماعة بأنها مدعومة من إيران، وقالت إن هجوم المسيّرات يوم الخميس جاء رداً على ضربة أمريكية، فيما دانت السعودية والبحرين ومصر الهجمات.",
     "key_points": [
-      "قالت الخارجية الكويتية إن هجمات المسيّرات مساء الخميس انطلقت من الأراضي العراقية ونفّذتها \"فصائل وميليشيات وجماعات مسلحة\".",
-      "دعت الوزارة السلطات العراقية إلى وقف الهجمات فوراً، وجددت تأكيد حق الكويت في الدفاع عن نفسها.",
-      "أدانت دولة الإمارات الهجمات بأشد العبارات، وأكدت دعمها لكل الإجراءات التي تحفظ أمن الكويت."
+      "أعلنت كتائب حزب الله يوم الجمعة مسؤوليتها عن هجوم المسيّرات يوم الخميس، وقالت إن هدفها كان قاعدة أمريكية في الكويت.",
+      "وقالت الجماعة إن الهجوم رد على ضربة أمريكية في العراق انطلقت من تلك القاعدة، وهو ادعاء لم يتم التحقق منه.",
+      "دانت السعودية والبحرين الهجمات يوم الجمعة، كما دانتها مصر وفقاً لعنوان نشرته صحيفة إيجيبشن غازيت."
     ],
     "what_happened": [
-      "أعلنت وزارة الخارجية الكويتية يوم الجمعة 25 ديسمبر أن الهجمات بالطائرات المسيّرة التي استهدفت البلاد مساء الخميس \"نفذتها فصائل وميليشيات وجماعات مسلحة من الأراضي العراقية\"، بحسب صحيفة عرب نيوز. ولم تسمِّ الوزارة أي جماعة بعينها، ولم ترد تقارير عن تبنّي أي فصيل للهجمات.",
-      "ووصفت الوزارة الهجمات بأنها \"تصعيد خطير يقوّض أمن المنطقة واستقرارها\" و\"انتهاك صارخ لسيادة الكويت\"، وفق عرب نيوز. وطالبت السلطات العراقية بالتحرك الفوري وضمان ألا تتحول الأراضي العراقية إلى \"منصة لأعمال عدائية\" ضد الكويت، مجددةً حق الكويت في اتخاذ كل التدابير اللازمة لحماية سيادتها وأراضيها وبنيتها التحتية الحيوية. وذكرت صحيفة ذا ناشونال أن الوزارة أشادت بجهود رئيس الوزراء العراقي علي الزيدي الرامية إلى \"تعزيز سلطة الدولة وحصر السلاح بيدها\".",
-      "وكان الجيش الكويتي قد أعلن يوم الخميس أن دفاعاته الجوية تتصدى لطائرات مسيّرة معادية، بحسب عرب نيوز، موضحاً أن الانفجارات التي سُمعت في أنحاء البلاد ناجمة عن عمليات الاعتراض. ولم يقدم الجيش تفاصيل عن أضرار أو إصابات، وفق ذا ناشونال. وتتباين التقارير قليلاً بشأن حجم الهجوم، إذ أشارت ذا ناشونال إلى هجوم واحد بمسيّرة، في حين تحدثت عرب نيوز ووكالة أنباء الإمارات (وام) والبيان الكويتي عن عدة هجمات ومسيّرات.",
-      "وأدانت وزارة الخارجية الإماراتية يوم الجمعة \"بأشد العبارات\" الهجمات على الكويت التي نُفذت بـ\"عدة طائرات مسيّرة أُطلقت من الأراضي العراقية\"، بحسب بيان نقلته وام. وقالت الوزارة إن \"هذه الهجمات العدائية تشكل انتهاكاً صارخاً لسيادة دولة الكويت وتهديداً لأمنها واستقرارها\"، مؤكدةً \"تضامن دولة الإمارات الكامل\" مع الكويت."
+      "أعلنت كتائب حزب الله العراقية يوم الجمعة 25 ديسمبر أنها نفذت هجوم المسيّرات على الكويت يوم الخميس، وأنها استهدفت قاعدة أمريكية هناك، بحسب موقع ميدل إيست آي. وقالت الجماعة في بيانها: \"نفذ مقاتلونا يوم أمس عملية استهدفت قاعدة أمريكية في الكويت... رداً على العدوان الأمريكي الأخير على العراق الذي انطلق من هناك\". وذكرت قناة إيران إنترناشيونال أن البيان نُشر على تطبيق تيليغرام، فيما تصف كل من أسوشيتد برس ورويترز وإيران إنترناشيونال الجماعة بأنها مدعومة من إيران.",
+      "وأفاد ميدل إيست آي بأن الجماعة قدّمت الهجوم على أنه رد على ضربة أمريكية أودت بحياة أربعة أشخاص هذا الأسبوع، من دون أن تحدد مكانها. ونقل موقع Israel.com عن وكالة فرانس برس أن الضربة وقعت في جنوب العراق وأن أحد القتلى الأربعة قيادي بارز في كتائب حزب الله وفق التقارير، بينما نقل موقع Political.org عن مسؤولَين في فصائل عراقية مسلحة أن ضربة أصابت مركبات للجماعة جنوب غربي بغداد. ولم تسمِّ الجماعة القاعدة المستهدفة، ولم يجرِ التحقق بشكل مستقل من قولها إن \"العملية حققت أهدافها\"، كما لم تتضمن المصادر المتاحة أي تأكيد أمريكي للضربة.",
+      "ولم تذكر البيانات الكويتية بشأن الهجمات أي جماعة أو منشأة أمريكية، بحسب صحيفة عرب نيوز وموقع ميدل إيست آي. وأوضح الجيش الكويتي أن الانفجارات التي سُمعت في أنحاء البلاد ناجمة عن تصدي الدفاعات الجوية للمسيّرات وإسقاطها، وفق عرب نيوز. ولم تُعلن أي أرقام عن أضرار أو إصابات في القاعدة، بحسب فرانس برس نقلاً عن Israel.com.",
+      "وأعربت وزارة الخارجية السعودية يوم الجمعة عن \"إدانتها واستنكارها الشديدين للهجمات الآثمة بالطائرات المسيّرة\"، التي قالت إن جماعات مسلحة أطلقتها من الأراضي العراقية، بحسب عرب نيوز. ووصفت الوزارة الهجمات بأنها \"انتهاك صارخ لسيادة دولة الكويت الشقيقة\"، مؤكدة أن أمن الكويت \"جزء لا يتجزأ من أمن دول الخليج العربي\". ووصفت وزارة الخارجية البحرينية الهجمات بأنها \"هجمات إرهابية\"، وفق إيران إنترناشيونال، فيما دانت مصر الهجمات أيضاً بحسب عنوان في صحيفة إيجيبشن غازيت."
     ],
     "why_it_matters": [
-      "يمثل البيان دعوة علنية مباشرة من الكويت إلى بغداد لوقف الهجمات المنطلقة من أراضيها، ويأتي في وقت تقول فيه الحكومة العراقية إنها تسعى إلى حصر السلاح بيد الدولة. وبالنسبة للمقيمين في الكويت، يأتي الهجوم ضمن سلسلة من الحوادث، إذ أفادت عرب نيوز بأن الجيش أبلغ عن تهديدات صاروخية وبمسيّرات يوم الثلاثاء 22 ديسمبر، وبأن ضربة بمسيّرة أواخر نوفمبر أسفرت عن مقتل مواطنَين إيطاليين. ولم تصدر أي معلومات عن تأثير هجمات الخميس على الرحلات الجوية أو المنشآت النفطية أو السكان.",
-      "وتأتي إدانة الإمارات بعد بيانات تضامن سابقة مع الكويت نشرتها وام في 1 يونيو و26 نوفمبر و14 ديسمبر. وتتعرض دول الخليج العربية لهجمات متكررة منذ اندلاع الحرب التي تشارك فيها إيران في وقت سابق من هذا العام، بحسب ذا ناشونال."
+      "يقدّم إعلان كتائب حزب الله الهجمات على الكويت باعتبارها رداً على الولايات المتحدة بسبب ضربة في العراق، وهو ربط لا يرد في البيانات الكويتية. وتنضوي الجماعة ضمن قوات الحشد الشعبي، وهي مظلة تضم فصائل مسلحة غالبيتها شيعية وتتبع رسمياً المنظومة الأمنية للدولة العراقية، بحسب Political.org. ويرتبط ذلك بهدف رئيس الوزراء العراقي علي الزيدي المعلن بحصر جميع الأسلحة في العراق بيد الدولة خلال ستة أشهر، وفق عرب نيوز.",
+      "وبالنسبة للمقيمين في الكويت، يأتي الهجوم ضمن سلسلة من الهجمات، إذ تتهم الكويت جماعات مسلحة بمهاجمتها انطلاقاً من الأراضي العراقية منذ فبراير، حين بدأت الولايات المتحدة وإسرائيل الحرب مع إيران، بحسب ميدل إيست آي. ولا تشير أي من التقارير المتاحة إلى تأثر الرحلات الجوية أو المنشآت النفطية أو السكان جراء هجوم الخميس."
     ],
     "whats_next": [
-      "لم ترد تقارير عن رد من الحكومة العراقية على البيان الكويتي. وقال الزيدي يوم الجمعة إن حكومته تهدف إلى حصر السلاح كله بيد الدولة خلال ستة أشهر، وفصل الفصائل المسلحة عن قوات الحشد الشعبي، ونشر القوات الأمنية في أنحاء البلاد، وفق وكالة الأنباء العراقية نقلاً عن عرب نيوز. ويُترقب رد بغداد، وأي تبنٍّ للهجمات، ومزيد من التفاصيل الكويتية بشأن الأضرار، إضافة إلى بيانات محتملة من دول مجلس التعاون الأخرى."
+      "لم يُسجَّل أي رد من الحكومة العراقية على الموقف الكويتي أو على إعلان الجماعة. ولم يعلّق الجيش الأمريكي ولا الكويت، وفق المصادر المتاحة، على الإعلان أو القاعدة المعنية أو الضربة التي أشارت إليها الجماعة في العراق. ويُترقب صدور بيانات من واشنطن والكويت وبغداد، والنص الكامل للإدانة المصرية، وأي ردود فعل من قطر أو عُمان أو الأمانة العامة لمجلس التعاون الخليجي."
     ],
-    "meta_description": "الكويت تعلن أن هجمات الطائرات المسيّرة انطلقت من الأراضي العراقية عبر فصائل مسلحة وتطالب بغداد بالتحرك، والإمارات تدين الهجمات بأشد العبارات وتؤكد تضامنها.",
+    "meta_description": "كتائب حزب الله العراقية تعلن أن هجوم المسيّرات على الكويت استهدف قاعدة أمريكية، والسعودية والبحرين ومصر تدين الهجمات على الكويت يوم الخميس.",
     "keywords": [
-      "هجوم مسيرات على الكويت",
-      "الكويت العراق مسيرات",
-      "الإمارات تدين الهجوم على الكويت",
-      "بيان الخارجية الكويتية",
-      "الدفاع الجوي الكويتي",
-      "فصائل مسلحة عراقية الكويت",
-      "أمن الخليج"
+      "هجوم مسيرات الكويت",
+      "كتائب حزب الله الكويت",
+      "قاعدة أمريكية في الكويت",
+      "السعودية تدين الهجوم على الكويت",
+      "البحرين تدين الهجوم على الكويت",
+      "مصر تدين هجوم المسيرات على الكويت",
+      "مسيرات من العراق على الكويت"
     ]
   },
   "social": {
-    "x": "Kuwait says Thursday's drone attacks were launched by armed factions from Iraqi territory and urges Baghdad to act immediately. The UAE condemns the attacks in the strongest terms. #Kuwait #UAE",
-    "telegram": "🚨 Kuwait says Thursday's drone attacks came from armed groups on Iraqi territory.\nIt urged Baghdad to act at once and reaffirmed its right to self-defence.\nThe UAE condemned the attacks and voiced full solidarity with Kuwait.",
-    "facebook": "Kuwait's Foreign Ministry says the drone attacks on the country on Thursday evening were launched by armed factions, militias and groups from Iraqi territory. It called on Iraqi authorities to stop the attacks immediately. The UAE has condemned the attacks in the strongest terms and expressed full solidarity with Kuwait.",
-    "instagram": "Kuwait points to Iraq over Thursday's drone attacks.\nKuwait says armed groups on Iraqi territory launched the drones.\nIt urged Baghdad to act immediately to stop them.\nThe UAE condemned the attacks in the strongest terms.\nFull story: link in bio\n#Kuwait #UAE #Iraq #GCC #GulfNews",
-    "linkedin": "Kuwait's Foreign Ministry has said the drone attacks on the country on Thursday were launched by armed factions from Iraqi territory, calling on Baghdad to act immediately. The UAE Ministry of Foreign Affairs condemned the attacks and reaffirmed its full solidarity with Kuwait. The statements come as Iraq's prime minister says his government aims to bring all weapons under state control within six months. Regional security remains a key consideration for businesses and investors operating across the Gulf.",
-    "whatsapp": "Kuwait says drone attacks came from armed groups in Iraq; UAE condemns them.\nKuwait is pressing Baghdad to stop attacks from its territory after a series of strikes on the country."
+    "x": "Iraq's Kataib Hezbollah says Thursday's drone attack on Kuwait targeted a US base, calling it retaliation for a US strike in Iraq. Saudi Arabia, Bahrain and Egypt join the UAE in condemning it. #Kuwait #GCC",
+    "telegram": "🚨 Iraq's Kataib Hezbollah claims Thursday's drone attack on Kuwait, saying it targeted a US base.\nThe group calls it retaliation for a US strike in Iraq; the claim is unverified.\nSaudi Arabia, Bahrain and Egypt join the UAE in condemning the attacks.",
+    "facebook": "Iran-backed Iraqi group Kataib Hezbollah says it carried out Thursday's drone attack on Kuwait and that its target was a US base. Kuwait has blamed armed groups from Iraqi territory, and Saudi Arabia, Bahrain, Egypt and the UAE have all condemned the attacks.",
+    "instagram": "Iraqi group claims drone attack on Kuwait.\nKataib Hezbollah says it targeted a US base in Kuwait.\nIt calls the attack retaliation for a US strike in Iraq.\nSaudi Arabia, Bahrain, Egypt and the UAE condemn the strikes.\nFull story: link in bio\n#Kuwait #GCC #Iraq #MiddleEast #VoomNews",
+    "linkedin": "Kataib Hezbollah, an Iran-backed group within Iraq's Popular Mobilization Units, has claimed Thursday's drone attack on Kuwait, saying it targeted a US base. Saudi Arabia described Kuwait's security as integral to that of the Arab Gulf states, and Bahrain, Egypt and the UAE also condemned the attacks. The claim raises pressure on Baghdad, whose prime minister aims to bring all weapons under state control within six months. No impact on flights, oil facilities or business in Kuwait has been reported.",
+    "whatsapp": "Iraq's Kataib Hezbollah says it targeted a US base in Kuwait in Thursday's drone attack.\nThe claim deepens pressure on Baghdad as Saudi Arabia, Bahrain, Egypt and the UAE condemn the strikes."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Key point 1 reproduces nine consecutive words from the Kuwaiti statement ('by armed factions, militias and groups from Iraqi territory') without quotation marks or attribution. It is rewritten with attribution to the Foreign Ministry and quote marks.; What happened, paragraph 4: 'Later on Friday' implies the UAE statement came after Kuwait's. The fact sheet gives no time for the Kuwaiti statement, so the sequence is unsupported. Changed to 'On Friday'.; Why it matters: 'including large expatriate communities' is not in the fact sheet. Removed.; Why it matters: 'adding pressure on Iraq's government' is unsourced analysis. Reworded neutrally to say the call comes as Baghdad says it is trying to bring weapons under state control.; Why it matters: 'keeping regional security a concern for residents, travellers and businesses across the GCC' is an unsourced editorial inference. Trimmed to a neutral statement of what the sources support.; Dek: 'armed factions operating from Iraqi territory' slightly extends the statement's wording ('from Iraqi territory'). Tightened.; Source caveat: the UAE statement quotes rely on WAM, Gulf News and Al Ain search-result text rather than fetched pages. They are attributed to WAM, which is acceptable, but should be checked against the full WAM page before publication."
+    "notes": "The UAE condemnation ('in the strongest terms', according to WAM) and the UAE's 'full solidarity' with Kuwait are not in the fact sheet. Removed from the dek, key points, what happened, meta description and keywords.; The Kuwaiti Foreign Ministry quote ('carried out by armed factions, militias and groups from Iraqi territory') and the claim that Kuwait urged Iraqi authorities to act immediately are not in the fact sheet. Removed; kept only the sourced point that Kuwait's statements named no group and mentioned no US facility.; 'Thursday evening' is unsupported. The fact sheet says only Thursday. 'Evening' removed.; 'Kuwait's military said on Thursday' is unsupported. The fact sheet gives no date for that statement. Date removed.; Key point 3 and the dek said Egypt condemned the attacks on Friday. We have only an Egyptian Gazette headline, with no date or wording. The text now attributes it to that headline only.; Al Zaidi's plan to separate factions from the Popular Mobilization Forces has no source attribution in the fact sheet. Removed; kept the six-month weapons goal attributed to Arab News.; Why it matters contained unattributed analysis ('turns a Kuwaiti sovereignty dispute... into one tied directly to the confrontation between the US and Iran-aligned groups', 'puts pressure on'). 'Iran-aligned groups' is not in the sources. Rewritten neutrally.; The Saudi statement's own reference to attacks 'launched by armed groups from Iraqi territory' was added from Arab News to reflect the naming conflict accurately.; The dek calls the group 'Iran-backed' without attribution. It now attributes the description to AP and Reuters.; The meta description and keywords were updated after removing the UAE references. The meta description is now 148 characters."
   },
-  "breaking": true,
+  "breaking": false,
   "status": "published"
 }

@@ -1,5 +1,233 @@
 [
   {
+    "at": "2026-12-25T23:32:31.359Z",
+    "slug": "uae-sick-leave-licensed-facilities-now-file-attestation-requests",
+    "queries": [
+      "Dubai hospital",
+      "Abu Dhabi",
+      "stethoscope"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [
+      "Dubai hospital: Openverse HTTP 429",
+      "stethoscope: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-25T23:30:52.995Z",
+    "slug": "china-vows-countermeasures-as-trump-says-he-will-sign-ai-chip-export-bill",
+    "queries": [
+      "Nvidia AI chip",
+      "US Capitol",
+      "semiconductor wafer"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [
+      "Nvidia AI chip: Openverse HTTP 429",
+      "US Capitol: Openverse HTTP 429",
+      "semiconductor wafer: Openverse HTTP 429"
+    ],
+    "previews_ok": 5,
+    "result": "chose wikimedia \"NVIDIA Headquarters.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-25T23:29:16.750Z",
+    "slug": "serbia-s-poll-frontrunner-says-too-soon-to-blame-russia-for-deadly-blast",
+    "queries": [
+      "Serbian parliament",
+      "Belgrade skyline",
+      "ballot box"
+    ],
+    "found": {
+      "wikimedia": 1
+    },
+    "errors": [
+      "Serbian parliament: Openverse HTTP 429",
+      "Belgrade skyline: Openverse HTTP 429",
+      "ballot box: Openverse HTTP 429"
+    ],
+    "previews_ok": 1,
+    "result": "Photo Editor chose none of 1: The only photo is a historic ballot box in a Finnish town hall, which misrepresents a story set in Serbia whose focus is the deadly explosives plant blast rather than the vote itself."
+  },
+  {
+    "at": "2026-12-25T23:27:36.217Z",
+    "slug": "sudan-s-army-says-rsf-fighters-crossed-from-ethiopia-and-attacked",
+    "queries": [
+      "Sudan Ethiopia border",
+      "Khartoum",
+      "military truck"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [
+      "Sudan Ethiopia border: Openverse HTTP 429",
+      "Khartoum: Openverse HTTP 429",
+      "military truck: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Khartoum Market, Sudan.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-25T23:25:42.255Z",
+    "slug": "uae-ministry-launches-nabd-al-maskan-to-unify-citizens-housing-services",
+    "queries": [
+      "Emirati villa",
+      "Abu Dhabi",
+      "house construction"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Emirati villa: Openverse HTTP 429",
+      "house construction: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-25T23:23:41.310Z",
+    "slug": "abu-dhabi-grand-prix-to-stay-on-f1-calendar-until-2040",
+    "queries": [
+      "Yas Marina Circuit",
+      "Abu Dhabi skyline",
+      "Formula 1 car"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [
+      "Yas Marina Circuit: Openverse HTTP 429",
+      "Abu Dhabi skyline: Openverse HTTP 429",
+      "Formula 1 car: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-25T23:23:14.427Z",
+    "slug": "uae-cheque-use-falls-4-8-as-electronic-transfers-grow-data-shows",
+    "queries": [
+      "Central Bank UAE",
+      "Dubai skyline",
+      "cheque book"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [
+      "Central Bank UAE: Openverse HTTP 429",
+      "cheque book: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-25T23:22:09.533Z",
+    "slug": "sheikh-mohamed-and-azerbaijan-s-aliyev-discuss-widening-economic-ties",
+    "queries": [
+      "Masdar solar plant",
+      "Baku skyline",
+      "solar panels"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Masdar solar plant: Openverse HTTP 429",
+      "Baku skyline: Openverse HTTP 429",
+      "solar panels: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"As solar firmengebaude.jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-25T23:21:28.180Z",
+    "slug": "sudan-s-army-says-rsf-fighters-crossed-from-ethiopia-and-attacked",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-25T23:19:01.628Z",
+    "slug": "serbia-s-poll-frontrunner-says-too-soon-to-blame-russia-for-deadly-blast",
+    "queries": [
+      "Belgrade",
+      "Serbia",
+      "ammunition factory"
+    ],
+    "found": {},
+    "errors": [
+      "Serbia: Openverse HTTP 429",
+      "ammunition factory: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-25T23:18:58.322Z",
+    "slug": "uae-tells-entities-to-raise-cyber-alert-irgc-threatens-us-ai-assets",
+    "queries": [
+      "Abu Dhabi",
+      "Dubai skyline",
+      "server room"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-25T23:18:46.395Z",
+    "slug": "china-vows-countermeasures-as-trump-says-he-will-sign-ai-chip-export-bill",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-25T23:16:26.436Z",
+    "slug": "qatar-accuses-iran-at-un-of-targeting-lng-carrier-al-shamal",
+    "queries": [
+      "Jubail port",
+      "Doha skyline",
+      "LNG tanker"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"King Fahad Industrial port,Jubail - panoramio.jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-25T23:16:08.035Z",
+    "slug": "uae-sick-leave-licensed-facilities-now-file-attestation-requests",
+    "queries": [
+      "UAE hospital",
+      "Ras Al Khaimah",
+      "medical certificate"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [],
+    "previews_ok": 5,
+    "result": "Photo Editor chose none of 5: Every option is a document scan unrelated to UAE sick leave (Chinese birth certificates, mask labels, an 1865 US military certificate), and some show personal details, so none would honestly illustrate the story."
+  },
+  {
     "at": "2026-12-25T19:17:18.383Z",
     "slug": "etihad-extends-abu-dhabi-riyadh-and-dammam-cancellations-to-20-january",
     "queries": [
@@ -2089,192 +2317,5 @@
     "errors": [],
     "previews_ok": 7,
     "result": "chose wikimedia \"Lower Manhattan, New York skyline from Liberty Island 2021.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T21:25:58.946Z",
-    "slug": "debris-from-unknown-projectiles-causes-minor-damage-to-ships-off-fujairah",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T17:51:59.074Z",
-    "slug": "drones-hit-two-foreign-tankers-near-iraq-s-basra-port-baghdad-says",
-    "queries": [
-      "Basra port",
-      "Basra Iraq",
-      "oil tanker"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose wikimedia \"Basra,Shatt-Al-Arab.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T17:51:41.724Z",
-    "slug": "israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria",
-    "queries": [
-      "UNDOF",
-      "Quneitra Syria",
-      "UN armoured vehicle"
-    ],
-    "found": {
-      "wikimedia": 9
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Puesto de observación de UNDOF en Bental, Altos del Golán, 2017 08.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T17:51:29.957Z",
-    "slug": "dubai-metro-blue-line-to-serve-about-one-million-people-by-2040-rta-says",
-    "queries": [
-      "Dubai Metro",
-      "Dubai Silicon Oasis",
-      "metro train"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [],
-    "previews_ok": 7,
-    "result": "chose wikimedia \"Metro de São Paulo, Saúde Station, Brazil.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T17:51:15.523Z",
-    "slug": "us-supreme-court-agrees-to-review-83-3m-carroll-verdict-against-trump",
-    "queries": [
-      "US Supreme Court",
-      "Washington DC",
-      "judge gavel"
-    ],
-    "found": {
-      "wikimedia": 7,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Judge's gavel\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T17:51:06.161Z",
-    "slug": "uae-envoy-congratulates-israel-s-new-pm-eisenkot-meets-lapid",
-    "queries": [
-      "Knesset Jerusalem",
-      "Jerusalem skyline",
-      "UAE flag"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T17:50:31.854Z",
-    "slug": "egyptian-proptech-aqar-exit-announces-uae-launch-eyes-all-seven-emirates",
-    "queries": [
-      "Dubai skyline",
-      "UAE",
-      "apartment keys"
-    ],
-    "found": {
-      "wikimedia": 20
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai Skyline mit Burj Khalifa (18241030269).jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-16T17:48:23.068Z",
-    "slug": "tecom-group-plans-dh1-billion-dubai-science-park-expansion-report-says",
-    "queries": [
-      "Dubai Science Park",
-      "Dubai skyline",
-      "laboratory"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T17:47:00.318Z",
-    "slug": "uae-envoy-congratulates-israel-s-new-pm-eisenkot-meets-lapid",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T17:46:01.428Z",
-    "slug": "dubai-new-year-s-eve-katy-perry-amr-diab-and-fireworks-at-six-sites",
-    "queries": [
-      "Burj Khalifa",
-      "Dubai skyline",
-      "fireworks"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline unsplash.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T17:45:15.714Z",
-    "slug": "us-supreme-court-agrees-to-review-83-3m-carroll-verdict-against-trump",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T17:44:04.480Z",
-    "slug": "saudi-pif-to-place-ea-under-new-savvy-entertainment-gaming-group",
-    "queries": [
-      "Electronic Arts",
-      "Riyadh skyline",
-      "video game controller",
-      "video game"
-    ],
-    "found": {
-      "openverse": 3
-    },
-    "errors": [],
-    "previews_ok": 3,
-    "result": "chose openverse \"New video game controller exposed\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T17:43:23.919Z",
-    "slug": "khalil-ailabouni-voice-who-announced-uae-s-formation-dies",
-    "queries": [
-      "Abu Dhabi Radio",
-      "Abu Dhabi skyline",
-      "vintage microphone",
-      "Abu Dhabi"
-    ],
-    "found": {
-      "openverse": 2
-    },
-    "errors": [],
-    "previews_ok": 2,
-    "result": "chose openverse \"Free microphone image\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T17:43:14.462Z",
-    "slug": "dubai-metro-blue-line-to-serve-about-one-million-people-by-2040-rta-says",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
   }
 ]
