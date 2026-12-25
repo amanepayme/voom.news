@@ -1,5 +1,240 @@
 [
   {
+    "at": "2026-12-25T19:17:18.383Z",
+    "slug": "etihad-extends-abu-dhabi-riyadh-and-dammam-cancellations-to-20-january",
+    "queries": [
+      "Etihad Airways aircraft",
+      "Abu Dhabi airport",
+      "airport departures board"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [
+      "Etihad Airways aircraft: Openverse HTTP 429",
+      "Abu Dhabi airport: Openverse HTTP 429",
+      "airport departures board: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"A6-BLL - Boeing 787-9 Dreamliner - Etihad Airways - MSN 39656 - VGHS.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-25T19:15:40.261Z",
+    "slug": "kinshasa-floods-kill-at-least-115-as-uae-sends-condolences-to-dr-congo",
+    "queries": [
+      "Kinshasa Boulevard",
+      "Democratic Republic Congo",
+      "rain clouds"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Kinshasa Boulevard: Openverse HTTP 429",
+      "Democratic Republic Congo: Openverse HTTP 429",
+      "rain clouds: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"2013 Boulevard du 30 Juin Kinshasa 8756682965.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-25T19:14:01.889Z",
+    "slug": "uae-investors-exit-49-stake-in-world-liberty-crypto-bank-cnbc-says",
+    "queries": [
+      "World Liberty Financial",
+      "Abu Dhabi Global Market",
+      "bitcoin"
+    ],
+    "found": {
+      "wikimedia": 9
+    },
+    "errors": [
+      "World Liberty Financial: Openverse HTTP 429",
+      "Abu Dhabi Global Market: Openverse HTTP 429",
+      "bitcoin: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Bitcoin on Laptop Keyboard.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-25T19:12:23.197Z",
+    "slug": "abu-dhabi-opens-cooled-walkway-linking-louvre-guggenheim-and-teamlab",
+    "queries": [
+      "Louvre Abu Dhabi",
+      "Saadiyat Island",
+      "shaded walkway"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Louvre Abu Dhabi: Openverse HTTP 429",
+      "Saadiyat Island: Openverse HTTP 429",
+      "shaded walkway: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Louvre Abu Dhabi 01.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-25T19:10:36.216Z",
+    "slug": "abu-dhabi-opens-cooled-walkway-linking-louvre-guggenheim-and-teamlab",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-25T19:09:21.968Z",
+    "slug": "liwa-festival-by-train-abu-dhabi-to-liwa-in-about-80-minutes",
+    "queries": [
+      "Etihad Rail",
+      "Liwa desert",
+      "passenger train"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [
+      "Etihad Rail: Openverse HTTP 429",
+      "Liwa desert: Openverse HTTP 429",
+      "passenger train: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"NSW XPT passenger train Galong, NSW.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-25T19:09:10.857Z",
+    "slug": "uae-investors-exit-49-stake-in-world-liberty-crypto-bank-cnbc-says",
+    "queries": [
+      "US Capitol",
+      "Abu Dhabi skyline",
+      "cryptocurrency coins"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "US Capitol: Openverse HTTP 429",
+      "Abu Dhabi skyline: Openverse HTTP 429",
+      "cryptocurrency coins: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "Photo Editor chose none of 7: All photos show the US Capitol or historical Washington material, which the story about a UAE-backed stake in a World Liberty crypto bank never mentions, so any of them would mislead readers."
+  },
+  {
+    "at": "2026-12-25T19:06:56.784Z",
+    "slug": "uae-law-sets-mainland-route-for-difc-and-adgm-firms-from-1-january",
+    "queries": [
+      "DIFC",
+      "Dubai skyline",
+      "trading screen"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "DIFC: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "trading screen: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Trading apps on an iPhone screen.jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-25T19:04:43.650Z",
+    "slug": "kinshasa-floods-kill-at-least-115-as-uae-sends-condolences-to-dr-congo",
+    "queries": [
+      "Kinshasa",
+      "Congo River",
+      "flooded street"
+    ],
+    "found": {},
+    "errors": [
+      "Kinshasa: Openverse HTTP 429",
+      "Congo River: Openverse HTTP 429",
+      "flooded street: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-25T19:04:11.319Z",
+    "slug": "finland-says-downed-object-was-likely-an-armed-russian-cruise-missile",
+    "queries": [
+      "Finnish Air Force",
+      "Helsinki",
+      "fighter jet"
+    ],
+    "found": {
+      "wikimedia": 4
+    },
+    "errors": [
+      "Finnish Air Force: Openverse HTTP 429",
+      "Helsinki: Openverse HTTP 429",
+      "fighter jet: Openverse HTTP 429"
+    ],
+    "previews_ok": 4,
+    "result": "chose wikimedia \"Helsinki July 2013-15.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-25T19:04:04.344Z",
+    "slug": "tailgating-and-blocking-the-fast-lane-cost-dh400-abu-dhabi-police-warn",
+    "queries": [
+      "Abu Dhabi Police",
+      "Abu Dhabi highway",
+      "highway traffic"
+    ],
+    "found": {
+      "wikimedia": 7,
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"An Abu Dhabi Police vehicle.JPG\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-25T19:02:01.341Z",
+    "slug": "dubai-sets-three-month-minimum-eviction-notice-under-new-rental-law",
+    "queries": [
+      "Dubai Land Department",
+      "Dubai Marina",
+      "apartment building",
+      "Dubai Land"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Inside the Global Village in Dubai February 2019.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-25T19:01:54.944Z",
+    "slug": "etihad-extends-abu-dhabi-riyadh-and-dammam-cancellations-to-20-january",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-25T19:01:30.398Z",
+    "slug": "kuwait-says-drone-attacks-came-from-iraq-as-uae-condemns-strikes",
+    "queries": [
+      "Kuwait Towers",
+      "Kuwait City",
+      "military drone"
+    ],
+    "found": {
+      "wikimedia": 20,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Kuwait Towers (158990699).jpg\" (CC BY-SA 2.0)"
+  },
+  {
     "at": "2026-12-18T17:56:10.440Z",
     "slug": "zelenskyy-says-next-ukraine-us-russia-talks-could-be-in-abu-dhabi",
     "queries": [
@@ -2036,199 +2271,6 @@
   {
     "at": "2026-12-16T17:43:14.462Z",
     "slug": "dubai-metro-blue-line-to-serve-about-one-million-people-by-2040-rta-says",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T17:41:50.286Z",
-    "slug": "aldar-launches-dh30bn-plus-dubai-masterplan-with-almost-12-000-homes",
-    "queries": [
-      "Nad Al Sheba",
-      "Dubai skyline",
-      "townhouses"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Nad Al Sheba on 1 May 2007.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T17:40:57.362Z",
-    "slug": "israeli-shell-kills-two-nepalese-un-peacekeepers-in-southern-syria",
-    "queries": [
-      "Mount Hermon",
-      "Golan Heights",
-      "UN peacekeepers"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "Photo Editor chose none of 8: None of the photos shows the UN Disengagement Observer Force, peacekeepers or southern Syria; they show tourist, agricultural and settlement scenes in the Israeli-controlled Golan, which would mislead readers and is politically sensitive for a story about peacekeepers' deaths."
-  },
-  {
-    "at": "2026-12-16T17:40:50.622Z",
-    "slug": "drones-hit-two-foreign-tankers-near-iraq-s-basra-port-baghdad-says",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T12:13:02.681Z",
-    "slug": "uae-federal-staff-get-year-long-maternity-hours-and-new-marriage-leave",
-    "queries": [
-      "UAE Cabinet",
-      "Abu Dhabi skyline",
-      "mother baby"
-    ],
-    "found": {
-      "wikimedia": 13,
-      "openverse": 4
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T12:12:53.342Z",
-    "slug": "modi-arrives-in-brussels-for-india-eu-free-trade-deal-signing",
-    "queries": [
-      "Berlaymont building",
-      "Brussels",
-      "India EU flags"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T12:12:44.567Z",
-    "slug": "dubai-police-arrest-promoters-of-unlicensed-weight-loss-pills-online",
-    "queries": [
-      "Dubai Police car",
-      "diet pills",
-      "smartphone social media"
-    ],
-    "found": {
-      "wikimedia": 6,
-      "openverse": 5
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai Cop Car.JPG\" (Public domain)"
-  },
-  {
-    "at": "2026-12-16T12:12:31.857Z",
-    "slug": "dubai-shared-housing-law-what-changes-for-room-renters-by-2027",
-    "queries": [
-      "Dubai apartment building",
-      "Dubai residential",
-      "bunk beds"
-    ],
-    "found": {
-      "wikimedia": 16,
-      "openverse": 6
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"Dubai apartment building\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T12:10:13.894Z",
-    "slug": "dubai-shared-housing-law-what-changes-for-room-renters-by-2027",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T12:09:13.095Z",
-    "slug": "ethereum-institutional-and-3iq-set-up-in-abu-dhabi-binance-signs-mou",
-    "queries": [
-      "Abu Dhabi Global Market",
-      "Abu Dhabi skyline",
-      "cryptocurrency"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T12:08:25.025Z",
-    "slug": "zand-partners-with-pyypl-and-vaultspay-on-uae-payment-services",
-    "queries": [
-      "Abu Dhabi Global Market",
-      "Abu Dhabi skyline",
-      "payment terminal"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T12:06:03.845Z",
-    "slug": "tourists-at-abu-dhabi-s-zayed-airport-to-get-free-fazaa-package-esim",
-    "queries": [
-      "Zayed International Airport",
-      "Abu Dhabi skyline",
-      "airport arrivals hall"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T12:05:57.656Z",
-    "slug": "uae-approves-first-locally-made-car-t-cell-therapy-for-blood-cancer",
-    "queries": [
-      "Abu Dhabi laboratory",
-      "Abu Dhabi skyline",
-      "cell therapy lab"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T12:03:50.355Z",
-    "slug": "dubai-police-arrest-promoters-of-unlicensed-weight-loss-pills-online",
-    "queries": [
-      "Dubai Police",
-      "Dubai skyline",
-      "pills"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T12:02:04.374Z",
-    "slug": "modi-arrives-in-brussels-for-india-eu-free-trade-deal-signing",
     "queries": [],
     "found": {},
     "errors": [],

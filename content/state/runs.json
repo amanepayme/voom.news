@@ -1,5 +1,25 @@
 [
   {
+    "started_at": "2026-12-25T18:58:10.194Z",
+    "edition": "update",
+    "wire_items": 390,
+    "published": [
+      "kuwait-says-drone-attacks-came-from-iraq-as-uae-condemns-strikes",
+      "etihad-extends-abu-dhabi-riyadh-and-dammam-cancellations-to-20-january",
+      "dubai-sets-three-month-minimum-eviction-notice-under-new-rental-law",
+      "tailgating-and-blocking-the-fast-lane-cost-dh400-abu-dhabi-police-warn",
+      "finland-says-downed-object-was-likely-an-armed-russian-cruise-missile",
+      "kinshasa-floods-kill-at-least-115-as-uae-sends-condolences-to-dr-congo",
+      "uae-law-sets-mainland-route-for-difc-and-adgm-firms-from-1-january",
+      "abu-dhabi-opens-cooled-walkway-linking-louvre-guggenheim-and-teamlab",
+      "uae-investors-exit-49-stake-in-world-liberty-crypto-bank-cnbc-says",
+      "liwa-festival-by-train-abu-dhabi-to-liwa-in-about-80-minutes"
+    ],
+    "updated": [],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-18T17:52:10.693Z",
     "edition": "update",
     "wire_items": 512,
