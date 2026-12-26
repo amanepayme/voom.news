@@ -1,5 +1,36 @@
 [
   {
+    "started_at": "2026-12-26T22:25:47.255Z",
+    "edition": "update",
+    "wire_items": 314,
+    "published": [
+      "israeli-strike-south-of-beirut-targets-senior-hezbollah-commander",
+      "bahrain-s-king-names-son-sheikh-nasser-first-deputy-prime-minister",
+      "at-least-20-women-killed-in-christmas-food-stampede-in-nigeria-s-bauchi",
+      "abu-dhabi-s-open-innovation-ai-explores-stake-sale-at-3bn-valuation",
+      "uae-aid-to-gaza-tops-4-3-billion-relief-operation-chief-says",
+      "abdullah-bin-zayed-and-theyab-bin-mohamed-toured-guggenheim-abu-dhabi",
+      "uae-drug-regulator-sets-five-conditions-for-exclusive-marketing-approval",
+      "abu-dhabi-ai-firm-airev-teams-up-with-canada-s-north-pole-hoops",
+      "alcaraz-and-djokovic-headline-riyadh-s-six-kings-slam-from-27-december",
+      "brand-dubai-and-dubai-astronomy-group-host-hatta-stargazing-night-for-60"
+    ],
+    "updated": [
+      "us-warship-spotted-off-cuba-as-island-stages-air-raid-and-school-drills",
+      "russian-missiles-hit-kyiv-an-hour-after-christmas-truce-ends",
+      "finland-says-downed-object-was-likely-an-armed-russian-cruise-missile",
+      "uae-investors-exit-49-stake-in-world-liberty-crypto-bank-cnbc-says",
+      "boko-haram-attack-kills-56-chadian-soldiers-near-niger-border-army-says"
+    ],
+    "held": [
+      {
+        "story": "riyadh-houthi-missile-debris-arab-condemnation",
+        "reason": "fact-check score 5: Casualty details (24 injured; eight Saudis and 16 from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia; the dead identified as Egyptian and Syrian) are not in the fact sheet, which lists the nationality breakdown as UNKNOWN. Removed from key points, What happened, Why it matters and What's next.; 'Saudi Civil Defence said' is not in the fact sheet. The attribution is unsupported and has been removed.; Key point 2 and What happened date the Riyadh attack to 'Saturday, 26 December'. The fact sheet does not date the attack itself, only the Houthi power-station claim and the coalition ship action. The specific date for the attack was removed.; 'Both women who died and two-thirds of the injured are foreign nationals' is unsupported. Removed.; The Taiz casualty figures were attributed to al-Nuzaily ('citing government forces spokesperson'). The fact sheet attributes the figures to The Guardian, not to him. Attribution fixed, and his quote restored as 'crimes against civilians in Taiz', with his claim of shelling on Saturday.; 'Egypt, Jordan and Palestine also expressed solidarity' is inaccurate. Only Egypt and Jordan expressed full solidarity; Palestine said Saudi security is integral to Arab national security. Fixed.; 'Signals Gulf unity behind Riyadh' is editorial interpretation. Replaced with what Bahrain and Qatar actually said.; Key points 2 and 3 lacked attribution. Attribution added.; Houthi claim of hitting power stations is unverified. The article now notes the sources do not say whether any station was hit.; Ship-action sourcing was expanded to include The Hans India (source for the entry-permit claim). 'Bypassed' was changed to 'breached', matching the source."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-26T17:50:11.633Z",
     "edition": "update",
     "wire_items": 337,

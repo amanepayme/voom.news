@@ -1,5 +1,327 @@
 [
   {
+    "at": "2026-12-26T22:59:15.137Z",
+    "slug": "iran-s-navy-says-third-tanker-ablaze-after-mine-strike-near-hormuz",
+    "queries": [
+      "Iranian navy",
+      "Musandam",
+      "tanker ship"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Iranian navy: Openverse HTTP 429",
+      "Musandam: Openverse HTTP 429",
+      "tanker ship: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"2019-08-14 01 KEILIR - IMO 9849928.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T22:57:08.256Z",
+    "slug": "israeli-strike-south-of-beirut-targets-senior-hezbollah-commander",
+    "queries": [
+      "Middle East Airlines",
+      "Lebanon",
+      "departure board",
+      "Middle East"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "Middle East Airlines: Openverse HTTP 429",
+      "Lebanon: Openverse HTTP 429",
+      "departure board: Openverse HTTP 429",
+      "Middle East: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "Photo Editor chose none of 6: The options are maps, a religious mosaic, a West Bank landscape and a night-time satellite globe, and none of them honestly shows Beirut, Lebanon or the story's subject."
+  },
+  {
+    "at": "2026-12-26T22:55:30.849Z",
+    "slug": "abdullah-bin-zayed-and-theyab-bin-mohamed-toured-guggenheim-abu-dhabi",
+    "queries": [
+      "Saadiyat Cultural District",
+      "Abu Dhabi skyline",
+      "museum gallery"
+    ],
+    "found": {
+      "wikimedia": 9
+    },
+    "errors": [
+      "Saadiyat Cultural District: Openverse HTTP 429",
+      "Abu Dhabi skyline: Openverse HTTP 429",
+      "museum gallery: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T22:53:51.517Z",
+    "slug": "uae-aid-to-gaza-tops-4-3-billion-relief-operation-chief-says",
+    "queries": [
+      "Rafah crossing",
+      "Gaza Strip",
+      "humanitarian aid boxes"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [
+      "Rafah crossing: Openverse HTTP 429",
+      "Gaza Strip: Openverse HTTP 429",
+      "humanitarian aid boxes: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Damage in Gaza Strip during the October 2023 - 29.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-26T22:52:03.691Z",
+    "slug": "abu-dhabi-s-open-innovation-ai-explores-stake-sale-at-3bn-valuation",
+    "queries": [
+      "Abu Dhabi Global Market",
+      "Abu Dhabi skyline",
+      "data centre servers"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [
+      "Abu Dhabi Global Market: Openverse HTTP 429",
+      "Abu Dhabi skyline: Openverse HTTP 429",
+      "data centre servers: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T22:50:17.987Z",
+    "slug": "uae-drug-regulator-sets-five-conditions-for-exclusive-marketing-approval",
+    "queries": [
+      "pharmacy Dubai",
+      "Abu Dhabi",
+      "pharmaceutical pills"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [
+      "pharmacy Dubai: Openverse HTTP 429",
+      "Abu Dhabi: Openverse HTTP 429",
+      "pharmaceutical pills: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Frank Ross, Darjeeling (7353886418).jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-26T22:48:14.177Z",
+    "slug": "alcaraz-and-djokovic-headline-riyadh-s-six-kings-slam-from-27-december",
+    "queries": [
+      "Kingdom Centre Riyadh",
+      "Riyadh",
+      "tennis racket",
+      "Kingdom Centre"
+    ],
+    "found": {},
+    "errors": [
+      "Kingdom Centre Riyadh: Openverse HTTP 429",
+      "Riyadh: Openverse HTTP 429",
+      "tennis racket: Openverse HTTP 429",
+      "Kingdom Centre: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T22:44:57.525Z",
+    "slug": "boko-haram-attack-kills-56-chadian-soldiers-near-niger-border-army-says",
+    "queries": [
+      "Tibesti Mountains",
+      "Chad desert",
+      "gold mine"
+    ],
+    "found": {
+      "wikimedia": 2
+    },
+    "errors": [
+      "Tibesti Mountains: Openverse HTTP 429",
+      "Chad desert: Openverse HTTP 429",
+      "gold mine: Openverse HTTP 429"
+    ],
+    "previews_ok": 2,
+    "result": "Photo Editor chose none of 2: Both photos show historic gold mines in Australia and South Africa, which would mislead readers about a story on a deadly attack in Chad, and photo 0 is also an old postcard scan with a text overlay."
+  },
+  {
+    "at": "2026-12-26T22:43:41.955Z",
+    "slug": "brand-dubai-and-dubai-astronomy-group-host-hatta-stargazing-night-for-60",
+    "queries": [
+      "Hatta mountains",
+      "Dubai desert",
+      "telescope night sky"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [
+      "Hatta mountains: Openverse HTTP 429",
+      "Dubai desert: Openverse HTTP 429",
+      "telescope night sky: Openverse HTTP 429"
+    ],
+    "previews_ok": 5,
+    "result": "chose wikimedia \"Hatta Mountains Sunset.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T22:43:20.610Z",
+    "slug": "alcaraz-and-djokovic-headline-riyadh-s-six-kings-slam-from-27-december",
+    "queries": [
+      "ANB Arena",
+      "Riyadh skyline",
+      "tennis court"
+    ],
+    "found": {},
+    "errors": [
+      "ANB Arena: Openverse HTTP 429",
+      "Riyadh skyline: Openverse HTTP 429",
+      "tennis court: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T22:40:44.621Z",
+    "slug": "abu-dhabi-ai-firm-airev-teams-up-with-canada-s-north-pole-hoops",
+    "queries": [
+      "GITEX Global",
+      "Abu Dhabi skyline",
+      "basketball court"
+    ],
+    "found": {
+      "wikimedia": 19
+    },
+    "errors": [
+      "GITEX Global: Openverse HTTP 429",
+      "Abu Dhabi skyline: Openverse HTTP 429",
+      "basketball court: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"The record-breaking 42nd edition of GITEX GLOBAL featured more than 5,000 exhibitors.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T22:38:51.545Z",
+    "slug": "uae-drug-regulator-sets-five-conditions-for-exclusive-marketing-approval",
+    "queries": [
+      "Emirates Drug Establishment",
+      "UAE skyline",
+      "medicine boxes",
+      "Emirates Drug"
+    ],
+    "found": {},
+    "errors": [
+      "Emirates Drug Establishment: Openverse HTTP 429",
+      "UAE skyline: Openverse HTTP 429",
+      "medicine boxes: Openverse HTTP 429",
+      "Emirates Drug: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T22:36:47.929Z",
+    "slug": "abu-dhabi-s-open-innovation-ai-explores-stake-sale-at-3bn-valuation",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T22:34:51.610Z",
+    "slug": "uae-aid-to-gaza-tops-4-3-billion-relief-operation-chief-says",
+    "queries": [
+      "Al Arish",
+      "Abu Dhabi",
+      "aid trucks"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Al Arish: Openverse HTTP 429",
+      "Abu Dhabi: Openverse HTTP 429",
+      "aid trucks: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "Photo Editor chose none of 7: None of the photos fit: most show Al Arish in Qatar, which has nothing to do with Gaza aid, the 1916 El Arish image is a century-old archival view, and the remaining two depict a cemetery and a funeral repatriation, both unsuitable."
+  },
+  {
+    "at": "2026-12-26T22:34:40.766Z",
+    "slug": "abdullah-bin-zayed-and-theyab-bin-mohamed-toured-guggenheim-abu-dhabi",
+    "queries": [
+      "Guggenheim Abu Dhabi",
+      "Saadiyat Island",
+      "art museum",
+      "Guggenheim Abu"
+    ],
+    "found": {},
+    "errors": [
+      "Guggenheim Abu Dhabi: Openverse HTTP 429",
+      "Saadiyat Island: Openverse HTTP 429",
+      "art museum: Openverse HTTP 429",
+      "Guggenheim Abu: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T22:32:17.839Z",
+    "slug": "at-least-20-women-killed-in-christmas-food-stampede-in-nigeria-s-bauchi",
+    "queries": [
+      "Bauchi Nigeria",
+      "Abuja Nigeria",
+      "food aid sacks"
+    ],
+    "found": {
+      "wikimedia": 9,
+      "openverse": 1
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"A lake within a farm at Bauchi, Nigeria.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-26T22:29:40.456Z",
+    "slug": "bahrain-s-king-names-son-sheikh-nasser-first-deputy-prime-minister",
+    "queries": [
+      "Bahrain royal palace",
+      "Manama skyline",
+      "Bahrain flag",
+      "Bahrain royal"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"A9C-HAK Boeing B747SP-Z5 Bahrain Royal Fligth (21146753871).jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-26T22:29:35.246Z",
+    "slug": "israeli-strike-south-of-beirut-targets-senior-hezbollah-commander",
+    "queries": [
+      "Beirut airport",
+      "Beirut skyline",
+      "passenger aircraft"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "Photo Editor chose none of 7: All photos show an Austrian interception exercise, a 1930s Polish prototype or aircraft seats, none of which relate to Beirut, Hezbollah or Lebanon, and Austrian fighter jets could mislead readers about the strike."
+  },
+  {
     "at": "2026-12-26T18:22:20.930Z",
     "slug": "dubai-wedding-photographers-need-dh500-permit-per-event-from-1-january",
     "queries": [
@@ -2174,265 +2496,5 @@
     ],
     "previews_ok": 8,
     "result": "chose wikimedia \"Ajman Nov. 2010 -24.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T18:11:17.777Z",
-    "slug": "uganda-border-district-sets-ebola-rules-for-festive-cross-border-travel",
-    "queries": [
-      "Uganda border",
-      "Kampala",
-      "protective suit"
-    ],
-    "found": {
-      "wikimedia": 6,
-      "openverse": 2
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Congo border with Uganda - Flickr - Dave Proffer (2).jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-17T18:08:42.571Z",
-    "slug": "dubai-ranked-world-s-cleanest-city-for-seventh-straight-year-hamdan-says",
-    "queries": [
-      "Dubai Municipality",
-      "Dubai skyline",
-      "street cleaning"
-    ],
-    "found": {
-      "wikimedia": 15,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T18:08:35.254Z",
-    "slug": "icp-and-mofa-launch-joint-online-service-to-issue-and-attest-documents",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T18:08:32.080Z",
-    "slug": "uk-s-burnham-plans-senate-to-replace-house-of-lords-palace-responds",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T18:06:26.235Z",
-    "slug": "sheikh-abdullah-hosts-israel-s-new-foreign-minister-lapid-in-abu-dhabi",
-    "queries": [
-      "UAE Israel flags",
-      "Abu Dhabi skyline",
-      "diplomatic handshake"
-    ],
-    "found": {
-      "wikimedia": 8,
-      "openverse": 4
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T14:04:27.196Z",
-    "slug": "uae-mortgage-and-loan-costs-could-rise-in-2027-as-fed-signals-more-hikes",
-    "queries": [
-      "Federal Reserve building",
-      "Dubai residential towers",
-      "UAE dirham banknotes",
-      "Federal Reserve",
-      "Dubai residential",
-      "UAE dirham"
-    ],
-    "found": {},
-    "errors": [
-      "Federal Reserve building: Openverse HTTP 429",
-      "Dubai residential towers: Openverse HTTP 429",
-      "UAE dirham banknotes: Openverse HTTP 429",
-      "Federal Reserve: Openverse HTTP 429",
-      "Dubai residential: Openverse HTTP 429",
-      "UAE dirham: Openverse HTTP 429"
-    ],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T14:02:45.658Z",
-    "slug": "shah-rukh-khan-in-dubai-where-to-see-him-on-december-19-and-20",
-    "queries": [
-      "The Dubai Mall",
-      "Dubai Hills Mall",
-      "cinema hall"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [
-      "The Dubai Mall: Openverse HTTP 429",
-      "Dubai Hills Mall: Openverse HTTP 429",
-      "cinema hall: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai Hills Mall Arcade.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T14:02:37.520Z",
-    "slug": "etihad-rail-dresses-train-as-dune-sandworm-to-mark-liwa-station-opening",
-    "queries": [
-      "Liwa Oasis",
-      "Abu Dhabi desert",
-      "freight train"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Liwa oasis camels.jpg\" (CC BY-SA 1.0)"
-  },
-  {
-    "at": "2026-12-17T14:02:34.070Z",
-    "slug": "etihad-rail-dresses-train-as-dune-sandworm-to-mark-liwa-station-opening",
-    "queries": [
-      "Etihad Rail train",
-      "Liwa Desert",
-      "sand dunes",
-      "Etihad Rail"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T14:00:19.969Z",
-    "slug": "aldar-and-arada-to-build-100-bed-hospital-on-abu-dhabi-s-yas-island",
-    "queries": [
-      "Yas Island",
-      "Abu Dhabi skyline",
-      "hospital building"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Golf club, Yas island, Abu Dhabi city, UAE.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T13:59:23.175Z",
-    "slug": "shah-rukh-khan-in-dubai-where-to-see-him-on-december-19-and-20",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T13:57:35.551Z",
-    "slug": "fuze-finance-gets-uae-central-bank-nod-and-dfsa-in-principle-approval",
-    "queries": [
-      "DIFC",
-      "Abu Dhabi skyline",
-      "contactless payment"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T13:57:28.340Z",
-    "slug": "crypto-exchange-whitebit-gets-dubai-vara-licence-eyes-2027-launch",
-    "queries": [
-      "Dubai Future Foundation",
-      "Dubai skyline",
-      "cryptocurrency coins"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T13:56:46.763Z",
-    "slug": "mohre-fees-and-fines-how-instalments-work-via-eight-banks-and-tabby",
-    "queries": [
-      "First Abu Dhabi Bank",
-      "Abu Dhabi skyline",
-      "credit card"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T13:55:35.983Z",
-    "slug": "dubai-to-fly-medicines-and-lab-samples-by-drone-between-health-facilities",
-    "queries": [
-      "Al Jalila Hospital",
-      "Dubai skyline",
-      "medical drone"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T13:55:33.057Z",
-    "slug": "uae-mortgage-and-loan-costs-could-rise-in-2027-as-fed-signals-more-hikes",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T13:53:18.711Z",
-    "slug": "saudi-linked-tanker-sinks-off-djibouti-as-brent-climbs-for-second-day",
-    "queries": [
-      "Port of Djibouti",
-      "Strait of Hormuz",
-      "oil tanker"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Djibouti Port.JPG\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T13:49:49.558Z",
-    "slug": "dubai-to-scrap-20kph-speed-buffer-and-revise-limits-from-march-1-2027",
-    "queries": [
-      "Sheikh Zayed Road",
-      "Dubai skyline",
-      "speed camera"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
   }
 ]

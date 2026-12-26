@@ -28,123 +28,127 @@
     "RU"
   ],
   "published_at": "2026-12-25T19:03:47.584Z",
-  "updated_at": "2026-12-25T23:21:00.049Z",
+  "updated_at": "2026-12-26T22:34:36.039Z",
   "updates": [
     {
       "at": "2026-12-25T23:21:00.049Z",
       "note": "Updated to lead with Finland's report of a separate suspected Russian military aircraft violation over the Gulf of Finland on 25 December, and to add Rutte's quote, Valtonen's statement and France's reaction."
+    },
+    {
+      "at": "2026-12-26T22:34:36.039Z",
+      "note": "Updated to lead with Poland's report of a Russian drone in its airspace and a Baltic intercept of a Russian Il-20 on 26 December, with the Finnish incidents now as context."
     }
   ],
   "sources": [
     {
-      "name": "Arab News (AFP)",
-      "url": "https://www.arabnews.com/world/finland-says-airspace-violated-suspects-russian-military-aircraft-3017799"
+      "name": "Arab News (Reuters)",
+      "url": "https://www.arabnews.com/world/polish-army-says-airspace-breached-by-russian-drone-3017876"
     },
     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
     },
     {
-      "name": "RTÉ",
-      "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+      "name": "Kyiv Independent via Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/polish-fighter-jets-intercept-russian-170443148.html"
     },
     {
-      "name": "Kyiv Post",
-      "url": "https://www.kyivpost.com/post/93989"
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say"
     },
     {
       "name": "LB.ua",
-      "url": "https://en.lb.ua/news/2026/12/25/56224_russian_military_aircraft.html"
+      "url": "https://en.lb.ua/news/2026/12/26/56384_poland_says_russian_drone.html"
     },
     {
-      "name": "Sweden Herald",
-      "url": "https://swedenherald.com/article/russian-military-aircraft-suspected-of-violating-finnish-airspace-on-christmas-eve"
+      "name": "Defence Blog",
+      "url": "https://defence-blog.com/polish-fighter-jets-intercept-russian-il-20-spy-plane-over-baltic/"
     },
     {
-      "name": "Daily Sabah",
-      "url": "https://www.dailysabah.com/world/europe/finland-reports-suspected-airspace-breach-by-russian-military-plane"
+      "name": "MLQ.ai",
+      "url": "https://mlq.ai/news/poland-says-russian-drone-crashed-near-hrubieszow-after-airspace-breach/"
     },
     {
-      "name": "Arab News (Reuters)",
-      "url": "https://www.arabnews.com/world/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile-3017756"
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/finland-says-airspace-violated-suspects-russian-military-aircraft-3017799"
     }
   ],
   "en": {
-    "headline": "Finland reports suspected Russian aircraft violation after missile downing",
-    "dek": "The defence ministry said the intrusion was over the Gulf of Finland off Porvoo on 25 December, two days after Finland downed a suspected Russian cruise missile.",
+    "headline": "Poland says Russian drone breached its airspace near Hrubieszow",
+    "dek": "Polish jets also intercepted a Russian Il-20 reconnaissance plane over the Baltic on 26 December, days after Finland shot down a suspected Russian cruise missile.",
     "key_points": [
-      "Finland says a suspected Russian military aircraft violated its airspace over the Gulf of Finland, off Porvoo, late on 25 December.",
-      "Defence Minister Antti Häkkänen said Finland takes the suspected violation seriously and an investigation began immediately.",
-      "Kyiv Post called it Finland's second airspace incident in three days, after the 23 December downing of a likely Russian cruise missile."
+      "Poland's military says a Russian drone entered its airspace at 19:24 local time on 26 December and likely came down near Hrubieszow.",
+      "Two Polish jets intercepted a Russian Il-20 reconnaissance plane over the Baltic Sea the same day, without any violation of Polish airspace.",
+      "The incidents follow Finland's downing of a likely Russian cruise missile on 23 December and a reported Russian aircraft incident on 25 December."
     ],
     "what_happened": [
-      "Finland's defence ministry said it had detected what appeared to be a violation of Finnish airspace by a suspected Russian military aircraft late on Friday, 25 December, according to AFP reports carried by Arab News and RTÉ. The suspected intrusion took place over the Gulf of Finland, off Porvoo, which Kyiv Post, citing AFP, places east of Helsinki. A headline in Sweden Herald dated the incident to Christmas Eve, but most reports, including LB.ua, put it on 25 December.",
-      "\"We take the suspected territorial violation seriously and an investigation has been initiated immediately,\" Defence Minister Antti Häkkänen said in a short statement, as reported by AFP; other outlets translated his words slightly differently. The ministry announced the incident in a press release, and LB.ua reported that the Finnish Border Guard is investigating and will release more details later. The reports did not give the aircraft type, the exact time, how long it stayed in Finnish airspace or whether Finnish jets responded.",
-      "The announcement came two days after Finland's air force shot down an object on 23 December that Finnish authorities believe was likely a Russian cruise missile. Foreign Minister Elina Valtonen said on social media that she had summoned Russia's ambassador to demand \"an explanation from the Russian authorities regarding the serious and exceptional violation of Finnish airspace\", RTÉ reported.",
-      "Nato said it would \"continue to strengthen\" its eastern defences, according to the Guardian, which quoted Secretary General Mark Rutte as saying: \"While Finland's air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia's war on Ukraine.\" France's foreign ministry issued a statement condemning the violation of Finnish airspace, pledging stronger support for Ukraine and reaffirming its commitment to collective defence within Nato, Kyiv Post reported. Kyiv Post said Poland also voiced support for Helsinki, without detailing its comments."
+      "The Operational Command of the Polish Armed Forces said in a post on X that a Russian unmanned aerial vehicle breached Polish airspace at 19:24 local time on Saturday, 26 December, according to Reuters. The command said its preliminary findings suggest the object most likely entered \"as a result of the impact of Ukrainian electronic warfare measures\". The army sent a search team and believes the drone came down about 12 km south of Hrubieszow, in south-eastern Poland.",
+      "Prime Minister Donald Tusk wrote on X that he was in contact with the defence and interior ministers, Reuters reported, and LB.ua quoted him as saying a drone, \"probably Russian\", had violated airspace near Hrubieszow. Defence Minister Władysław Kosiniak-Kamysz called it \"most likely Russian\" and said it spent about two and a half minutes in Polish airspace and flew about 20 km, according to Rzeczpospolita as cited by MLQ.ai. LB.ua said police and military police joined the search and that the circumstances are under investigation; officials have not said whether the drone has been found.",
+      "The Kyiv Independent said the drone entered during a widespread Russian attack on Ukraine that evening, which began an hour after a US-negotiated Christmas ceasefire ended. The outlet reported that Poland's Government Security Center issued an alert for eastern regions at around 8pm local time, which was after the 19:24 incursion. LB.ua said Polish air defences were placed on alert as a precaution.",
+      "Separately, Kosiniak-Kamysz announced that two Polish fighter jets from Malbork intercepted a Russian Il-20 reconnaissance plane over international waters in the Baltic, about 140 km north of Leba, according to the Kyiv Independent. The plane was flying without an active identification system or a public flight plan and was detected just outside Polish airspace, which was not violated. Defence Blog said Polish jets intercepted a Russian Su-24MR three days earlier and counts at least 16 Il-20 intercepts in 2026, against three in each of 2025 and 2024."
     ],
     "why_it_matters": [
-      "The aircraft report follows Nato's pledge to keep strengthening its eastern defences after the missile incident. Finland shares a 1,340 km border with Russia, according to RTÉ, which noted that Finland has complained before about Russian drones entering its airspace, but not missiles.",
-      "The Gulf of Finland, the easternmost arm of the Baltic Sea, is an important shipping route for Russia, RTÉ said, and has already seen incidents linked to the war. In November, a Ukrainian drone struck a Russian warship there, and another hit the Russian cargo ship Sparta II, which was under Ukrainian and US sanctions and believed to be carrying military equipment, according to RTÉ."
+      "Airspace incursions from Finland to Romania have raised fears that the war in Ukraine could spill onto Nato territory, Reuters said. In November, three Russian Kh-101 cruise missiles flew into Poland and crashed, according to Reuters, although an earlier Kyiv Independent report described them as ballistic missiles. Al Jazeera reported that Warsaw has since urged allies to consider intercepting missiles and drones that threaten their territory, and the Kyiv Independent said Russian violations have also occurred several times in recent months in Latvia, Moldova, Romania and Lithuania.",
+      "The Polish incidents come during a tense week further north. Helsinki said on 25 December that the object shot down two days earlier was \"highly likely\" a Russian cruise missile, Reuters reported, while Al Jazeera described it as likely an armed Russian cruise missile. Al Jazeera also reported that Finland's defence ministry said a Russian plane was \"monitored\" over the Gulf of Finland near the southern city of Porvoo on 25 December."
     ],
     "whats_next": [
-      "The Border Guard is expected to release more details on the 25 December incident, but no date has been given. Watch for any response from Moscow to either incident or to the summons of its ambassador, and for whether Finland protests again over the aircraft. Also watch for findings on where the 23 December missile was launched from and what it was aimed at, and for whether Nato turns its pledge into specific measures or Finland seeks consultations under Article 4."
+      "Watch for whether Polish search teams recover the drone and identify its type, and for the outcome of the investigation into the army's preliminary finding about Ukrainian electronic warfare measures. It is not yet known whether Poland will protest formally to Moscow or seek Nato consultations, and there has been no reported reaction from Russia, Ukraine or Nato to either Polish incident. In Finland, no new details on the 25 December case have been released."
     ],
-    "meta_description": "Finland airspace violation: a suspected Russian military aircraft entered over the Gulf of Finland, two days after a likely Russian missile was shot down.",
+    "meta_description": "Poland says a Russian drone breached its airspace near Hrubieszow on 26 December, as Polish jets intercepted a Russian Il-20 spy plane over the Baltic.",
     "keywords": [
-      "Finland airspace violation",
-      "Russian military aircraft Finland",
-      "Finland Russian cruise missile",
+      "Russian drone Poland",
+      "Poland airspace violation",
+      "Hrubieszow drone",
+      "Il-20 Baltic intercept",
       "Nato eastern flank",
-      "Gulf of Finland Porvoo",
-      "Russia Nato tensions",
-      "Mark Rutte Finland"
+      "Finland Russian cruise missile",
+      "Russia Nato tensions"
     ]
   },
   "ar": {
-    "headline": "فنلندا تعلن اشتباهها في اختراق طائرة روسية أجواءها بعد إسقاط صاروخ",
-    "dek": "قالت وزارة الدفاع الفنلندية إن الاختراق وقع فوق خليج فنلندا قبالة بورفو في 25 ديسمبر، بعد يومين من إسقاط فنلندا صاروخ كروز يُشتبه بأنه روسي.",
+    "headline": "بولندا: مسيّرة روسية اخترقت أجواءها قرب هروبيشوف",
+    "dek": "اعترضت مقاتلات بولندية أيضاً طائرة استطلاع روسية من طراز Il-20 فوق بحر البلطيق في 26 ديسمبر، بعد أيام من إسقاط فنلندا صاروخ كروز يُشتبه بأنه روسي.",
     "key_points": [
-      "تقول فنلندا إن طائرة عسكرية يُشتبه بأنها روسية اخترقت مجالها الجوي فوق خليج فنلندا قبالة بورفو في وقت متأخر من 25 ديسمبر.",
-      "أكد وزير الدفاع أنتي هاكانن أن بلاده تتعامل بجدية مع الاختراق المشتبه به، وأن تحقيقاً بدأ على الفور.",
-      "وصفت صحيفة كييف بوست الحادثة بأنها الثانية في الأجواء الفنلندية خلال ثلاثة أيام، بعد إسقاط صاروخ كروز روسي مرجّح في 23 ديسمبر."
+      "أعلن الجيش البولندي أن مسيّرة روسية دخلت أجواءه عند الساعة 19:24 بالتوقيت المحلي في 26 ديسمبر، ويُرجّح سقوطها قرب هروبيشوف.",
+      "اعترضت مقاتلتان بولنديتان طائرة استطلاع روسية من طراز Il-20 فوق بحر البلطيق في اليوم نفسه، دون انتهاك للأجواء البولندية.",
+      "تأتي الحادثتان بعد إسقاط فنلندا صاروخ كروز يُرجّح أنه روسي في 23 ديسمبر، وحادثة لطائرة روسية أُبلغ عنها في 25 ديسمبر."
     ],
     "what_happened": [
-      "أعلنت وزارة الدفاع الفنلندية أنها رصدت ما بدا أنه اختراق للمجال الجوي الفنلندي من قبل طائرة عسكرية يُشتبه بأنها روسية، في وقت متأخر من يوم الجمعة 25 ديسمبر، وفق تقارير لوكالة فرانس برس نقلتها صحيفة عرب نيوز وهيئة الإذاعة الأيرلندية (RTÉ). ووقع الاختراق المشتبه به فوق خليج فنلندا قبالة مدينة بورفو، التي تقع شرق هلسنكي بحسب كييف بوست نقلاً عن فرانس برس. وأرّخ عنوانٌ في موقع سويدن هيرالد الحادثة بليلة عيد الميلاد، غير أن معظم التقارير، ومنها موقع LB.ua، تضعها في 25 ديسمبر.",
-      "وقال وزير الدفاع أنتي هاكانن في بيان مقتضب نقلته فرانس برس: \"نتعامل بجدية مع الانتهاك الإقليمي المشتبه به، وقد بدأ التحقيق على الفور\"، فيما أوردت وسائل إعلام أخرى ترجمات مختلفة قليلاً لتصريحه. وأعلنت الوزارة الحادثة في بيان صحفي، وذكر موقع LB.ua أن حرس الحدود الفنلندي يتولى التحقيق وسيكشف مزيداً من التفاصيل لاحقاً. ولم تحدد التقارير طراز الطائرة أو التوقيت الدقيق أو مدة بقائها في الأجواء الفنلندية، ولا ما إذا كانت مقاتلات فنلندية قد تصدّت لها.",
-      "وجاء الإعلان بعد يومين من إسقاط سلاح الجو الفنلندي، في 23 ديسمبر، جسماً تعتقد السلطات الفنلندية أنه على الأرجح صاروخ كروز روسي. وقالت وزيرة الخارجية إلينا فالتونen عبر وسائل التواصل الاجتماعي إنها استدعت السفير الروسي لمطالبة \"السلطات الروسية بتقديم تفسير بشأن الانتهاك الخطير والاستثنائي للمجال الجوي الفنلندي\"، بحسب هيئة الإذاعة الأيرلندية.",
-      "وأفادت صحيفة الغارديان بأن حلف شمال الأطلسي (ناتو) تعهد بـ\"مواصلة تعزيز\" دفاعاته الشرقية، ونقلت عن أمينه العام مارك روته قوله: \"رغم أن سلاح الجو الفنلندي اعترض التهديد بأمان ونجاح، فإن هذه حادثة خطيرة أخرى ناجمة عن حرب روسيا على أوكرانيا\". وذكرت كييف بوست أن وزارة الخارجية الفرنسية أصدرت بياناً يدين انتهاك الأجواء الفنلندية، وتعهدت بتعزيز دعمها لأوكرانيا، وجددت التزامها بالدفاع الجماعي داخل الناتو. وأضافت الصحيفة أن بولندا أعربت كذلك عن دعمها لهلسنكي، من دون تفاصيل عن تصريحاتها."
+      "أفادت وكالة رويترز بأن قيادة العمليات في القوات المسلحة البولندية أعلنت، في منشور على منصة إكس، أن طائرة روسية من دون طيار اخترقت المجال الجوي البولندي عند الساعة 19:24 بالتوقيت المحلي يوم السبت 26 ديسمبر. وذكرت القيادة أن النتائج الأولية تشير إلى أن الجسم دخل على الأرجح \"نتيجة تأثير وسائل الحرب الإلكترونية الأوكرانية\". وأرسل الجيش فريق بحث، ويعتقد أن المسيّرة سقطت على بعد نحو 12 كيلومتراً جنوب هروبيشوف في جنوب شرق بولندا.",
+      "وكتب رئيس الوزراء دونالد توسك على منصة إكس أنه على تواصل مع وزيري الدفاع والداخلية، بحسب رويترز، فيما نقل موقع LB.ua عنه قوله إن مسيّرة \"روسية على الأرجح\" انتهكت الأجواء قرب هروبيشوف. ووصفها وزير الدفاع فواديسواف كوسينياك-كاميش بأنها \"روسية على الأرجح\"، مشيراً إلى أنها بقيت نحو دقيقتين ونصف في الأجواء البولندية وقطعت قرابة 20 كيلومتراً، وفق صحيفة Rzeczpospolita نقلاً عن MLQ.ai. وأفاد LB.ua بأن الشرطة والشرطة العسكرية انضمتا إلى عمليات البحث وأن ملابسات الحادثة قيد التحقيق، فيما لم يعلن المسؤولون ما إذا كان قد عُثر على المسيّرة.",
+      "وذكرت صحيفة كييف إندبندنت أن المسيّرة دخلت خلال هجوم روسي واسع على أوكرانيا في ذلك المساء، بدأ بعد ساعة من انتهاء هدنة عيد الميلاد التي تفاوضت عليها الولايات المتحدة. وأفادت بأن مركز الأمن الحكومي البولندي أصدر تنبيهاً للمناطق الشرقية نحو الساعة 8 مساءً بالتوقيت المحلي، أي بعد الاختراق الذي وقع عند 19:24. وقال LB.ua إن الدفاعات الجوية البولندية وُضعت في حالة تأهب احترازياً.",
+      "وفي حادثة منفصلة، أعلن كوسينياك-كاميش أن مقاتلتين بولنديتين من قاعدة مالبورك اعترضتا طائرة استطلاع روسية من طراز Il-20 فوق المياه الدولية في بحر البلطيق، على بعد نحو 140 كيلومتراً شمال ليبا، بحسب كييف إندبندنت. وكانت الطائرة تحلّق دون نظام تعريف مفعّل أو خطة طيران معلنة، ورُصدت خارج الأجواء البولندية مباشرة دون أن تنتهكها. وذكر موقع Defence Blog أن مقاتلات بولندية اعترضت طائرة روسية من طراز Su-24MR قبل ثلاثة أيام، وأحصى ما لا يقل عن 16 عملية اعتراض لطائرات Il-20 في 2026، مقابل ثلاث عمليات في كل من 2025 و2024."
     ],
     "why_it_matters": [
-      "يأتي الإعلان عن الطائرة بعد تعهد الناتو بمواصلة تعزيز دفاعاته الشرقية إثر حادثة الصاروخ. وتشترك فنلندا مع روسيا في حدود يبلغ طولها 1,340 كيلومتراً، بحسب هيئة الإذاعة الأيرلندية، التي أشارت إلى أن فنلندا اشتكت سابقاً من دخول مسيّرات روسية أجواءها، لكن ليس صواريخ.",
-      "ويُعد خليج فنلندا، وهو الذراع الأقصى شرقاً لبحر البلطيق، مساراً ملاحياً مهماً لروسيا، وفق الهيئة ذاتها، وقد شهد بالفعل حوادث مرتبطة بالحرب. ففي نوفمبر، أصابت مسيّرة أوكرانية سفينة حربية روسية هناك، فيما أصابت أخرى سفينة الشحن الروسية \"سبارتا 2\" الخاضعة لعقوبات أوكرانية وأمريكية، والتي يُعتقد أنها كانت تنقل معدات عسكرية، بحسب الهيئة."
+      "قالت رويترز إن اختراقات المجال الجوي الممتدة من فنلندا إلى رومانيا أثارت مخاوف من امتداد الحرب في أوكرانيا إلى أراضي حلف شمال الأطلسي (الناتو). وفي نوفمبر، دخلت ثلاثة صواريخ كروز روسية من طراز Kh-101 الأراضي البولندية وتحطمت، وفق رويترز، بينما وصفها تقرير سابق لكييف إندبندنت بأنها صواريخ باليستية. وأفادت قناة الجزيرة بأن وارسو حثّت الحلفاء منذ ذلك الحين على النظر في اعتراض الصواريخ والمسيّرات التي تهدد أراضيهم، فيما ذكرت كييف إندبندنت أن انتهاكات روسية وقعت أيضاً مرات عدة خلال الأشهر الأخيرة في لاتفيا ومولدوفا ورومانيا وليتوانيا.",
+      "وتأتي الحوادث البولندية في أسبوع متوتر شمالاً، إذ أعلنت هلسنكي في 25 ديسمبر أن الجسم الذي أُسقط قبل يومين كان \"على الأرجح بدرجة كبيرة\" صاروخ كروز روسياً، بحسب رويترز، في حين وصفته الجزيرة بأنه على الأرجح صاروخ كروز روسي مسلح. كما نقلت الجزيرة عن وزارة الدفاع الفنلندية أن طائرة روسية \"خضعت للمراقبة\" فوق خليج فنلندا قرب مدينة بورفو الجنوبية في 25 ديسمبر."
     ],
     "whats_next": [
-      "يُنتظر أن يكشف حرس الحدود مزيداً من التفاصيل عن حادثة 25 ديسمبر، من دون تحديد موعد لذلك. وتتجه الأنظار إلى أي رد من موسكو على الحادثتين أو على استدعاء سفيرها، وإلى ما إذا كانت فنلندا ستحتج مجدداً بشأن الطائرة. كما يُترقب ما ستكشفه التحقيقات عن مكان إطلاق صاروخ 23 ديسمبر وهدفه، وما إذا كان الناتو سيحوّل تعهده إلى إجراءات محددة، أو ستطلب فنلندا مشاورات بموجب المادة الرابعة."
+      "تتجه الأنظار إلى ما إذا كانت فرق البحث البولندية ستعثر على المسيّرة وتحدد طرازها، وإلى نتائج التحقيق في الاستنتاج الأولي للجيش بشأن وسائل الحرب الإلكترونية الأوكرانية. ولم يتضح بعد ما إذا كانت بولندا ستقدّم احتجاجاً رسمياً لموسكو أو تطلب مشاورات داخل الناتو، ولم تُسجّل أي ردود فعل من روسيا أو أوكرانيا أو الناتو على أي من الحادثتين البولنديتين. وفي فنلندا، لم تُكشف تفاصيل جديدة بشأن حادثة 25 ديسمبر."
     ],
-    "meta_description": "اختراق الأجواء الفنلندية: طائرة عسكرية يُشتبه بأنها روسية دخلت فوق خليج فنلندا، بعد يومين من إسقاط صاروخ كروز روسي مرجّح، والناتو يتعهد بتعزيز دفاعاته.",
+    "meta_description": "بولندا تعلن اختراق مسيّرة روسية أجواءها قرب هروبيشوف في 26 ديسمبر، واعتراض مقاتلاتها طائرة تجسس روسية من طراز Il-20 فوق بحر البلطيق وسط توتر مع الناتو.",
     "keywords": [
-      "اختراق الأجواء الفنلندية",
-      "طائرة روسية فنلندا",
-      "فنلندا تسقط صاروخ روسي",
-      "الناتو روسيا",
-      "خليج فنلندا",
-      "التوتر بين روسيا والناتو",
-      "مارك روته فنلندا"
+      "مسيرة روسية بولندا",
+      "اختراق الأجواء البولندية",
+      "هروبيشوف",
+      "اعتراض طائرة Il-20 البلطيق",
+      "روسيا والناتو",
+      "فنلندا صاروخ كروز روسي",
+      "الحرب في أوكرانيا"
     ]
   },
   "social": {
-    "x": "Finland says a suspected Russian military aircraft violated its airspace over the Gulf of Finland on 25 December, two days after it shot down a likely Russian cruise missile. Nato pledges to strengthen its eastern flank. #Finland #Nato",
-    "telegram": "✈️ Finland reports a suspected Russian military aircraft violation over the Gulf of Finland, off Porvoo.\nIt comes two days after jets downed a likely Russian cruise missile.\nNato says it will keep strengthening its eastern defences.",
-    "facebook": "Finland's defence ministry says a suspected Russian military aircraft violated its airspace over the Gulf of Finland late on 25 December. It is the second incident in three days, after the air force shot down a likely Russian cruise missile on 23 December. Nato says it will continue to strengthen its eastern flank.",
-    "instagram": "Second suspected Russian airspace violation in three days for Finland.\nA suspected Russian military aircraft entered over the Gulf of Finland, off Porvoo, on 25 December.\nOn 23 December, Finnish jets shot down a likely Russian cruise missile.\nNato says it will keep strengthening its eastern defences.\nFull story: link in bio\n#Finland #Nato #Russia #GulfOfFinland #WorldNews",
-    "linkedin": "Finland has reported a suspected Russian military aircraft violation over the Gulf of Finland, two days after its air force shot down what it believes was likely a Russian cruise missile. Nato Secretary General Mark Rutte called the missile incident another dangerous consequence of Russia's war on Ukraine, and the alliance has pledged to keep strengthening its eastern flank. The Gulf of Finland is a key Russian shipping route that has already seen conflict-linked incidents this year. Investigations by Finnish authorities are ongoing.",
-    "whatsapp": "Finland reports suspected Russian aircraft airspace violation, days after downing a likely Russian missile.\nIt adds pressure on Nato's eastern flank, which the alliance says it will keep strengthening."
+    "x": "Poland's army says a Russian drone breached its airspace on 26 December and likely came down near Hrubieszow. Polish jets also intercepted a Russian Il-20 spy plane over the Baltic. #Poland #NATO",
+    "telegram": "🚨 Poland says a Russian drone entered its airspace and likely came down near Hrubieszow.\nPolish jets also intercepted a Russian Il-20 over the Baltic the same day.\nIt follows Finland's downing of a likely Russian missile.",
+    "facebook": "Poland's military says a Russian drone breached its airspace on Saturday evening and likely came down near Hrubieszow, in the south-east. The same day, Polish fighter jets intercepted a Russian reconnaissance plane over the Baltic Sea, without any violation of Polish airspace.",
+    "instagram": "Two incidents on Nato's eastern flank in one day.\nA Russian drone entered Polish airspace and likely came down near Hrubieszow.\nPolish jets intercepted a Russian Il-20 over the Baltic.\nFinland shot down a likely Russian cruise missile days earlier.\nFull story: link in bio\n#Poland #NATO #Russia #Finland #WorldNews",
+    "linkedin": "Poland reported a Russian drone in its airspace on 26 December, with the army's early view pointing to Ukrainian electronic warfare diverting it near Hrubieszow. Polish jets also intercepted a Russian Il-20 reconnaissance plane over the Baltic, one of at least 16 such intercepts this year according to Defence Blog. Together with Finland's recent missile and aircraft incidents, the events add to concerns about the war in Ukraine spilling onto Nato territory.",
+    "whatsapp": "Poland says a Russian drone breached its airspace and jets intercepted a Russian spy plane over the Baltic.\nIt adds to a week of incidents on Nato's eastern flank, including Finland."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Paragraph 3 of 'What happened' adds facts not in the fact sheet: President Alexander Stubb's news conference, the Kh-101 missile type and the 'no reason to believe it was deliberate' remark, attributed to 'our earlier reporting, citing Reuters and AP'. These were removed.; 'Why it matters' claims, via 'our earlier reporting' citing Reuters, that the 23 December interception was the first cruise missile downing in the Nordic and Baltic region. This is not in the fact sheet and was removed.; The dek says 'jets downed' the missile. The fact sheet says only that the air force shot down the object, so jets are not confirmed. Reworded.; 'What's next' states that Moscow 'had not publicly responded'. The fact sheet lists any Russian response as unknown, so this cannot be asserted. Reworded as something to watch for.; 'Ukrainian drones struck a Russian warship there and hit ... Sparta II' merges two separate November incidents, each described by RTÉ as a single drone strike. Corrected.; 'Two suspected Russian violations within three days put fresh pressure on Nato's eastern flank' is unattributed analysis. Replaced with attributed facts.; Key point 3 ('second airspace incident in three days') was unattributed. It is Kyiv Post's characterisation, so it is now attributed.; The Nato pledge and Rutte quote come only from a summary of a Guardian page that could not be read. They are kept with clear Guardian attribution, but this is a residual verification risk that the desk should confirm."
+    "score": 9,
+    "notes": "Why it matters: 'the object its air force shot down' adds a detail not in the fact sheet. Neither Reuters nor Al Jazeera, as summarised, says who carried out the shoot-down. Changed to 'the object shot down two days earlier'.; Why it matters: the Antti Häkkänen quote ('an investigation had been opened immediately') does not appear in the fact sheet, which only notes that Al Jazeera repeated a quote we already carry. Removed.; Why it matters: 'Finland's defence ministry also said a suspected Russian military aircraft was monitored' was unattributed and added 'suspected' and 'military'. Rewritten to follow the fact sheet ('the Russian plane was monitored') and attributed to Al Jazeera.; What happened, paragraph 3: 'after the incursion, the outlet reported' credits our own timing inference to the Kyiv Independent. The outlet reported only the 8pm alert time. Rewritten so the comparison with 19:24 is our own statement of the two reported times.; What's next: 'Kyiv's electronic warfare role' sharpens the army's wording ('Ukrainian electronic warfare measures') into an implied accusation against the Ukrainian government. Rephrased to stay neutral.; What's next: 'the Border Guard is investigating the 25 December case' is not stated as a fact in the fact sheet, which lists Border Guard findings only under UNKNOWN. Replaced with a statement that no new details have been released.; Why it matters: the November missile description is disputed. An earlier Kyiv Independent piece called them ballistic missiles, against Reuters' Kh-101 cruise missiles. Added a note on the conflict.; What happened, paragraph 4: the Il-20 description closely followed the fact-sheet wording. Lightly rephrased."
   },
-  "breaking": false,
+  "breaking": true,
   "status": "published"
 }

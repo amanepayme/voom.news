@@ -29,9 +29,34 @@
     "TT"
   ],
   "published_at": "2026-12-26T06:50:26.274Z",
-  "updated_at": "2026-12-26T06:50:26.274Z",
-  "updates": [],
+  "updated_at": "2026-12-26T22:31:59.768Z",
+  "updates": [
+    {
+      "at": "2026-12-26T22:31:59.768Z",
+      "note": "Updated to lead with the Dominican Republic's US-backed seizure of Cuba-bound diesel and AFP data showing 19 US tanker planes moved to Florida, replacing earlier warship-sighting details."
+    }
+  ],
   "sources": [
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/dominican-republic-seizes-fuel-shipment-bound-for-cuba-3017879"
+    },
+    {
+      "name": "Arab News (AFP analysis)",
+      "url": "https://www.arabnews.com/world/us-military-repositions-key-aircraft-near-cuba-afp-analysis-3017870"
+    },
+    {
+      "name": "El Dinero",
+      "url": "https://eldinero.com.do/392916/republica-dominicana-decomisa-70200-galones-de-diesel-con-destino-a-cuba/"
+    },
+    {
+      "name": "Noticias SIN",
+      "url": "https://noticiassin.com/diaspora/2026/12/26/republica-dominicana-decomisa-diesel-de-contrabando-con-destino-a-cuba-2195962/"
+    },
+    {
+      "name": "Excélsior",
+      "url": "https://www.excelsior.com.mx/internacional/republica-dominicana-decomisa-diesel-con-destino-cuba-con-apoyo-eu"
+    },
     {
       "name": "Reuters (via Yahoo News)",
       "url": "https://www.yahoo.com/news/articles/us-warship-spotted-off-cuba-011416091.html"
@@ -43,97 +68,82 @@
     {
       "name": "Free Malaysia Today (Reuters)",
       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount"
-    },
-    {
-      "name": "CiberCuba",
-      "url": "https://en.cibercuba.com/noticias/2026-12-25-u1-e199291-s27061-nid349164-fotografian-buque-guerra-eeuu-helicopteros-militares"
-    },
-    {
-      "name": "Roya News (Reuters)",
-      "url": "https://en.royanews.tv/news/77632"
-    },
-    {
-      "name": "Fox News (via WWBL)",
-      "url": "https://www.wwbl.com/2026/12/25/cuba-braces-for-possible-us-military-strike-with-air-raid-drills-school-exercises/"
-    },
-    {
-      "name": "Political.org",
-      "url": "https://political.org/2026/12/25/cuba-stages-air-raid-drills-and-school-shelter-exercises-as-trump-weighs-military-action/"
     }
   ],
   "en": {
-    "headline": "US warship spotted off Cuba as island stages air-raid and school drills",
-    "dek": "Cruise passengers filmed the USS Hershel \"Woody\" Williams off Cuba's coast as Cuban authorities step up defence drills and President Trump declines to say whether the US will strike.",
+    "headline": "Dominican Republic seizes Cuba-bound diesel; US moves 19 tanker planes",
+    "dek": "Dominican authorities, working with US agencies, held 70,200 gallons of diesel declared for Cuba, as an AFP review of flight data showed 19 US military tanker planes landing in Florida.",
     "key_points": [
-      "Reuters verified a video filmed on 24 December showing a US Navy ship about 12km off Cuba's Playa Covarrubias.",
-      "Cuba is holding air-raid drills, sheltering schoolchildren and deploying troops nationwide amid fears of a US strike, Fox News reported.",
-      "President Trump said in a TV interview that a decision on possible action against Cuba would come within weeks, Political.org reported."
+      "The Dominican Republic seized 70,200 gallons of Cuba-bound diesel at the port of Haina with US support, its Industry Ministry said on Saturday.",
+      "AFP flight-data analysis found 19 US military tanker planes moved to two Florida airfields within 24 hours; Southern Command would not explain why.",
+      "President Trump told NBC News on Thursday he would decide in the \"next couple of weeks\" whether military operations against Cuba were necessary."
     ],
     "what_happened": [
-      "A US Navy vessel, the USS Hershel \"Woody\" Williams, was spotted off Cuba over Christmas by passengers on the cruise ship MS Volendam, according to Reuters and Al Jazeera. Reuters said it verified a social media video filmed on 24 December showing the ship about 12km (7.5 miles) from Playa Covarrubias, roughly a 10-hour drive from Havana. Reuters said it confirmed the ship's identity by matching its stern and deck with archive images.",
-      "Scott Sanfilippo, a retiree on the cruise who gave the footage to Reuters, said passengers were surprised when the captain interrupted his noon announcement to point out the warship. Passengers also saw helicopters on board, Reuters reported, while CiberCuba quoted a passenger post describing Black Hawk helicopters as part of the \"exercise\". Al Jazeera described the vessel as an expeditionary sea base, built to serve as a floating staging hub for helicopter, special operations, mine countermeasure and command-and-control missions.",
-      "US Southern Command did not immediately respond to Reuters' questions about the ship's purpose, and Cuba's embassy in the US also did not reply. As of 25 December, neither the Pentagon nor Southern Command had publicly confirmed the ship's mission, CiberCuba reported. The US military has recently held maritime and amphibious drills in the Caribbean, including near its naval base at Guantánamo Bay, according to Reuters.",
-      "In Cuba, authorities have sounded air-raid sirens, sheltered schoolchildren and deployed troops nationwide, Fox News reported, with some residents waking to the alarms without an official explanation. Political.org reported that sirens have sounded each morning in the south-eastern city of Guantánamo, where primary pupils have practised evacuation by hiding under their desks. On Thursday (24 December), US President Donald Trump declined to say whether or when Washington might take military action, saying: \"We'll see what happens with Cuba,\" according to Fox News."
+      "The Dominican Republic seized a fuel shipment bound for Cuba with support from US government agencies, the country's Industry Ministry said on Saturday (26 December), according to AFP. The ministry said authorities took 10 containers holding 70,200 gallons (265,000 litres) of diesel linked to a Comoros-flagged vessel that had entered the port of Haina, which serves Santo Domingo, with Cuba as its declared destination. Dominican outlets El Dinero and Noticias SIN named the ship as the MV Grace, in international transit at Haina.",
+      "The Ministry of Industry, Commerce and MSMEs acted through its fuel and goods-trade control unit, Ceccom, and the Public Prosecutor's Office, El Dinero reported. It said the containers were inspected with the Dominican customs authority and the US agencies Homeland Security Investigations and Customs and Border Protection, and that seals had been tampered with and did not match the manifest. El Dinero valued the cargo at RD$31,621,778, while Noticias SIN described the diesel as contraband and said transport permits were missing.",
+      "Accounts differ on the details. Noticias SIN reported the diesel was in five containers that were due to be loaded at Haina, suggesting it had not yet been put on board, while El Dinero said five containers held earlier at Las Calderas, Baní, were a separate seizure. It is unclear whether the ship itself was detained, and no arrests, owners or intended recipients have been reported.",
+      "Separately, an AFP review of ADS-B Exchange tracking data found 19 KC-135 Stratotanker and KC-46A aircraft landed at MacDill Air Force Base in Tampa and Cecil Airport in Jacksonville over 24 hours, some flying from as far as Fairchild Air Force Base in Washington state. A US Southern Command spokesperson said the command does not \"confirm or deny the location or movements of US military assets\" for operational security reasons."
     ],
     "why_it_matters": [
-      "The sighting comes amid growing fears of a US strike on Cuba, Al Jazeera reported. The Cuban government has updated its defence plans and vowed to resist attempts to overturn its socialist system, according to Reuters, while the Trump administration has repeatedly hinted at a possible invasion without setting out any public plan for governing Cuba afterwards, Al Jazeera reported.",
-      "Months of fuel restrictions have deepened Cuba's economic and tourism problems, according to Reuters, and the Trump administration has moved to block oil shipments to the island, Political.org reported. Fox News reported that residents are divided between fear of conflict, exhaustion from daily hardship and cautious hope for change. Trinidad and Tobago said on 24 December it was withdrawing its diplomatic staff from Cuba as concern about a US strike grew, Al Jazeera reported."
+      "The seizure comes as Cuba faces a diesel shortage that AFP said has lasted since the start of the year, hurting its economy and causing long power cuts. According to AFP, Washington blocked nearly all oil imports to the island in January and barred Venezuela, Cuba's former supplier, from shipping oil after the US captured Venezuelan President Nicolás Maduro that month.",
+      "AFP said speculation is growing about a possible US operation against Cuba's government, citing media reports that the White House and Pentagon are drawing up plans for possible action, though Southern Command gave no reason for the tanker movements and nothing officially links them to Cuba. Cuba lies 90 miles (145km) from Florida, and AFP said a US military vessel is sailing less than 20km off its coast. Southern Command said US forces held war games near Cuba on Tuesday (22 December), including near US Naval Station Guantanamo Bay. Cuban President Miguel Díaz-Canel has said he does not want a military clash with the US but warned that Havana had prepared to make it \"hell on Earth for any invader\", AFP reported."
     ],
     "whats_next": [
-      "Trump said in a television interview that a determination on possible action would come \"over the next few weeks\", according to Political.org, and he has said Secretary of State Marco Rubio is in contact with Cuba. Watch for any statement from the Pentagon or Southern Command on the ship's mission, an official Cuban response to the sighting, and further details on Trinidad and Tobago's withdrawal."
+      "US President Donald Trump told NBC News on Thursday (24 December) that he would decide in the \"next couple of weeks\" whether military operations against Cuba were necessary, according to AFP. Watch for any charges or further detail from Dominican prosecutors on the MV Grace cargo, any reaction from Havana or the US State Department to the seizure, and any explanation from Southern Command of the tanker deployment."
     ],
-    "meta_description": "US warship off Cuba: cruise passengers filmed a US Navy ship as Cuba holds air-raid and school drills and Trump weighs a strike decision within weeks.",
+    "meta_description": "Dominican Republic seizes Cuba-bound diesel with US support as the US military moves 19 tanker planes to Florida and Trump weighs action on Cuba.",
     "keywords": [
-      "US warship off Cuba",
-      "Cuba air-raid drills",
-      "Trump Cuba strike",
-      "USS Hershel Woody Williams",
-      "Guantanamo Bay",
-      "US Cuba tensions"
+      "Cuba fuel seizure",
+      "Dominican Republic diesel Cuba",
+      "US tanker planes Florida",
+      "Trump Cuba military action",
+      "US Cuba tensions",
+      "Cuba diesel shortage"
     ]
   },
   "ar": {
-    "headline": "سفينة حربية أمريكية قبالة كوبا والجزيرة تجري تدريبات دفاعية ومدرسية",
-    "dek": "ركاب سفينة سياحية صوّروا السفينة الأمريكية \"يو إس إس هيرشل وودي ويليامز\" قبالة السواحل الكوبية، فيما تكثف هافانا تدريباتها الدفاعية ويمتنع ترامب عن تأكيد أي ضربة.",
+    "headline": "الدومينيكان تضبط ديزل متجهاً إلى كوبا وواشنطن تنقل 19 طائرة تزويد بالوقود",
+    "dek": "احتجزت السلطات الدومينيكانية بالتعاون مع وكالات أمريكية 70,200 غالون من الديزل المصرّح بنقله إلى كوبا، فيما أظهرت بيانات طيران راجعتها فرانس برس هبوط 19 طائرة تزويد عسكرية أمريكية في فلوريدا.",
     "key_points": [
-      "تحققت رويترز من مقطع مصوّر في 24 ديسمبر يُظهر سفينة تابعة للبحرية الأمريكية على بعد نحو 12 كيلومتراً من شاطئ بلايا كوفاروبياس الكوبي.",
-      "تجري كوبا تدريبات على الغارات الجوية وتؤوي تلاميذ المدارس وتنشر قوات في أنحاء البلاد خشية ضربة أمريكية، بحسب فوكس نيوز.",
-      "قال الرئيس ترامب في مقابلة تلفزيونية إن قراراً بشأن تحرك محتمل ضد كوبا سيصدر خلال أسابيع، وفق موقع Political.org."
+      "ضبطت جمهورية الدومينيكان 70,200 غالون من الديزل المتجه إلى كوبا في ميناء هاينا بدعم أمريكي، بحسب وزارة الصناعة يوم السبت.",
+      "رصد تحليل فرانس برس لبيانات الطيران انتقال 19 طائرة تزويد عسكرية أمريكية إلى مطارين في فلوريدا خلال 24 ساعة دون تفسير من القيادة الجنوبية.",
+      "قال الرئيس ترامب لشبكة NBC News يوم الخميس إنه سيقرر خلال \"الأسبوعين المقبلين\" ما إذا كانت العمليات العسكرية ضد كوبا ضرورية."
     ],
     "what_happened": [
-      "رصد ركاب السفينة السياحية \"إم إس فوليندام\" خلال عطلة عيد الميلاد سفينة البحرية الأمريكية \"يو إس إس هيرشل وودي ويليامز\" قبالة كوبا، بحسب رويترز والجزيرة. وأوضحت رويترز أنها تحققت من مقطع فيديو نُشر على مواقع التواصل الاجتماعي صُوّر في 24 ديسمبر، ويُظهر السفينة على بعد نحو 12 كيلومتراً (7.5 ميل) من شاطئ بلايا كوفاروبياس، الذي يبعد قرابة 10 ساعات بالسيارة عن هافانا. وأضافت الوكالة أنها أكدت هوية السفينة بمطابقة مؤخرتها وسطحها مع صور أرشيفية.",
-      "وقال سكوت سانفيليبو، وهو متقاعد كان على متن الرحلة وسلّم المقطع لرويترز، إن الركاب فوجئوا حين قطع القبطان إعلانه المعتاد عند الظهيرة ليلفت انتباههم إلى السفينة الحربية. وأفادت رويترز بأن الركاب شاهدوا أيضاً مروحيات على متنها، فيما نقل موقع CiberCuba عن منشور لأحد الركاب وصفه مروحيات \"بلاك هوك\" بأنها جزء من \"تمرين\". ووصفت الجزيرة السفينة بأنها قاعدة بحرية استكشافية صُممت لتكون مركز انطلاق عائماً لمهام المروحيات والعمليات الخاصة ومكافحة الألغام والقيادة والسيطرة.",
-      "ولم ترد القيادة الجنوبية الأمريكية فوراً على أسئلة رويترز بشأن الغرض من وجود السفينة، كما لم تردّ السفارة الكوبية في الولايات المتحدة. وحتى 25 ديسمبر، لم يؤكد البنتاغون ولا القيادة الجنوبية علناً طبيعة مهمة السفينة، بحسب CiberCuba. وذكرت رويترز أن الجيش الأمريكي أجرى مؤخراً تدريبات بحرية وبرمائية في الكاريبي، بينها تدريبات قرب قاعدته البحرية في خليج غوانتانامو.",
-      "وفي كوبا، أطلقت السلطات صفارات الإنذار من الغارات الجوية وأمّنت ملاجئ لتلاميذ المدارس ونشرت قوات في أنحاء البلاد، بحسب فوكس نيوز، مشيرة إلى أن بعض السكان استيقظوا على صوت الإنذارات دون أي توضيح رسمي. وأفاد موقع Political.org بأن الصفارات تدوي كل صباح في مدينة غوانتانامو جنوب شرقي البلاد، حيث تدرّب تلاميذ المرحلة الابتدائية على الإخلاء بالاختباء تحت مقاعدهم. ويوم الخميس (24 ديسمبر)، امتنع الرئيس الأمريكي دونالد ترامب عن تحديد ما إذا كانت واشنطن ستلجأ إلى عمل عسكري أو موعده، قائلاً: \"سنرى ما سيحدث مع كوبا\"، وفق فوكس نيوز."
+      "أعلنت وزارة الصناعة في جمهورية الدومينيكان يوم السبت (26 ديسمبر) ضبط شحنة وقود متجهة إلى كوبا بدعم من وكالات حكومية أمريكية، وفقاً لوكالة فرانس برس. وأوضحت الوزارة أن السلطات استولت على 10 حاويات تضم 70,200 غالون (265,000 لتر) من الديزل مرتبطة بسفينة ترفع علم جزر القمر دخلت ميناء هاينا الذي يخدم العاصمة سانتو دومينغو، وكانت كوبا وجهتها المعلنة. وذكرت وسيلتا الإعلام الدومينيكانيتان El Dinero وNoticias SIN أن السفينة هي MV Grace، وكانت في عبور دولي بميناء هاينا.",
+      "وأفادت El Dinero بأن وزارة الصناعة والتجارة والمنشآت متناهية الصغر والصغيرة والمتوسطة تحركت عبر وحدة الرقابة على تجارة الوقود والسلع (Ceccom) والنيابة العامة. وأضافت أن الحاويات فُحصت بالتعاون مع هيئة الجمارك الدومينيكانية والوكالتين الأمريكيتين لتحقيقات الأمن الداخلي والجمارك وحماية الحدود، وتبين أن الأختام عُبث بها ولا تتطابق مع بيان الشحن. وقدّرت الصحيفة قيمة الشحنة بـ31,621,778 بيزو دومينيكاني، بينما وصفت Noticias SIN الديزل بأنه مهرّب وقالت إن تصاريح النقل كانت غائبة.",
+      "وتتباين الروايات بشأن التفاصيل، إذ ذكرت Noticias SIN أن الديزل كان في خمس حاويات كان من المقرر تحميلها في هاينا، ما يشير إلى أنه لم يُشحن على متن السفينة بعد، في حين قالت El Dinero إن خمس حاويات احتُجزت سابقاً في لاس كالديراس بمنطقة باني تمثل عملية ضبط منفصلة. ولم يتضح ما إذا كانت السفينة نفسها قد احتُجزت، ولم يُعلن عن أي اعتقالات أو هوية المالكين أو الجهات المستلمة.",
+      "وفي سياق منفصل، أظهرت مراجعة أجرتها فرانس برس لبيانات التتبع من موقع ADS-B Exchange أن 19 طائرة من طرازي KC-135 ستراتوتانكر وKC-46A هبطت في قاعدة ماكديل الجوية في تامبا ومطار سيسيل في جاكسونفيل خلال 24 ساعة، وقدم بعضها من مسافات بعيدة كقاعدة فيرتشايلد الجوية في ولاية واشنطن. وقال متحدث باسم القيادة الجنوبية الأمريكية إن القيادة لا \"تؤكد أو تنفي مواقع أو تحركات الأصول العسكرية الأمريكية\" لدواعٍ تتعلق بأمن العمليات."
     ],
     "why_it_matters": [
-      "يأتي رصد السفينة وسط مخاوف متزايدة من ضربة أمريكية على كوبا، بحسب الجزيرة. وذكرت رويترز أن الحكومة الكوبية حدّثت خططها الدفاعية وتعهدت بمقاومة أي محاولات لإسقاط نظامها الاشتراكي، فيما أشارت الجزيرة إلى أن إدارة ترامب ألمحت مراراً إلى غزو محتمل دون أن تعلن أي خطة لإدارة كوبا بعد ذلك.",
-      "ووفق رويترز، فاقمت قيود الوقود المستمرة منذ أشهر الأزمات الاقتصادية والسياحية في كوبا، بينما تحركت إدارة ترامب لمنع شحنات النفط إلى الجزيرة، بحسب Political.org. وأفادت فوكس نيوز بأن السكان منقسمون بين الخوف من نزاع، والإنهاك من مصاعب الحياة اليومية، وأمل حذر في التغيير. وأعلنت ترينيداد وتوباغو في 24 ديسمبر سحب طاقمها الدبلوماسي من كوبا مع تصاعد القلق من ضربة أمريكية، وفق الجزيرة."
+      "تأتي عملية الضبط في وقت تعاني فيه كوبا نقصاً في الديزل قالت فرانس برس إنه مستمر منذ بداية العام، ما أضر باقتصادها وتسبب في انقطاعات طويلة للكهرباء. وبحسب الوكالة، منعت واشنطن في يناير معظم واردات النفط إلى الجزيرة، وحظرت على فنزويلا، المورّد السابق لكوبا، شحن النفط بعد أن اعتقلت الولايات المتحدة الرئيس الفنزويلي نيكولاس مادورو في الشهر ذاته.",
+      "وذكرت فرانس برس أن التكهنات تتزايد بشأن عملية أمريكية محتملة ضد الحكومة الكوبية، مستندة إلى تقارير إعلامية تفيد بأن البيت الأبيض والبنتاغون يعدّان خططاً لتحرك محتمل، رغم أن القيادة الجنوبية لم تقدم سبباً لتحركات طائرات التزويد ولا يوجد ما يربطها رسمياً بكوبا. وتقع كوبا على بعد 90 ميلاً (145 كيلومتراً) من فلوريدا، وأشارت الوكالة إلى أن سفينة عسكرية أمريكية تبحر على مسافة تقل عن 20 كيلومتراً من سواحلها. وقالت القيادة الجنوبية إن القوات الأمريكية أجرت مناورات حربية قرب كوبا يوم الثلاثاء (22 ديسمبر)، بما في ذلك بالقرب من القاعدة البحرية الأمريكية في خليج غوانتانامو. ونقلت فرانس برس عن الرئيس الكوبي ميغيل دياز كانيل قوله إنه لا يريد مواجهة عسكرية مع الولايات المتحدة، لكنه حذّر من أن هافانا استعدت لجعلها \"جحيماً على الأرض لأي غازٍ\"."
     ],
     "whats_next": [
-      "قال ترامب في مقابلة تلفزيونية إن القرار بشأن تحرك محتمل سيُتخذ \"خلال الأسابيع القليلة المقبلة\"، بحسب Political.org، مشيراً إلى أن وزير الخارجية ماركو روبيو على تواصل مع كوبا. ويُترقب صدور أي بيان من البنتاغون أو القيادة الجنوبية بشأن مهمة السفينة، وردّ رسمي كوبي على رصدها، إضافة إلى مزيد من التفاصيل حول انسحاب دبلوماسيي ترينيداد وتوباغو."
+      "قال الرئيس الأمريكي دونالد ترامب لشبكة NBC News يوم الخميس (24 ديسمبر) إنه سيقرر خلال \"الأسبوعين المقبلين\" ما إذا كانت العمليات العسكرية ضد كوبا ضرورية، وفقاً لفرانس برس. ويُترقب صدور أي اتهامات أو تفاصيل إضافية من النيابة الدومينيكانية بشأن شحنة السفينة MV Grace، وأي رد من هافانا أو وزارة الخارجية الأمريكية على عملية الضبط، وأي توضيح من القيادة الجنوبية بشأن نشر طائرات التزويد بالوقود."
     ],
-    "meta_description": "سفينة حربية أمريكية قبالة كوبا: ركاب رحلة سياحية يصورونها بينما تجري هافانا تدريبات على الغارات الجوية ويقول ترامب إن قرار الضربة خلال أسابيع.",
+    "meta_description": "الدومينيكان تضبط شحنة ديزل متجهة إلى كوبا بدعم أمريكي، والجيش الأمريكي ينقل 19 طائرة تزويد بالوقود إلى فلوريدا وترامب يدرس تحركاً عسكرياً ضد كوبا.",
     "keywords": [
-      "سفينة حربية أمريكية قبالة كوبا",
-      "ترامب كوبا ضربة عسكرية",
-      "تدريبات الغارات الجوية في كوبا",
-      "التوتر بين أمريكا وكوبا",
-      "غوانتانامو",
+      "ضبط ديزل كوبا",
+      "الدومينيكان كوبا وقود",
+      "ترامب كوبا عمل عسكري",
+      "التوتر الأمريكي الكوبي",
+      "طائرات تزويد بالوقود فلوريدا",
+      "أزمة الوقود في كوبا",
       "أخبار كوبا اليوم"
     ]
   },
   "social": {
-    "x": "Cruise passengers filmed a US Navy ship about 12km off Cuba as the island holds air-raid and school drills. Trump says a decision on possible action will come within weeks. #Cuba #USNavy",
-    "telegram": "⚓ US Navy ship USS Hershel \"Woody\" Williams filmed off Cuba on 24 December.\nCuba is holding air-raid drills and sheltering schoolchildren.\nTrump says a decision is weeks away.",
-    "facebook": "Passengers on a cruise ship filmed a US Navy vessel about 12km off Cuba's coast on 24 December, Reuters reported. Cuba is holding air-raid drills and school shelter exercises, while President Trump says a decision on possible action will come over the next few weeks.",
-    "instagram": "A US warship has been filmed off Cuba's coast.\n⚓ Cruise passengers spotted the USS Hershel \"Woody\" Williams about 12km offshore.\n🚨 Cuba is sounding air-raid sirens and running school shelter drills.\n🇺🇸 Trump says a decision on possible action will come within weeks.\nFull story: link in bio\n#Cuba #USNavy #Caribbean #WorldNews #VoomNews",
-    "linkedin": "A US Navy expeditionary sea base was filmed about 12km off Cuba on 24 December, as Washington runs maritime and amphibious drills in the Caribbean. Cuba has updated its defence plans and is holding nationwide air-raid drills, while months of US fuel restrictions have deepened its economic and tourism problems. President Trump says a decision on possible action will come over the next few weeks, and Trinidad and Tobago has said it is withdrawing diplomatic staff from Cuba.",
-    "whatsapp": "US warship filmed off Cuba as the island stages air-raid and school drills. Trump says a decision on possible military action will come within weeks."
+    "x": "The Dominican Republic has seized 70,200 gallons of Cuba-bound diesel with US support, as flight data shows 19 US military tanker planes moved to Florida in 24 hours. #Cuba #DominicanRepublic",
+    "telegram": "⛽ Dominican Republic seizes 70,200 gallons of Cuba-bound diesel at Haina port, with US agencies assisting.\n19 US military tanker planes landed in Florida in 24 hours, AFP flight data shows.\nTrump says a decision on Cuba will come within weeks.",
+    "facebook": "Dominican authorities have seized 70,200 gallons of diesel declared for Cuba, with help from US agencies, as the island struggles with fuel shortages and power cuts. Separately, AFP flight data shows 19 US military refuelling tankers moved to Florida, though US Southern Command will not say why.",
+    "instagram": "Pressure on Cuba is building.\nThe Dominican Republic seized 70,200 gallons of Cuba-bound diesel.\nUS agencies helped inspect the containers at Haina port.\n19 US tanker planes moved to Florida in 24 hours.\nFull story: link in bio\n#Cuba #DominicanRepublic #USA #Caribbean #WorldNews",
+    "linkedin": "The Dominican Republic has seized 70,200 gallons of Cuba-bound diesel with US agency support, citing permit and documentation irregularities, according to local reports. The move comes as Washington maintains a near-total block on oil imports to Cuba, which has faced a diesel shortage and long power cuts this year. Separately, AFP flight data shows 19 US military tankers repositioned to Florida, while President Trump says he will decide on possible action against Cuba within weeks.",
+    "whatsapp": "Dominican Republic seizes Cuba-bound diesel as US moves 19 tanker planes to Florida.\nCuba's fuel squeeze tightens as Trump weighs a decision on military action within weeks."
   },
   "factcheck": {
     "score": 9,
-    "notes": "What happened, paragraph 4: 'telling reporters' is not in the fact sheet. Fox gives the quote but not to whom or where it was said. Removed.; Why it matters, paragraph 2: 'Months of US fuel restrictions' is not supported. The Reuters-based source says only 'fuel restrictions'. The US oil-shipment block comes from Political.org and is now attributed to it separately.; Trump has no title in the body. He first appears in paragraph 4 as 'Trump'. Changed to 'US President Donald Trump' on first mention.; Dek: 'declines to rule out military action' goes beyond the source, which says he declined to say whether or when the US might act. Reworded to match.; Key points 2 and 3 were unattributed. Key point 2 rests on Fox (syndicated). Key point 3 rests on a single source, Political.org, from an undated TV interview. Attribution added to both.; Why it matters: 'The sighting adds to signs of rising tension' and 'Concern is spreading regionally' are unattributed editorial framing. Reworded and attributed to Al Jazeera, which reported the withdrawal 'as concern about a US strike grew'. No reason was given by Trinidad and Tobago's government.; Al Jazeera's description of the vessel lightly reworded to reduce the risk of tracking the source wording.; Checked and passing: headline is 71 characters; meta description is 150 characters; dek is 29 words after the fix; exactly 3 key points, each under 25 words; Playa Covarrubias spelling is correct; no Gulf angle is forced; no minors are identified and no defamation risk was found."
+    "notes": "Headline: 'tankers' is ambiguous in a fuel story and could be read as oil tankers. Changed to 'tanker planes'. The 'as' linking the two events was replaced with a semicolon because no source connects them.; What happened, para 1: it said the ministry reported the 10 containers were taken 'from' the Comoros-flagged vessel. The fact sheet flags this as disputed: Noticias SIN suggests the containers had not been loaded, and it is unclear whether the ship was detained. Reworded to 'linked to' the vessel so it no longer contradicts para 3.; Why it matters, para 1: 'The seizure tightens pressure on Cuba's fuel supply' is unattributed analysis that no source supports. Reframed as context attributed to AFP.; 'President Nicolás Maduro' appeared directly after a reference to Cuba and was ambiguous. Changed to 'Venezuelan President Nicolás Maduro'.; Why it matters, para 2: 'The aircraft movements add to speculation' was unattributed. Now attributed to AFP, with the caveat that Southern Command gave no reason and nothing officially links the move to Cuba.; What's next: the claim that lawmakers are warning Trump came only from headlines of Al Jazeera, CNN, The Hill and NBC articles that were not read, and it was attributed vaguely to 'news headlines'. Removed as unverified.; First body mention of Trump lacked his title. Changed to 'US President Donald Trump' and kept the NBC News attribution.; Dek: 'AFP flight data' misdescribes the source. AFP published a review of ADS-B Exchange flight data, so changed to 'an AFP review of flight data'.; Key point 2: 'refuelling tankers' changed to 'tanker planes' to match the source wording.; Key point 3: added that Trump spoke on Thursday, for clarity."
   },
   "breaking": false,
   "status": "published"

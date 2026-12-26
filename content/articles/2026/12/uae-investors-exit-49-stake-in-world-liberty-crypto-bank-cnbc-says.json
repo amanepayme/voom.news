@@ -14,117 +14,122 @@
     "US"
   ],
   "published_at": "2026-12-25T19:08:48.721Z",
-  "updated_at": "2026-12-25T19:08:48.721Z",
-  "updates": [],
+  "updated_at": "2026-12-26T22:41:09.938Z",
+  "updates": [
+    {
+      "at": "2026-12-26T22:41:09.938Z",
+      "note": "Updated to reflect reports that the investors gave up both 49% stakes, with new details on the charitable trust, World Liberty's response and congressional scrutiny, and unsupported earlier details removed."
+    }
+  ],
   "sources": [
     {
-      "name": "CNBC",
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"
+    },
+    {
+      "name": "CNBC (24 Dec)",
       "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
     },
     {
-      "name": "CNBC",
+      "name": "CNBC (23 Dec)",
       "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
+    },
+    {
+      "name": "fish4news.co.uk",
+      "url": "https://fish4news.co.uk/uae-world-liberty-financial-stake-tom-harkin-trust/"
+    },
+    {
+      "name": "The Cryptonomist",
+      "url": "https://en.cryptonomist.ch/2026/12/26/uae-investors-withdraw/"
+    },
+    {
+      "name": "TokenPost",
+      "url": "https://tokenpost.com/news/business/82539"
     },
     {
       "name": "Fox News",
       "url": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms"
     },
     {
-      "name": "The Crypto Times",
-      "url": "https://www.cryptotimes.io/2026/12/25/sheikh-tahnoon-backed-uae-investors-give-up-49-stake-in-trump-family-crypto-bank/"
-    },
-    {
-      "name": "FinanceFeeds",
-      "url": "https://financefeeds.com/uae-royal-exits-world-liberty-financial-wsj/"
-    },
-    {
-      "name": "crypto.news",
-      "url": "https://crypto.news/uae-royal-donates-world-liberty-financial-stake/"
-    },
-    {
-      "name": "CryptoDisrupt",
-      "url": "https://cryptodisrupt.com/uae-investor-donates-49-percent-world-liberty-financial-stake-us-trust/"
-    },
-    {
-      "name": "CryptoRank",
-      "url": "https://cryptorank.io/news/feed/6d621-who-owns-world-liberty-financial-after-the-uae-s-exit"
+      "name": "The Hill",
+      "url": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/"
     }
   ],
   "en": {
-    "headline": "UAE investors exit 49% stake in World Liberty crypto bank, CNBC says",
-    "dek": "The report, based on one unnamed source, follows UAE confirmation on 23 December that a separate 49% World Liberty Financial stake went to a US charitable trust.",
+    "headline": "UAE investors exit both World Liberty and its proposed bank, reports say",
+    "dek": "The UAE confirmed one 49% stake was donated to a US charity on 23 December, while the bank stake exit rests on a single unnamed source.",
     "key_points": [
-      "Investors backed by Sheikh Tahnoon bin Zayed Al Nahyan have given up a 49% stake in a planned crypto bank's holding company, CNBC reported.",
-      "The report relies on one anonymous source; no confirmation from the UAE government or World Liberty Financial has been reported.",
-      "A day earlier, the UAE government confirmed a separate 49% stake in World Liberty Financial had been donated to a US charitable trust."
+      "Emirati investors backed by Sheikh Tahnoon have given up a 49% stake in World Liberty Financial and, reportedly, the parent of its proposed bank.",
+      "The UAE government confirmed the World Liberty stake was donated on 23 December to a US charitable trust overseen by former senator Tom Harkin.",
+      "The bank stake exit rests on one unnamed CNBC source, and no report has said who now holds that stake."
     ],
     "what_happened": [
-      "Emirati investors backed by His Highness Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's National Security Adviser, have given up their 49% holding in the parent company of a proposed crypto bank linked to the Trump family's World Liberty Financial, according to CNBC. A person familiar with the matter told the broadcaster on Thursday, 24 December: \"The UAE investors are fully exited, bank included.\" The source spoke anonymously because the withdrawal has not been announced, according to Express Gazette.",
-      "CNBC reported in August that the investors owned 49% of the proposed bank's holding company, and that the bank had won preliminary conditional approval from the US Office of the Comptroller of the Currency (OCC). FinanceFeeds names the parent as WLTC Holdings and says that, once finally approved, the trust bank would assume issuance, custody and reserve management for the USD1 stablecoin, replacing BitGo. The Crypto Times reports that World Liberty Financial, co-founded by Eric Trump, keeps a 38% stake in the planned bank, though reports so far have not said how the 49% stake was given up or who holds it now.",
-      "The report follows a separate development reported on 23 December by The Wall Street Journal: an entity backed by Sheikh Tahnoon had donated its 49% stake in World Liberty Financial itself to a US charitable trust, according to CNBC. FinanceFeeds identifies the entity as Aryam Investment 1, which agreed in January 2025 to pay $500 million for that stake, and CryptoRank names the recipient as the US Health and Education Trust, overseen by former Democratic senator Tom Harkin. CryptoDisrupt and crypto.news, both publishing that day, said the donation did not cover the bank holding company.",
-      "A UAE government spokesperson confirmed the World Liberty exit in a statement, according to Coin Edition, and said the investors had acted \"at the encouragement of the UAE government\", according to CryptoDisrupt. CNBC noted that the timing falls under two weeks before Democrats are due to obtain subpoena powers in Congress, while Fox News linked it to planned congressional scrutiny of the venture. The Trump administration has denied wrongdoing, CNBC reported."
+      "Emirati investors backed by His Highness Sheikh Tahnoon bin Zayed Al Nahyan, Deputy Ruler of Abu Dhabi and National Security Adviser, have given up their 49% stake in the Trump family's World Liberty Financial, The Block reported on 26 December, citing The Wall Street Journal on 23 December. The Block also cited CNBC as reporting on 24 December that the investors had relinquished a 49% stake in the parent company of World Liberty's proposed national trust bank.",
+      "The World Liberty exit has been officially confirmed. A UAE government spokesperson said a Tahnoon-backed entity gave its 49% stake on 23 December to the US Health and Education Trust, a recently established charity overseen by Tom Harkin, a former Democratic senator from Iowa, The Cryptonomist reported. According to fish4news, the spokesman said the government had urged the investors to pull out and underlined the importance of its long-standing relationship with Washington.",
+      "The bank exit has not been officially confirmed. CNBC's report rests on one unnamed person familiar with the transaction, who said: \"The UAE investors are fully exited, bank included.\" CNBC's 23 December report and MLQ.ai had earlier said it was unclear whether the exit covered the bank, and no report has said how that stake was given up or who holds it now.",
+      "World Liberty spokesman David Wachsman said the company was grateful for its Emirati investors' support and looked forward to \"creating value for a new group of stakeholders\", CNBC reported. World Liberty, the White House and the UAE embassy did not immediately respond to CNBC's requests for comment, and MLQ.ai said Harkin also did not respond."
     ],
     "why_it_matters": [
-      "If confirmed, the move would end the reported ownership ties of the Emirati investors to both World Liberty Financial and its proposed bank. The Crypto Times says the investors had held the largest outside stakes in both. For readers and investors in the UAE, the case shows how Gulf investment in US crypto ventures has drawn political and regulatory attention in Washington.",
-      "The bank also matters for the USD1 stablecoin, whose issuance, custody and reserves it would take over, according to FinanceFeeds. US lawmakers have already pressed regulators over the charter. Four House Financial Services Democrats asked on 4 December for it to be suspended or denied, according to FinanceFeeds. Democratic lawmakers also urged the OCC to withhold final approval after USD1 briefly fell to around $0.94 in November, according to crypto.news."
+      "If the bank exit is confirmed, it would end the reported ownership ties between the Emirati investors and both Trump family-linked companies. The Wall Street Journal reported in August that the same investors were behind an entity holding 49% of WLTC Holdings, the parent of the planned bank, according to uPolitics. The bank has preliminary conditional approval but is not authorised to operate, The Cryptonomist reported. World Liberty Financial was founded in 2024 by President Donald Trump's sons Donald Trump Jr. and Eric Trump, alongside the family of Steve Witkoff, according to The Hill.",
+      "For investors in the UAE and the Gulf, the case shows the political attention that Emirati money in a Trump family business has drawn in Washington, and the UAE government has tied the exit to its relationship with the US. The Hill reports that Democrats have vowed to investigate the deal when they retake the majority in Congress. Fox News describes the exit as coming ahead of a Senate inquiry, while other outlets refer to congressional or House probes."
     ],
     "whats_next": [
-      "The OCC has yet to give final approval to the trust bank charter, and no date for a decision has been reported. CryptoDisrupt says the World Liberty donation came days before a 4 January records deadline, and CNBC says Democrats are due to gain subpoena power in Congress within two weeks. Readers should watch for any official statement from the UAE government, the investors or World Liberty Financial confirming the bank exit and naming the stake's new holder."
+      "No date has been reported for a final regulatory decision on the proposed bank, and it is not known whether the change in ownership will affect it. Watch for official confirmation of the bank exit from the UAE government, the investors or World Liberty Financial, including who now holds the stake and whether the investors give up their board seats. Also watch for who will sell the donated World Liberty stake, when, and at what value. Democrats have said they will investigate the deal once they retake the majority in Congress, according to The Hill."
     ],
-    "meta_description": "UAE investors backed by Sheikh Tahnoon have given up a 49% stake in World Liberty Financial's proposed crypto bank, CNBC reports, citing a source.",
+    "meta_description": "The UAE confirmed a Tahnoon-backed firm donated its 49% World Liberty Financial stake to a US trust; the bank stake exit rests on one unnamed source.",
     "keywords": [
       "World Liberty Financial",
       "World Liberty Financial UAE stake",
-      "Sheikh Tahnoon crypto bank",
-      "USD1 stablecoin",
+      "Sheikh Tahnoon World Liberty",
       "Trump crypto bank UAE",
-      "Aryam Investment 1",
-      "UAE crypto investment"
+      "Tom Harkin trust",
+      "UAE crypto investment",
+      "Trump family crypto UAE"
     ]
   },
   "ar": {
-    "headline": "سي إن بي سي: مستثمرون إماراتيون يتخلون عن 49% من بنك ورلد ليبرتي",
-    "dek": "يستند التقرير إلى مصدر واحد لم يُكشف عن اسمه، ويأتي بعد تأكيد الإمارات في 23 ديسمبر نقل حصة منفصلة بنسبة 49% في ورلد ليبرتي فاينانشال إلى صندوق خيري أمريكي.",
+    "headline": "تقارير: مستثمرون إماراتيون يتخلون عن حصتيهم في وورلد ليبرتي ومصرفها",
+    "dek": "أكدت الإمارات التبرع بحصة 49% لصندوق خيري أمريكي في 23 ديسمبر، فيما يستند خبر التخارج من حصة المصرف إلى مصدر واحد لم يُكشف عن هويته.",
     "key_points": [
-      "تخلى مستثمرون يدعمهم سمو الشيخ طحنون بن زايد آل نهيان عن حصة 49% في الشركة القابضة لبنك عملات مشفرة مقترح، وفق سي إن بي سي.",
-      "يعتمد التقرير على مصدر واحد مجهول الهوية، ولم ترد أي تأكيدات من حكومة الإمارات أو من ورلد ليبرتي فاينانشال.",
-      "وقبل ذلك بيوم، أكدت حكومة الإمارات التبرع بحصة منفصلة بنسبة 49% في ورلد ليبرتي فاينانشال لصندوق خيري أمريكي."
+      "تخلى مستثمرون إماراتيون يدعمهم الشيخ طحنون عن حصة 49% في وورلد ليبرتي فاينانشال، وعن حصة في الشركة الأم لمصرفها المقترح بحسب تقارير.",
+      "أكدت حكومة الإمارات التبرع بحصة وورلد ليبرتي في 23 ديسمبر لصندوق خيري أمريكي يشرف عليه السيناتور السابق توم هاركين.",
+      "يستند خبر التخارج من حصة المصرف إلى مصدر واحد مجهول لدى CNBC، ولم يحدد أي تقرير الجهة التي تملك الحصة حالياً."
     ],
     "what_happened": [
-      "أفادت قناة سي إن بي سي بأن مستثمرين إماراتيين يدعمهم سمو الشيخ طحنون بن زايد آل نهيان، مستشار الأمن الوطني، تخلوا عن حصتهم البالغة 49% في الشركة الأم لبنك عملات مشفرة مقترح مرتبط بشركة ورلد ليبرتي فاينانشال التابعة لعائلة ترامب. ونقلت القناة يوم الخميس 24 ديسمبر عن شخص مطلع على الأمر قوله: \"خرج المستثمرون الإماراتيون بالكامل، بما في ذلك البنك\". وذكرت صحيفة إكسبريس غازيت أن المصدر تحدث دون الكشف عن هويته لأن الانسحاب لم يُعلن بعد.",
-      "وكانت سي إن بي سي قد أفادت في أغسطس بأن المستثمرين يملكون 49% من الشركة القابضة للبنك المقترح، وأن البنك حصل على موافقة مبدئية مشروطة من مكتب المراقب المالي للعملة في الولايات المتحدة. ويسمي موقع فاينانس فيدز الشركة الأم \"دبليو إل تي سي القابضة\"، ويقول إن بنك الائتمان سيتولى، فور حصوله على الموافقة النهائية، إصدار العملة المستقرة USD1 وحفظها وإدارة احتياطياتها بدلاً من شركة بيت غو. وبحسب موقع ذا كريبتو تايمز، تحتفظ ورلد ليبرتي فاينانشال، التي شارك في تأسيسها إريك ترامب، بحصة 38% في البنك المزمع، فيما لم توضح التقارير حتى الآن كيفية التخلي عن حصة الـ49% أو الجهة التي تملكها حالياً.",
-      "ويأتي التقرير عقب تطور منفصل نشرته صحيفة وول ستريت جورنال في 23 ديسمبر، إذ تبرعت جهة يدعمها الشيخ طحنون بحصتها البالغة 49% في ورلد ليبرتي فاينانشال نفسها لصندوق خيري أمريكي، وفق سي إن بي سي. ويحدد فاينانس فيدز هذه الجهة بأنها \"أريام للاستثمار 1\"، التي وافقت في يناير 2025 على دفع 500 مليون دولار مقابل تلك الحصة، بينما يسمي موقع كريبتو رانك الجهة المستفيدة بأنها صندوق الصحة والتعليم الأمريكي الذي يشرف عليه السيناتور الديمقراطي السابق توم هاركن. وذكر موقعا كريبتو ديسربت وكريبتو نيوز، في اليوم ذاته، أن التبرع لم يشمل الشركة القابضة للبنك.",
-      "وأكد متحدث باسم حكومة الإمارات في بيان الخروج من ورلد ليبرتي، بحسب موقع كوين إديشن، وقال إن المستثمرين تصرفوا \"بتشجيع من حكومة الإمارات\"، وفق كريبتو ديسربت. وأشارت سي إن بي سي إلى أن التوقيت يسبق بأقل من أسبوعين حصول الديمقراطيين على صلاحيات إصدار مذكرات الاستدعاء في الكونغرس، فيما ربطته قناة فوكس نيوز بتدقيق مرتقب من الكونغرس في المشروع. ونفت إدارة ترامب ارتكاب أي مخالفات، بحسب سي إن بي سي."
+      "تخلى مستثمرون إماراتيون يدعمهم سمو الشيخ طحنون بن زايد آل نهيان، نائب حاكم إمارة أبوظبي مستشار الأمن الوطني، عن حصتهم البالغة 49% في شركة وورلد ليبرتي فاينانشال التابعة لعائلة ترامب، وفق ما أورده موقع The Block في 26 ديسمبر نقلاً عن صحيفة وول ستريت جورنال في 23 ديسمبر. كما نقل الموقع عن شبكة CNBC قولها في 24 ديسمبر إن المستثمرين تنازلوا عن حصة 49% في الشركة الأم للمصرف الوطني الائتماني الذي تعتزم وورلد ليبرتي تأسيسه.",
+      "وجرى تأكيد التخارج من وورلد ليبرتي رسمياً، إذ قال متحدث باسم حكومة الإمارات إن كياناً مدعوماً من الشيخ طحنون منح حصته البالغة 49% في 23 ديسمبر إلى صندوق الصحة والتعليم الأمريكي، وهو جهة خيرية أُنشئت حديثاً ويشرف عليها توم هاركين، السيناتور الديمقراطي السابق عن ولاية أيوا، بحسب موقع The Cryptonomist. ووفقاً لموقع fish4news، أوضح المتحدث أن الحكومة حثّت المستثمرين على الانسحاب، مشدداً على أهمية علاقتها الممتدة مع واشنطن.",
+      "في المقابل، لم يصدر تأكيد رسمي بشأن التخارج من المصرف، إذ يستند تقرير CNBC إلى شخص واحد مطلع على الصفقة لم يُكشف عن اسمه، قال: \"تخارج المستثمرون الإماراتيون بالكامل، بما في ذلك المصرف\". وكان تقرير CNBC الصادر في 23 ديسمبر وموقع MLQ.ai قد أشارا في وقت سابق إلى عدم وضوح ما إذا كان التخارج يشمل المصرف، ولم يوضح أي تقرير كيفية التنازل عن تلك الحصة أو الجهة التي تملكها الآن.",
+      "ونقلت CNBC عن ديفيد واكسمان، المتحدث باسم وورلد ليبرتي، قوله إن الشركة ممتنة لدعم مستثمريها الإماراتيين وتتطلع إلى \"خلق قيمة لمجموعة جديدة من أصحاب المصلحة\". ولم ترد وورلد ليبرتي والبيت الأبيض وسفارة الإمارات على الفور على طلبات CNBC للتعليق، فيما ذكر موقع MLQ.ai أن هاركين لم يرد كذلك."
     ],
     "why_it_matters": [
-      "في حال تأكيدها، ستنهي هذه الخطوة صلات الملكية المعلنة بين المستثمرين الإماراتيين وكل من ورلد ليبرتي فاينانشال وبنكها المقترح، إذ يشير ذا كريبتو تايمز إلى أنهم كانوا يملكون أكبر الحصص الخارجية في الكيانين. وبالنسبة للقراء والمستثمرين في الإمارات، تبيّن القضية كيف باتت الاستثمارات الخليجية في مشاريع العملات المشفرة الأمريكية محط اهتمام سياسي ورقابي في واشنطن.",
-      "كما يكتسب البنك أهمية بالنسبة للعملة المستقرة USD1، إذ سيتولى إصدارها وحفظها وإدارة احتياطياتها، وفق فاينانس فيدز. وقد ضغط مشرعون أمريكيون بالفعل على الجهات التنظيمية بشأن الترخيص، حيث طالب أربعة ديمقراطيين في لجنة الخدمات المالية بمجلس النواب في 4 ديسمبر بتعليقه أو رفضه، بحسب فاينانس فيدز. وحث مشرعون ديمقراطيون أيضاً مكتب المراقب المالي للعملة على حجب الموافقة النهائية بعد تراجع USD1 لفترة وجيزة إلى نحو 0.94 دولار في نوفمبر، وفق كريبتو نيوز."
+      "في حال تأكيد التخارج من المصرف، تنتهي روابط الملكية المُعلن عنها بين المستثمرين الإماراتيين والشركتين المرتبطتين بعائلة ترامب. وكانت وول ستريت جورنال قد أفادت في أغسطس بأن المستثمرين أنفسهم يقفون وراء كيان يملك 49% من شركة WLTC Holdings، الشركة الأم للمصرف المزمع، بحسب موقع uPolitics. ووفقاً لموقع The Cryptonomist، حصل المصرف على موافقة مبدئية مشروطة لكنه غير مرخص لمزاولة النشاط. وبحسب صحيفة The Hill، أسس نجلا الرئيس دونالد ترامب، دونالد ترامب جونيور وإريك ترامب، شركة وورلد ليبرتي فاينانشال عام 2024 بالشراكة مع عائلة ستيف ويتكوف.",
+      "وبالنسبة إلى المستثمرين في الإمارات والخليج، تكشف القضية حجم الاهتمام السياسي الذي استقطبته الأموال الإماراتية في شركة تابعة لعائلة ترامب داخل واشنطن، وقد ربطت حكومة الإمارات التخارج بعلاقتها مع الولايات المتحدة. وتفيد The Hill بأن الديمقراطيين تعهدوا بالتحقيق في الصفقة عند استعادتهم الأغلبية في الكونغرس، فيما تصف قناة فوكس نيوز التخارج بأنه جاء قبيل تحقيق في مجلس الشيوخ، بينما تشير وسائل إعلام أخرى إلى تحقيقات في الكونغرس أو مجلس النواب."
     ],
     "whats_next": [
-      "لم يمنح مكتب المراقب المالي للعملة بعد موافقته النهائية على ترخيص بنك الائتمان، ولم يُعلن أي موعد لاتخاذ القرار. ويقول كريبتو ديسربت إن تبرع ورلد ليبرتي جاء قبل أيام من مهلة لتقديم السجلات تنتهي في 4 يناير، فيما تقول سي إن بي سي إن الديمقراطيين سيحصلون على صلاحية الاستدعاء في الكونغرس خلال أسبوعين. ويُترقب صدور أي بيان رسمي من حكومة الإمارات أو المستثمرين أو ورلد ليبرتي فاينانشال يؤكد الخروج من البنك ويكشف عن المالك الجديد للحصة."
+      "لم يُعلن أي موعد لقرار تنظيمي نهائي بشأن المصرف المقترح، ولا يُعرف ما إذا كان تغيير الملكية سيؤثر فيه. ويُترقب صدور تأكيد رسمي للتخارج من المصرف من حكومة الإمارات أو المستثمرين أو وورلد ليبرتي فاينانشال، بما يشمل هوية مالك الحصة حالياً وما إذا كان المستثمرون سيتخلون عن مقاعدهم في مجلس الإدارة، إلى جانب الجهة التي ستبيع حصة وورلد ليبرتي المتبرع بها وتوقيت البيع وقيمته. وقد أعلن الديمقراطيون أنهم سيحققون في الصفقة بمجرد استعادتهم الأغلبية في الكونغرس، وفقاً لصحيفة The Hill."
     ],
-    "meta_description": "مستثمرون إماراتيون يدعمهم الشيخ طحنون بن زايد يتخلون عن حصة 49% في بنك العملات المشفرة المقترح لورلد ليبرتي فاينانشال، وفق سي إن بي سي نقلاً عن مصدر.",
+    "meta_description": "أكدت الإمارات تبرع كيان مدعوم من الشيخ طحنون بحصته البالغة 49% في وورلد ليبرتي فاينانشال لصندوق أمريكي، فيما يستند خبر التخارج من المصرف إلى مصدر مجهول.",
     "keywords": [
-      "ورلد ليبرتي فاينانشال",
-      "حصة الإمارات في ورلد ليبرتي",
-      "الشيخ طحنون بنك العملات المشفرة",
-      "عملة USD1 المستقرة",
-      "بنك ترامب للعملات المشفرة",
-      "أريام للاستثمار",
-      "الاستثمار الإماراتي في العملات المشفرة"
+      "وورلد ليبرتي فاينانشال",
+      "حصة الإمارات في وورلد ليبرتي",
+      "الشيخ طحنون وورلد ليبرتي",
+      "مصرف ترامب للعملات المشفرة",
+      "عائلة ترامب العملات الرقمية الإمارات",
+      "استثمارات إماراتية في العملات المشفرة",
+      "توم هاركين صندوق خيري"
     ]
   },
   "social": {
-    "x": "UAE investors backed by Sheikh Tahnoon have given up a 49% stake in the holding company of World Liberty Financial's planned crypto bank, CNBC reports, citing one unnamed source. Not yet officially confirmed. #Crypto #UAE",
-    "telegram": "🏦 UAE investors have exited a 49% stake in World Liberty Financial's planned crypto bank, CNBC reports.\nThe report cites one unnamed source; no official confirmation yet.\nA separate 49% stake in World Liberty was donated to a US trust on 23 December.",
-    "facebook": "Investors backed by Sheikh Tahnoon bin Zayed Al Nahyan have given up their 49% stake in the holding company of a proposed crypto bank linked to World Liberty Financial, according to CNBC. The report rests on one anonymous source and has not been officially announced. It follows a confirmed donation of a separate 49% stake in World Liberty itself to a US charitable trust.",
-    "instagram": "UAE investors reportedly exit Trump-linked crypto bank 🏦\n49% stake in the planned bank's holding company given up, CNBC reports\nThe report cites one unnamed source; not yet officially confirmed\nA separate World Liberty stake went to a US charity trust on 23 December\nFull story: link in bio\n#WorldLibertyFinancial #Crypto #UAE #Stablecoin #Fintech",
-    "linkedin": "CNBC reports that investors backed by Sheikh Tahnoon bin Zayed Al Nahyan have relinquished a 49% stake in the holding company of World Liberty Financial's proposed trust bank, citing one unnamed source. The bank, which has preliminary conditional OCC approval, would handle issuance, custody and reserves for the USD1 stablecoin, according to FinanceFeeds. The development follows the UAE-confirmed donation of a separate 49% stake in World Liberty to a US charitable trust. The OCC's final decision on the charter remains pending amid congressional scrutiny.",
-    "whatsapp": "UAE investors reportedly exit 49% stake in World Liberty's planned crypto bank, per CNBC. It would end Abu Dhabi-linked ownership in the venture, but the bank exit is not yet officially confirmed."
+    "x": "UAE investors backed by Sheikh Tahnoon have reportedly exited both World Liberty Financial and its proposed crypto bank. The UAE confirmed one 49% stake went to a US charity; the bank exit is unconfirmed. #UAE #Crypto",
+    "telegram": "🔄 UAE investors have reportedly given up 49% stakes in both World Liberty Financial and its proposed bank.\nThe World Liberty donation to a US charitable trust is confirmed; the bank exit rests on one unnamed source.",
+    "facebook": "Emirati investors backed by Sheikh Tahnoon have reportedly given up their 49% stakes in both the Trump family's World Liberty Financial and its proposed bank. The UAE government confirmed the World Liberty stake was donated to a US charitable trust on 23 December, but the bank exit has not been officially confirmed.",
+    "instagram": "UAE investors reportedly step away from two Trump-linked crypto firms.\n49% World Liberty Financial stake donated to a US charitable trust on 23 December.\nUAE government confirmed the donation.\nBank stake exit reported by CNBC, citing one unnamed source.\nFull story: link in bio\n#UAE #WorldLibertyFinancial #Crypto #Stablecoin #AbuDhabi",
+    "linkedin": "Investors backed by Sheikh Tahnoon bin Zayed Al Nahyan have reportedly exited 49% stakes in both World Liberty Financial and the holding company of its proposed national trust bank. The UAE government confirmed the World Liberty stake was donated to a US charitable trust, citing the importance of its relationship with Washington. The bank exit rests on a single unnamed source, and the new holder of that stake has not been disclosed. The bank still awaits final approval from the US Office of the Comptroller of the Currency.",
+    "whatsapp": "UAE investors reportedly exit both World Liberty Financial and its proposed crypto bank.\nOnly the World Liberty donation is officially confirmed; who holds the bank stake now is unknown."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Copied text: 'have relinquished their 49% stake in the holding company' runs to 9 consecutive words from CNBC. Rewritten.; Copied text: 'would take over issuance, custody and reserves for the USD1 stablecoin from BitGo once it receives final approval' copies about 17 words from FinanceFeeds. Rewritten.; Copied text: 'less than two weeks before Democrats gain subpoena power in' copies 10 words from CNBC. Rewritten.; Copied text: 'the investors acted at the encouragement of the UAE government' copies 10 words without quote marks. Now an attributed short quote.; Near-copy: 'which had received preliminary conditional approval from the' matches CNBC word for word. Rephrased.; What happened paragraph 2 had 4 sentences; the format allows 2 to 3. Merged.; Dek said 'a confirmed donation a day earlier'. The donation date is unknown; only the confirmation and the WSJ report are dated 23 December. Reworded.; Key point 2 stated as fact that neither party has 'publicly confirmed' the bank exit. The fact sheet only says no confirmation was found. Reworded to 'has been reported'.; 'Abu Dhabi-linked investors' and the keyword 'Trump crypto bank Abu Dhabi': Abu Dhabi does not appear in the fact sheet (only in an unfetched WEEX headline). Changed to Emirati/UAE.; 'A closely watched case' and the reference to fintech firms are unsupported characterisation. Replaced with a neutral, sourced framing.; Paragraph 3: 'some outlets' left the claim unattributed. Now names CryptoDisrupt and crypto.news.; 'The proposed bank is also central to the future of the USD1 stablecoin' was unattributed. Now tied to FinanceFeeds.; Caveat for publication: the bank exit rests on one anonymous source in search extracts only. Check the CNBC facts against the full articles before publishing."
+    "notes": "Key point 1 and the headline framing said the investors gave up a stake in the proposed bank itself. The sources say the stake was in its parent company (WLTC Holdings). Fixed.; Title: the fact sheet names only 'Sheikh Tahnoon'. The draft's partial title ('the UAE's National Security Adviser') is not in the fact sheet and is incomplete under Voom style. Replaced with the full official style ('His Highness Sheikh Tahnoon bin Zayed Al Nahyan, Deputy Ruler of Abu Dhabi and National Security Adviser'). This must be verified against the official title before publication.; The Block's line that the stake was agreed 'four months before a major AI chip deal' has been removed. It is a [NEW TO US] excerpt-only claim, and it implies an unverified link between the investment and US policy. That is a legal and UAE media-standards risk involving a member of a ruling family.; Several [NEW TO US] items were used, although the fact sheet says they come only from search excerpts and must be checked against the full pages first. Removed pending verification: the Aryam Investment 1 $500 million purchase, the inauguration timing, the roughly $263 million Trump family entities took in, TokenPost's naming of World Liberty Trust Company with OCC approval and USD1 issuance, trust distributions until the shares are sold, Harkin stipulating a third-party sale, and Wachsman not addressing the bank stake or board seats.; Copying: 'a newly created charitable trust overseen by former Iowa Democratic senator Tom Harkin' repeats more than 8 consecutive words from the source. 'Harkin stipulated that someone else would handle the sale' repeats 9. Rewritten or removed.; Fox News's 'Senate inquiry' was presented without the conflict noted in the fact sheet: other outlets say Congress or House. Both versions are now attributed.; What's next said congressional investigations 'are expected'. The Hill only reports that Democrats have vowed to investigate when they retake the majority. Reworded.; Added that the 23 December CNBC report and MLQ.ai had said it was unclear whether the exit covered the bank. This is a documented conflict and should be shown.; The original Wall Street Journal report (Wednesday 23 December) behind The Block's story is now credited.; Meta description stated the bank exit as fact, ending with only a 'reports say' hedge. Rewritten (149 characters) to separate the confirmed donation from the single-source bank claim.; Keywords 'USD1 stablecoin' and 'World Liberty Trust Company' were replaced because those facts were removed pending verification.; The 38% World Liberty bank stake credited to The Crypto Times in our earlier story is not supported or contradicted by any current source. Do not repeat it without a source."
   },
   "breaking": false,
   "status": "published",

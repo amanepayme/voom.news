@@ -2,11 +2,11 @@
   "id": "70e4793e4c7b",
   "slug": "iran-s-navy-says-third-tanker-ablaze-after-mine-strike-near-hormuz",
   "image_queries": [
-    "Strait of Hormuz",
-    "Gulf of Oman",
-    "oil tanker"
+    "Iranian navy",
+    "Musandam",
+    "tanker ship"
   ],
-  "photo_tries": 1,
+  "photo_tries": 2,
   "story_key": "hormuz-tanker-ablaze-sea-mine",
   "category": "world",
   "countries": [
@@ -125,5 +125,19 @@
     "notes": "Why it matters: the claim that the strait 'carries much of the region's oil exports' is not in the fact sheet. Removed.; Why it matters: 'Indian crews, a large community across the Gulf' is an unsupported characterisation. Removed.; Why it matters: the article invents a causal link, saying recruitment continues 'because' the July advisory was not binding. Yadav said only that recruitment continues with no restrictions or bans. The non-binding advisory is a separate Arab News fact. Rewritten so the two facts stand apart.; Why it matters: the sentence on attacks since the US and Israel launched their war on Iran reproduces well over 8 consecutive words of the source wording. Rewritten in original language.; Why it matters: 'November figures' should be 'early November'. The FSUI estimate also dates from early November and was not dated. Fixed.; What happened: 'west of the strait' misstates The Hawk, which reported 'western waters' of the strait. Corrected.; What happened: the ANI account was compressed so that the Friday IRGC statement read as a Friday hit, and the Thursday Army navy claim lost its 'hours earlier' context. Rewritten to attribute each statement to its date and force.; What happened: the conflict over timing (Thursday evening per ANI vs since Friday night per Investing.com) was omitted. Added.; What happened: there was no note that the attacker of MT AL TARF is unknown. Added that Arab News did not say who fired the projectile.; Key point 3: no attribution. Added 'Arab News reported'.; Sonowal's statement omitted that authorities are monitoring the situation. Added for accuracy.; Meta description: 'raise alarm' replaced with the more neutral 'raise concerns' (149 characters)."
   },
   "breaking": true,
-  "status": "published"
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/iran-s-navy-says-third-tanker-ablaze-after-mine-strike-near-hormuz.jpg",
+    "thumb": "/images/2026/12/iran-s-navy-says-third-tanker-ablaze-after-mine-strike-near-hormuz-thumb.jpg",
+    "kind": "illustrative",
+    "alt": "A blue and red oil products tanker sailing into harbour with mountains in the background",
+    "alt_ar": "ناقلة منتجات نفطية زرقاء وحمراء تبحر نحو الميناء وخلفها جبال",
+    "caption": "Illustrative image: An oil products tanker entering the harbour at Reykjavik, Iceland, in 2019.",
+    "caption_ar": "صورة تعبيرية: ناقلة منتجات نفطية تدخل ميناء ريكيافيك في آيسلندا عام 2019.",
+    "credit": "Gordon Leggett / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2019-08-14_01_KEILIR_-_IMO_9849928.jpg",
+    "provider": "wikimedia"
+  }
 }
