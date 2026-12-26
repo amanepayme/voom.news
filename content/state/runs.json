@@ -1,5 +1,31 @@
 [
   {
+    "started_at": "2026-12-26T06:38:01.308Z",
+    "edition": "update",
+    "wire_items": 214,
+    "published": [
+      "russian-missiles-hit-kyiv-an-hour-after-christmas-truce-ends",
+      "dubai-sets-new-family-leave-rules-for-government-staff-adds-foster-care",
+      "saudi-arabia-drops-profession-rule-for-gcc-residents-tourist-visas",
+      "uae-cuts-speed-limit-to-100kph-on-e84-and-e64-roads-from-29-december",
+      "fire-at-retirement-home-in-southern-brazil-kills-at-least-14-people",
+      "us-warship-spotted-off-cuba-as-island-stages-air-raid-and-school-drills",
+      "uae-central-bank-s-fraud-radar-flags-nine-active-online-scams",
+      "citi-wins-saudi-central-bank-licence-for-full-service-branch",
+      "marjan-ceo-talks-ras-al-khaimah-growth-as-wynn-s-5-7bn-resort-rises",
+      "jillian-ward-and-elias-j-tv-band-to-play-dubai-s-zabeel-park-on-23-january"
+    ],
+    "updated": [
+      "kuwait-says-drone-attacks-came-from-iraq-as-uae-condemns-strikes",
+      "uae-tells-entities-to-raise-cyber-alert-irgc-threatens-us-ai-assets",
+      "dubai-sets-three-month-minimum-eviction-notice-under-new-rental-law",
+      "sudan-s-army-says-rsf-fighters-crossed-from-ethiopia-and-attacked",
+      "qatar-accuses-iran-at-un-of-targeting-lng-carrier-al-shamal"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-25T23:12:22.318Z",
     "edition": "update",
     "wire_items": 302,

@@ -1,5 +1,297 @@
 [
   {
+    "at": "2026-12-26T07:09:00.968Z",
+    "slug": "dubai-sets-new-family-leave-rules-for-government-staff-adds-foster-care",
+    "queries": [
+      "Dubai Municipality building",
+      "Dubai Frame",
+      "baby stroller",
+      "Dubai Municipality"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "Dubai Municipality building: Openverse HTTP 429",
+      "Dubai Frame: Openverse HTTP 429",
+      "baby stroller: Openverse HTTP 429",
+      "Dubai Municipality: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Dubaidowntown.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T07:07:22.233Z",
+    "slug": "saudi-arabia-drops-profession-rule-for-gcc-residents-tourist-visas",
+    "queries": [
+      "Kingdom Centre Riyadh",
+      "AlUla",
+      "airport arrivals hall"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "Kingdom Centre Riyadh: Openverse HTTP 429",
+      "AlUla: Openverse HTTP 429",
+      "airport arrivals hall: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Riyadh Skyline.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T07:05:43.409Z",
+    "slug": "uae-cuts-speed-limit-to-100kph-on-e84-and-e64-roads-from-29-december",
+    "queries": [
+      "Fujairah highway",
+      "UAE highway",
+      "heavy truck"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Fujairah highway: Openverse HTTP 429",
+      "UAE highway: Openverse HTTP 429",
+      "heavy truck: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Actros182201.jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-26T07:04:04.869Z",
+    "slug": "fire-at-retirement-home-in-southern-brazil-kills-at-least-14-people",
+    "queries": [
+      "Florianopolis",
+      "Brazil fire truck",
+      "retirement home"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Florianopolis: Openverse HTTP 429",
+      "Brazil fire truck: Openverse HTTP 429",
+      "retirement home: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "Photo Editor chose none of 7: All photos show unrelated retirement homes in other countries (Czech Republic, US, New Zealand) or a private memorial for a deceased resident, so using any of them for a deadly fire at a specific Brazilian home could mislead readers or seem disrespectful."
+  },
+  {
+    "at": "2026-12-26T07:02:25.560Z",
+    "slug": "citi-wins-saudi-central-bank-licence-for-full-service-branch",
+    "queries": [
+      "Citi logo",
+      "Kingdom Centre Riyadh",
+      "banking hall"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [
+      "Citi logo: Openverse HTTP 429",
+      "Kingdom Centre Riyadh: Openverse HTTP 429",
+      "banking hall: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Citibank (22431657520).jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-26T06:59:19.290Z",
+    "slug": "uae-central-bank-s-fraud-radar-flags-nine-active-online-scams",
+    "queries": [
+      "UAE Central Bank",
+      "Abu Dhabi skyline",
+      "smartphone scam message",
+      "UAE Central",
+      "Abu Dhabi",
+      "smartphone scam"
+    ],
+    "found": {},
+    "errors": [
+      "UAE Central Bank: Openverse HTTP 429",
+      "Abu Dhabi skyline: Openverse HTTP 429",
+      "smartphone scam message: Openverse HTTP 429",
+      "UAE Central: Openverse HTTP 429",
+      "Abu Dhabi: Openverse HTTP 429",
+      "smartphone scam: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T06:57:05.717Z",
+    "slug": "jillian-ward-and-elias-j-tv-band-to-play-dubai-s-zabeel-park-on-23-january",
+    "queries": [
+      "Zabeel Park",
+      "Dubai skyline",
+      "concert stage"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Zabeel Park: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "concert stage: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Skyline from Zabeel Park.jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-26T06:56:07.994Z",
+    "slug": "marjan-ceo-talks-ras-al-khaimah-growth-as-wynn-s-5-7bn-resort-rises",
+    "queries": [
+      "Al Marjan Island",
+      "Ras Al Khaimah",
+      "luxury resort"
+    ],
+    "found": {
+      "wikimedia": 22
+    },
+    "errors": [
+      "Al Marjan Island: Openverse HTTP 429",
+      "Ras Al Khaimah: Openverse HTTP 429",
+      "luxury resort: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Wynn Al Marjan Island Resort - Aerial View.jpg\" (CC BY 4.0)"
+  },
+  {
+    "at": "2026-12-26T06:54:48.105Z",
+    "slug": "uae-central-bank-s-fraud-radar-flags-nine-active-online-scams",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T06:53:44.708Z",
+    "slug": "citi-wins-saudi-central-bank-licence-for-full-service-branch",
+    "queries": [
+      "Citibank",
+      "Riyadh skyline",
+      "bank building"
+    ],
+    "found": {},
+    "errors": [
+      "Citibank: Openverse HTTP 429",
+      "Riyadh skyline: Openverse HTTP 429",
+      "bank building: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T06:50:48.011Z",
+    "slug": "us-warship-spotted-off-cuba-as-island-stages-air-raid-and-school-drills",
+    "queries": [
+      "Guantanamo Bay",
+      "Havana",
+      "navy ship"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [
+      "Guantanamo Bay: Openverse HTTP 429",
+      "Havana: Openverse HTTP 429",
+      "navy ship: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Flickr - Official U.S. Navy Imagery - U.S. Navy ship with Brazilian ship..jpg\" (Public domain)"
+  },
+  {
+    "at": "2026-12-26T06:49:23.666Z",
+    "slug": "fire-at-retirement-home-in-southern-brazil-kills-at-least-14-people",
+    "queries": [
+      "Porto Belo",
+      "Santa Catarina",
+      "fire engine"
+    ],
+    "found": {},
+    "errors": [
+      "Porto Belo: Openverse HTTP 429",
+      "Santa Catarina: Openverse HTTP 429",
+      "fire engine: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T06:45:40.235Z",
+    "slug": "uae-cuts-speed-limit-to-100kph-on-e84-and-e64-roads-from-29-december",
+    "queries": [
+      "Al Hajar Mountains",
+      "Ras Al Khaimah",
+      "speed limit sign"
+    ],
+    "found": {
+      "wikimedia": 11
+    },
+    "errors": [
+      "Al Hajar Mountains: Openverse HTTP 429",
+      "Ras Al Khaimah: Openverse HTTP 429",
+      "speed limit sign: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "Photo Editor chose none of 8: All photos show mountain landscapes or a satellite image with no roads or vehicles, so none honestly illustrates a story about speed limits on the E84 and E64 federal roads."
+  },
+  {
+    "at": "2026-12-26T06:44:19.541Z",
+    "slug": "saudi-arabia-drops-profession-rule-for-gcc-residents-tourist-visas",
+    "queries": [
+      "Riyadh skyline",
+      "Saudi Arabia",
+      "passport stamp"
+    ],
+    "found": {},
+    "errors": [
+      "Riyadh skyline: Openverse HTTP 429",
+      "Saudi Arabia: Openverse HTTP 429",
+      "passport stamp: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T06:42:10.576Z",
+    "slug": "dubai-sets-new-family-leave-rules-for-government-staff-adds-foster-care",
+    "queries": [
+      "Dubai Courts",
+      "Dubai skyline",
+      "baby nursery"
+    ],
+    "found": {},
+    "errors": [
+      "Dubai Courts: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "baby nursery: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T06:41:53.503Z",
+    "slug": "russian-missiles-hit-kyiv-an-hour-after-christmas-truce-ends",
+    "queries": [
+      "Dnipro River",
+      "Kyiv",
+      "water pipes"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [
+      "Dnipro River: Openverse HTTP 429",
+      "Kyiv: Openverse HTTP 429",
+      "water pipes: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dniepr river in Kyiv.jpg\" (CC BY-SA 3.0)"
+  },
+  {
     "at": "2026-12-25T23:32:31.359Z",
     "slug": "uae-sick-leave-licensed-facilities-now-file-attestation-requests",
     "queries": [
@@ -2073,249 +2365,5 @@
     "errors": [],
     "previews_ok": 0,
     "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T00:41:20.932Z",
-    "slug": "uae-and-us-broker-second-russia-ukraine-swap-502-prisoners-freed-each",
-    "queries": [
-      "Belarus Ukraine border",
-      "Abu Dhabi skyline",
-      "barbed wire"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T00:40:59.438Z",
-    "slug": "gargash-renews-call-for-gulf-unity-to-rebuild-regional-security",
-    "queries": [
-      "GCC headquarters",
-      "Abu Dhabi skyline",
-      "Gulf flags"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T00:40:50.455Z",
-    "slug": "abu-dhabi-nye-70-minutes-of-fireworks-and-7-000-drones-at-al-wathba",
-    "queries": [
-      "Sheikh Zayed Festival",
-      "Abu Dhabi",
-      "fireworks",
-      "Sheikh Zayed"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T21:37:19.162Z",
-    "slug": "debris-from-unknown-projectiles-causes-minor-damage-to-ships-off-fujairah",
-    "queries": [
-      "Fujairah port",
-      "Gulf of Oman",
-      "oil tanker"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Shipping vessel anchored at Fujairah Port in UAE.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T21:37:09.191Z",
-    "slug": "guggenheim-abu-dhabi-the-network-s-largest-museum-opens-on-saadiyat",
-    "queries": [
-      "Frank Gehry building",
-      "Abu Dhabi skyline",
-      "museum gallery"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T21:36:51.640Z",
-    "slug": "union-fortress-11-military-parade-comes-to-liwa-city-this-weekend",
-    "queries": [
-      "UAE Armed Forces",
-      "Abu Dhabi desert",
-      "military helicopter",
-      "UAE Armed",
-      "Abu Dhabi"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T21:36:39.256Z",
-    "slug": "equinox-debuts-in-uae-as-abu-dhabi-residences-sell-out-for-dh1-billion",
-    "queries": [
-      "Al Maryah Island",
-      "Abu Dhabi",
-      "apartment balcony",
-      "Al Maryah"
-    ],
-    "found": {
-      "openverse": 1,
-      "wikimedia": 4
-    },
-    "errors": [],
-    "previews_ok": 5,
-    "result": "chose wikimedia \"Al Mariah Island- Abudhabi.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T21:36:29.376Z",
-    "slug": "ic-markets-sets-up-dubai-entity-listed-as-active-by-uae-regulator",
-    "queries": [
-      "Securities and Commodities Authority",
-      "Dubai skyline",
-      "trading screen"
-    ],
-    "found": {
-      "wikimedia": 14,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"trading screen\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T21:35:57.042Z",
-    "slug": "topgolf-yas-island-opens-to-the-public-in-abu-dhabi-on-17-december",
-    "queries": [
-      "Yas Island",
-      "Abu Dhabi skyline",
-      "golf driving range"
-    ],
-    "found": {
-      "wikimedia": 13,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Golf club, Yas island, Abu Dhabi city, UAE.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T21:34:58.417Z",
-    "slug": "oman-uae-hafeet-rail-link-passes-60-per-cent-completion",
-    "queries": [
-      "Etihad Rail",
-      "Jebel Hafeet",
-      "freight train"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"FCAB Clyde GL22C Prat - Cumbre pass.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-16T21:34:20.910Z",
-    "slug": "equinox-debuts-in-uae-as-abu-dhabi-residences-sell-out-for-dh1-billion",
-    "queries": [
-      "Abu Dhabi Global Market",
-      "Abu Dhabi skyline",
-      "luxury residential tower"
-    ],
-    "found": {
-      "wikimedia": 11
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "Photo Editor chose none of 8: None of the photos shows Abu Dhabi, ADGM, the Equinox brand or a residential tower; the options are maps, private individuals and unrelated landmarks or landscapes in other countries, all of which would mislead readers."
-  },
-  {
-    "at": "2026-12-16T21:33:49.802Z",
-    "slug": "mashreq-launches-crypto-trading-in-its-uae-mobile-app-with-aquanow",
-    "queries": [
-      "Mashreq bank",
-      "Dubai skyline",
-      "Bitcoin coin"
-    ],
-    "found": {
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 1,
-    "result": "chose openverse \"Dark Bitcoin Coins\" (CC0)"
-  },
-  {
-    "at": "2026-12-16T21:32:35.862Z",
-    "slug": "union-fortress-11-military-parade-comes-to-liwa-city-this-weekend",
-    "queries": [
-      "Liwa Oasis",
-      "Al Dhafra desert",
-      "armoured vehicle",
-      "Al Dhafra"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T21:31:51.871Z",
-    "slug": "google-to-pay-1bn-and-let-schools-switch-off-ai-search-in-ftc-deal",
-    "queries": [
-      "Google headquarters",
-      "Washington DC",
-      "school laptop"
-    ],
-    "found": {
-      "wikimedia": 8,
-      "openverse": 2
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Googleplex HQ (cropped).jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-16T21:31:35.380Z",
-    "slug": "guggenheim-abu-dhabi-the-network-s-largest-museum-opens-on-saadiyat",
-    "queries": [
-      "Guggenheim Abu Dhabi",
-      "Saadiyat Island",
-      "art museum",
-      "Guggenheim Abu"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-16T21:28:35.350Z",
-    "slug": "uae-s-nusseibeh-stays-second-as-un-chief-race-remains-deadlocked",
-    "queries": [
-      "UN Security Council",
-      "New York skyline",
-      "United Nations flag"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [],
-    "previews_ok": 7,
-    "result": "chose wikimedia \"Lower Manhattan, New York skyline from Liberty Island 2021.jpg\" (CC BY-SA 3.0)"
   }
 ]

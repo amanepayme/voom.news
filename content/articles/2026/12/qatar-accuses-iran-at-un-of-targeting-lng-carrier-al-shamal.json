@@ -29,119 +29,123 @@
     "IR"
   ],
   "published_at": "2026-12-25T23:16:03.549Z",
-  "updated_at": "2026-12-25T23:16:03.549Z",
-  "updates": [],
+  "updated_at": "2026-12-26T06:53:24.780Z",
+  "updates": [
+    {
+      "at": "2026-12-26T06:53:24.780Z",
+      "note": "Updated to lead with reports that Qatar's LNG exports have halved and Doha is buying US gas, add the 22 December date of the Al Shamal attack, and include Iran's comments on ceasefire talks."
+    }
+  ],
   "sources": [
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-26-2026"
+    },
+    {
+      "name": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612223424"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+    },
+    {
+      "name": "Arab Times",
+      "url": "https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports/"
+    },
+    {
+      "name": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/war-strands-qatari-gas-6-050315815.html"
+    },
+    {
+      "name": "The Cradle",
+      "url": "https://thecradle.co/articles/qatar-poised-to-become-number-one-us-lng-buyer-after-war-on-iran-cuts-exports-report"
+    },
+    {
+      "name": "Steptoe",
+      "url": "https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/how-the-us-iran-war-is-shaping-qatars-future-and-the-global-lng-market.html"
+    },
     {
       "name": "The Peninsula",
       "url": "http://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un,-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
-    },
-    {
-      "name": "Anadolu Agency",
-      "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179"
-    },
-    {
-      "name": "ABC News",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
-    },
-    {
-      "name": "TASS",
-      "url": "https://tass.com/world/2241321"
-    },
-    {
-      "name": "Shafaq News",
-      "url": "https://shafaq.com/en/World/UKMTO-Tanker-hit-off-Saudi-Arabia-s-Jubail"
-    },
-    {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104"
-    },
-    {
-      "name": "Report.az",
-      "url": "https://report.az/en/other-countries/tanker-attacked-off-saudi-arabia-s-coast"
-    },
-    {
-      "name": "MENAFN",
-      "url": "https://menafn.com/1112087278/Qatar-Warns-Iran-Stop-Hostile-Acts-After-LNG-Tanker-Strike"
     }
   ],
   "en": {
-    "headline": "Qatar accuses Iran at UN of targeting LNG carrier Al Shamal",
-    "dek": "The letters came on the same day UKMTO reported a tanker struck by an unknown projectile and set on fire 66 nautical miles northeast of Saudi Arabia's Al Jubail.",
+    "headline": "Qatar's LNG exports halved by Iran war as Doha buys US gas, reports say",
+    "dek": "Qatar told the UN that LNG carrier Al Shamal was attacked in the Gulf on 22 December, while Iran says no serious ceasefire talks with Washington are under way.",
     "key_points": [
-      "Qatar sent identical letters to the UN Secretary-General and Security Council over what it called Iran's targeting of its LNG carrier Al Shamal.",
-      "UKMTO said a tanker was hit by an unknown projectile northeast of Al Jubail on 25 December, causing a fire that was put out.",
-      "The incidents follow a 7 December attack on the Qatari LNG carrier Umm Slal and earlier tanker strikes off Saudi Arabia."
+      "Qatar's LNG exports are about half their pre-war level, The New York Times reported, as Doha buys US gas to resell.",
+      "Qatar's letters to the UN say Al Shamal, an LNG carrier jointly owned by Nakilat, was attacked in the Arabian Gulf on 22 December.",
+      "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections, according to Al Jazeera."
     ],
     "what_happened": [
-      "Qatar has sent two identical letters about Iran's \"targeting\" of the Qatari LNG carrier Al Shamal, according to The Peninsula. They went to UN Secretary-General Antonio Guterres and to Lewis Garseedah Brown II, Liberia's Permanent Representative to the UN and Security Council president for December. The letters, filed from New York and reported on 25 December, did not give details of when or where the ship was hit, any damage, or the condition of its crew, according to the available sources.",
-      "Qatar described the attack as \"a hostile act\" and a \"flagrant violation of international law and the UN Charter\", and said it posed a \"grave threat\" to the security of shipping, freedom of international trade and the stability of global energy supplies, The Peninsula reported. Doha again urged Iran to \"immediately cease all hostile acts\" against neighbouring countries and said it \"reserves the right\" to take all necessary measures in line with international law and the UN Charter. It asked that the letters be circulated as official Security Council documents.",
-      "Separately, UK Maritime Trade Operations (UKMTO) said a tanker was struck by an unknown projectile 66 nautical miles northeast of Al Jubail in the Gulf at 1230 GMT (4.30pm GST) on Friday, 25 December, according to Anadolu Agency and TASS. UKMTO said a third party reported the strike, which caused a fire that has since been put out, and that all crew were safe with no environmental impact reported. UKMTO did not name the vessel or say who was responsible, its flag was not disclosed, and the agency said it was investigating.",
-      "An ABC News live blog separately carried a report, citing an unnamed minister, that two Indian crew members were missing after an attack on the Nicaragua-flagged MT Al Tarf, with the rest of the crew evacuated. It is not clear whether the Al Tarf is the vessel hit off Al Jubail, where UKMTO said all crew were safe."
+      "The New York Times reported on Friday, 25 December, that Qatar is purchasing millions of tonnes of US liquefied natural gas (LNG) for resale to its customers, according to Iran International and Arab Times. The newspaper cited the war with Iran and disruption in the Strait of Hormuz. Both outlets said it put Qatar's LNG exports at roughly half their pre-war level.",
+      "Iran International reported that state-owned QatarEnergy agreed in October to take 7 million tonnes of US LNG a year and aims to sign contracts for another 7 to 10 million tonnes. Arab Times said the deals include supplies from Cheniere Energy and Woodside. The Cradle, citing the Financial Times, said the gas goes directly to importing countries without crossing Hormuz, but Iran International said US deliveries are not expected to start until 2030 and 2031, so the deals bring no immediate relief.",
+      "Separately, Khaleej Times reported that Qatar has sent letters to the UN Secretary-General and the president of the Security Council. The letters say Al Shamal was attacked while sailing in the Arabian Gulf on 22 December. The carrier is jointly owned by Qatar Gas Transport Company Limited (Nakilat); the other owner or owners were not named, and the reports gave no details of damage or of the crew's condition.",
+      "On the diplomatic front, Araghchi said Washington has made no serious moves since the US midterm elections, according to Al Jazeera, while Iran International reported that Tehran says no serious ceasefire talks are under way with the US. Elsewhere, Khaleej Times reported that Kataeb Hezbollah, an Iran-backed group in Iraq, claimed an attack in Kuwait; the target and any damage were not given. Iraqi Prime Minister Ali Al-Zaidi was quoted by the paper as saying the government \"has signed the death certificate of weapons outside state control\"."
     ],
     "why_it_matters": [
-      "The Al Shamal case is separate from that of the Umm Slal, an LNG carrier owned by Qatar Gas Transport Company (Nakilat). According to IranWire and Particle, the Umm Slal was attacked in the Gulf on 7 December with no crew hurt, and it prompted near-identical Qatari letters to the UN dated 8 December. IranWire reported that Iran's Tasnim news agency, citing an unnamed source, rejected Qatar's accusation over that attack. UKMTO has since reported tankers hit by projectiles about 96 nautical miles east of Ras Al Khafji, Saudi Arabia, on 16 December, and near Jazan, Saudi Arabia, on 21 December. The Jazan strike was reported on 23 December after a late report from the captain. According to the available sources, UKMTO has not blamed anyone for the strikes off Saudi Arabia.",
-      "Qatar says such attacks threaten shipping and the stability of global energy supplies, a concern for Gulf exporters and the businesses and residents who depend on the region's sea lanes. According to Particle, the International Maritime Organization has recorded at least 150 hostile incidents around the Strait of Hormuz since March. No source has yet given figures on any effect on shipments, insurance costs or energy prices."
+      "Before the war, Qatar supplied nearly 20 per cent of the world's LNG, almost all of it shipped through the Strait of Hormuz, according to Iran International and Arab Times. QatarEnergy officials say Iranian missile strikes on Qatari energy facilities knocked out about 17 per cent of the country's energy production, costing about $20 billion a year in revenue, Iran International reported. The Cradle, citing the FT, said two of the 14 LNG trains at Ras Laffan were damaged, removing 12.8 million tonnes a year, or about 17 per cent of export capacity. Sources differ on when the strikes happened, March according to Iran International and February according to The Cradle, and on repair time, which Iran International puts at up to three years and Arab Times at three to five years.",
+      "Steptoe, in a risk outlook, said Qatar declared force majeure on most of its long-term supply contracts, and that LNG transits at one point recovered to only about 30 per cent of pre-war volume. Reuters reported in August, citing ICIS data, that exports had fallen 96 per cent in the war's first six months, with 18 cargoes shipped against 509 in the same period a year earlier. The FT, as cited by The Cradle, put the drop at more than two-thirds in November. These figures come from different points in the war, and no source has said whether the change reflects a recovery. The FT said QatarEnergy is set to become the world's largest buyer of US LNG by 2033."
     ],
     "whats_next": [
-      "Qatar has asked for its letters to be circulated as official Security Council documents, but no source reports a Council meeting on the matter. Watch for statements from Nakilat or Qatar's Foreign Ministry on the Al Shamal, any response from Iran, the outcome of UKMTO's investigation into the Al Jubail strike, and confirmation of whether the MT Al Tarf and its reportedly missing Indian crew are linked to the same incident."
+      "Watch for any comment from QatarEnergy on the New York Times report, and for further US supply contracts covering the additional 7 to 10 million tonnes it is seeking. On Al Shamal, no source reports a Security Council meeting or an Iranian response to Qatar's letters. Also watch for Kuwait's confirmation of the claimed Kataeb Hezbollah attack, any US reply to Araghchi's remarks, and any update from UKMTO on its investigation into the tanker hit off Al Jubail."
     ],
-    "meta_description": "Qatar accuses Iran at the UN of targeting LNG carrier Al Shamal, as UKMTO reports a tanker hit by an unknown projectile off Saudi Arabia's Al Jubail.",
+    "meta_description": "Qatar's LNG exports have fallen to about half pre-war levels due to the Iran war, reports say, as QatarEnergy buys US gas to resell to customers.",
     "keywords": [
-      "Qatar LNG carrier attack",
+      "Qatar LNG exports",
+      "QatarEnergy US LNG",
       "Al Shamal LNG tanker",
-      "tanker hit off Saudi Arabia",
-      "UKMTO Al Jubail",
-      "Qatar UN letter Iran",
-      "Gulf shipping attacks",
-      "Strait of Hormuz tankers"
+      "Iran war Qatar gas",
+      "Strait of Hormuz LNG",
+      "Iran US ceasefire talks",
+      "Ras Laffan damage"
     ]
   },
   "ar": {
-    "headline": "قطر تتهم إيران أمام الأمم المتحدة باستهداف ناقلة الغاز «الشمال»",
-    "dek": "جاءت الرسالتان في اليوم ذاته الذي أفادت فيه هيئة UKMTO بإصابة ناقلة بمقذوف مجهول واشتعال النار فيها على بعد 66 ميلاً بحرياً شمال شرق الجبيل السعودية.",
+    "headline": "تقارير: حرب إيران تخفض صادرات قطر من الغاز المسال إلى النصف",
+    "dek": "أبلغت قطر الأمم المتحدة بتعرض ناقلة الغاز المسال \"الشمال\" لهجوم في الخليج العربي يوم 22 ديسمبر، فيما تقول إيران إنه لا توجد محادثات جدية لوقف إطلاق النار مع واشنطن.",
     "key_points": [
-      "وجّهت قطر رسالتين متطابقتين إلى الأمين العام للأمم المتحدة ومجلس الأمن بشأن ما وصفته باستهداف إيران لناقلة الغاز المسال القطرية «الشمال».",
-      "أفادت هيئة UKMTO بإصابة ناقلة بمقذوف مجهول شمال شرق الجبيل في 25 ديسمبر، ما تسبب في حريق جرى إخماده.",
-      "تأتي هذه الحوادث بعد هجوم على ناقلة الغاز القطرية «أم صلال» في 7 ديسمبر، وضربات سابقة استهدفت ناقلات قبالة السعودية."
+      "أفادت صحيفة نيويورك تايمز بأن صادرات قطر من الغاز المسال تراجعت إلى نحو نصف مستواها قبل الحرب، فيما تشتري الدوحة غازاً أمريكياً لإعادة بيعه.",
+      "تقول رسائل قطر إلى الأمم المتحدة إن ناقلة الغاز المسال \"الشمال\"، المملوكة جزئياً لشركة ناقلات، تعرضت لهجوم في الخليج العربي يوم 22 ديسمبر.",
+      "قال وزير الخارجية الإيراني عباس عراقجي إن واشنطن لم تقم بأي تحركات جدية منذ الانتخابات النصفية الأمريكية، بحسب الجزيرة."
     ],
     "what_happened": [
-      "بعثت دولة قطر برسالتين متطابقتين بشأن \"استهداف\" إيران لناقلة الغاز الطبيعي المسال القطرية «الشمال»، بحسب صحيفة ذا بينينسولا. ووُجّهت الرسالتان إلى الأمين العام للأمم المتحدة أنطونيو غوتيريش، وإلى لويس غارسيدا براون الثاني، المندوب الدائم لليبيريا لدى الأمم المتحدة ورئيس مجلس الأمن لشهر ديسمبر. ووفقاً للمصادر المتاحة، لم تتضمن الرسالتان، اللتان أُرسلتا من نيويورك وأُعلن عنهما في 25 ديسمبر، تفاصيل حول توقيت إصابة السفينة أو مكانها أو الأضرار أو حالة طاقمها.",
-      "ووصفت قطر الهجوم بأنه \"عمل عدائي\" و\"انتهاك صارخ للقانون الدولي وميثاق الأمم المتحدة\"، مؤكدة أنه يشكل \"تهديداً خطيراً\" لأمن الملاحة وحرية التجارة الدولية واستقرار إمدادات الطاقة العالمية، بحسب ذا بينينسولا. وجددت الدوحة دعوتها إيران إلى \"الوقف الفوري لجميع الأعمال العدائية\" ضد دول الجوار، مشيرة إلى أنها \"تحتفظ بحقها\" في اتخاذ جميع التدابير اللازمة وفقاً للقانون الدولي وميثاق الأمم المتحدة، وطلبت تعميم الرسالتين بوصفهما وثيقتين رسميتين من وثائق مجلس الأمن.",
-      "وفي سياق منفصل، أعلنت هيئة عمليات التجارة البحرية البريطانية (UKMTO) أن ناقلة أُصيبت بمقذوف مجهول على بعد 66 ميلاً بحرياً شمال شرق الجبيل في الخليج، عند الساعة 12:30 بتوقيت غرينتش (4:30 عصراً بتوقيت الإمارات) يوم الجمعة 25 ديسمبر، وفقاً لوكالتي الأناضول وتاس. وأوضحت الهيئة أن طرفاً ثالثاً أبلغ عن الإصابة التي أدت إلى حريق أُخمد لاحقاً، وأن جميع أفراد الطاقم بخير دون تسجيل أي أثر بيئي. ولم تكشف الهيئة اسم السفينة أو علمها أو الجهة المسؤولة، وقالت إنها تجري تحقيقاً.",
-      "ونقلت مدونة مباشرة لشبكة ABC News، في تقرير منفصل يستند إلى وزير لم يُكشف اسمه، أن اثنين من أفراد الطاقم الهنود في عداد المفقودين إثر هجوم على الناقلة «الطرف» التي ترفع علم نيكاراغوا، فيما جرى إجلاء بقية الطاقم. ولم يتضح ما إذا كانت «الطرف» هي السفينة التي أُصيبت قبالة الجبيل، حيث أكدت UKMTO سلامة جميع أفراد الطاقم."
+      "ذكرت صحيفة نيويورك تايمز يوم الجمعة 25 ديسمبر أن قطر تشتري ملايين الأطنان من الغاز الطبيعي المسال الأمريكي لإعادة بيعها لعملائها، وفقاً لموقع إيران إنترناشونال وصحيفة عرب تايمز. وعزت الصحيفة ذلك إلى الحرب مع إيران واضطراب الملاحة في مضيق هرمز، فيما أشار المصدران إلى أنها قدّرت صادرات قطر من الغاز المسال بنحو نصف مستواها قبل الحرب.",
+      "وأفاد موقع إيران إنترناشونال بأن شركة قطر للطاقة الحكومية وافقت في أكتوبر على استلام 7 ملايين طن سنوياً من الغاز المسال الأمريكي، وتسعى إلى توقيع عقود لكميات إضافية تتراوح بين 7 و10 ملايين طن. وذكرت عرب تايمز أن الصفقات تشمل إمدادات من شركتي شينير إنرجي وودسايد. ونقل موقع ذا كرادل عن صحيفة فايننشال تايمز أن الغاز يُنقل مباشرة إلى الدول المستوردة دون المرور عبر هرمز، غير أن إيران إنترناشونال أشار إلى أنه لا يُتوقع بدء الشحنات الأمريكية قبل عامي 2030 و2031، ما يعني أن الصفقات لا توفر انفراجاً فورياً.",
+      "وفي سياق منفصل، أفادت صحيفة خليج تايمز بأن قطر وجهت رسائل إلى الأمين العام للأمم المتحدة ورئيس مجلس الأمن، تفيد بتعرض الناقلة \"الشمال\" لهجوم أثناء إبحارها في الخليج العربي يوم 22 ديسمبر. والناقلة مملوكة بشكل مشترك لشركة قطر لنقل الغاز المحدودة (ناقلات)، ولم يُكشف عن المالك أو الملاك الآخرين، كما لم تتضمن التقارير تفاصيل عن الأضرار أو حالة الطاقم.",
+      "وعلى الصعيد الدبلوماسي، قال عراقجي إن واشنطن لم تقم بأي تحركات جدية منذ الانتخابات النصفية الأمريكية، بحسب الجزيرة، فيما نقل موقع إيران إنترناشونال عن طهران قولها إنه لا توجد محادثات جدية لوقف إطلاق النار مع الولايات المتحدة. وفي تطور آخر، ذكرت خليج تايمز أن كتائب حزب الله، وهي جماعة عراقية مدعومة من إيران، أعلنت مسؤوليتها عن هجوم في الكويت دون تحديد الهدف أو حجم الأضرار. ونقلت الصحيفة عن رئيس الوزراء العراقي علي الزيدي قوله إن الحكومة \"وقّعت شهادة وفاة السلاح خارج سيطرة الدولة\"."
     ],
     "why_it_matters": [
-      "تختلف قضية «الشمال» عن قضية «أم صلال»، وهي ناقلة غاز مسال مملوكة لشركة قطر لنقل الغاز المحدودة (ناقلات). فبحسب موقعي إيران واير وParticle، تعرضت «أم صلال» لهجوم في الخليج في 7 ديسمبر دون إصابة أي من أفراد طاقمها، ما دفع قطر إلى توجيه رسائل شبه متطابقة إلى الأمم المتحدة مؤرخة في 8 ديسمبر. وأفاد موقع إيران واير بأن وكالة تسنيم الإيرانية نفت، نقلاً عن مصدر لم تسمّه، الاتهام القطري بشأن ذلك الهجوم. ومنذ ذلك الحين، أبلغت UKMTO عن إصابة ناقلات بمقذوفات على بعد نحو 96 ميلاً بحرياً شرق رأس الخفجي في السعودية في 16 ديسمبر، وقرب جازان في السعودية في 21 ديسمبر، وقد أُعلن عن ضربة جازان في 23 ديسمبر بعد تأخر بلاغ القبطان. ووفقاً للمصادر المتاحة، لم تحمّل UKMTO أي جهة مسؤولية الضربات قبالة السعودية.",
-      "وتقول قطر إن مثل هذه الهجمات تهدد الملاحة واستقرار إمدادات الطاقة العالمية، وهو مصدر قلق لدول الخليج المصدّرة وللشركات والمقيمين الذين يعتمدون على الممرات البحرية في المنطقة. وبحسب Particle، سجلت المنظمة البحرية الدولية ما لا يقل عن 150 حادثاً عدائياً في محيط مضيق هرمز منذ مارس. ولم يقدّم أي مصدر حتى الآن أرقاماً حول أي تأثير على الشحنات أو تكاليف التأمين أو أسعار الطاقة."
+      "كانت قطر تورّد قبل الحرب نحو 20 في المئة من الغاز الطبيعي المسال في العالم، يُشحن معظمه تقريباً عبر مضيق هرمز، وفقاً لإيران إنترناشونال وعرب تايمز. ونقل إيران إنترناشونال عن مسؤولين في قطر للطاقة أن الضربات الصاروخية الإيرانية على منشآت الطاقة القطرية عطّلت نحو 17 في المئة من إنتاج البلاد من الطاقة، بخسائر في الإيرادات تبلغ نحو 20 مليار دولار سنوياً. ونقل ذا كرادل عن فايننشال تايمز أن اثنين من خطوط إنتاج الغاز المسال الـ14 في رأس لفان تضررا، ما أدى إلى فقدان 12.8 مليون طن سنوياً، أي نحو 17 في المئة من الطاقة التصديرية. وتتباين المصادر بشأن توقيت الضربات، إذ يحددها إيران إنترناشونال في مارس وذا كرادل في فبراير، وكذلك بشأن مدة الإصلاح التي يقدّرها إيران إنترناشونال بما يصل إلى ثلاث سنوات، وعرب تايمز بثلاث إلى خمس سنوات.",
+      "وذكرت شركة ستيبتو في تقرير لتوقعات المخاطر أن قطر أعلنت حالة القوة القاهرة على معظم عقود التوريد طويلة الأجل، وأن عبور شحنات الغاز المسال تعافى في مرحلة ما إلى نحو 30 في المئة فقط من مستواه قبل الحرب. وأفادت رويترز في أغسطس، استناداً إلى بيانات ICIS، بأن الصادرات تراجعت 96 في المئة خلال الأشهر الستة الأولى من الحرب، بشحن 18 شحنة مقابل 509 شحنات في الفترة نفسها من العام السابق. فيما قدّرت فايننشال تايمز، بحسب ذا كرادل، التراجع بأكثر من الثلثين في نوفمبر. وتعود هذه الأرقام إلى مراحل مختلفة من الحرب، ولم يوضح أي مصدر ما إذا كان التغير يعكس تعافياً. وذكرت فايننشال تايمز أن قطر للطاقة تتجه لتصبح أكبر مشترٍ للغاز المسال الأمريكي في العالم بحلول عام 2033."
     ],
     "whats_next": [
-      "طلبت قطر تعميم رسالتيها بوصفهما وثيقتين رسميتين لمجلس الأمن، غير أن أي مصدر لم يُشر إلى عقد اجتماع للمجلس بشأن المسألة. وتتجه الأنظار إلى أي بيانات تصدر عن شركة ناقلات أو وزارة الخارجية القطرية بشأن «الشمال»، وإلى أي رد إيراني، ونتائج تحقيق UKMTO في ضربة الجبيل، فضلاً عن تأكيد ما إذا كانت الناقلة «الطرف» وطاقمها الهنود المفقودون، بحسب التقارير، مرتبطين بالحادثة ذاتها."
+      "يُترقب صدور أي تعليق من قطر للطاقة على تقرير نيويورك تايمز، وإبرام عقود توريد أمريكية جديدة تغطي الكميات الإضافية البالغة 7 إلى 10 ملايين طن التي تسعى إليها. وبشأن الناقلة \"الشمال\"، لم يُشر أي مصدر إلى اجتماع لمجلس الأمن أو رد إيراني على رسائل قطر. كما يُترقب تأكيد الكويت للهجوم الذي أعلنت كتائب حزب الله مسؤوليتها عنه، وأي رد أمريكي على تصريحات عراقجي، وأي مستجدات من هيئة عمليات التجارة البحرية البريطانية بشأن تحقيقها في إصابة الناقلة قبالة الجبيل."
     ],
-    "meta_description": "قطر تتهم إيران في الأمم المتحدة باستهداف ناقلة الغاز المسال «الشمال»، وهيئة UKMTO تعلن إصابة ناقلة بمقذوف مجهول قبالة الجبيل السعودية واندلاع حريق فيها.",
+    "meta_description": "تقارير: صادرات قطر من الغاز المسال تراجعت إلى نحو نصف مستواها قبل حرب إيران، فيما تشتري قطر للطاقة الغاز الأمريكي لإعادة بيعه، وهجوم على ناقلة الشمال.",
     "keywords": [
-      "استهداف ناقلة غاز قطرية",
-      "ناقلة الشمال قطر",
-      "قطر تتهم إيران الأمم المتحدة",
-      "ناقلة نفط الجبيل مقذوف",
-      "هجمات الناقلات في الخليج",
-      "UKMTO الخليج",
-      "ناقلة أم صلال",
-      "مضيق هرمز ناقلات"
+      "صادرات قطر من الغاز المسال",
+      "قطر للطاقة الغاز الأمريكي",
+      "ناقلة الشمال",
+      "حرب إيران قطر",
+      "مضيق هرمز الغاز",
+      "محادثات وقف إطلاق النار إيران أمريكا",
+      "رأس لفان"
     ]
   },
   "social": {
-    "x": "Qatar tells the UN that Iran's targeting of its LNG carrier Al Shamal was \"a hostile act\". Same day, UKMTO reports a tanker hit by an unknown projectile off Saudi Arabia's Al Jubail; fire out, crew safe. #Qatar #Shipping",
-    "telegram": "🚢 Qatar tells UN Iran's strike on LNG carrier Al Shamal was \"a hostile act\".\nUKMTO: tanker hit by unknown projectile 66nm northeast of Al Jubail, fire put out, crew safe.\nSecond Qatari LNG carrier targeted this month after the Umm Slal.",
-    "facebook": "Qatar has written to the UN Secretary-General and Security Council calling Iran's targeting of its LNG carrier Al Shamal a hostile act and a grave threat to shipping and energy supplies. On the same day, UK Maritime Trade Operations reported a tanker struck by an unknown projectile off Saudi Arabia's Al Jubail, causing a fire that was extinguished with all crew safe.",
-    "instagram": "Gulf shipping under pressure again.\nQatar tells the UN Iran's strike on LNG carrier Al Shamal was \"a hostile act\".\nUKMTO says a tanker was hit by a projectile off Saudi Arabia's Al Jubail.\nThe fire was put out and all crew are safe, UKMTO said.\nFull story: link in bio\n#Qatar #SaudiArabia #LNG #Shipping #GulfNews",
-    "linkedin": "Qatar has formally complained to the UN Security Council over Iran's targeting of its LNG carrier Al Shamal, calling it a threat to freedom of trade and the stability of global energy supplies. It is the second such complaint this month, after the attack on the Nakilat-owned Umm Slal on 7 December. On the same day, UKMTO reported a tanker struck by a projectile northeast of Al Jubail, the latest in a series of incidents off Saudi Arabia. Energy exporters, shippers and insurers will be watching for any Security Council action and further UKMTO findings.",
-    "whatsapp": "Qatar tells UN Iran's strike on LNG carrier Al Shamal was a hostile act; tanker also hit off Saudi Arabia's Al Jubail.\nRepeated attacks raise risks for Gulf oil, gas and trade shipping."
+    "x": "Qatar's LNG exports are about half pre-war levels, the NYT reports, as QatarEnergy buys US gas to resell. Doha says its carrier Al Shamal was attacked on 22 December. #Qatar #LNG",
+    "telegram": "⛽ Qatar's LNG exports are at about half pre-war levels, NYT reports.\nQatarEnergy is buying US gas to resell, but deliveries start only in 2030-31.\nQatar tells the UN its carrier Al Shamal was attacked on 22 December.",
+    "facebook": "Qatar is buying US liquefied natural gas to resell to its customers as the Iran war cuts its exports to about half pre-war levels, according to a New York Times report. Doha has also told the UN that its LNG carrier Al Shamal was attacked in the Gulf on 22 December, while Iran says no serious ceasefire talks with Washington are under way.",
+    "instagram": "Qatar turns to US gas as the Iran war hits its exports.\nLNG exports are at about half pre-war levels, the NYT reports.\nQatarEnergy signed deals for 7 million tons a year of US LNG.\nQatar says its carrier Al Shamal was attacked on 22 December.\nFull story: link in bio\n#Qatar #LNG #QatarEnergy #Gulf #Energy",
+    "linkedin": "Qatar, which supplied nearly 20% of global LNG before the war, is buying US gas to resell to its customers as exports run at about half pre-war levels, according to a New York Times report. QatarEnergy signed October agreements for 7 million metric tons a year, including supplies from Cheniere Energy and Woodside, and is seeking 7 to 10 million tons more. US deliveries are not expected until 2030 and 2031, so the deals offer no near-term relief. Officials estimate the strikes on Qatari facilities cost about $20 billion a year in revenue.",
+    "whatsapp": "Qatar's LNG exports halved by Iran war as Doha buys US gas, reports say. Qatar supplied nearly 20% of the world's LNG before the war."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Headline said 'Iran's strike' as established fact. Iran's responsibility is Qatar's accusation, and no details of the attack itself are known. Reworded as an attributed accusation.; Meta description had the same unattributed 'Iran's targeting' framing. Rewritten as Qatar's accusation and kept within 140 to 155 characters.; Key point 3 used US date style 'December 7'. Changed to British '7 December'.; What happened paragraph 2 had four sentences, above the two-to-three limit. The sentence on missing Al Shamal details moved to paragraph 1.; Why it matters said the sea lanes carry 'much of the region's trade'. This is not in the fact sheet. Replaced with Qatar's own attributed wording on threats to shipping and energy supplies.; Background on the Umm Slal attack and the Tasnim denial lacked clear source attribution. It is now attributed to IranWire and Particle.; Ras Al Khafji and Jazan lacked their country on mention. Added 'Saudi Arabia'.; The statement that no tanker strike had been attributed was not tied to its source. Now attributed: the fact sheet records that UKMTO blamed no one for the Saudi incidents.; Jazan strike: added that UKMTO reported it on 23 December, after a late report from the captain, so the timeline is not misread.; What's next said no Council meeting 'has been announced'. The fact sheet only says it is unknown whether one is planned. Reworded to 'no source reports'.; Caveat, not fixed in text: all facts come from search-tool snippets rather than full articles. The Al Shamal facts rest on a single source (The Peninsula). Verify against the full Peninsula article or QNA before publishing."
+    "notes": "Dek: 'its LNG carrier' overstates ownership. The fact sheet says Al Shamal is jointly owned by Nakilat with unnamed partners. Reworded.; Key point 2: 'its jointly owned' is ambiguous about who owns the carrier. Reworded to name Nakilat as a joint owner.; What's next: the date '25 December' for the tanker struck off Al Jubail is not in the fact sheet, and neither is 'Saudi Arabia's'. Removed.; Why it matters: 'Law firm Steptoe' adds a description the fact sheet does not give. Changed to 'Steptoe, in a risk outlook'.; Why it matters: 'The latest figure of about half suggests partial recovery' is the newsroom's own inference. No source says it. Replaced with a neutral note that the figures come from different points in the war.; Why it matters: the FT's November 'more than two-thirds' figure reached us only through The Cradle. Attribution now says so.; What happened paragraphs 1 and 2 closely mirrored fact-sheet wording, with long runs of identical words such as 'State-owned QatarEnergy signed agreements in October to buy 7 million metric tons of US LNG a year'. Rewritten in original sentences.; British usage: 'tons' and 'metric tons' changed to 'tonnes' throughout.; Why it matters paragraph 1 was overlong at 5 sentences. Trimmed while keeping both sourcing conflicts, timing and repair duration, with attribution.; Sourcing caveat: the Al Shamal details (Khaleej Times) and Araghchi's remarks (Al Jazeera) come from summaries, not the full articles. The Iran International, Arab Times, Cradle, Steptoe and Reuters material comes from search excerpts only. The article attributes every claim, but these should be verified against the full pages before publication if possible."
   },
-  "breaking": true,
+  "breaking": false,
   "status": "published"
 }
