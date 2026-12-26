@@ -1,5 +1,35 @@
 [
   {
+    "started_at": "2026-12-26T17:50:11.633Z",
+    "edition": "update",
+    "wire_items": 337,
+    "published": [
+      "iran-s-navy-says-third-tanker-ablaze-after-mine-strike-near-hormuz",
+      "dubai-wedding-photographers-need-dh500-permit-per-event-from-1-january",
+      "uae-weather-fair-to-partly-cloudy-sunday-as-lows-dip-to-7-c",
+      "mortgages-fund-44-1-of-dubai-ready-home-buys-a-six-year-high",
+      "dubai-broker-zitaplus-says-it-has-secured-a-uae-category-1-licence",
+      "90-emirati-grooms-marry-in-group-wedding-at-al-dhafra-fort",
+      "nitro-circus-and-majid-al-mohandis-headline-liwa-festival-s-final-week",
+      "riyadh-startup-hub-bayka-opens-accelerator-and-incubator-applications",
+      "jeddah-winter-wonderland-returns-on-king-abdulaziz-road-on-28-december"
+    ],
+    "updated": [
+      "coalition-destroys-houthi-cruise-missile-fired-towards-riyadh",
+      "kataib-hezbollah-warns-residents-near-us-embassy-in-baghdad-after-arrests",
+      "dubai-sets-three-month-minimum-eviction-notice-under-new-rental-law",
+      "russian-missiles-hit-kyiv-an-hour-after-christmas-truce-ends",
+      "boko-haram-attack-kills-56-chadian-soldiers-near-niger-border-army-says"
+    ],
+    "held": [
+      {
+        "story": "uae-ai-fraud-dh1-million-fine-jail",
+        "reason": "fact-check score 7: The core story is unverified. Voom has not read the Gulf Today article or the original official statement, and the issuing authority is unknown. The fact sheet says the source should be obtained before publication, so even the corrected version should be held until the Gulf Today text or the official post is checked.; The dek stated the 2025 Article 40 penalties as current fact without attribution. The fact sheet says it is unconfirmed whether Decree-Law 34/2021 is still in force, so the dek is now attributed to the 2025 warnings. The penalty wording is also clarified as prison and a fine, or either.; Key point 3 said Article 40 'already sets these penalties' as a present-day fact. It is now attributed to 2025 reports.; What happened, paragraph 2: 'The penalties in the headline match existing law' was unverified. Whether the law is still in force is unknown, and the headline gives no jail length. Reworded to say the penalties are consistent with those reported in 2025.; Why it matters, paragraph 2: 'the message cuts both ways' was editorialising.; Why it matters, paragraph 2: 'heavy fine' used a judging adjective.; Why it matters, paragraph 2: the claim that using AI tools specifically falls under the law was not in the background sources. Article 40 as reported covers online fraud and impersonation, not AI by name.; Why it matters, paragraph 2: 'job seekers and investors are urged to verify offers' is not in the fact sheet. Only the Public Prosecution's advice to check licensing for financial activities is sourced, so this is now attributed correctly.; 'told The National' implied a direct interview not stated in the fact sheet. Changed to 'said, according to The National'.; The meta description stated as fact that the cybercrime law covers AI tools. It is rewritten to attribute the claim to the Gulf Today report (147 characters)."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-26T13:43:33.855Z",
     "edition": "update",
     "wire_items": 357,

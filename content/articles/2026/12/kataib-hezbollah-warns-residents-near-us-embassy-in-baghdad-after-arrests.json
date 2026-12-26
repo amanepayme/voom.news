@@ -16,85 +16,114 @@
     "KW"
   ],
   "published_at": "2026-12-26T13:47:41.674Z",
-  "updated_at": "2026-12-26T13:47:41.674Z",
-  "updates": [],
-  "sources": [],
+  "updated_at": "2026-12-26T17:54:41.126Z",
+  "updates": [
+    {
+      "at": "2026-12-26T17:54:41.126Z",
+      "note": "Iraq has put its security forces on highest alert, Iran's foreign minister has called for restraint, and new details have emerged on the Iraqi delegation's talks in Tehran."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Arab News (Reuters)",
+      "url": "https://www.arabnews.com/middle-east/iraq-puts-security-forces-on-highest-alert-after-kataib-hezbollah-threat-3017846"
+    },
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/iraq-confront-threats-kataib-hezbollah-warn-people-us-embassy"
+    },
+    {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/iran-araghchi-calls-for-calm-iraq-kataib-hezbollah-threats"
+    },
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3017835"
+    },
+    {
+      "name": "Al-Monitor (Reuters)",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat"
+    },
+    {
+      "name": "The New Arab",
+      "url": "https://www.newarab.com/news/iraq-security-forces-highest-alert-after-militia-threat"
+    }
+  ],
   "en": {
-    "headline": "Kataib Hezbollah warns residents near US embassy in Baghdad after arrests",
-    "dek": "The Iran-backed group also targeted a bank and companies it links to Prime Minister Ali Al Zaidi, as Iraq deployed security forces across Baghdad.",
+    "headline": "Iraq orders highest security alert after Kataib Hezbollah threats",
+    "dek": "Iran's foreign minister urged Iraqi parties to show restraint in a call with his Iraqi counterpart, while a high-level Iraqi delegation was in Tehran for talks.",
     "key_points": [
-      "Kataib Hezbollah told residents near the US embassy in Baghdad to move at least 250 metres away from 6pm local time on Saturday.",
-      "The warning followed what the group said was the arrest of several of its members, which a security official confirmed.",
-      "Iraq's interior minister ordered all ministry security units to deploy across Baghdad, and security agencies pledged to confront any violence."
+      "Iraq put its security and military forces on the highest alert on Saturday after Kataib Hezbollah threats, and the Counter-Terrorism Service vowed an \"iron fist\".",
+      "Iranian Foreign Minister Abbas Araghchi called his Iraqi counterpart, urging calm and restraint and saying Iran was ready to help if asked.",
+      "An Iraqi delegation is in Tehran to discuss attacks on oil tankers and bringing pro-Iran factions' weapons under state control, a source told AFP."
     ],
     "what_happened": [
-      "Iraq's Iran-backed Kataib Hezbollah issued a series of warnings on Saturday, 26 December, after saying the government had arrested several of its members, according to The National and Reuters. A security official confirmed the arrests to The National and said the operation was continuing. Media linked to the group said commanders and fighters were detained in Baghdad overnight, but no names or numbers have been published.",
-      "In a statement, the group's security official, Abu Mujahid Al Assaf, told residents near the US embassy to move at least 250 metres away from 6pm Baghdad time (7pm GST). The National described this as a threat to attack the embassy, while Reuters reported it as a warning to residents to move away.",
-      "Al Assaf also told customers of Al Janoob Islamic Bank to withdraw their deposits within three days, according to Reuters and Roya News, and told staff at companies linked to Prime Minister Ali Al Zaidi to quit within three days. The National said the bank belongs to Al Zaidi, while Reuters and Roya reported that the group alleged it was his. Iraqi News reported that the warnings also named the UAE, but no source reviewed by Voom has published the wording or nature of any threat to the UAE.",
-      "The defence and interior ministries and the Counter-Terrorism Service issued co-ordinated statements pledging to confront any violence, The National reported. Interior Minister Yasser Al Maliki ordered all ministry security units to deploy across Baghdad, and the Counter-Terrorism Service said it would \"strike with an iron fist anyone who threatens Iraq's security\"."
+      "Iraq placed its security and military forces on the highest alert on Saturday, 26 December, after Kataib Hezbollah warned residents near the US embassy in Baghdad and threatened business partners of Prime Minister Ali Al Zaidi, Reuters reported. Reuters described the alert as nationwide, while the deployment order issued by Interior Minister Yasser Al Maliki specifically covers Baghdad. The Counter-Terrorism Service said it would \"strike with an iron fist\" against anyone endangering national stability, adding: \"No party will be above the law, regardless of its status or designation.\"",
+      "The interior ministry said it \"will not tolerate\" any attempt to undermine security, stability, state authority or the rule of law. According to the state news agency, the defence ministry said it was co-ordinating with security agencies to protect vital facilities and would firmly confront threats to the country's security. The group's warning was signed by Abu Mujahid Al Assaf, described as its security official, and told residents near the embassy to move at least 250 metres away from 6pm Baghdad time. Reuters' most recent update, at 8.19pm Baghdad time, did not report any incident or change to the warning.",
+      "Also on Saturday, Iranian Foreign Minister Abbas Araghchi phoned Iraqi Foreign Minister Fuad Hussein and called for calm, stability and national cohesion in Iraq, urging Iraqi parties to show restraint, Iranian state media said. Iraq's foreign ministry quoted him as saying Iran was \"ready to provide assistance whenever requested\" and wanted to avoid escalation, while Hussein said the government was committed to avoiding escalation and bloodshed. On X, Araghchi said internal Iraqi differences \"must be resolved through peaceful dialogue\".",
+      "Meanwhile, a high-level Iraqi delegation is in Tehran to discuss attacks on oil tankers and Baghdad's push to bring pro-Iran armed groups under state control, an Iraqi security source told AFP. It is led by Hadi Al Amiri, whom AFP describes as head of an armed group within the Popular Mobilisation Forces (Hashed Al Shaabi), and includes the Hashed's head, the deputy prime minister for energy affairs, the national security adviser and the director of the prime minister's military office. The source said the aim was \"to establish an understanding and a strategic decision\" between the two countries on both issues."
     ],
     "why_it_matters": [
-      "The stand-off follows moves by Al Zaidi against the group this month. He ordered the dissolution of its three brigades within the Popular Mobilisation Forces and told it to leave its stronghold at Jurf Al Sakhar, hand over its weapons and disband. Official media later said government troops had taken the area peacefully, according to The National, which reported that Al Zaidi, who took office in May, faces growing US pressure to disarm Iran-backed factions.",
-      "The dispute also reaches the Gulf. On Friday the group said it carried out Thursday's attack on a US base in Kuwait, and Kuwait asked Baghdad to stop such attacks and ensure Iraqi territory is not used for hostile acts, The National reported. Reuters said Gulf states have made similar requests since the US and Israel began a war with Iran in late February. Separately, an Iraqi government spokesman said on Thursday that recent tanker attacks had caused more than $700 million in damage, and The National noted they could deter tankers from Basra and raise insurance costs for a country that relies on oil exports for most of its revenue; no source has said who carried out those attacks or linked them to the arrests."
+      "Reuters describes Kataib Hezbollah as \"Iran's most powerful militia partner in Iraq\" and says it reports directly to Iran's Revolutionary Guards. US President Donald Trump has backed Al Zaidi's drive for greater state control, and Reuters reported that his government accuses the group of using Jurf Al Sakhar to hide a large oil-smuggling operation tapping crude from a state pipeline, which the group denies. Accounts of Jurf Al Sakhar differ: The National reported that official media said government troops took the area peacefully, while Reuters said the group was defiant after a deadline passed and that it was unclear whether it had withdrawn.",
+      "The tensions also touch Gulf shipping and security. Baghdad has announced attacks on more than 10 oil tankers off its southern coast in recent days, and Al Zaidi ordered a committee this week to visit Iran to find out the \"motivations\" behind them. AFP said Tehran has not claimed responsibility, though it has hit many vessels in and around the Strait of Hormuz since the war began in February. Kataib Hezbollah has described a drone attack on Kuwait as a response to \"recent American aggression against Iraq\", according to Reuters, while AFP said the group called it retaliation for a strike that killed one of its commanders and three Iranians. Iraqi political sources told AFP that Al Zaidi's relationship with Tehran has become tense and that Iran will not accept its allied factions being disarmed while the war continues."
     ],
     "whats_next": [
-      "An Iraqi security delegation led by Hadi Al Amiri, head of the Badr Organisation, arrived in Tehran on Saturday on Al Zaidi's direct instructions to discuss political and security issues, according to Iraq's ambassador to Iran, Yasir Abdul Zahra Al Hajjaj. No outcome or Iranian statement has been reported. Readers should watch for any developments after the 6pm Baghdad deadline, whether the arrest operation has ended and what charges detainees face, and any response from the UAE, the US State Department or the US embassy."
+      "No outcome of the Tehran talks or statement from Iranian officials who met the delegation has been reported, and it is not known what happened after the 6pm deadline or how long the alert will last. Readers should watch for the results of the delegation's visit, any incident near the US embassy in Baghdad, and any response from the US, Kuwait or the UAE."
     ],
-    "meta_description": "Iraq's Kataib Hezbollah tells residents near the US embassy in Baghdad to move away after its members are arrested, as Iraq deploys security forces.",
+    "meta_description": "Iraq raises its security forces to the highest alert after Kataib Hezbollah warns residents near the US embassy in Baghdad, as Iran urges restraint.",
     "keywords": [
+      "Iraq highest alert",
       "Kataib Hezbollah",
       "US embassy Baghdad",
-      "Kataib Hezbollah arrests",
       "Ali Al Zaidi",
-      "Baghdad security",
-      "Iraq militia news",
-      "Hadi Al Amiri Tehran"
+      "Araghchi Iraq",
+      "Iraq delegation Tehran",
+      "Iraq oil tanker attacks"
     ]
   },
   "ar": {
-    "headline": "كتائب حزب الله تحذّر سكان محيط السفارة الأمريكية في بغداد بعد اعتقالات",
-    "dek": "استهدفت الجماعة المدعومة من إيران أيضاً مصرفاً وشركات تربطها برئيس الوزراء علي الزيدي، فيما نشر العراق قوات أمنية في أنحاء بغداد.",
+    "headline": "العراق يعلن أقصى درجات التأهب الأمني إثر تهديدات كتائب حزب الله",
+    "dek": "دعا وزير الخارجية الإيراني الأطراف العراقية إلى ضبط النفس خلال اتصال مع نظيره العراقي، فيما كان وفد عراقي رفيع المستوى في طهران لإجراء محادثات.",
     "key_points": [
-      "دعت كتائب حزب الله سكان محيط السفارة الأمريكية في بغداد إلى الابتعاد 250 متراً على الأقل اعتباراً من السادسة مساء السبت بالتوقيت المحلي.",
-      "جاء التحذير بعد ما قالت الجماعة إنه اعتقال عدد من عناصرها، وهو ما أكده مسؤول أمني.",
-      "أمر وزير الداخلية العراقي جميع وحدات الوزارة الأمنية بالانتشار في بغداد، وتعهدت الأجهزة الأمنية بالتصدي لأي أعمال عنف."
+      "رفع العراق جاهزية قواته الأمنية والعسكرية إلى أقصى درجة يوم السبت بعد تهديدات كتائب حزب الله، وتوعّد جهاز مكافحة الإرهاب بـ\"قبضة من حديد\".",
+      "اتصل وزير الخارجية الإيراني عباس عراقجي بنظيره العراقي داعياً إلى التهدئة وضبط النفس، ومؤكداً استعداد إيران للمساعدة إذا طُلب منها ذلك.",
+      "يوجد وفد عراقي في طهران لبحث الهجمات على ناقلات النفط وحصر سلاح الفصائل الموالية لإيران بيد الدولة، وفق مصدر تحدث لوكالة فرانس برس."
     ],
     "what_happened": [
-      "أصدرت كتائب حزب الله العراقية المدعومة من إيران سلسلة تحذيرات يوم السبت 26 ديسمبر، بعدما قالت إن الحكومة اعتقلت عدداً من عناصرها، وفقاً لصحيفة ذا ناشونال ووكالة رويترز. وأكد مسؤول أمني الاعتقالات لذا ناشونال، مشيراً إلى أن العملية لا تزال مستمرة. وذكرت وسائل إعلام مرتبطة بالجماعة أن قادة ومقاتلين احتُجزوا في بغداد خلال الليل، من دون نشر أي أسماء أو أعداد.",
-      "وفي بيان، دعا المسؤول الأمني للجماعة أبو مجاهد العساف سكان محيط السفارة الأمريكية إلى الابتعاد مسافة 250 متراً على الأقل اعتباراً من السادسة مساءً بتوقيت بغداد (السابعة مساءً بتوقيت الإمارات). ووصفت ذا ناشونال ذلك بأنه تهديد بمهاجمة السفارة، في حين أوردته رويترز على أنه تحذير للسكان بالابتعاد.",
-      "كما دعا العساف عملاء مصرف الجنوب الإسلامي إلى سحب ودائعهم خلال ثلاثة أيام، وفقاً لرويترز وقناة رؤيا، وطالب موظفي شركات مرتبطة برئيس الوزراء علي الزيدي بترك عملهم خلال المهلة ذاتها. وقالت ذا ناشونال إن المصرف مملوك للزيدي، بينما أفادت رويترز ورؤيا بأن الجماعة هي من زعمت ذلك. وذكر موقع إيراكي نيوز أن التحذيرات شملت الإمارات أيضاً، غير أن أياً من المصادر التي راجعتها ڤووم لم ينشر نص أي تهديد للإمارات أو طبيعته.",
-      "وأصدرت وزارتا الدفاع والداخلية وجهاز مكافحة الإرهاب بيانات منسقة تتعهد بالتصدي لأي عنف، بحسب ذا ناشونال. وأمر وزير الداخلية ياسر المالكي جميع الوحدات الأمنية التابعة للوزارة بالانتشار في أنحاء بغداد، فيما قال جهاز مكافحة الإرهاب إنه سيضرب \"بيد من حديد كل من يهدد أمن العراق\"."
+      "وضع العراق قواته الأمنية والعسكرية في حالة التأهب القصوى يوم السبت 26 ديسمبر، بعدما وجّهت كتائب حزب الله تحذيراً إلى السكان القريبين من السفارة الأمريكية في بغداد، وهددت شركاء رئيس الوزراء علي الزيدي في الأعمال، بحسب وكالة رويترز. ووصفت رويترز حالة التأهب بأنها تشمل البلاد كلها، في حين يقتصر أمر الانتشار الصادر عن وزير الداخلية ياسر المالكي على بغداد تحديداً. وقال جهاز مكافحة الإرهاب إنه \"سيضرب بيد من حديد\" كل من يعرّض استقرار البلاد للخطر، مضيفاً: \"لن تكون أي جهة فوق القانون، مهما كانت صفتها أو مسماها\".",
+      "وأكدت وزارة الداخلية أنها \"لن تتهاون\" مع أي محاولة للمساس بالأمن والاستقرار وسلطة الدولة وسيادة القانون. ونقلت وكالة الأنباء الرسمية عن وزارة الدفاع قولها إنها تنسق مع الأجهزة الأمنية لحماية المنشآت الحيوية، وإنها ستتصدى بحزم لأي تهديد لأمن البلاد. وحمل تحذير الكتائب توقيع أبو مجاهد العساف، الذي وُصف بأنه مسؤولها الأمني، وطالب سكان محيط السفارة بالابتعاد مسافة 250 متراً على الأقل اعتباراً من الساعة 6 مساءً بتوقيت بغداد. ولم يتضمن آخر تحديث لرويترز، عند الساعة 8:19 مساءً بتوقيت بغداد، أي إشارة إلى وقوع حادث أو تعديل على التحذير.",
+      "وفي اليوم نفسه، أجرى وزير الخارجية الإيراني عباس عراقجي اتصالاً هاتفياً بوزير الخارجية العراقي فؤاد حسين، دعا فيه إلى التهدئة والاستقرار والتماسك الوطني في العراق، وحثّ الأطراف العراقية على ضبط النفس، بحسب وسائل الإعلام الرسمية الإيرانية. ونقلت وزارة الخارجية العراقية عنه قوله إن إيران \"مستعدة لتقديم المساعدة متى طُلب منها ذلك\" وإنها تسعى إلى تجنب التصعيد، فيما أكد حسين التزام الحكومة بتفادي التصعيد وإراقة الدماء. وكتب عراقجي على منصة إكس أن الخلافات الداخلية العراقية \"يجب أن تُحل عبر الحوار السلمي\".",
+      "في غضون ذلك، أفاد مصدر أمني عراقي لوكالة فرانس برس بأن وفداً عراقياً رفيع المستوى موجود في طهران لبحث الهجمات على ناقلات النفط ومساعي بغداد لإخضاع الجماعات المسلحة الموالية لإيران لسلطة الدولة. ويترأس الوفد هادي العامري، الذي تصفه الوكالة بأنه رئيس فصيل مسلح ضمن هيئة الحشد الشعبي، ويضم رئيس الهيئة، ونائب رئيس الوزراء لشؤون الطاقة، ومستشار الأمن الوطني، ومدير المكتب العسكري لرئيس الوزراء. وقال المصدر إن الهدف هو \"التوصل إلى تفاهم وقرار استراتيجي\" بين البلدين بشأن الملفين."
     ],
     "why_it_matters": [
-      "تأتي هذه المواجهة في أعقاب خطوات اتخذها الزيدي ضد الجماعة خلال الشهر الجاري، إذ أمر بحل ألويتها الثلاثة ضمن قوات الحشد الشعبي، وطالبها بمغادرة معقلها في جرف الصخر وتسليم أسلحتها وحل نفسها. وأفادت وسائل الإعلام الرسمية لاحقاً بأن القوات الحكومية سيطرت على المنطقة سلمياً، وفقاً لذا ناشونال، التي أشارت إلى أن الزيدي، الذي تولى منصبه في مايو، يواجه ضغوطاً أمريكية متزايدة لنزع سلاح الفصائل المدعومة من إيران.",
-      "ويمتد النزاع كذلك إلى منطقة الخليج؛ ففي يوم الجمعة أعلنت الجماعة مسؤوليتها عن هجوم يوم الخميس على قاعدة أمريكية في الكويت، وطالبت الكويت بغداد بوقف هذه الهجمات وضمان عدم استخدام الأراضي العراقية في أعمال عدائية، بحسب ذا ناشونال. وذكرت رويترز أن دول الخليج قدمت طلبات مماثلة منذ أن بدأت الولايات المتحدة وإسرائيل حرباً على إيران أواخر فبراير. وفي سياق منفصل، قال متحدث باسم الحكومة العراقية يوم الخميس إن الهجمات الأخيرة على ناقلات النفط تسببت بأضرار تتجاوز 700 مليون دولار، ولفتت ذا ناشونال إلى أنها قد تُبعد الناقلات عن البصرة وترفع تكاليف التأمين على بلد يعتمد على صادرات النفط في معظم إيراداته، ولم يحدد أي مصدر الجهة المنفذة لتلك الهجمات أو يربطها بالاعتقالات."
+      "تصف رويترز كتائب حزب الله بأنها \"أقوى شريك ميليشياوي لإيران في العراق\"، وتقول إنها ترتبط مباشرة بالحرس الثوري الإيراني. وقد أيّد الرئيس الأمريكي دونالد ترامب مساعي الزيدي لتعزيز سلطة الدولة، وذكرت رويترز أن حكومته تتهم الكتائب باستخدام جرف الصخر لإخفاء عملية واسعة لتهريب النفط عبر سحب الخام من خط أنابيب حكومي، وهو ما تنفيه الكتائب. وتتباين الروايات بشأن جرف الصخر؛ إذ نقلت صحيفة ذا ناشونال عن وسائل الإعلام الرسمية أن القوات الحكومية دخلت المنطقة سلمياً، بينما قالت رويترز إن الكتائب أبدت تحدياً بعد انقضاء مهلة محددة، وإن من غير الواضح ما إذا كانت قد انسحبت.",
+      "وتمتد هذه التوترات إلى أمن الملاحة والأمن في الخليج. فقد أعلنت بغداد تعرّض أكثر من 10 ناقلات نفط لهجمات قبالة سواحلها الجنوبية خلال الأيام الأخيرة، وأمر الزيدي هذا الأسبوع لجنة بزيارة إيران للوقوف على \"دوافع\" هذه الهجمات. وقالت فرانس برس إن طهران لم تتبنَّ المسؤولية، رغم أنها استهدفت سفناً عديدة في مضيق هرمز ومحيطه منذ اندلاع الحرب في فبراير. ووصفت كتائب حزب الله هجوماً بطائرة مسيّرة على الكويت بأنه رد على \"العدوان الأمريكي الأخير على العراق\"، بحسب رويترز، في حين ذكرت فرانس برس أن الكتائب قدّمته انتقاماً لضربة أودت بحياة أحد قادتها وثلاثة إيرانيين. وأفادت مصادر سياسية عراقية لفرانس برس بأن العلاقة بين الزيدي وطهران باتت متوترة، وأن إيران لن تقبل نزع سلاح الفصائل الحليفة لها ما دامت الحرب مستمرة."
     ],
     "whats_next": [
-      "وصل وفد أمني عراقي برئاسة هادي العامري، رئيس منظمة بدر، إلى طهران يوم السبت بتوجيه مباشر من الزيدي لبحث قضايا سياسية وأمنية، وفقاً لسفير العراق لدى إيران ياسر عبد الزهرة الحجاج، ولم تُعلن أي نتائج أو تصريحات إيرانية حتى الآن. وتبقى الأنظار متجهة إلى التطورات بعد انقضاء مهلة السادسة مساءً بتوقيت بغداد، وما إذا كانت عملية الاعتقال قد انتهت والتهم الموجهة إلى المحتجزين، وأي رد من الإمارات أو وزارة الخارجية الأمريكية أو السفارة الأمريكية."
+      "لم تُعلن بعد أي نتائج لمحادثات طهران أو أي تصريح من المسؤولين الإيرانيين الذين التقوا الوفد، كما لا يُعرف ما جرى بعد انقضاء مهلة الساعة 6 مساءً أو المدة التي ستستمر فيها حالة التأهب. ويُنتظر متابعة نتائج زيارة الوفد، وأي حادث قرب السفارة الأمريكية في بغداد، وأي رد فعل من الولايات المتحدة أو الكويت أو الإمارات."
     ],
-    "meta_description": "كتائب حزب الله تحذّر سكان محيط السفارة الأمريكية في بغداد بالابتعاد بعد اعتقال عناصر منها، والعراق ينشر قوات الأمن في العاصمة ويتوعد بالتصدي لأي عنف.",
+    "meta_description": "العراق يرفع جاهزية قواته إلى أقصى درجات التأهب بعد تحذير كتائب حزب الله لسكان محيط السفارة الأمريكية في بغداد، وإيران تدعو الأطراف العراقية إلى ضبط النفس.",
     "keywords": [
+      "العراق التأهب القصوى",
       "كتائب حزب الله",
       "السفارة الأمريكية في بغداد",
-      "اعتقالات كتائب حزب الله",
       "علي الزيدي",
-      "أمن بغداد",
-      "أخبار العراق اليوم",
-      "هادي العامري طهران",
-      "مصرف الجنوب الإسلامي"
+      "عراقجي العراق",
+      "وفد عراقي في طهران",
+      "الهجمات على ناقلات النفط العراق"
     ]
   },
   "social": {
-    "x": "",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "linkedin": "",
-    "whatsapp": ""
+    "x": "Iraq puts its security forces on highest alert after Kataib Hezbollah threats near the US embassy in Baghdad. Iran's foreign minister urges restraint as an Iraqi delegation holds talks in Tehran. #Iraq #Baghdad",
+    "telegram": "🚨 Iraq puts security forces on highest alert after Kataib Hezbollah threats.\nIran's Araghchi urges calm and restraint in call with Iraq's foreign minister.\nIraqi delegation in Tehran to discuss tanker attacks and militia weapons.",
+    "facebook": "Iraq has put its security and military forces on the highest alert after Kataib Hezbollah warned residents near the US embassy in Baghdad, and its Counter-Terrorism Service vowed an \"iron fist\" response. Iran's foreign minister urged Iraqi parties to show restraint, while a high-level Iraqi delegation is in Tehran for talks on tanker attacks and armed factions.",
+    "instagram": "Iraq on highest alert after militia threat.\nSecurity forces deployed across Baghdad as the Counter-Terrorism Service vows an \"iron fist\".\nIran's foreign minister urges calm and restraint.\nIraqi delegation in Tehran to discuss tanker attacks and militia weapons.\nFull story: link in bio\n#Iraq #Baghdad #Iran #MiddleEast #VoomNews",
+    "linkedin": "Iraq has placed its security forces on the highest alert after threats from Kataib Hezbollah, as Prime Minister Ali Al Zaidi pushes to bring armed factions and alleged oil smuggling under state control. A high-level Iraqi delegation, including the deputy prime minister for energy affairs, is in Tehran to discuss attacks on more than 10 oil tankers off Iraq's southern coast and militia weapons, according to AFP. Iran's foreign minister has urged restraint. The outcome matters for regional energy shipping and for Baghdad's balancing act between Washington and Tehran.",
+    "whatsapp": "Iraq puts security forces on highest alert after Kataib Hezbollah threats near the US embassy in Baghdad. Why it matters: it tests Baghdad's push to control Iran-backed militias amid tanker attacks in the Gulf."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Meta description was empty; it must be 140 to 155 characters and include the main keyword.; Keywords list was empty; it needs 5 to 8 search terms.; What happened paragraph 2 had five sentences, above the 2 to 3 sentence limit. It has been split, and the Tehran delegation material has been moved to What's next to keep the section at four paragraphs.; The three-day withdrawal deadline for bank customers comes only from Reuters and Roya News, not The National. It is now attributed.; Key point 3 ('as Iraq counts more than $700 million in tanker attack damage') placed the Tehran trip next to the tanker damage, implying a link no source makes. It was also secondary to the main story. It has been replaced with the government's security response.; Why it matters said Al Zaidi's push 'has grown under US pressure since he took office in May'. The fact sheet only says he took office in May and Iraq faces growing US pressure. This is now rephrased.; 'Direct test' framing in Why it matters was editorial analysis not found in the sources and has been removed.; 'Since the war with Iran began' has been made precise in line with Reuters: 'since the US and Israel began a war with Iran in late February'.; The UAE reference rests only on a short Iraqi News search excerpt and on headlines. It is kept only with clear attribution and a caveat, and stays out of the headline, dek and key points. The desk should check Rudaw, The New Region and the original statement before giving it more weight.; 7pm GST is the researcher's own time conversion, not a sourced fact. It is correct (Baghdad is UTC+3, UAE is UTC+4), so it is retained.; The Kuwait request has been brought in line with the fact sheet: stop such attacks and ensure Iraqi territory is not used for hostile acts."
+    "notes": "Headline copied the Arab News/Reuters headline word for word (11 consecutive words), breaking the 8-word copying limit. Rewritten.; Meta description opened with the same copied headline wording. Rewritten at 148 characters, keeping the main keyword.; Dek said the delegation 'held talks'. The fact sheet only says it is in Tehran to discuss the issues, and no outcome or meeting is reported. Changed to 'was in Tehran for talks'.; Key point 1 was missing 'the' before 'highest alert'. Fixed.; Abu Mujahid Al Assaf was presented flatly as the group's security official. The source only says he was 'described as' such. Attribution added.; The article said Reuters 'reported no incident'. The fact sheet only shows that Reuters' 20:19 Baghdad update reports no incident or change. Reworded to 'did not report any incident or change', so it does not suggest a confirmed all-clear.; Why it matters called the stand-off 'a test of Al Zaidi's drive'. That is editorial analysis not in any source. Removed.; 'Jurf Al Sakhar stronghold': 'stronghold' does not appear in the fact sheet. Removed.; The smuggling accusation needed explicit Reuters attribution alongside the group's denial. Added.; 'After its deadline passed' implied the deadline was Kataib Hezbollah's. The fact sheet does not say whose deadline it was. Changed to 'a deadline'.; Reuters' description 'Iran's most powerful militia partner in Iraq' was used without quotation marks. Now quoted.; The Kuwait drone attack was phrased as 'claimed'. Reworded to match the sources: the group 'described' the attack.; What's next mentioned arrests of 'Kataib Hezbollah members'. The article never introduces arrests, and the fact sheet does not say who was arrested. Removed.; What's next referred to 'other Gulf states'. The fact sheet lists Kuwait and the UAE. Aligned to the source."
   },
   "breaking": true,
   "status": "published",
