@@ -13,9 +13,30 @@
     "AE"
   ],
   "published_at": "2026-12-25T23:15:45.720Z",
-  "updated_at": "2026-12-25T23:15:45.720Z",
-  "updates": [],
+  "updated_at": "2026-12-26T13:50:19.537Z",
+  "updates": [
+    {
+      "at": "2026-12-26T13:50:19.537Z",
+      "note": "The article now leads with the 26 December reports on free, immediate attestation, adds the Zero Government Bureaucracy link, the six conditions and the dispute over whether longer leave is also free, and flags that MoHAP's own page still cites a one-working-day decision time."
+    }
+  ],
   "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-sick-leave-certificates-of-up-to-five-days-to-be-attested-immediately-for-free/"
+    },
+    {
+      "name": "Emirates 24|7",
+      "url": "https://www.emirates247.com/uae/uae-sick-leave-attestation-mohap-says-leave-of-up-to-five-days-is-certified-immediately-and-free-of-charge/9257"
+    },
+    {
+      "name": "MoHAP service page: Attestation of Medical Leaves and Reports",
+      "url": "https://mohap.gov.ae/en/w/attestation-of-medical-leaves-and-reports"
+    },
+    {
+      "name": "MoHAP news release: Streamlined Attestation of Sick Leave and Medical Reports",
+      "url": "https://mohap.gov.ae/en/w/streamlined-attestation-of-sick-leave-and-medical-reports-supports-zero-government-bureaucracy-programme"
+    },
     {
       "name": "Emarat Al Youm",
       "url": "https://www.emaratalyoum.com/local-section/health/HMRZVH6SQ5PRXOKKJQUM47ZSHQ/"
@@ -30,80 +51,82 @@
     }
   ],
   "en": {
-    "headline": "UAE sick leave: licensed facilities now file attestation requests",
-    "dek": "Sick leave of five days or less is still attested instantly and free, while longer leave takes up to five working days, the health ministry said.",
+    "headline": "UAE sick leave of up to five days attested instantly and free, MoHAP says",
+    "dek": "Longer certificates need a diagnosis report and take five working days, reports say, while licensed healthcare centres, not patients, now file every request.",
     "key_points": [
-      "Licensed health facilities, not patients, now submit sick and companion leave attestation requests under a recently upgraded MoHAP service.",
-      "Sick leave of five days or less is attested instantly and free, while longer leave takes up to five working days, the ministry said.",
-      "Companion leave is limited to the patient's parents, spouse, children, and brothers and sisters, according to the ministry."
+      "MoHAP attests sick leave certificates of up to five days immediately and free of charge, according to reports published on 26 December.",
+      "Leave over five days needs a diagnosis report; reports say it takes five working days, but MoHAP's service page says one.",
+      "Only licensed healthcare centres can apply for patients and companions, under changes linked to Zero Government Bureaucracy, The National reported."
     ],
     "what_happened": [
-      "The Ministry of Health and Prevention (MoHAP) attests sick leave certificates of five days or less instantly and free of charge, according to Emarat Al Youm and Al Bayan. Leave longer than five days, or any case requiring medical committee approval, is attested within five working days, the ministry said. A May 2026 Emarat Al Youm report had said decisions on longer leave would come within one working day, and the current reports do not explain the difference.",
-      "The ministry gave the details while explaining a service it recently developed. Under the service, health facilities submit attestation requests on behalf of patients and their companions, Emarat Al Youm reported. Arabian Business reported that MoHAP announced the upgrade on 4 November, linking the attestation and approval stages electronically for eligible cases. MoHAP told Al Bayan that instant attestation for leave of up to five days existed before the upgrade and has continued, and that the linked system removes the need for a separate approval request.",
-      "Only health facilities holding a valid MoHAP licence can file requests, and the treating doctor must hold a valid professional licence from the ministry, the ministry said. According to Emarat Al Youm, facilities log in to the MoHAP website or app using UAE PASS, select the facility account and document type, and complete the request. The attested document can be downloaded once the request is done, or after medical committee approval where required.",
-      "One request is allowed per patient, the ministry said, though more than one companion can be added for hospitalised patients, with each companion's leave matching the patient's sick leave. Leave over five days requires a medical report clearly describing the diagnosis. Visitors who are not UAE residents must provide a passport copy."
+      "The Ministry of Health and Prevention (MoHAP) attests sick leave certificates covering up to five days immediately and at no cost, according to The National and Emirates 24|7. Both outlets reported on the service on 26 December 2026. Certificates covering more than five days, or those that need Medical Committee approval, are processed within five working days, both outlets said. Emirates 24|7 said the ministry set out the details on its digital platforms and described the service as free with no fees, while The National tied the free, immediate attestation specifically to certificates of up to five days.",
+      "The details follow an overhaul under which licensed healthcare centres apply on behalf of patients and their companions, so individuals no longer apply themselves, The National reported. The newspaper said it had earlier reported, in a story dated 4 November 2026, that the change came under the UAE's Zero Government Bureaucracy initiative, which aims to simplify public services, reduce paperwork and speed up processing. Neither report mentions a new decision or decree behind the latest coverage.",
+      "The ministry set out six conditions for using the service and five categories of relatives eligible for companion leave: parents, spouses, children, brothers and sisters, according to The National. Gulf News also referred to six conditions in its headline, but the reports reviewed by Voom do not list conditions under that label. Only one application is allowed per patient, though a request for a hospitalised patient can include more than one companion, each with leave matching the length of the patient's sick leave, The National said.",
+      "The applying centre must hold a valid MoHAP licence, and the treating doctor must hold a professional licence issued by the ministry, The National reported. Centres apply through the ministry's website or UAE Pass, and attested documents can be downloaded once the application is complete or after committee approval. According to the newspaper, leave of more than five days needs a medical report that clearly describes the diagnosis, and patients and companions who are not UAE residents must provide a passport copy."
     ],
     "why_it_matters": [
-      "For patients treated at MoHAP-licensed facilities, the clinic or hospital now files the attestation request rather than the patient. In June 2026, Al Khaleej described employees applying themselves through the ministry's website and app, but the current reports say individuals can no longer apply directly. MoHAP asked patients and companions to give the facility their ID or passport details, employer information and correct contact details so attested documents reach them electronically, and the facility is responsible for checking that all data and documents are accurate and complete.",
-      "The ministry also said that sick leave, companion leave or medical reports already attested by the Department of Health Abu Dhabi, Dubai Health Authority, Dubai Health, Sharjah Health Authority or Emirates Health Services do not need to be attested again. The reports do not say whether employers are required to accept MoHAP-attested leave, or how the rules apply to private-sector and government staff."
+      "For patients and their families, the clinic or hospital now handles the paperwork. According to The National, patients and companions should give the centre their Emirates ID or passport details, employer information and correct contact details so attested documents reach them online, and centres are responsible for making sure all information and documents are accurate and complete. The newspaper said sick leave, companion leave or medical reports already approved by the Department of Health Abu Dhabi, Dubai Health Authority, Dubai Health, Sharjah Health Authority or Emirates Health Services do not need to be attested again.",
+      "Some points remain unclear. MoHAP's own service page, as shown in search results, and a ministry release from around mid-September 2026 both said the committee decides on longer leave within one working day, compared with the five working days now reported, and the sources do not explain the difference. The same service page said leave from facilities in Sharjah and the northern emirates is attested at the treating facility, while the 26 December reports describe a single process through the ministry's website or UAE Pass. The reports also do not say whether longer leave carries a fee or whether employers must accept MoHAP-attested certificates."
     ],
     "whats_next": [
-      "For leave of more than five days, facilities must complete any changes or additional information requested by the medical committee within 30 days, or the request expires, according to Emarat Al Youm. Residents should watch for further MoHAP guidance on three points: whether individual applications are still accepted during any transition, when the five-working-day timeline applies from, and which documents prove a companion's relationship under the new system."
+      "For leave of more than five days, any changes or extra information requested by the committee must be submitted within 30 days or the application expires, The National and Emirates 24|7 reported. Residents should watch for MoHAP to clarify several points: what the six conditions are, which processing time now applies to longer leave, and whether earlier rules such as the one-month deadline to apply after leave is issued still stand. Another open question is how leave issued abroad fits into the facility-led system; the ministry's earlier release said such leave must first be attested by the Ministry of Foreign Affairs."
     ],
-    "meta_description": "UAE sick leave attestation: licensed health facilities now file MoHAP requests for patients; leave of up to five days is attested instantly and free.",
+    "meta_description": "UAE sick leave attestation: certificates of up to five days are attested instantly and free; longer leave needs a diagnosis report and committee review.",
     "keywords": [
       "UAE sick leave attestation",
       "MoHAP sick leave",
       "sick leave certificate UAE",
+      "free sick leave attestation UAE",
       "companion leave UAE",
-      "attest medical report UAE",
-      "UAE PASS sick leave",
-      "free sick leave attestation"
+      "UAE Pass sick leave",
+      "medical report attestation UAE",
+      "Zero Government Bureaucracy"
     ]
   },
   "ar": {
-    "headline": "الإجازات المرضية في الإمارات: المنشآت الصحية المرخّصة تتولى طلبات التصديق",
-    "dek": "أكدت وزارة الصحة ووقاية المجتمع أن الإجازات المرضية التي لا تتجاوز خمسة أيام تُصدَّق فوراً ومجاناً، فيما يستغرق تصديق الإجازات الأطول مدة تصل إلى خمسة أيام عمل.",
+    "headline": "«الصحة ووقاية المجتمع»: تصديق فوري ومجاني للإجازات المرضية حتى 5 أيام",
+    "dek": "الإجازات الأطول تتطلب تقريراً بالتشخيص وتستغرق 5 أيام عمل وفق التقارير، فيما باتت المنشآت الصحية المرخصة، لا المرضى، هي من تقدم جميع الطلبات.",
     "key_points": [
-      "باتت المنشآت الصحية المرخّصة، لا المرضى، هي التي تقدّم طلبات تصديق الإجازات المرضية وإجازات المرافقين وفق خدمة طوّرتها الوزارة مؤخراً.",
-      "تُصدَّق الإجازة المرضية التي لا تتجاوز خمسة أيام فوراً ومجاناً، بينما يستغرق تصديق الإجازات الأطول حتى خمسة أيام عمل، بحسب الوزارة.",
-      "تقتصر إجازة المرافق على والدَي المريض وزوجه وأبنائه وإخوته وأخواته، وفقاً للوزارة."
+      "تصدّق وزارة الصحة ووقاية المجتمع شهادات الإجازات المرضية حتى 5 أيام فوراً ومجاناً، وفق تقارير نُشرت في 26 ديسمبر.",
+      "تتطلب الإجازة التي تتجاوز 5 أيام تقريراً بالتشخيص، وتقول التقارير إنها تستغرق 5 أيام عمل، بينما تذكر صفحة الخدمة يوماً واحداً.",
+      "باتت المنشآت الصحية المرخصة وحدها تقدم الطلبات عن المرضى والمرافقين، ضمن تغييرات مرتبطة ببرنامج تصفير البيروقراطية الحكومية، بحسب «ذا ناشيونال»."
     ],
     "what_happened": [
-      "تصدّق وزارة الصحة ووقاية المجتمع شهادات الإجازات المرضية التي لا تتجاوز خمسة أيام فوراً ودون رسوم، بحسب ما أوردته صحيفتا الإمارات اليوم والبيان. وأوضحت الوزارة أن الإجازات التي تزيد على خمسة أيام، أو أي حالة تتطلب موافقة اللجنة الطبية، تُصدَّق خلال خمسة أيام عمل. وكانت الإمارات اليوم قد ذكرت في تقرير نُشر في مايو 2026 أن البت في الإجازات الأطول يتم خلال يوم عمل واحد، ولا توضح التقارير الحالية سبب هذا الاختلاف.",
-      "وجاءت هذه التفاصيل في إطار شرح الوزارة لخدمة طوّرتها مؤخراً، تتيح للمنشآت الصحية تقديم طلبات التصديق نيابة عن المرضى ومرافقيهم، بحسب الإمارات اليوم. وأفاد موقع أرابيان بزنس بأن الوزارة أعلنت هذا التطوير في 4 نوفمبر، مع ربط مرحلتي التصديق والاعتماد إلكترونياً للحالات المستوفية للشروط. وقالت الوزارة لصحيفة البيان إن التصديق الفوري للإجازات حتى خمسة أيام كان معمولاً به قبل التطوير وما زال مستمراً، وإن الربط الإلكتروني يلغي الحاجة إلى تقديم طلب اعتماد منفصل.",
-      "وبحسب الوزارة، يقتصر تقديم الطلبات على المنشآت الصحية الحاصلة على ترخيص ساري المفعول من الوزارة، على أن يحمل الطبيب المعالج ترخيصاً مهنياً سارياً صادراً عنها. ووفقاً للإمارات اليوم، تسجّل المنشآت الدخول إلى الموقع الإلكتروني للوزارة أو تطبيقها عبر الهوية الرقمية UAE PASS، ثم تختار حساب المنشأة ونوع المستند وتستكمل الطلب. ويمكن تنزيل المستند المصدّق فور إنجاز الطلب، أو بعد موافقة اللجنة الطبية عند الحاجة.",
-      "وأشارت الوزارة إلى أنه يُسمح بطلب واحد لكل مريض، مع إمكانية إضافة أكثر من مرافق للمرضى المنوّمين في المستشفى، على أن تتطابق مدة إجازة كل مرافق مع مدة الإجازة المرضية للمريض. وتتطلب الإجازات التي تزيد على خمسة أيام تقريراً طبياً يوضح التشخيص بشكل صريح، فيما يتعيّن على الزوار من غير المقيمين في الدولة تقديم نسخة من جواز السفر."
+      "تصدّق وزارة الصحة ووقاية المجتمع شهادات الإجازات المرضية التي لا تتجاوز مدتها 5 أيام فوراً ومن دون أي رسوم، وفق صحيفة «ذا ناشيونال» وموقع «الإمارات 24|7»، اللذين تناولا الخدمة في 26 ديسمبر 2026. وأفاد المصدران بأن الشهادات التي تزيد على 5 أيام، أو التي تستلزم موافقة اللجنة الطبية، تُنجز خلال 5 أيام عمل. وذكر «الإمارات 24|7» أن الوزارة عرضت التفاصيل عبر منصاتها الرقمية ووصفت الخدمة بأنها مجانية بلا رسوم، في حين ربطت «ذا ناشيونال» التصديق الفوري المجاني تحديداً بالشهادات التي لا تتجاوز 5 أيام.",
+      "وتأتي هذه التفاصيل في أعقاب تعديلات باتت بموجبها المنشآت الصحية المرخصة تتقدم بالطلبات نيابة عن المرضى ومرافقيهم، فلم يعد الأفراد يقدمونها بأنفسهم، بحسب «ذا ناشيونال». وأشارت الصحيفة إلى أنها كانت قد أفادت، في تقرير بتاريخ 4 نوفمبر 2026، بأن هذا التغيير جاء ضمن برنامج تصفير البيروقراطية الحكومية في الدولة، الذي يهدف إلى تبسيط الخدمات العامة وتقليل المعاملات الورقية وتسريع الإنجاز. ولا يشير أي من التقريرين إلى قرار أو مرسوم جديد وراء التغطية الأخيرة.",
+      "وحددت الوزارة 6 شروط للاستفادة من الخدمة، و5 فئات من الأقارب يحق لهم الحصول على إجازة مرافق، هم: الوالدان والزوجان والأبناء والإخوة والأخوات، وفق «ذا ناشيونال». كما أشارت «غلف نيوز» في عنوانها إلى 6 شروط، غير أن التقارير التي اطلعت عليها «فووم» لا تسرد شروطاً تحت هذا المسمى. وأوضحت «ذا ناشيونال» أنه يُسمح بطلب واحد فقط لكل مريض، إلا أن طلب المريض المنوّم في المستشفى يمكن أن يشمل أكثر من مرافق، يحصل كل منهم على إجازة تعادل مدة الإجازة المرضية للمريض.",
+      "وذكرت الصحيفة أنه يتعين أن تكون المنشأة المتقدمة بالطلب حاصلة على ترخيص سارٍ من الوزارة، وأن يحمل الطبيب المعالج ترخيصاً مهنياً صادراً عنها. وتتقدم المنشآت بالطلبات عبر الموقع الإلكتروني للوزارة أو تطبيق «الهوية الرقمية» (UAE Pass)، ويمكن تنزيل الوثائق المصدقة فور استكمال الطلب أو بعد موافقة اللجنة. ووفق الصحيفة، تتطلب الإجازة التي تزيد على 5 أيام تقريراً طبياً يصف التشخيص بوضوح، فيما يتعين على المرضى والمرافقين من غير المقيمين في الدولة تقديم نسخة من جواز السفر."
     ],
     "why_it_matters": [
-      "بالنسبة إلى المرضى الذين يتلقون العلاج في منشآت مرخّصة من الوزارة، أصبحت العيادة أو المستشفى هي الجهة التي تقدّم طلب التصديق بدلاً من المريض. وكانت صحيفة الخليج قد وصفت في يونيو 2026 تقديم الموظفين الطلبات بأنفسهم عبر الموقع الإلكتروني للوزارة وتطبيقها، غير أن التقارير الحالية تفيد بأن الأفراد لم يعد بإمكانهم التقديم مباشرة. ودعت الوزارة المرضى والمرافقين إلى تزويد المنشأة ببيانات الهوية أو جواز السفر ومعلومات جهة العمل وبيانات التواصل الصحيحة، لضمان وصول المستندات المصدّقة إليهم إلكترونياً، علماً بأن المنشأة مسؤولة عن التحقق من دقة البيانات والمستندات واكتمالها.",
-      "وأوضحت الوزارة كذلك أن الإجازات المرضية وإجازات المرافقين والتقارير الطبية المصدّقة مسبقاً من دائرة الصحة في أبوظبي أو هيئة الصحة بدبي أو دبي الصحية أو هيئة الشارقة الصحية أو مؤسسة الإمارات للخدمات الصحية لا تحتاج إلى تصديق جديد. ولا تذكر التقارير ما إذا كان أصحاب العمل ملزمين بقبول الإجازات المصدّقة من الوزارة، ولا كيفية تطبيق هذه القواعد على موظفي القطاعين الخاص والحكومي."
+      "بالنسبة إلى المرضى وذويهم، باتت العيادة أو المستشفى تتولى الإجراءات. وبحسب «ذا ناشيونال»، ينبغي للمرضى والمرافقين تزويد المنشأة ببيانات الهوية الإماراتية أو جواز السفر، ومعلومات جهة العمل، وبيانات تواصل صحيحة لضمان وصول الوثائق المصدقة إليهم إلكترونياً، وتتحمل المنشآت مسؤولية التأكد من دقة جميع البيانات والوثائق واكتمالها. وأفادت الصحيفة بأن الإجازات المرضية وإجازات المرافقين والتقارير الطبية المعتمدة مسبقاً من دائرة الصحة في أبوظبي، أو هيئة الصحة بدبي، أو مؤسسة دبي الصحية، أو هيئة الشارقة الصحية، أو مؤسسة الإمارات للخدمات الصحية، لا تحتاج إلى تصديق مجدد.",
+      "ولا تزال بعض النقاط غير واضحة؛ إذ ذكرت صفحة الخدمة الخاصة بالوزارة، كما تظهر في نتائج البحث، وبيان صادر عن الوزارة في منتصف سبتمبر 2026 تقريباً، أن اللجنة تبت في الإجازات الأطول خلال يوم عمل واحد، مقارنة بـ5 أيام عمل وفق ما يُنشر حالياً، دون أن توضح المصادر سبب هذا الاختلاف. كما ذكرت صفحة الخدمة نفسها أن الإجازات الصادرة عن منشآت في الشارقة والإمارات الشمالية تُصدَّق لدى المنشأة المعالجة، بينما تصف تقارير 26 ديسمبر إجراءً موحداً عبر موقع الوزارة أو «الهوية الرقمية». ولا توضح التقارير كذلك ما إذا كانت الإجازات الأطول تخضع لرسوم، أو ما إذا كان أصحاب العمل ملزمين بقبول الشهادات المصدقة من الوزارة."
     ],
     "whats_next": [
-      "بالنسبة إلى الإجازات التي تزيد على خمسة أيام، يتعيّن على المنشآت استكمال أي تعديلات أو معلومات إضافية تطلبها اللجنة الطبية خلال 30 يوماً، وإلا يُلغى الطلب، بحسب الإمارات اليوم. ويترقّب المقيمون توجيهات إضافية من الوزارة بشأن ثلاث نقاط: هل ستظل طلبات الأفراد مقبولة خلال أي مرحلة انتقالية، ومتى يبدأ تطبيق مهلة الأيام الخمسة للعمل، وما المستندات التي تثبت صلة قرابة المرافق في ظل النظام الجديد."
+      "أفادت «ذا ناشيونال» و«الإمارات 24|7» بأنه في حالة الإجازات التي تزيد على 5 أيام، يجب تقديم أي تعديلات أو معلومات إضافية تطلبها اللجنة خلال 30 يوماً، وإلا يُلغى الطلب. ويترقب المقيمون توضيحات من الوزارة بشأن عدة نقاط، أبرزها: ماهية الشروط الستة، ومدة الإنجاز المعتمدة حالياً للإجازات الأطول، وما إذا كانت قواعد سابقة، مثل مهلة الشهر لتقديم الطلب بعد إصدار الإجازة، لا تزال سارية. ويبقى سؤال آخر مطروحاً حول آلية التعامل مع الإجازات الصادرة خارج الدولة ضمن النظام الذي تتولاه المنشآت، إذ أشار بيان الوزارة السابق إلى ضرورة تصديقها أولاً من وزارة الخارجية."
     ],
-    "meta_description": "تصديق الإجازة المرضية في الإمارات: المنشآت الصحية المرخّصة تقدّم الطلبات لوزارة الصحة نيابة عن المرضى، والإجازة حتى 5 أيام تُصدَّق فوراً ومجاناً.",
+    "meta_description": "تصديق الإجازة المرضية في الإمارات: وزارة الصحة ووقاية المجتمع تصدّق الإجازات حتى 5 أيام فوراً ومجاناً، والأطول تتطلب تقريراً بالتشخيص ومراجعة اللجنة.",
     "keywords": [
       "تصديق الإجازة المرضية الإمارات",
       "وزارة الصحة ووقاية المجتمع إجازة مرضية",
-      "تصديق شهادة مرضية",
+      "تصديق شهادة إجازة مرضية",
       "إجازة مرافق مريض الإمارات",
+      "تصديق الإجازة المرضية مجانا",
+      "الهوية الرقمية إجازة مرضية",
       "تصديق تقرير طبي الإمارات",
-      "الإجازة المرضية UAE PASS",
-      "تصديق الإجازة المرضية مجاناً"
+      "تصفير البيروقراطية الحكومية"
     ]
   },
   "social": {
-    "x": "Sick leave of up to five days is attested instantly and free by MoHAP. Licensed clinics now file requests for patients, and companion leave covers parents, spouses, children and siblings. #UAE #SickLeave",
-    "telegram": "🏥 MoHAP attests sick leave of up to five days instantly and free.\nLonger leave takes up to five working days.\nLicensed health facilities now submit requests, not patients.",
-    "facebook": "The Ministry of Health and Prevention attests sick leave of five days or less instantly and at no cost. Under a recently upgraded service, licensed health facilities now submit requests for patients and companions. Companion leave is limited to parents, spouses, children and siblings.",
-    "instagram": "Sick leave attestation in the UAE: what you need to know.\nUp to five days: attested instantly and free by MoHAP.\nLonger leave: attested within five working days.\nYour clinic now files the request, not you.\nFull story: link in bio\n#UAE #SickLeave #MoHAP #UAEHealth #UAEResidents",
-    "linkedin": "The UAE Ministry of Health and Prevention has shifted sick leave attestation requests to licensed health facilities, which now file on behalf of patients and companions. Leave of five days or less is attested instantly and free, while longer leave is processed within five working days. Facilities are responsible for the accuracy of submitted data, and must answer medical committee requests within 30 days. HR teams may want to note that leave already attested by other UAE health authorities does not need re-attestation.",
-    "whatsapp": "MoHAP attests sick leave of up to five days instantly and free.\nYour clinic now files the request, so give it your ID, employer and contact details."
+    "x": "UAE sick leave of up to five days is attested instantly and free, MoHAP says. Longer leave needs a diagnosis report and committee review within five working days, and only licensed clinics can apply. #UAE #MoHAP",
+    "telegram": "🩺 UAE sick leave of up to five days is attested instantly and free, MoHAP says.\nLonger leave: diagnosis report needed, processed within five working days.\nOnly licensed clinics can apply for patients and companions.",
+    "facebook": "Sick leave certificates of up to five days are attested immediately and free of charge in the UAE, according to the Ministry of Health and Prevention. Longer certificates need a medical report describing the diagnosis and are processed within five working days. Patients can no longer apply themselves, as licensed healthcare centres now file every request.",
+    "instagram": "Need your UAE sick leave attested? Here's what to know.\nUp to five days: attested instantly and free, MoHAP says.\nOver five days: diagnosis report needed, processed within five working days.\nYour licensed clinic applies for you, not you directly.\nFull story: link in bio\n#UAE #SickLeave #MoHAP #UAEHealth #UAEResidents",
+    "linkedin": "The UAE Ministry of Health and Prevention says sick leave certificates of up to five days are attested immediately and free of charge, while longer certificates are processed within five working days. The service, overhauled under the Zero Government Bureaucracy initiative, now requires licensed healthcare centres to apply on behalf of patients and companions. Centres are responsible for the accuracy of submitted data, and employees should give their clinic employer details so attested documents reach them online. HR teams should note that leave already approved by DoH Abu Dhabi, DHA, Dubai Health, Sharjah Health Authority or Emirates Health Services needs no further attestation.",
+    "whatsapp": "UAE sick leave of up to five days is attested instantly and free, MoHAP says.\nYour clinic now files the request, and longer leave needs a diagnosis report and up to five working days."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Headline leads with five-day instant, free attestation, which the fact sheet says is not new (Al Bayan quotes MoHAP saying it existed before the upgrade). The new element is that licensed facilities now file requests. Headline and dek reframed.; Key points did not make clear that the five-day instant attestation is an existing rule; reordered to lead with the procedural change.; Conflict between sources not disclosed: a May 2026 Emarat Al Youm report said decisions on longer leave would come within one working day, versus five working days now. Added with attribution.; Attribution: the licensed-facility-only rule was credited to 'both newspapers', but the fact sheet sources it mainly to Emarat Al Youm. It is now attributed to the ministry. The UAE PASS steps come only from Emarat Al Youm, so that attribution was added.; Why it matters assumed 'employees'; the fact sheet does not say who is covered (private, government or both). Changed to 'patients'.; Why it matters did not explain the shift from the earlier system where individuals applied themselves (Al Khaleej, June 2026). Added with attribution.; Arabian Business date (4 November) comes from a search snippet only; it is kept with clear attribution.; Meta description rewritten to reflect the new angle; now 149 characters."
+    "notes": "Dek attributed everything to 'the health ministry said', but the five-working-day timeline is disputed by MoHAP's own service page [3][4]. The clinic-led filing overhaul comes from The National [1], not a direct ministry statement. Reattributed to reports.; Key point 2 stated the five-working-day timeline as settled fact, with no attribution, and left out the conflicting one-working-day figure [3][4].; Key point 2 implied that certificates needing Medical Committee approval also require a diagnosis report. The fact sheet ties the diagnosis report only to leave over five days [1].; Key point 3 was unattributed. Added The National.; What happened para 2 said The National 'first reported' the change on 4 November 2026. The fact sheet only says it reported the change earlier in a story dated 4 November. Changed to 'earlier reported'.; What happened para 3: the rules on one application per patient and multiple companions were unattributed. Added attribution to The National.; Why it matters para 1 said 'MoHAP asked' patients to provide details. The fact sheet attributes this guidance to The National's reporting, not a direct ministry request. Reattributed.; Why it matters para 1: the sentence on the five health authorities was unattributed. Added The National.; Why it matters para 2: the Sharjah and northern emirates point did not explain the conflict with the single website/UAE Pass process described on 26 December. Clarified.; What's next referred to 'leave issued abroad' without context. Added the earlier MoHAP release's Ministry of Foreign Affairs requirement [4] so readers understand the open question."
   },
   "breaking": false,
   "status": "published",

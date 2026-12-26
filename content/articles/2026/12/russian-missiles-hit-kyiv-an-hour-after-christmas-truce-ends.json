@@ -28,118 +28,123 @@
     "RU"
   ],
   "published_at": "2026-12-26T06:41:33.446Z",
-  "updated_at": "2026-12-26T06:41:33.446Z",
-  "updates": [],
+  "updated_at": "2026-12-26T13:53:26.323Z",
+  "updates": [
+    {
+      "at": "2026-12-26T13:53:26.323Z",
+      "note": "Updated with the first confirmed death, the injury toll rising from 11 to 13, Russia's confirmation that it targeted a power plant, drone figures, heating and power cuts, and start times for the next two truces."
+    }
+  ],
   "sources": [
     {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/russian-missiles-target-kyiv-after-christmas-truce-ends-3017820"
     },
     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-    },
-    {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
     },
     {
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
     },
     {
-      "name": "WGAL (CNN)",
-      "url": "https://www.wgal.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279"
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
     },
     {
-      "name": "HNGN",
-      "url": "https://www.hngn.com/articles/274239/20261225/russian-missiles-strike-kyiv-hour-after-christmas-truce-ends.htm"
+      "name": "CNBC (Reuters)",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
     },
     {
-      "name": "APA",
-      "url": "https://en.apa.az/europe/russian-attacks-on-kyiv-injure-11-people-544631"
+      "name": "NewsBreak (Reuters)",
+      "url": "https://www.newsbreak.com/reuters-555486/5091420413093-kyiv-mayor-says-city-hit-by-missiles-after-christmas-ceasefire"
     },
     {
-      "name": "Shelter.in.ua",
-      "url": "https://shelter.in.ua/en/war-in-ukraine/there-are-already-11-casualties-and-water-supply-disruptions-the-aftermath-of-the-russian-attack-on-kyiv"
+      "name": "France 24",
+      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+    },
+    {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
     }
   ],
   "en": {
-    "headline": "Russian missiles hit Kyiv an hour after Christmas truce ends",
-    "dek": "At least 11 people were injured and water was cut across eastern Kyiv, after the first of three planned holiday pauses ended at 11.01pm Kyiv time on Friday.",
+    "headline": "Russian strike on Kyiv kills one, wounds 13 after Christmas truce ends",
+    "dek": "Ukraine's emergency services said 13 people were taken to hospital, officials reported power and water cuts in parts of the city, and Russia said it had targeted a power plant.",
     "key_points": [
-      "Russian ballistic missiles struck Kyiv just over an hour after a 48-hour Christmas ceasefire ended late on Friday 25 December.",
-      "Kyiv's city military administration said 11 people were injured, and reports said a five-storey residential building was damaged.",
-      "Mayor Vitali Klitschko said the left bank and parts of the right bank had no water after an infrastructure facility was hit."
+      "Russian missiles and drones struck Kyiv shortly after a two-day Christmas ceasefire ended late on Friday 25 December, according to Reuters.",
+      "Ukraine's emergency services said one person was killed and 13 others were taken to hospital with injuries.",
+      "President Volodymyr Zelensky said more than 3,000 Kyiv housing blocks were without heating, and Ukraine said 10 regions came under attack."
     ],
     "what_happened": [
-      "Russian ballistic missiles struck Kyiv in the early hours of Saturday 26 December, about an hour after a 48-hour Christmas truce between Russia and Ukraine expired, according to France 24 and The Guardian. The Guardian said the ceasefire ended at 11.01pm local time on Friday, and Kyiv Mayor Vitali Klitschko reported the attack just over an hour later.",
-      "\"Explosions in Kyiv. The capital is under ballistic attack. Take shelter,\" Klitschko wrote on Telegram, in a translation published by CNN. Less than half an hour after that first post, he said an infrastructure facility had been hit, according to Al Jazeera. Shelter.in.ua reported that Kyiv was attacked twice during the night.",
-      "The Kyiv City Military Administration said 11 people were injured, according to APA, while the BBC and The Guardian reported at least 11 injuries. A five-storey residential building in the Desnianskyi district was damaged, APA reported. It was not immediately clear whether anyone had been killed or how seriously the injured were hurt.",
-      "The BBC said water was cut to the \"entire eastern part\" of the capital, while Klitschko said, as quoted by Shelter.in.ua, that \"there is no water supply on the left bank and in parts of the right bank\". The Guardian also reported power cuts. APA said several areas lost water after an infrastructure facility was flooded, while other outlets described it as hit, and my.ua reported that no timeline for repairs had been given."
+      "One person was killed and 13 were injured when Russia attacked Kyiv in the early hours of Saturday 26 December, according to Ukraine's emergency services, as reported by Al Jazeera and CBS News. Kyiv City Military Administration gave the same figures, the Kyiv Independent reported. No details have been released about who was killed or how seriously the injured were hurt.",
+      "The US-brokered truce ended at 11.01pm Kyiv time on Friday, Al Jazeera and Reuters reported. A Kyiv Independent journalist heard explosions from 12.05am Kyiv time, and at 12.11am Mayor Vitali Klitschko posted: \"Explosions in Kyiv. The capital is under ballistic missile attack. Take cover!\", according to Al Jazeera. The Kyiv Independent reported a second round of blasts at about 2.15am.",
+      "Reuters said Kyiv was hit by missiles and drones, while other outlets mentioned only ballistic missiles. Ukraine's air force said Russia launched ballistic missiles and 73 drones at Ukraine overnight and that 56 drones were shot down, CBS News reported, but it gave no missile count. Russia's Defence Ministry confirmed the strikes and said it targeted a power plant that it alleged supplied military production facilities, according to AFP; CBS described the target as a combined heat and power plant.",
+      "Kyiv City Military Administration said a missile hit a road on the eastern bank, damaging nearby apartment buildings and an educational institution, and reported damage to a five-storey residential building in the Desnianskyi district, according to the Kyiv Independent. Klitschko said an infrastructure facility was hit, leaving the left bank and parts of the right bank without water. Ukraine's grid operator said power was cut in parts of Kyiv and in the Volyn, Zhytomyr and Zaporizhzhia regions, according to Reuters."
     ],
     "why_it_matters": [
-      "The strikes came after Kyiv had gone two nights without a major attack, according to HNGN, and UA.News reported the US military as saying both sides had stopped large-scale long-range strikes during the truce. The pause was the first of three planned holiday truces, The Guardian reported, and it is not yet known whether the other two will go ahead. For residents on the eastern side of the Dnipro, the immediate effect is a loss of running water in winter, with no announced date for repairs.",
-      "The two sides offer opposing accounts of the truce. Russia's Defence Ministry, quoted by TASS via CNN, said its forces \"strictly followed\" the ceasefire and accused Kyiv of more than 3,500 violations on the front line. An APA headline said Ukraine's General Staff reported 38 Russian attacks during the pause. HNGN reported that Moscow had rejected calls to extend the truce."
+      "The strikes cut basic services in the capital in mid-winter. AFP said the water cuts affected areas where thousands of people were already without heating because of earlier damage, and Zelensky said more than 3,000 housing blocks in the capital had no heating, according to a France 24 live blog. No date has been given for restoring water, power or heat. Elsewhere, Ukraine said 10 regions were attacked; Zaporizhzhia officials said an elderly woman was killed and two men wounded, and Vinnytsia authorities reported two people wounded.",
+      "The strikes came days into a US-brokered effort to pause the fighting. The pause was the first of three two-day truces brokered by the US, and leaders of Britain, France, Germany, Italy, Poland and the EU had called it \"a unique opportunity to move toward a more permanent peace\", AFP reported. Each side accused the other of breaches: according to AFP, Ukraine cited more than 7,380 violations, mostly drone strikes, while Russia alleged more than 3,000; an earlier report citing TASS via CNN put Russia's figure at more than 3,500. Ukraine's General Staff separately counted 101 Russian attacks on its forces on Christmas Day, and it is not clear whether these figures measure the same thing."
     ],
     "whats_next": [
-      "Attention now turns to whether the remaining planned pauses, for New Year and for Orthodox Christmas on 7 January, will go ahead after the strikes. It had not been reported how many missiles were fired or how many were intercepted, and no statements from President Zelensky, the Kremlin or Washington had been reported. Residents will be watching for updates from city authorities on when water and power will be restored."
+      "The next two truces are due to begin at 11.01pm Kyiv time on 30 December, for New Year's Eve, and on 5 January, for Orthodox Christmas, according to Al Jazeera. Moscow refused Kyiv's request to extend the current pause to 8 January, and the Kremlin said on Friday that President Vladimir Putin had received no \"concrete proposals\" to prolong it. Neither Moscow, Kyiv nor Washington has said whether the coming truces will go ahead, and no response from the White House has been reported. Authorities have not given a timeline for restoring water, power and heating in Kyiv."
     ],
-    "meta_description": "Kyiv missile strike: Russian ballistic missiles hit Ukraine's capital an hour after the Christmas truce ended, injuring 11 and cutting water to the east.",
+    "meta_description": "Kyiv missile strike: Russian attack after the Christmas truce killed one and injured 13, officials said, cutting power and water in parts of the capital.",
     "keywords": [
       "Kyiv missile strike",
       "Russia Ukraine war",
       "Christmas truce Ukraine",
       "Kyiv attack today",
-      "Ukraine ceasefire",
-      "Klitschko Kyiv water",
-      "Russia Ukraine news"
+      "Ukraine ceasefire news",
+      "Russia Ukraine news",
+      "New Year truce Ukraine"
     ]
   },
   "ar": {
-    "headline": "صواريخ روسية تضرب كييف بعد ساعة من انتهاء هدنة عيد الميلاد",
-    "dek": "أُصيب 11 شخصاً على الأقل وانقطعت المياه في شرق كييف، بعد انتهاء أولى الهدن الثلاث المقررة للأعياد عند الساعة 11:01 مساء الجمعة بتوقيت كييف.",
+    "headline": "مقتل شخص وإصابة 13 في هجوم روسي على كييف بعد انتهاء هدنة الميلاد",
+    "dek": "أفادت خدمات الطوارئ الأوكرانية بنقل 13 شخصاً إلى المستشفى، فيما أبلغ مسؤولون عن انقطاع الكهرباء والمياه في أجزاء من المدينة، وقالت روسيا إنها استهدفت محطة لتوليد الطاقة.",
     "key_points": [
-      "ضربت صواريخ باليستية روسية كييف بعد ما يزيد قليلاً على ساعة من انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة مساء الجمعة 25 ديسمبر.",
-      "أعلنت الإدارة العسكرية لمدينة كييف إصابة 11 شخصاً، فيما أفادت تقارير بتضرر مبنى سكني من خمسة طوابق.",
-      "قال رئيس البلدية فيتالي كليتشكو إن الضفة اليسرى وأجزاء من الضفة اليمنى باتت بلا مياه إثر استهداف منشأة للبنية التحتية."
+      "ضربت صواريخ ومسيّرات روسية كييف بعد وقت قصير من انتهاء هدنة الميلاد التي استمرت يومين مساء الجمعة 25 ديسمبر، بحسب رويترز.",
+      "قالت خدمات الطوارئ الأوكرانية إن شخصاً واحداً قُتل ونُقل 13 آخرون إلى المستشفى لتلقي العلاج من إصاباتهم.",
+      "قال الرئيس فولوديمير زيلينسكي إن أكثر من 3,000 مبنى سكني في كييف بلا تدفئة، وأعلنت أوكرانيا تعرّض 10 مناطق للهجوم."
     ],
     "what_happened": [
-      "ضربت صواريخ باليستية روسية العاصمة الأوكرانية كييف في الساعات الأولى من يوم السبت 26 ديسمبر، بعد نحو ساعة من انقضاء هدنة عيد الميلاد بين روسيا وأوكرانيا التي استمرت 48 ساعة، وفقاً لقناة فرانس 24 وصحيفة الغارديان. وذكرت الغارديان أن وقف إطلاق النار انتهى عند الساعة 11:01 مساء الجمعة بالتوقيت المحلي، وأن رئيس بلدية كييف فيتالي كليتشكو أعلن عن الهجوم بعد ذلك بما يزيد قليلاً على ساعة.",
-      "وكتب كليتشكو على تطبيق تيليغرام: \"انفجارات في كييف. العاصمة تتعرض لهجوم باليستي. احتموا بالملاجئ\"، بحسب ترجمة نشرتها شبكة CNN. وبعد أقل من نصف ساعة على منشوره الأول، أفاد بأن منشأة للبنية التحتية تعرضت للإصابة، وفقاً لقناة الجزيرة. وأشار موقع Shelter.in.ua إلى أن كييف تعرضت لهجومين خلال الليل.",
-      "وقالت الإدارة العسكرية لمدينة كييف إن 11 شخصاً أُصيبوا، بحسب وكالة APA، في حين تحدثت هيئة الإذاعة البريطانية (بي بي سي) والغارديان عن 11 إصابة على الأقل. وأفادت APA بتضرر مبنى سكني من خمسة طوابق في حي ديسنيانسكي. ولم يتضح على الفور ما إذا كان الهجوم قد أسفر عن قتلى، ولا مدى خطورة إصابات الجرحى.",
-      "وذكرت بي بي سي أن المياه انقطعت عن \"كامل الجزء الشرقي\" من العاصمة، بينما قال كليتشكو، وفق ما نقله موقع Shelter.in.ua، إنه \"لا توجد إمدادات مياه في الضفة اليسرى وفي أجزاء من الضفة اليمنى\". كما أفادت الغارديان بانقطاع الكهرباء. وقالت APA إن عدة مناطق حُرمت من المياه بعد غمر منشأة للبنية التحتية بالمياه، في حين وصفت وسائل إعلام أخرى المنشأة بأنها تعرضت للإصابة، وأفاد موقع my.ua بعدم الإعلان عن جدول زمني لأعمال الإصلاح."
+      "قُتل شخص وأصيب 13 آخرون في هجوم روسي على كييف في الساعات الأولى من صباح السبت 26 ديسمبر، وفقاً لخدمات الطوارئ الأوكرانية، بحسب ما نقلته قناة الجزيرة وشبكة CBS News. وأوردت الإدارة العسكرية لمدينة كييف الأرقام ذاتها، بحسب صحيفة كييف إندبندنت. ولم تُكشف أي تفاصيل عن هوية القتيل أو مدى خطورة إصابات الجرحى.",
+      "وانتهت الهدنة التي توسطت فيها الولايات المتحدة في الساعة 11:01 مساء الجمعة بتوقيت كييف، بحسب الجزيرة ورويترز. وسمع صحفي من كييف إندبندنت دوي انفجارات اعتباراً من الساعة 12:05 بعد منتصف الليل بتوقيت كييف، وفي الساعة 12:11 كتب رئيس البلدية فيتالي كليتشكو: \"انفجارات في كييف. العاصمة تتعرض لهجوم بصواريخ باليستية. احتموا!\"، وفقاً للجزيرة. وأفادت كييف إندبندنت بموجة ثانية من الانفجارات نحو الساعة 2:15 فجراً.",
+      "وذكرت رويترز أن كييف استُهدفت بصواريخ ومسيّرات، فيما اكتفت وسائل إعلام أخرى بذكر الصواريخ الباليستية. وقال سلاح الجو الأوكراني إن روسيا أطلقت خلال الليل صواريخ باليستية و73 مسيّرة باتجاه أوكرانيا، أُسقطت منها 56 مسيّرة، بحسب CBS News، من دون أن يحدد عدد الصواريخ. وأكدت وزارة الدفاع الروسية تنفيذ الضربات، وقالت إنها استهدفت محطة لتوليد الطاقة زعمت أنها تزوّد منشآت للإنتاج العسكري، وفقاً لوكالة فرانس برس، فيما وصفت CBS الهدف بأنه محطة مشتركة لتوليد الحرارة والكهرباء.",
+      "وقالت الإدارة العسكرية لمدينة كييف إن صاروخاً أصاب طريقاً على الضفة الشرقية، ما ألحق أضراراً بمبانٍ سكنية مجاورة ومؤسسة تعليمية، وأبلغت عن أضرار في مبنى سكني من خمسة طوابق في حي ديسنيانسكي، بحسب كييف إندبندنت. وقال كليتشكو إن منشأة للبنية التحتية أُصيبت، ما أدى إلى انقطاع المياه عن الضفة اليسرى وأجزاء من الضفة اليمنى. وأعلن مشغّل شبكة الكهرباء الأوكرانية انقطاع التيار في أجزاء من كييف وفي مناطق فولين وجيتومير وزابوريجيا، وفقاً لرويترز."
     ],
     "why_it_matters": [
-      "جاءت الضربات بعد ليلتين لم تشهد فيهما كييف هجوماً كبيراً، بحسب موقع HNGN، فيما نقل موقع UA.News عن الجيش الأمريكي قوله إن الطرفين أوقفا الضربات بعيدة المدى واسعة النطاق خلال الهدنة. وكانت هذه الهدنة الأولى من ثلاث هدن مقررة خلال الأعياد، وفقاً للغارديان، ولم يُعرف بعد ما إذا كانت الهدنتان الأخريان ستُنفذان. أما بالنسبة لسكان الضفة الشرقية لنهر دنيبرو، فإن الأثر المباشر يتمثل في فقدان المياه الجارية في فصل الشتاء، من دون موعد معلن لإصلاحها.",
-      "ويقدم الطرفان روايتين متعارضتين بشأن الهدنة؛ إذ قالت وزارة الدفاع الروسية، في تصريحات نقلتها وكالة تاس عبر CNN، إن قواتها \"التزمت بصرامة\" بوقف إطلاق النار، واتهمت كييف بارتكاب أكثر من 3,500 خرق على خط الجبهة. في المقابل، أورد عنوان لوكالة APA أن هيئة الأركان العامة الأوكرانية رصدت 38 هجوماً روسياً خلال فترة التوقف. وأفاد موقع HNGN بأن موسكو رفضت دعوات لتمديد الهدنة."
+      "أدت الضربات إلى قطع خدمات أساسية في العاصمة في ذروة الشتاء. وقالت فرانس برس إن انقطاع المياه طال مناطق يعاني فيها آلاف السكان أصلاً من غياب التدفئة جراء أضرار سابقة، فيما قال زيلينسكي إن أكثر من 3,000 مبنى سكني في العاصمة بلا تدفئة، بحسب مدونة مباشرة لقناة فرانس 24. ولم يُحدَّد موعد لإعادة المياه والكهرباء والتدفئة. وفي مناطق أخرى، أعلنت أوكرانيا تعرّض 10 مناطق للهجوم، إذ قال مسؤولون في زابوريجيا إن امرأة مسنّة قُتلت وأصيب رجلان، وأفادت سلطات فينيتسيا بإصابة شخصين.",
+      "وجاءت الضربات بعد أيام من بدء جهود أمريكية لوقف القتال مؤقتاً. وكانت هذه الهدنة الأولى من ثلاث هدن مدة كل منها يومان توسطت فيها الولايات المتحدة، ووصفها قادة بريطانيا وفرنسا وألمانيا وإيطاليا وبولندا والاتحاد الأوروبي بأنها \"فرصة فريدة للمضي نحو سلام أكثر ديمومة\"، بحسب فرانس برس. وتبادل الطرفان الاتهامات بخرق الهدنة، إذ تحدثت أوكرانيا عن أكثر من 7,380 انتهاكاً معظمها هجمات بالمسيّرات، فيما زعمت روسيا وقوع أكثر من 3,000 انتهاك، وفقاً لفرانس برس، بينما أورد تقرير سابق نقلته CNN عن وكالة تاس أن الرقم الروسي تجاوز 3,500. كما أحصت هيئة الأركان العامة الأوكرانية بشكل منفصل 101 هجوم روسي على قواتها يوم عيد الميلاد، ولم يتضح ما إذا كانت هذه الأرقام تقيس الأمر ذاته."
     ],
     "whats_next": [
-      "تتجه الأنظار الآن إلى ما إذا كانت الهدنتان المتبقيتان، بمناسبة رأس السنة الميلادية وعيد الميلاد الأرثوذكسي في 7 يناير، ستُنفذان بعد هذه الضربات. ولم تُنشر معلومات عن عدد الصواريخ التي أُطلقت أو عدد ما جرى اعتراضه منها، كما لم تُسجل أي تصريحات من الرئيس زيلينسكي أو الكرملين أو واشنطن. ويترقب السكان تحديثات سلطات المدينة بشأن موعد عودة المياه والكهرباء."
+      "من المقرر أن تبدأ الهدنتان التاليتان في الساعة 11:01 مساءً بتوقيت كييف يوم 30 ديسمبر بمناسبة ليلة رأس السنة، ويوم 5 يناير بمناسبة عيد الميلاد الأرثوذكسي، بحسب الجزيرة. ورفضت موسكو طلب كييف تمديد الهدنة الحالية حتى 8 يناير، وقال الكرملين يوم الجمعة إن الرئيس فلاديمير بوتين لم يتلقَّ أي \"مقترحات ملموسة\" لتمديدها. ولم تعلن موسكو أو كييف أو واشنطن ما إذا كانت الهدنتان المقبلتان ستمضيان قدماً، ولم يُبلَغ عن أي رد من البيت الأبيض. ولم تحدد السلطات جدولاً زمنياً لإعادة المياه والكهرباء والتدفئة في كييف."
     ],
-    "meta_description": "هجوم صاروخي على كييف: صواريخ باليستية روسية تضرب العاصمة الأوكرانية بعد ساعة من انتهاء هدنة عيد الميلاد، وإصابة 11 شخصاً وانقطاع المياه شرق المدينة.",
+    "meta_description": "هجوم صاروخي روسي على كييف بعد انتهاء هدنة الميلاد يودي بحياة شخص ويصيب 13 آخرين، مع انقطاع الكهرباء والمياه في أجزاء من العاصمة الأوكرانية.",
     "keywords": [
-      "هجوم صاروخي على كييف",
+      "هجوم على كييف",
       "الحرب الروسية الأوكرانية",
-      "هدنة عيد الميلاد أوكرانيا",
-      "أخبار أوكرانيا اليوم",
-      "وقف إطلاق النار روسيا أوكرانيا",
-      "كليتشكو كييف",
-      "انقطاع المياه في كييف"
+      "هدنة الميلاد أوكرانيا",
+      "قصف كييف اليوم",
+      "وقف إطلاق النار في أوكرانيا",
+      "أخبار روسيا وأوكرانيا",
+      "هدنة رأس السنة أوكرانيا"
     ]
   },
   "social": {
-    "x": "Russian ballistic missiles hit Kyiv about an hour after the 48-hour Christmas truce ended. At least 11 injured; water cut to the capital's eastern side, officials say. #Kyiv #Ukraine",
-    "telegram": "🚨 Russian missiles struck Kyiv about an hour after the Christmas truce ended.\nAt least 11 people injured, a five-storey building damaged.\nWater cut on the left bank and parts of the right bank, the mayor says.",
-    "facebook": "Russian ballistic missiles struck Kyiv early on Saturday, just over an hour after a 48-hour Christmas ceasefire expired. City officials said 11 people were injured, and Mayor Vitali Klitschko said the eastern side of the capital lost its water supply.",
-    "instagram": "Kyiv hit an hour after the Christmas truce ended.\n🚀 Russian ballistic missiles struck the Ukrainian capital overnight\n🏢 11 injured, a five-storey building damaged\n💧 Water cut across the city's eastern side\nFull story: link in bio\n#Kyiv #Ukraine #Russia #UkraineWar #WorldNews",
-    "linkedin": "Russian ballistic missiles struck Kyiv about an hour after a 48-hour Christmas ceasefire expired, injuring 11 people and knocking out water to the capital's eastern side. The truce was the first of three planned holiday pauses, and its abrupt end raises questions over whether the New Year and Orthodox Christmas pauses will proceed. Both sides accuse the other of violations, underlining how fragile short-term de-escalation arrangements remain. Damage to water and power infrastructure continues to be a central feature of the conflict.",
-    "whatsapp": "Russian missiles hit Kyiv an hour after the Christmas truce ended, injuring 11. The capital's eastern side has lost water, and two more planned holiday pauses now look uncertain."
+    "x": "Russian strike on Kyiv after the Christmas truce ended killed one and injured 13, Ukraine's emergency services said. Zelensky says 3,000+ housing blocks have no heating. Next truce due 30 December. #Kyiv #Ukraine",
+    "telegram": "🚨 Russian strike on Kyiv after Christmas truce: 1 killed, 13 in hospital\nPower and water cut; Zelensky says 3,000+ housing blocks without heating\nNext truce due from 11.01pm Kyiv time on 30 December",
+    "facebook": "Russian missiles and drones hit Kyiv shortly after the 48-hour Christmas ceasefire ended, killing one person and injuring 13, according to Ukraine's emergency services. Power and water were cut in parts of the city, and President Zelensky said more than 3,000 housing blocks were without heating. Russia said it targeted a power plant.",
+    "instagram": "Kyiv hit hours after the Christmas truce ended.\n1 killed and 13 taken to hospital, Ukraine's emergency services said.\nMore than 3,000 housing blocks without heating, says Zelensky.\nNext truce due from 30 December.\nFull story: link in bio\n#Kyiv #Ukraine #Russia #UkraineWar #WorldNews",
+    "linkedin": "Russian strikes on Kyiv after the US-brokered Christmas truce ended killed one person and injured 13, according to Ukraine's emergency services. Moscow said it targeted a power plant, and power cuts hit Kyiv and three other regions while more than 3,000 housing blocks lost heating. The attack raises questions over two further planned truces from 30 December and 5 January, which no party has yet confirmed. European leaders had described the pause as an opportunity to move toward a more permanent peace.",
+    "whatsapp": "Russian strike on Kyiv after Christmas truce kills one, injures 13.\nPower, water and heating were cut, and the next planned truces are now in doubt."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Copied text: 'on the left bank and in parts of the right bank' (11 consecutive words of Klitschko's quoted wording) appeared without quotation marks in What happened paragraph 4. It is now an attributed direct quote.; Near-copy of the BBC wording 'entire eastern part of the capital' was unquoted. It is now quoted and attributed.; What happened paragraph 4 had 4 sentences, above the 2 to 3 limit. It is condensed to 3.; Dek gave '11.01pm on Friday' without naming the time zone. The world-story style needs local time with the place named, so it now reads 'Kyiv time'.; Dek said injuries happened 'as' the truce expired, which blurred the timeline: the strikes came about an hour later. It now says 'after'.; Key point 2 credited the damage to the five-storey building to the city military administration. The fact sheet sources it to APA, my.ua and tafs.uz, not the administration, so that attribution is removed.; Why it matters: 'rare quiet spell' is an unsourced characterisation. 'Raises doubts over whether the arrangement can hold' is unsourced speculation and opinion. Both are replaced with sourced facts and a neutral statement that the remaining truces are unconfirmed.; 'No repair timeline has been announced' was unattributed. It is now attributed to my.ua.; What's next: 'Officials have not said' asserted something about officials that is unverified. It is reworded as 'had not been reported'.; Sourcing caveat: none of the four primary outlets (BBC, Guardian, France 24, Al Jazeera) were fetched, and several facts rest on search snippets and aggregators. The core facts are multi-sourced, but the desk should verify before publication."
+    "score": 9,
+    "notes": "Key point 1 says '48-hour' ceasefire; the fact sheet describes it as a 'two-day' truce. Changed to match the source.; Why it matters opens with 'cast doubt over a fragile diplomatic process'. 'Fragile' is a judging adjective and 'cast doubt' is unsourced analysis. Rewritten neutrally.; Why it matters opens with 'The attack hit residents in winter on several fronts at once', which is interpretive framing. Replaced with a factual sentence.; Russia's violation count is a listed conflict: AFP says more than 3,000, while our earlier version cited TASS via CNN saying more than 3,500. The article gave only one figure. Both versions are now attributed.; The meta description stated Zelensky's '3,000+ housing blocks without heat' figure as fact, without attribution, and implied the attack alone caused it. AFP says some heating loss came from earlier damage. Rewritten; the new version is 153 characters.; The dek's 'as power and water failed' read as if the emergency services had said it. Attribution clarified.; What happened paragraph 2 gave 12.05am without saying it was Kyiv time. 'Kyiv time' added, per the world-story time rule.; What's next ended with 'Residents are waiting for city authorities...', which is speculative. Replaced with the factual point that no restoration timeline has been given."
   },
-  "breaking": true,
+  "breaking": false,
   "status": "published"
 }

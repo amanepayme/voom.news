@@ -1,5 +1,31 @@
 [
   {
+    "started_at": "2026-12-26T13:43:33.855Z",
+    "edition": "update",
+    "wire_items": 357,
+    "published": [
+      "coalition-destroys-houthi-cruise-missile-fired-towards-riyadh",
+      "kataib-hezbollah-warns-residents-near-us-embassy-in-baghdad-after-arrests",
+      "dubai-roads-close-from-4pm-on-new-year-s-eve-as-jbr-goes-car-free",
+      "boko-haram-attack-kills-56-chadian-soldiers-near-niger-border-army-says",
+      "some-building-watchmen-act-as-shadow-brokers-in-uae-rentals-report-says",
+      "dubai-rta-warns-of-delays-on-seven-roads-for-sunday-cycling-race",
+      "fintech-led-2026-mena-startup-funding-with-2-2bn-arab-news-tally-shows",
+      "difc-sets-2028-ai-certification-deadline-in-new-data-protection-rules",
+      "lamine-yamal-tours-abu-dhabi-s-liwa-festival-and-rides-etihad-rail",
+      "dubai-s-hatta-honey-and-farm-festivals-open-together-for-first-time"
+    ],
+    "updated": [
+      "kuwait-says-drone-attacks-came-from-iraq-as-uae-condemns-strikes",
+      "uae-sick-leave-licensed-facilities-now-file-attestation-requests",
+      "dubai-sets-three-month-minimum-eviction-notice-under-new-rental-law",
+      "sudan-s-army-says-rsf-fighters-crossed-from-ethiopia-and-attacked",
+      "russian-missiles-hit-kyiv-an-hour-after-christmas-truce-ends"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-26T06:38:01.308Z",
     "edition": "update",
     "wire_items": 214,

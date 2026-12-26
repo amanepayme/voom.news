@@ -1,0 +1,140 @@
+{
+  "id": "e8c567a10b5e",
+  "slug": "difc-sets-2028-ai-certification-deadline-in-new-data-protection-rules",
+  "image": {
+    "file": "/images/2026/12/difc-sets-2028-ai-certification-deadline-in-new-data-protection-rules.jpg",
+    "thumb": "/images/2026/12/difc-sets-2028-ai-certification-deadline-in-new-data-protection-rules-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Aerial view of Downtown Dubai skyscrapers with Burj Khalifa rising above the city",
+    "alt_ar": "منظر جوي لناطحات السحاب في وسط مدينة دبي مع برج خليفة شامخاً فوق المدينة",
+    "caption": "File photo: The skyline of Downtown Dubai with Burj Khalifa, seen from a helicopter.",
+    "caption_ar": "صورة أرشيفية: أفق وسط مدينة دبي مع برج خليفة، كما يبدو من طائرة مروحية.",
+    "credit": "Tim.Reckmann / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_(crop).jpg",
+    "provider": "wikimedia"
+  },
+  "image_queries": [
+    "DIFC",
+    "Dubai skyline",
+    "data server"
+  ],
+  "photo_tries": 1,
+  "story_key": "difc-ai-data-protection-rules",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-26T13:56:24.286Z",
+  "updated_at": "2026-12-26T13:56:24.286Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "DIFC",
+      "url": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026"
+    },
+    {
+      "name": "The Fintech Times",
+      "url": "https://thefintechtimes.com/regulation/difc-enacts-updated-data-protection-rules-ai-systems"
+    },
+    {
+      "name": "Gulf Business",
+      "url": "https://gulfbusiness.com/en/2026/artificial-intelligence/difc-enacts-updated-data-protection-regulations-to-strengthen-ai-governance/"
+    },
+    {
+      "name": "Economy Middle East",
+      "url": "https://economymiddleeast.com/news/difc-advances-its-3-5-billion-ai-ambition-with-updated-data-protection-regulations/"
+    },
+    {
+      "name": "DIFC (consultation)",
+      "url": "https://www.difc.com/whats-on/news/difc-consultation-amended-data-protection-regulations"
+    },
+    {
+      "name": "Arakan",
+      "url": "https://www.arakan.ae/regulatory-updates/difc-2026-007-difc-enacts-amended-data-protection-regulations-ai-and-autonomous-systems"
+    },
+    {
+      "name": "Edge Consultancy",
+      "url": "https://edgeconsultancykw.com/difc-updated-data-protection-regulations-ai-inferential-processing-certification/"
+    }
+  ],
+  "en": {
+    "headline": "DIFC sets 2028 AI certification deadline in new data protection rules",
+    "dek": "Dubai's financial centre has enacted updated regulations defining who is accountable for AI systems that process personal data, with certification required for some systems from January 2028.",
+    "key_points": [
+      "Dubai International Financial Centre enacted updated Data Protection Regulations covering AI and advanced systems on 22 December 2026, DIFC said.",
+      "The rules set out three roles, Providers, Deployers and Operators, and tighten requirements for systems that make inferences about individuals, DIFC said.",
+      "According to DIFC, organisations subject to the new certification rules for inferential processing systems have until 1 January 2028 to comply."
+    ],
+    "what_happened": [
+      "Dubai International Financial Centre (DIFC) announced on 22 December 2026 that it had enacted updated Data Protection Regulations aimed at AI and other advanced systems that process personal data, according to its press release. The Fintech Times and Gulf Business reported that the rules took effect the same day.",
+      "The main changes are significant updates to Regulation 10, first introduced in 2023, and a new Regulation 11 on accreditation and certification, DIFC said. The regulations followed a public consultation announced in June 2026, and DIFC said stakeholder feedback shaped the final text. A third-party regulatory tracker, Arakan, lists the amendments as published and in effect on 15 August 2026 after a June–July consultation, which does not match DIFC's own announcement.",
+      "The rules separate three roles: Providers, which design, develop, train and test systems; Deployers, which put them into use; and Operators, which are involved in running them. DIFC said this split strengthens accountability, including where a system's design or training is outside a Deployer's or Operator's control. According to DIFC, a new category called 'inferential processing' applies to systems that use personal data to derive, predict or assess information about people, and these face stronger governance, audit and certification requirements.",
+      "Jacques Visser, Commissioner of Data Protection and Chief Legal Officer at DIFC Authority, said the amendments \"provide clearer accountability, stronger safeguards and effective oversight\", supporting DIFC's aim to become what it calls the world's first AI-Native Financial Centre. DIFC said the changes also clarify the role of the Autonomous Systems Officer and apply safety, accountability and oversight rules across a system's full lifecycle, from design to decommissioning."
+    ],
+    "why_it_matters": [
+      "The Fintech Times reports that DIFC says more than 2,000 AI and fintech firms are based in the centre. The updated rules assign separate responsibilities to organisations that build, deploy or run AI systems using personal data. DIFC said inferential processing systems face stronger governance, audit and certification requirements, with certification compliance due from 1 January 2028. Edge Consultancy, citing official guidance, says the certification requirement applies whether or not the activity counts as high-risk processing under the Data Protection Law.",
+      "The published sources do not set out separate obligations for startups or smaller firms, and they give no fine amounts for the new AI provisions; Edge Consultancy says administrative fines are listed in Schedule 2 of the Data Protection Law. In its own analysis, The Fintech Times says the three-role structure resembles the EU AI Act's approach, though in DIFC's case it sits within the data protection rules themselves."
+    ],
+    "whats_next": [
+      "The firm date in the sources is 1 January 2028 for certification of inferential processing systems. Under Regulation 11, the Commissioner of Data Protection can recognise certification frameworks, bodies and certifications, but which ones and when has not been announced. Firms should also watch for guidance on whether other obligations, such as the role definitions and the Autonomous Systems Officer requirements, apply immediately, as the sources do not say. The full text is in DIFC's Legal Database."
+    ],
+    "meta_description": "DIFC has enacted updated data protection regulations for AI systems, with certification required for inferential processing from 1 January 2028.",
+    "keywords": [
+      "DIFC data protection regulations",
+      "DIFC AI rules",
+      "Regulation 10 DIFC",
+      "Dubai AI regulation",
+      "DIFC fintech compliance",
+      "inferential processing certification",
+      "Autonomous Systems Officer DIFC"
+    ]
+  },
+  "ar": {
+    "headline": "مركز دبي المالي العالمي يحدد 2028 موعداً لاعتماد أنظمة الذكاء الاصطناعي",
+    "dek": "أصدر مركز دبي المالي العالمي لوائح محدّثة تحدد الجهات المسؤولة عن أنظمة الذكاء الاصطناعي التي تعالج البيانات الشخصية، وتشترط اعتماد بعض هذه الأنظمة اعتباراً من يناير 2028.",
+    "key_points": [
+      "أصدر مركز دبي المالي العالمي في 22 ديسمبر 2026 لوائح محدّثة لحماية البيانات تشمل الذكاء الاصطناعي والأنظمة المتقدمة، بحسب المركز.",
+      "تحدد اللوائح ثلاثة أدوار هي المزوّدون والناشرون والمشغّلون، وتشدد المتطلبات على الأنظمة التي تستخلص استنتاجات عن الأفراد، وفق المركز.",
+      "أمام المؤسسات الخاضعة لقواعد اعتماد أنظمة المعالجة الاستنتاجية مهلة حتى 1 يناير 2028 للامتثال، بحسب مركز دبي المالي العالمي."
+    ],
+    "what_happened": [
+      "أعلن مركز دبي المالي العالمي في 22 ديسمبر 2026 إصدار لوائح محدّثة لحماية البيانات تستهدف أنظمة الذكاء الاصطناعي وغيرها من الأنظمة المتقدمة التي تعالج البيانات الشخصية، وذلك وفق بيان صحفي صادر عنه. وأفادت منصتا «ذا فينتك تايمز» و«غلف بزنس» بأن اللوائح دخلت حيز التنفيذ في اليوم ذاته.",
+      "وقال المركز إن أبرز التغييرات تتمثل في تحديثات جوهرية على اللائحة 10 التي طُرحت أول مرة عام 2023، إضافة إلى لائحة جديدة تحمل الرقم 11 تتعلق بالاعتماد والتصديق. وجاءت اللوائح عقب مشاورات عامة أُعلن عنها في يونيو 2026، وأوضح المركز أن ملاحظات المعنيين أسهمت في صياغة النص النهائي. في المقابل، تُدرج منصة «أراكان» المستقلة لتتبع التشريعات هذه التعديلات على أنها نُشرت ودخلت حيز التنفيذ في 15 أغسطس 2026 بعد مشاورات جرت بين يونيو ويوليو، وهو ما لا يتطابق مع إعلان المركز نفسه.",
+      "وتميّز اللوائح بين ثلاثة أدوار: المزوّدون الذين يتولون تصميم الأنظمة وتطويرها وتدريبها واختبارها، والناشرون الذين يضعونها قيد الاستخدام، والمشغّلون المشاركون في تشغيلها. وذكر المركز أن هذا الفصل يعزز المساءلة، بما في ذلك الحالات التي يكون فيها تصميم النظام أو تدريبه خارج سيطرة الناشر أو المشغّل. وبحسب المركز، تنطبق فئة جديدة تُسمى «المعالجة الاستنتاجية» على الأنظمة التي تستخدم البيانات الشخصية لاستخلاص معلومات عن الأشخاص أو التنبؤ بها أو تقييمها، وتخضع لمتطلبات أشد في الحوكمة والتدقيق والاعتماد.",
+      "وقال جاك فيسر، مفوض حماية البيانات ورئيس الشؤون القانونية في سلطة مركز دبي المالي العالمي، إن التعديلات «توفر مساءلة أوضح وضمانات أقوى ورقابة فعالة»، بما يدعم هدف المركز في أن يصبح ما يصفه بأول مركز مالي في العالم قائم على الذكاء الاصطناعي. وأضاف المركز أن التغييرات توضح أيضاً دور مسؤول الأنظمة الذاتية، وتطبّق قواعد السلامة والمساءلة والرقابة على كامل دورة حياة النظام، من التصميم حتى الإيقاف النهائي."
+    ],
+    "why_it_matters": [
+      "تنقل «ذا فينتك تايمز» عن المركز أن أكثر من 2,000 شركة في مجالي الذكاء الاصطناعي والتكنولوجيا المالية تتخذ منه مقراً لها. وتوزع اللوائح المحدّثة مسؤوليات منفصلة على المؤسسات التي تبني أنظمة الذكاء الاصطناعي المعتمدة على البيانات الشخصية أو تنشرها أو تشغّلها. وأوضح المركز أن أنظمة المعالجة الاستنتاجية تخضع لمتطلبات أشد في الحوكمة والتدقيق والاعتماد، على أن يبدأ الالتزام بالاعتماد في 1 يناير 2028. وتقول شركة «إيدج للاستشارات»، استناداً إلى الإرشادات الرسمية، إن شرط الاعتماد يسري سواء صُنّف النشاط معالجةً عالية المخاطر بموجب قانون حماية البيانات أم لا.",
+      "ولا تحدد المصادر المنشورة التزامات منفصلة للشركات الناشئة أو الصغيرة، كما لا تذكر قيم الغرامات المرتبطة بالأحكام الجديدة الخاصة بالذكاء الاصطناعي، فيما تشير «إيدج للاستشارات» إلى أن الغرامات الإدارية مدرجة في الجدول 2 من قانون حماية البيانات. وترى «ذا فينتك تايمز» في تحليلها أن هيكل الأدوار الثلاثة يشبه نهج قانون الذكاء الاصطناعي الأوروبي، غير أنه في حالة المركز يندرج ضمن قواعد حماية البيانات ذاتها."
+    ],
+    "whats_next": [
+      "الموعد المؤكد في المصادر هو 1 يناير 2028 لاعتماد أنظمة المعالجة الاستنتاجية. وبموجب اللائحة 11، يحق لمفوض حماية البيانات الاعتراف بأطر الاعتماد وجهاته وشهاداته، لكن لم يُعلن بعد عن هذه الأطر والجهات ولا عن توقيت ذلك. وينبغي للشركات متابعة أي إرشادات توضح ما إذا كانت الالتزامات الأخرى، مثل تعريفات الأدوار ومتطلبات مسؤول الأنظمة الذاتية، تسري فوراً، إذ لا تحسم المصادر ذلك. ويتوفر النص الكامل في قاعدة البيانات القانونية لمركز دبي المالي العالمي."
+    ],
+    "meta_description": "مركز دبي المالي العالمي يصدر لوائح محدّثة لحماية البيانات تنظم أنظمة الذكاء الاصطناعي، وتشترط اعتماد أنظمة المعالجة الاستنتاجية بدءاً من 1 يناير 2028.",
+    "keywords": [
+      "مركز دبي المالي العالمي حماية البيانات",
+      "لوائح الذكاء الاصطناعي دبي",
+      "قانون الذكاء الاصطناعي الإمارات",
+      "اللائحة 10 مركز دبي المالي",
+      "اعتماد أنظمة الذكاء الاصطناعي",
+      "مسؤول الأنظمة الذاتية",
+      "حماية البيانات الشخصية دبي"
+    ]
+  },
+  "social": {
+    "x": "DIFC has enacted updated data protection rules for AI. Providers, Deployers and Operators now have clearer roles, and systems that make inferences about people need certification by 1 January 2028. #DIFC #AI",
+    "telegram": "🤖 DIFC enacts updated data protection rules covering AI systems\nNew roles: Providers, Deployers and Operators\nCertification for inferential processing due 1 January 2028",
+    "facebook": "Dubai International Financial Centre has enacted updated data protection regulations aimed at AI systems that use personal data. Systems that predict or assess information about individuals will need certification from 1 January 2028, according to DIFC.",
+    "instagram": "DIFC has new data protection rules for AI.\nEnacted on 22 December 2026, according to DIFC.\nClearer roles for AI Providers, Deployers and Operators.\nCertification for inferential processing systems due 1 January 2028.\nFull story: link in bio\n#DIFC #Dubai #AI #DataProtection #Fintech",
+    "linkedin": "DIFC has enacted updated Data Protection Regulations that bring AI and advanced systems more firmly into its privacy framework. The rules define accountability across Providers, Deployers and Operators, clarify the Autonomous Systems Officer role, and add certification requirements for systems performing inferential processing, with compliance due from 1 January 2028. A new Regulation 11 lets the Commissioner of Data Protection recognise certification frameworks and bodies. Firms in the centre should map their AI use against the new roles ahead of further guidance.",
+    "whatsapp": "DIFC enacts updated data protection rules for AI systems. Firms using AI to assess individuals must be certified by 1 January 2028."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Key point 2 and the inferential processing sentence in What happened paragraph 3 lacked attribution. Attribution to DIFC has been added.; Why it matters said firms 'will need to check which of the three roles they hold'. This is unsourced advice presented as fact and has been rewritten as an attributed description of the rules.; Why it matters said inferential-processing firms 'face the most direct change'. This is an unsourced editorial judgement and has been removed.; Why it matters said the EU AI Act parallel 'may matter for firms operating across both markets'. This is speculation not in any source and has been removed. The Fintech Times comparison is now explicitly labelled as the outlet's own analysis.; The phrasing 'derive, predict or assess information about individuals from personal data' closely tracks the DIFC release wording and risks an over-8-word copy. It has been rephrased.; The wording of key point 3 mirrored the fact sheet phrasing of the DIFC release almost verbatim. It has been rephrased.; The Arakan date conflict is kept and attributed. Arakan is now identified as a third-party tracker, with its June–July consultation detail noted."
+  },
+  "breaking": false,
+  "status": "published"
+}

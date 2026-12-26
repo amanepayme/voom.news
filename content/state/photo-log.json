@@ -1,5 +1,263 @@
 [
   {
+    "at": "2026-12-26T14:11:02.599Z",
+    "slug": "coalition-destroys-houthi-cruise-missile-fired-towards-riyadh",
+    "queries": [
+      "Riyadh skyline",
+      "Khamis Mushait",
+      "missile defence"
+    ],
+    "found": {
+      "wikimedia": 10
+    },
+    "errors": [
+      "Khamis Mushait: Openverse HTTP 429",
+      "missile defence: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T14:09:25.217Z",
+    "slug": "kataib-hezbollah-warns-residents-near-us-embassy-in-baghdad-after-arrests",
+    "queries": [
+      "US embassy Baghdad",
+      "Baghdad skyline",
+      "Iraqi security forces"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "US embassy Baghdad: Openverse HTTP 429",
+      "Baghdad skyline: Openverse HTTP 429",
+      "Iraqi security forces: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"U.S. Embassy in Baghdad, Iraq.png\" (Public domain)"
+  },
+  {
+    "at": "2026-12-26T14:07:47.721Z",
+    "slug": "dubai-roads-close-from-4pm-on-new-year-s-eve-as-jbr-goes-car-free",
+    "queries": [
+      "Dubai Metro",
+      "Burj Khalifa",
+      "road closure"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Dubai Metro: Openverse HTTP 429",
+      "Burj Khalifa: Openverse HTTP 429",
+      "road closure: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Front view from Burj Khalifa Metro Station.jpg\" (CC0)"
+  },
+  {
+    "at": "2026-12-26T14:06:03.616Z",
+    "slug": "boko-haram-attack-kills-56-chadian-soldiers-near-niger-border-army-says",
+    "queries": [
+      "Lake Chad",
+      "Chad army",
+      "military truck"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [
+      "Lake Chad: Openverse HTTP 429",
+      "Chad army: Openverse HTTP 429",
+      "military truck: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "Photo Editor chose none of 8: The only relevant Chadian army photos carry VOA watermarks, and the rest show a war casualty, a rank-insignia graphic or unrelated Thai military trucks."
+  },
+  {
+    "at": "2026-12-26T14:04:20.651Z",
+    "slug": "some-building-watchmen-act-as-shadow-brokers-in-uae-rentals-report-says",
+    "queries": [
+      "Dubai residential towers",
+      "Sharjah",
+      "apartment keys"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Dubai residential towers: Openverse HTTP 429",
+      "Sharjah: Openverse HTTP 429",
+      "apartment keys: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Sharjah tiltshift.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T14:02:17.087Z",
+    "slug": "dubai-rta-warns-of-delays-on-seven-roads-for-sunday-cycling-race",
+    "queries": [
+      "Al Qudra Cycling Track",
+      "Dubai road",
+      "road cycling",
+      "Al Qudra"
+    ],
+    "found": {},
+    "errors": [
+      "Al Qudra Cycling Track: Openverse HTTP 429",
+      "Dubai road: Openverse HTTP 429",
+      "road cycling: Openverse HTTP 429",
+      "Al Qudra: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T14:00:38.654Z",
+    "slug": "lamine-yamal-tours-abu-dhabi-s-liwa-festival-and-rides-etihad-rail",
+    "queries": [
+      "Etihad Rail",
+      "Liwa Oasis",
+      "sand dunes"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [
+      "Etihad Rail: Openverse HTTP 429",
+      "Liwa Oasis: Openverse HTTP 429",
+      "sand dunes: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Liwa Oasis - panoramio (1).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-26T13:59:00.012Z",
+    "slug": "dubai-s-hatta-honey-and-farm-festivals-open-together-for-first-time",
+    "queries": [
+      "Hatta Dam",
+      "Hatta mountains",
+      "honeycomb"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [
+      "Hatta Dam: Openverse HTTP 429",
+      "Hatta mountains: Openverse HTTP 429",
+      "honeycomb: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Honey comb.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-26T13:57:47.877Z",
+    "slug": "lamine-yamal-tours-abu-dhabi-s-liwa-festival-and-rides-etihad-rail",
+    "queries": [
+      "Tal Moreeb",
+      "Abu Dhabi desert",
+      "passenger train"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Abu Dhabi desert: Openverse HTTP 429",
+      "passenger train: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "Photo Editor chose none of 8: All photos show specific foreign trains (Belgium, Australia, UK, Russia) with visible branding, so none honestly illustrates Etihad Rail, Liwa or Lamine Yamal, and using them would mislead readers."
+  },
+  {
+    "at": "2026-12-26T13:56:46.348Z",
+    "slug": "difc-sets-2028-ai-certification-deadline-in-new-data-protection-rules",
+    "queries": [
+      "DIFC",
+      "Dubai skyline",
+      "data server"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-26T13:56:35.809Z",
+    "slug": "fintech-led-2026-mena-startup-funding-with-2-2bn-arab-news-tally-shows",
+    "queries": [
+      "King Abdullah Financial District",
+      "Riyadh skyline",
+      "payment terminal"
+    ],
+    "found": {
+      "wikimedia": 9
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-26T13:55:29.509Z",
+    "slug": "dubai-rta-warns-of-delays-on-seven-roads-for-sunday-cycling-race",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T13:54:23.055Z",
+    "slug": "some-building-watchmen-act-as-shadow-brokers-in-uae-rentals-report-says",
+    "queries": [
+      "Al Ain",
+      "Abu Dhabi skyline",
+      "apartment building",
+      "Abu Dhabi"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T13:51:41.966Z",
+    "slug": "boko-haram-attack-kills-56-chadian-soldiers-near-niger-border-army-says",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T13:49:38.929Z",
+    "slug": "dubai-roads-close-from-4pm-on-new-year-s-eve-as-jbr-goes-car-free",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T13:48:01.675Z",
+    "slug": "kataib-hezbollah-warns-residents-near-us-embassy-in-baghdad-after-arrests",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-26T13:47:21.242Z",
+    "slug": "coalition-destroys-houthi-cruise-missile-fired-towards-riyadh",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-26T07:09:00.968Z",
     "slug": "dubai-sets-new-family-leave-rules-for-government-staff-adds-foster-care",
     "queries": [
@@ -2133,237 +2391,5 @@
     "errors": [],
     "previews_ok": 8,
     "result": "chose wikimedia \"Artificial islands built on the Persian Gulf coast of Dubai, United Arab Emirates (iss073e0247372).jpg\" (Public domain)"
-  },
-  {
-    "at": "2026-12-17T00:53:34.130Z",
-    "slug": "special-olympics-mena-games-open-in-al-ain-with-191-athletes",
-    "queries": [
-      "Special Olympics",
-      "Al Ain",
-      "athletics stadium"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Al-ain.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T00:53:28.866Z",
-    "slug": "scientists-report-superconductor-working-at-about-3-c-under-high-pressure",
-    "queries": [
-      "diamond anvil cell",
-      "Max Planck Institute",
-      "superconductor magnet"
-    ],
-    "found": {
-      "wikimedia": 5
-    },
-    "errors": [],
-    "previews_ok": 5,
-    "result": "Photo Editor chose none of 5: None of the photos shows a laboratory named in the story or a superconductor or high-pressure experiment; they are unrelated Max Planck buildings or signage, and a logo-only sign is not allowed."
-  },
-  {
-    "at": "2026-12-17T00:53:06.909Z",
-    "slug": "scientists-report-superconductor-working-at-about-3-c-under-high-pressure",
-    "queries": [
-      "Jilin University",
-      "Changchun",
-      "laboratory equipment"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T00:52:59.821Z",
-    "slug": "special-olympics-mena-games-open-in-al-ain-with-191-athletes",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T00:52:33.983Z",
-    "slug": "dubai-s-engagex-pay-says-it-raised-seven-figure-seed-round-from-fin-com",
-    "queries": [
-      "Meydan Dubai",
-      "Dubai skyline",
-      "currency exchange"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T00:50:46.216Z",
-    "slug": "pay10-announces-jaywan-prepaid-card-for-uae-wallet-and-wps-users",
-    "queries": [
-      "Central Bank UAE",
-      "Dubai skyline",
-      "payment card"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T00:50:39.819Z",
-    "slug": "adgm-bars-al-daar-al-mihania-from-operating-without-a-licence",
-    "queries": [
-      "Abu Dhabi Global Market",
-      "Abu Dhabi skyline",
-      "accounting documents"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T00:49:55.456Z",
-    "slug": "construction-begins-on-mohammed-bin-rashid-endowment-district-in-dubai",
-    "queries": [
-      "Dubai construction site",
-      "Dubai skyline",
-      "construction crane"
-    ],
-    "found": {
-      "openverse": 2,
-      "wikimedia": 8
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose openverse \"View Construction Building Site Dubai\" (CC0)"
-  },
-  {
-    "at": "2026-12-17T00:48:36.477Z",
-    "slug": "dubai-property-prices-stable-for-fourth-month-valustrat-index-shows",
-    "queries": [
-      "Jumeirah Village Circle",
-      "Dubai skyline",
-      "apartment building",
-      "Jumeirah Village"
-    ],
-    "found": {
-      "wikimedia": 3
-    },
-    "errors": [],
-    "previews_ok": 3,
-    "result": "chose wikimedia \"Highway in Dubai Jumeiran Village - panoramio.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T00:48:16.766Z",
-    "slug": "dubai-reef-hits-15-000-modules-as-surveys-record-25-fish-species",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T00:47:46.656Z",
-    "slug": "global-village-to-host-avengers-doomsday-drone-show-on-thursday-at-9pm",
-    "queries": [
-      "Global Village Dubai",
-      "Dubai skyline",
-      "drone show"
-    ],
-    "found": {
-      "wikimedia": 5
-    },
-    "errors": [],
-    "previews_ok": 5,
-    "result": "chose wikimedia \"Global village Dubai6.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T00:46:07.780Z",
-    "slug": "toronto-synagogue-us-consulate-shootings-bear-iran-hallmarks-csis-says",
-    "queries": [
-      "US Consulate Toronto",
-      "Toronto skyline",
-      "police car"
-    ],
-    "found": {
-      "wikimedia": 11
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"US Consulate in Toronto.JPG\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T00:46:02.485Z",
-    "slug": "un-security-council-could-vote-thursday-on-france-s-unifil-exit-plan",
-    "queries": [
-      "UN Security Council",
-      "southern Lebanon",
-      "UN peacekeepers",
-      "UN Security"
-    ],
-    "found": {
-      "wikimedia": 3
-    },
-    "errors": [],
-    "previews_ok": 3,
-    "result": "chose wikimedia \"United Nations Security Council.jpg\" (CC BY-SA 2.0)"
-  },
-  {
-    "at": "2026-12-17T00:45:53.051Z",
-    "slug": "iraq-s-pmf-orders-disbanded-kataib-hezbollah-brigades-to-move-to-camps",
-    "queries": [
-      "Popular Mobilisation Forces",
-      "Baghdad",
-      "military checkpoint"
-    ],
-    "found": {
-      "wikimedia": 11
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Sunset in Baghdad, Iraq.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T00:43:50.493Z",
-    "slug": "philippine-senate-to-rule-on-vice-president-sara-duterte-s-impeachment",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T00:43:49.789Z",
-    "slug": "eu-invites-zelensky-to-brussels-summit-after-trump-s-g20-criticism",
-    "queries": [
-      "Elysee Palace",
-      "Brussels",
-      "missile launcher"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Secretary Pompeo Arrives to Meet with French Foreign Minister Le Drian in Paris (50610423656) (cropped).jpg\" (Public domain)"
-  },
-  {
-    "at": "2026-12-17T00:43:23.730Z",
-    "slug": "outgoing-un-chief-guterres-blames-major-powers-for-starting-wars",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
   }
 ]

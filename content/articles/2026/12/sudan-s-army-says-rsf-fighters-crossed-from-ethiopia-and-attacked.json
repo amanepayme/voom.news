@@ -11,14 +11,34 @@
   "category": "world",
   "countries": [],
   "published_at": "2026-12-25T23:21:06.145Z",
-  "updated_at": "2026-12-26T06:51:17.671Z",
+  "updated_at": "2026-12-26T13:53:19.013Z",
   "updates": [
     {
       "at": "2026-12-26T06:51:17.671Z",
       "note": "Updated with three deaths in Gedaref drone strikes, Tasis's rival claim to have captured Gallabat, the closure of the Gallabat crossing, Sudan's appeals to the AU and Arab League, and a UN Security Council meeting set for Monday."
+    },
+    {
+      "at": "2026-12-26T13:53:19.013Z",
+      "note": "Sudan's foreign minister has called the attacks a declaration of war, Ethiopia has formally rejected the accusation, and Al Jazeera reports the army retook the Gallabat crossing."
     }
   ],
   "sources": [
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/"
+    },
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/middle-east/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks-3017851"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
+    {
+      "name": "Al Jazeera (explainer)",
+      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+    },
     {
       "name": "Arab News (AFP)",
       "url": "https://www.arabnews.com/middle-east/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia-3017810"
@@ -29,80 +49,80 @@
     }
   ],
   "en": {
-    "headline": "Three killed in Sudan's Gedaref as army says RSF attacked from Ethiopia",
-    "dek": "An RSF-aligned alliance says it captured the border town of Gallabat while the army says it repelled the attack, and Sudan's UN envoy says the Security Council meets Monday.",
+    "headline": "Sudan calls Ethiopia's alleged RSF role a 'declaration of war'",
+    "dek": "Ethiopia's foreign ministry rejected the accusation on Saturday, saying it is committed to ensuring no side in Sudan's war uses its territory, and called for an immediate ceasefire.",
     "key_points": [
-      "Drone strikes killed three people in Gedaref city in eastern Sudan on Friday, a hospital source told AFP.",
-      "Sudan's army says it repelled RSF fighters who attacked from Ethiopia, while the RSF-aligned Tasis alliance says it captured Gallabat.",
-      "Sudan's UN envoy says the Security Council agreed to hold an emergency meeting on Monday on attacks from Ethiopian soil."
+      "Sudan's foreign minister Mohieldin Salem said what he called Ethiopian aggression using RSF fighters amounted to a declaration of war on Sudan.",
+      "Ethiopia's foreign ministry formally rejected any role in Sudan's conflict and urged neighbours to avoid inflammatory accusations.",
+      "Al Jazeera's correspondent said the RSF only briefly held the Gallabat border crossing before the army took it back."
     ],
     "what_happened": [
-      "Three people were killed on Friday 25 December when drones struck Gedaref city in eastern Sudan, according to AFP copy published by Arab News. A medical source at Gedaref hospital told AFP that three bodies were taken to the morgue after a drone hit a house. A resident said the strikes began at about 7:30am local time (0530 GMT), and an AFP correspondent saw drones overhead and heard loud explosions as army air defences fired.",
-      "\"We heard loud anti-aircraft fire from early morning as the army tried to intercept drones attacking our city,\" a community activist in her 40s told AFP. A witness also reported a drone strike on Wad Zayed airport, about 100km east of Gedaref. AFP did not say who launched Friday's drones; the army had earlier said two drones crossed from Ethiopia on 22 and 23 December and hit sites in Gedaref state, including civilian areas.",
-      "The army said Rapid Support Forces (RSF) fighters attacked its positions in Gedaref state from Ethiopia at dawn and that its forces \"took the necessary measures to repel it\". A military source told AFP that troops had watched RSF fighters and armed vehicles mass inside Ethiopia before the assault near the border town of Gallabat, and that the fighters were forced to retreat. The army said it destroyed a large number of combat vehicles and two air defence systems in the Gallabat area and killed or wounded dozens of fighters.",
-      "Tasis, an RSF-aligned alliance, said instead that its forces had captured Gallabat and nearby areas and were still advancing in eastern Sudan; AFP said neither side's claims could be independently verified. Witnesses reported gunfire and explosions west of Gallabat and residents fleeing, and Sudanese authorities said the Gallabat border crossing with Ethiopia had been closed, according to AFP."
+      "Sudan's foreign minister, Mohieldin Salem, said on Saturday 26 December that what he called Ethiopian aggression against Sudanese territory using \"terrorist militias\" was \"a declaration of war on Sudan\", according to Al Jazeera. He was referring to the Rapid Support Forces (RSF), which have fought Sudan's army since April 2023. The National reported his words as an \"act of war\"; it is not clear whether the two versions are different translations or separate statements.",
+      "Ethiopia's foreign ministry rejected the accusation the same day, AFP reported. \"Ethiopia remains firmly committed to securing its borders and ensuring its territory is not used by any belligerent of the Sudanese conflict as a launching pad or a safe haven,\" the ministry said, acknowledging difficulty in policing the porous border of nearly 750km but saying it \"categorically rejects attempts to attribute the RSF's actions to the Ethiopia State\". According to Al Jazeera, the statement denied that recent attacks came from Ethiopian territory, urged neighbours to refrain from \"inflammatory accusations\" and called for an immediate ceasefire and a negotiated settlement.",
+      "Salem told SUNA, Sudan's state news agency, that the army had \"completely repelled\" the recent attacks, which he described as an attempt to destabilise Sudan and set off a wider regional conflict. He said Khartoum had briefed foreign ministers and heads of international organisations, and he called for immediate international action, warning that a wider war could have serious regional and international effects.",
+      "Accounts of Friday's fighting around the Gallabat crossing differ and have not been independently verified. The RSF-aligned Tasis alliance said it captured Gallabat, while Al Jazeera's Hiba Morgan said the RSF held the crossing only briefly before the army retook it, and Sudanese official sources told Al Jazeera Arabic the army destroyed more than 30 combat vehicles. Amgad Fareid Eltayeb, adviser to army chief Gen Abdel Fattah Al Burhan, told Al Jazeera that 107 suicide drones launched from Bahir Dar in Ethiopia hit five Sudanese cities, without giving a date; Ethiopia denies that attacks came from its territory."
     ],
     "why_it_matters": [
-      "Sudan's foreign ministry condemned \"repeated attacks and armed incursions\" from Ethiopia, accused Addis Ababa of giving the RSF military and logistical support, and asked the African Union and the Arab League to hold emergency meetings. It also called for an independent AU fact-finding mission. Ethiopia has repeatedly denied helping the RSF launch cross-border attacks and accuses Khartoum of backing Ethiopian rebels; both countries deny the claims against them. The neighbours share a border of nearly 750km, have a long-running dispute over the Al-Fashaga region and expelled each other's diplomats in early November, according to AFP.",
-      "The fighting comes in a war that began in April 2023 and, according to AFP, has killed tens of thousands of people and forced millions from their homes. Last week the G7, the EU and Sweden voiced concern over a reported build-up of \"fighters, military equipment, and weaponry\" along the border and urged all parties to show maximum restraint. On Thursday, Ethiopian Prime Minister Abiy Ahmed said his government had told RSF fighters to stay away from the border, pledged to prevent attacks on Sudan from Ethiopia, said Ethiopia remained neutral and offered to host peace talks, according to AFP."
+      "According to AFP, the fighting has raised fears of a new front in a war now nearly four years old that has killed tens of thousands of people, while an Al Jazeera photo caption cites aid worker estimates of more than 200,000 deaths. Anadolu, cited by Al Jazeera, reported no sign of direct fighting between the Sudanese and Ethiopian armies. Both countries claim the fertile Al-Fashaga area, which lies inside Sudan's borders, and Al Jazeera's correspondent said unrest there could deepen food shortages already affecting hundreds of thousands of people; Egypt warned this month that the war could spread beyond Sudan, according to Al Jazeera.",
+      "The crisis has also drawn in Gulf and Arab diplomacy. The Arab Parliament condemned the attacks as a \"violation\" of Sudan's borders and urged Ethiopia not to get involved, according to The National, and Eltayeb said Qatar, Saudi Arabia, the UK and the US have all made diplomatic efforts to halt the escalation."
     ],
     "whats_next": [
-      "Ammar Mahmoud, Sudan's acting permanent representative to the UN, said on X that the Security Council had agreed to an emergency meeting on Monday, 28 December, to discuss \"aggressions on eastern Sudan from Ethiopian soil\"; the UN itself has not been reported confirming the date or time. Watch for whether the African Union and the Arab League take up Sudan's requests, any Ethiopian government statement on Friday's attack, who holds Gallabat and how long the crossing stays closed."
+      "Sudan has asked for emergency meetings of the African Union's Peace and Security Council and the Arab League, and neither body has been reported setting a date. Sudan's envoy, Ammar Mahmoud, said on X that the UN Security Council would hold an emergency meeting on Monday 28 December, though no other source has confirmed it. Watch for whether Khartoum follows its war language with formal steps, who controls Gallabat and whether the crossing reopens, and any response from the RSF or Tasis."
     ],
-    "meta_description": "Drone strikes killed three in Gedaref as Sudan's army says RSF fighters attacked from Ethiopia. Sudan's UN envoy says the Security Council meets Monday.",
+    "meta_description": "Sudan's foreign minister calls Ethiopia's alleged role in RSF attacks a declaration of war. Ethiopia rejects the claim and calls for a ceasefire in Sudan.",
     "keywords": [
-      "Gedaref drone strike",
+      "Sudan Ethiopia declaration of war",
       "Sudan Ethiopia border",
-      "RSF attack from Ethiopia",
-      "Gallabat crossing closed",
+      "RSF Ethiopia accusation",
+      "Gallabat crossing",
       "Sudan war news",
-      "Sudan UN Security Council meeting",
-      "Tasis Gallabat"
+      "Ethiopia rejects Sudan accusations",
+      "Al-Fashaga dispute"
     ]
   },
   "ar": {
-    "headline": "مقتل 3 في القضارف والجيش السوداني: الدعم السريع هاجم من إثيوبيا",
-    "dek": "تحالف «تأسيس» الموالي للدعم السريع يعلن السيطرة على بلدة القلابات الحدودية والجيش يؤكد صدّ الهجوم، فيما يقول مندوب السودان لدى الأمم المتحدة إن مجلس الأمن يجتمع الاثنين.",
+    "headline": "السودان يعتبر الدور الإثيوبي المزعوم مع الدعم السريع «إعلان حرب»",
+    "dek": "رفضت وزارة الخارجية الإثيوبية الاتهام يوم السبت، مؤكدة التزامها بمنع أي طرف في حرب السودان من استخدام أراضيها، ودعت إلى وقف فوري لإطلاق النار.",
     "key_points": [
-      "قُتل 3 أشخاص يوم الجمعة في ضربات بطائرات مسيّرة على مدينة القضارف شرقي السودان، وفق مصدر طبي تحدث لوكالة فرانس برس.",
-      "يقول الجيش السوداني إنه صدّ مقاتلي الدعم السريع المهاجمين من إثيوبيا، بينما يؤكد تحالف «تأسيس» الموالي لها سيطرته على القلابات.",
-      "أعلن مندوب السودان لدى الأمم المتحدة موافقة مجلس الأمن على عقد جلسة طارئة الاثنين بشأن الهجمات من الأراضي الإثيوبية."
+      "قال وزير الخارجية السوداني محيي الدين سالم إن ما وصفه بالعدوان الإثيوبي عبر مقاتلي الدعم السريع يمثل إعلان حرب على السودان.",
+      "رفضت الخارجية الإثيوبية رسمياً أي دور لها في النزاع السوداني، وحثت دول الجوار على تجنب الاتهامات التحريضية.",
+      "أفادت مراسلة الجزيرة بأن قوات الدعم السريع سيطرت على معبر القلابات لفترة وجيزة قبل أن يستعيده الجيش."
     ],
     "what_happened": [
-      "لقي 3 أشخاص حتفهم يوم الجمعة 25 ديسمبر جراء ضربات بطائرات مسيّرة استهدفت مدينة القضارف شرقي السودان، بحسب تقرير لوكالة فرانس برس نشرته صحيفة «عرب نيوز». وأفاد مصدر طبي في مستشفى القضارف الوكالة بنقل 3 جثث إلى المشرحة بعد أن أصابت مسيّرة أحد المنازل. وقال أحد السكان إن الضربات بدأت نحو الساعة 7:30 صباحاً بالتوقيت المحلي (05:30 بتوقيت غرينتش)، فيما شاهد مراسل الوكالة مسيّرات في الأجواء وسمع دوي انفجارات قوية مع إطلاق الدفاعات الجوية للجيش نيرانها.",
-      "وقالت ناشطة مجتمعية في الأربعينات من عمرها لفرانس برس: «سمعنا منذ الصباح الباكر دوي المضادات الأرضية بقوة بينما كان الجيش يحاول اعتراض المسيّرات التي تهاجم مدينتنا». كما أفاد شاهد بوقوع ضربة بمسيّرة على مطار ود زايد، الواقع على بعد نحو 100 كيلومتر شرق القضارف. ولم تحدد الوكالة الجهة التي أطلقت مسيّرات الجمعة، علماً أن الجيش كان قد أعلن سابقاً أن مسيّرتين عبرتا من إثيوبيا يومي 22 و23 ديسمبر وأصابتا مواقع في ولاية القضارف، بينها مناطق مدنية.",
-      "وذكر الجيش أن مقاتلي قوات الدعم السريع هاجموا مواقعه في ولاية القضارف انطلاقاً من إثيوبيا فجراً، وأن قواته «اتخذت الإجراءات اللازمة لصده». وأوضح مصدر عسكري لفرانس برس أن القوات رصدت حشد مقاتلي الدعم السريع وآلياتهم المسلحة داخل الأراضي الإثيوبية قبل الهجوم قرب بلدة القلابات الحدودية، وأن المهاجمين أُجبروا على التراجع. وأعلن الجيش تدمير عدد كبير من المركبات القتالية ومنظومتين للدفاع الجوي في منطقة القلابات، وقتل وجرح العشرات من المقاتلين.",
-      "في المقابل، أعلن تحالف «تأسيس» الموالي للدعم السريع أن قواته سيطرت على القلابات والمناطق المحيطة بها وأنها تواصل التقدم في شرق السودان، فيما أشارت فرانس برس إلى تعذّر التحقق بشكل مستقل من رواية أي من الطرفين. وأفاد شهود بسماع إطلاق نار وانفجارات غرب القلابات وفرار السكان، وأعلنت السلطات السودانية إغلاق معبر القلابات الحدودي مع إثيوبيا، بحسب الوكالة."
+      "قال وزير الخارجية السوداني محيي الدين سالم يوم السبت 26 ديسمبر إن ما سماه العدوان الإثيوبي على الأراضي السودانية باستخدام «ميليشيات إرهابية» يُعد «إعلان حرب على السودان»، وفقاً لقناة الجزيرة. وكان يشير إلى قوات الدعم السريع التي تقاتل الجيش السوداني منذ أبريل 2023. ونقلت صحيفة ذا ناشونال تصريحه بوصفه «عملاً حربياً»، ولم يتضح ما إذا كانت الصيغتان ترجمتين مختلفتين أم تصريحين منفصلين.",
+      "ورفضت وزارة الخارجية الإثيوبية الاتهام في اليوم نفسه، بحسب وكالة فرانس برس. وقالت الوزارة إن «إثيوبيا تظل ملتزمة بقوة بتأمين حدودها وضمان عدم استخدام أراضيها من قبل أي طرف متحارب في النزاع السوداني منصةً للانطلاق أو ملاذاً آمناً»، مقرّة بصعوبة ضبط الحدود المفتوحة الممتدة نحو 750 كيلومتراً، لكنها أكدت أنها «ترفض قطعياً محاولات نسب أفعال الدعم السريع إلى الدولة الإثيوبية». ووفقاً للجزيرة، نفى البيان أن تكون الهجمات الأخيرة قد انطلقت من الأراضي الإثيوبية، ودعا دول الجوار إلى الامتناع عن «الاتهامات التحريضية»، وطالب بوقف فوري لإطلاق النار وتسوية تفاوضية.",
+      "وأبلغ سالم وكالة السودان للأنباء (سونا) أن الجيش «صدّ بالكامل» الهجمات الأخيرة، واصفاً إياها بمحاولة لزعزعة استقرار السودان وإشعال صراع إقليمي أوسع. وأوضح أن الخرطوم أطلعت وزراء خارجية ورؤساء منظمات دولية على الوضع، داعياً إلى تحرك دولي فوري، ومحذراً من أن اتساع الحرب قد يخلّف تداعيات إقليمية ودولية خطيرة.",
+      "وتتباين الروايات بشأن معارك يوم الجمعة حول معبر القلابات، ولم يتسنَّ التحقق منها بشكل مستقل. فقد أعلن تحالف «تأسيس» المتحالف مع الدعم السريع سيطرته على القلابات، فيما قالت مراسلة الجزيرة هبة مرجان إن الدعم السريع احتفظ بالمعبر لفترة وجيزة قبل أن يستعيده الجيش، وأفادت مصادر رسمية سودانية للجزيرة مباشر بأن الجيش دمّر أكثر من 30 عربة قتالية. وقال أمجد فريد الطيب، مستشار قائد الجيش الفريق أول عبد الفتاح البرهان، للجزيرة إن 107 مسيّرات انتحارية أُطلقت من بحر دار في إثيوبيا وضربت خمس مدن سودانية، دون أن يحدد تاريخاً، فيما تنفي إثيوبيا انطلاق أي هجمات من أراضيها."
     ],
     "why_it_matters": [
-      "دانت وزارة الخارجية السودانية «الاعتداءات والتوغلات المسلحة المتكررة» من إثيوبيا، واتهمت أديس أبابا بتقديم دعم عسكري ولوجستي لقوات الدعم السريع، وطالبت الاتحاد الأفريقي وجامعة الدول العربية بعقد اجتماعات طارئة، كما دعت إلى إيفاد بعثة أفريقية مستقلة لتقصي الحقائق. ونفت إثيوبيا مراراً مساعدة الدعم السريع على شن هجمات عابرة للحدود، وتتهم الخرطوم بدعم متمردين إثيوبيين، فيما ينفي البلدان الاتهامات الموجهة إليهما. ويتقاسم البلدان حدوداً بطول نحو 750 كيلومتراً، ولهما نزاع قديم على منطقة الفشقة، وتبادلا طرد الدبلوماسيين في مطلع نوفمبر، وفق فرانس برس.",
-      "ويأتي هذا القتال في إطار حرب اندلعت في أبريل 2023، وأسفرت بحسب فرانس برس عن مقتل عشرات الآلاف وتشريد الملايين. وكانت مجموعة السبع والاتحاد الأوروبي والسويد قد أعربت الأسبوع الماضي عن قلقها إزاء تقارير عن حشد «مقاتلين ومعدات عسكرية وأسلحة» على امتداد الحدود، ودعت جميع الأطراف إلى أقصى درجات ضبط النفس. ويوم الخميس، قال رئيس الوزراء الإثيوبي آبي أحمد إن حكومته طلبت من مقاتلي الدعم السريع الابتعاد عن الحدود، وتعهد بمنع أي هجمات على السودان من الأراضي الإثيوبية، مؤكداً حياد بلاده وعارضاً استضافة محادثات سلام، بحسب الوكالة."
+      "بحسب فرانس برس، أثارت المعارك مخاوف من فتح جبهة جديدة في حرب تقترب من عامها الرابع وأودت بحياة عشرات الآلاف، بينما يشير تعليق على صورة نشرتها الجزيرة إلى تقديرات عاملين في المجال الإنساني بأن عدد القتلى تجاوز 200 ألف. ونقلت الجزيرة عن وكالة الأناضول عدم وجود مؤشرات على قتال مباشر بين الجيشين السوداني والإثيوبي. ويتنازع البلدان على منطقة الفشقة الخصبة الواقعة داخل الحدود السودانية، وقالت مراسلة الجزيرة إن الاضطرابات هناك قد تفاقم نقص الغذاء الذي يطال مئات الآلاف، فيما حذرت مصر هذا الشهر من امتداد الحرب إلى خارج السودان، وفقاً للجزيرة.",
+      "كما استقطبت الأزمة تحركات دبلوماسية خليجية وعربية، إذ دان البرلمان العربي الهجمات باعتبارها «انتهاكاً» لحدود السودان، ودعا إثيوبيا إلى عدم التورط، بحسب ذا ناشونال. وقال الطيب إن قطر والسعودية والمملكة المتحدة والولايات المتحدة بذلت جميعها جهوداً دبلوماسية لوقف التصعيد."
     ],
     "whats_next": [
-      "قال عمار محمود، القائم بأعمال المندوب الدائم للسودان لدى الأمم المتحدة، عبر منصة «إكس» إن مجلس الأمن وافق على عقد جلسة طارئة يوم الاثنين 28 ديسمبر لبحث «الاعتداءات على شرق السودان من الأراضي الإثيوبية»، ولم تُنقل أي تأكيدات من الأمم المتحدة نفسها بشأن موعد الجلسة أو توقيتها. وتتجه الأنظار إلى مدى استجابة الاتحاد الأفريقي وجامعة الدول العربية لطلبات السودان، وأي بيان للحكومة الإثيوبية بشأن هجوم الجمعة، والجهة المسيطرة على القلابات، ومدة إغلاق المعبر."
+      "طلب السودان عقد اجتماعين طارئين لمجلس السلم والأمن التابع للاتحاد الأفريقي وجامعة الدول العربية، ولم ترد تقارير عن تحديد موعد لأي منهما. وقال مندوب السودان عمار محمود عبر منصة إكس إن مجلس الأمن الدولي سيعقد اجتماعاً طارئاً يوم الاثنين 28 ديسمبر، غير أن أي مصدر آخر لم يؤكد ذلك. ويبقى الترقب قائماً بشأن ما إذا كانت الخرطوم ستُتبع خطابها الحربي بخطوات رسمية، والجهة التي تسيطر على القلابات وإمكانية إعادة فتح المعبر، وأي رد من الدعم السريع أو تحالف «تأسيس»."
     ],
-    "meta_description": "مقتل 3 بضربات مسيّرات على القضارف شرقي السودان والجيش يقول إن الدعم السريع هاجم من إثيوبيا، ومندوب السودان: مجلس الأمن يعقد جلسة طارئة الاثنين بشأن الهجمات.",
+    "meta_description": "وزير الخارجية السوداني يعتبر الدور الإثيوبي المزعوم في هجمات الدعم السريع إعلان حرب، وإثيوبيا ترفض الاتهام وتدعو إلى وقف فوري لإطلاق النار في السودان.",
     "keywords": [
-      "القضارف مسيرات",
+      "السودان إثيوبيا إعلان حرب",
       "الحدود السودانية الإثيوبية",
-      "هجوم الدعم السريع من إثيوبيا",
+      "الدعم السريع إثيوبيا",
       "معبر القلابات",
       "أخبار حرب السودان",
-      "مجلس الأمن السودان جلسة طارئة",
-      "تحالف تأسيس القلابات"
+      "إثيوبيا ترفض اتهامات السودان",
+      "نزاع الفشقة"
     ]
   },
   "social": {
-    "x": "Drone strikes killed three people in Gedaref, eastern Sudan, as the army says RSF fighters attacked from Ethiopia. An RSF-aligned alliance claims it took Gallabat; the army says it pushed them back. #Sudan #Ethiopia",
-    "telegram": "🇸🇩 Drone strikes kill three in Gedaref, eastern Sudan\nArmy says RSF attacked from Ethiopia; RSF-aligned Tasis claims Gallabat\nUN Security Council to meet Monday, Sudan's envoy says",
-    "facebook": "Three people were killed when drones struck Gedaref city in eastern Sudan on Friday, according to AFP. Sudan's army says RSF fighters attacked from Ethiopia and were repelled, while an RSF-aligned alliance says it captured the border town of Gallabat. Sudan's UN envoy says the Security Council will hold an emergency meeting on Monday.",
-    "instagram": "Fears grow of a wider war on the Sudan-Ethiopia border.\nDrone strikes killed three people in Gedaref on Friday.\nThe army says RSF fighters attacked from Ethiopia; Tasis claims it captured Gallabat.\nThe Gallabat crossing is closed and the UN Security Council meets Monday.\nFull story: link in bio\n#Sudan #Ethiopia #Gedaref #AfricaNews #WorldNews",
-    "linkedin": "Sudan has accused Ethiopia of backing the RSF after drone strikes killed three people in Gedaref and fighting broke out near the Gallabat border crossing, which authorities have now closed. Khartoum has asked the UN Security Council, the African Union and the Arab League for emergency meetings, and its UN envoy says the council will meet on Monday. Ethiopia has repeatedly denied supporting the RSF and has offered to host peace talks. The G7 and EU had already urged restraint over a reported military build-up along the 750km border.",
-    "whatsapp": "Drone strikes kill three in Sudan's Gedaref as army says RSF attacked from Ethiopia.\nSudan's dispute with Ethiopia risks widening a war that has displaced millions; the UN Security Council meets Monday."
+    "x": "Sudan's foreign minister says RSF attacks launched from Ethiopia are a \"declaration of war\". Ethiopia's foreign ministry rejects the accusation and calls for an immediate ceasefire. #Sudan #Ethiopia",
+    "telegram": "⚠️ Sudan calls RSF cross-border attacks from Ethiopia a \"declaration of war\".\nEthiopia formally denies involvement and urges a ceasefire.\nControl of the Gallabat crossing remains disputed.",
+    "facebook": "Sudan's foreign minister Mohieldin Salem says attacks by RSF fighters from Ethiopian territory amount to a declaration of war on Sudan. Ethiopia's foreign ministry rejected the accusation on Saturday and called for an immediate ceasefire and negotiated settlement.",
+    "instagram": "Sudan says attacks from Ethiopia are a \"declaration of war\".\nSudan's foreign minister blames Ethiopia for RSF cross-border attacks.\nEthiopia formally rejects the accusation and urges a ceasefire.\nThe two neighbours share a border of nearly 750km.\nFull story: link in bio\n#Sudan #Ethiopia #SudanWar #HornOfAfrica #WorldNews",
+    "linkedin": "Sudan's foreign minister has described RSF attacks launched across the Ethiopian border as a declaration of war, while Ethiopia's foreign ministry formally denies any involvement. The escalation raises the risk of a new regional front in a conflict now nearly four years old. Qatar, Saudi Arabia, the UK and the US have made diplomatic efforts to contain it, according to a Sudanese army adviser. Requests for emergency AU and Arab League meetings are pending.",
+    "whatsapp": "Sudan calls RSF attacks from Ethiopia a \"declaration of war\"; Ethiopia denies it.\nThe row risks widening a war that has already killed tens of thousands."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Dek says the army 'denies' the Tasis claim; the army never addressed that claim directly. It says it repelled the attack. Reworded.; Why it matters opened with an unsourced editorial judgement ('Sudan's accusations risk drawing Ethiopia into a war'). Replaced with sourced context.; 'Heavy explosions' does not match the source ('loud explosions'). Fixed.; What happened paragraphs were overloaded with long compound sentences, beyond the 2 to 3 short sentences the format requires. Restructured: the foreign ministry's requests moved to Why it matters, and the second resident's remark was dropped for length.; Added that the drones hit 'civilian areas' on 22 and 23 December and 'in the Gallabat area' to the army's claim, to match the source.; Minor: Abiy Ahmed's title as Ethiopian Prime Minister is not stated in the fact sheet. It is retained as an uncontroversial, well-established title, but should be noted."
+    "score": 8,
+    "notes": "Headline, key point 1 and the meta description present 'RSF attacks from Ethiopia' as fact. Ethiopia denies that any attacks came from its territory, so the claim is now attributed to Sudan as an alleged Ethiopian role.; The meta description said Ethiopia urged 'a ceasefire along the 750km border'. Ethiopia called for an immediate ceasefire and a negotiated settlement in Sudan's conflict, not a border ceasefire. Rewritten; the new version is about 154 characters.; 'The two neighbours expelled each other's diplomats in early November' is not in the fact sheet. Removed.; 'Forced millions from their homes' is not in the fact sheet. Removed.; 'A hospital source told AFP that drone strikes killed three people in Gedaref city on Friday': the fact sheet mentions only 'the three dead in Gedaref' from our earlier version. It does not say the figure came from a hospital source or from AFP, or that drones caused the deaths. Removed.; Ammar Mahmoud is described as 'acting UN envoy'. The word 'acting' is not in the fact sheet, which calls him only Sudan's envoy. Changed to 'Sudan's envoy'.; 'Army chief adviser Amgad Fareid Eltayeb' is an imprecise title. Corrected to 'adviser to army chief Gen Abdel Fattah Al Burhan', and attributed to Al Jazeera.; Sudan's claim that the drones were launched from Bahir Dar was not balanced against Ethiopia's denial in the same paragraph. The denial has been added.; 'The dispute raises fears of a new front' was stated in Voom's own voice. Now attributed to AFP.; The conflicting death-toll estimate was missing: an Al Jazeera photo caption cites aid worker estimates of more than 200,000. Added, attributed as a separate version.; 'Long contested the fertile Al-Fashaga area' has been reworded to match the fact sheet: the land is claimed by both countries but lies inside Sudan's borders.; Dek wording 'it will not let any side... use its territory' overstated the statement, which expressed a commitment while admitting the border is hard to secure. Reworded.; The keyword 'Gedaref drone strike' relied on the removed casualty sentence. Replaced with 'Al-Fashaga dispute'."
   },
   "breaking": false,
   "status": "published",
