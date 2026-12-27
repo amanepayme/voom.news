@@ -1,5 +1,268 @@
 [
   {
+    "at": "2026-12-27T06:57:47.729Z",
+    "slug": "uae-motorist-using-200-litres-a-month-spent-dh7-968-on-petrol-in-2026",
+    "queries": [
+      "ADNOC station",
+      "Abu Dhabi traffic",
+      "petrol nozzle",
+      "Abu Dhabi"
+    ],
+    "found": {
+      "wikimedia": 3
+    },
+    "errors": [
+      "ADNOC station: Openverse HTTP 429",
+      "Abu Dhabi traffic: Openverse HTTP 429",
+      "petrol nozzle: Openverse HTTP 429",
+      "Abu Dhabi: Openverse HTTP 429"
+    ],
+    "previews_ok": 3,
+    "result": "chose wikimedia \"Abu-dhabi-toll-gate.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T06:56:08.302Z",
+    "slug": "buying-a-dubai-flat-from-abroad-uae-bank-account-not-generally-needed",
+    "queries": [
+      "Downtown Dubai",
+      "Dubai apartments",
+      "passport"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Downtown Dubai: Openverse HTTP 429",
+      "Dubai apartments: Openverse HTTP 429",
+      "passport: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Shoreline Apartments on 24 January 2008 Pict 4.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-27T06:54:29.720Z",
+    "slug": "sharjah-heritage-institute-brings-sea-crafts-to-khorfakkan-festival",
+    "queries": [
+      "Khorfakkan Beach",
+      "Sharjah",
+      "dhow boat"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [
+      "Khorfakkan Beach: Openverse HTTP 429",
+      "Sharjah: Openverse HTTP 429",
+      "dhow boat: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Khorfakkan beach.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-27T06:53:27.081Z",
+    "slug": "sharjah-heritage-institute-brings-sea-crafts-to-khorfakkan-festival",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T06:51:36.746Z",
+    "slug": "buying-a-dubai-flat-from-abroad-uae-bank-account-not-generally-needed",
+    "queries": [
+      "Dubai Land Department",
+      "Dubai Marina",
+      "apartment keys"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "Dubai Land Department: Openverse HTTP 429",
+      "Dubai Marina: Openverse HTTP 429",
+      "apartment keys: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "Photo Editor chose none of 6: None of the photos shows Dubai or a relevant generic property scene: they show buildings in Berlin, Baltimore, San Jose and the UK, a museum key with text labels, and an unrelated Bangladesh ceremony, so each would mislead readers about the place."
+  },
+  {
+    "at": "2026-12-27T06:49:18.831Z",
+    "slug": "dewa-unit-digitalx-signs-mou-with-uae-digital-wallet-firm-whizmo",
+    "queries": [
+      "Dubai Exhibition Centre",
+      "Dubai skyline",
+      "digital wallet"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [
+      "Dubai Exhibition Centre: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "digital wallet: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-27T06:48:34.910Z",
+    "slug": "dubai-shopping-festival-offers-lift-store-sales-by-20-35-staff-estimate",
+    "queries": [
+      "Dubai Mall",
+      "Dubai skyline",
+      "shopping bags"
+    ],
+    "found": {
+      "wikimedia": 13
+    },
+    "errors": [
+      "Dubai Mall: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "shopping bags: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Skyline mit Burj Khalifa (18241030269).jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-27T06:48:14.211Z",
+    "slug": "indian-expats-with-dubai-property-face-31-december-tax-disclosure-deadline",
+    "queries": [
+      "Dubai apartments",
+      "Dubai skyline",
+      "Indian rupee"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Dubai apartments: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "Indian rupee: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-27T06:43:08.168Z",
+    "slug": "bbk-to-review-revised-merger-terms-from-national-bank-of-bahrain",
+    "queries": [
+      "Bahrain Bourse",
+      "Manama skyline",
+      "bank building"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Bahrain Bourse: Openverse HTTP 429",
+      "Manama skyline: Openverse HTTP 429",
+      "bank building: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Manama Manama Skyline 15.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T06:42:38.655Z",
+    "slug": "dubai-hotel-guests-rights-when-an-advertised-discount-is-refused",
+    "queries": [
+      "Dubai hotel",
+      "Dubai skyline",
+      "hotel reception"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [
+      "Dubai hotel: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "hotel reception: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-27T06:42:00.250Z",
+    "slug": "serbia-s-poll-frontrunner-says-too-soon-to-blame-russia-for-deadly-blast",
+    "queries": [
+      "Serbian National Assembly",
+      "Belgrade",
+      "ballot box",
+      "Serbian National"
+    ],
+    "found": {},
+    "errors": [
+      "Serbian National Assembly: Openverse HTTP 429",
+      "Belgrade: Openverse HTTP 429",
+      "ballot box: Openverse HTTP 429",
+      "Serbian National: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T06:39:01.720Z",
+    "slug": "uae-motorist-using-200-litres-a-month-spent-dh7-968-on-petrol-in-2026",
+    "queries": [
+      "Dubai petrol station",
+      "Dubai skyline",
+      "fuel pump",
+      "Dubai petrol"
+    ],
+    "found": {},
+    "errors": [
+      "Dubai skyline: Openverse HTTP 429",
+      "fuel pump: Openverse HTTP 429",
+      "Dubai petrol: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T06:38:58.463Z",
+    "slug": "uae-parents-can-face-jail-dh5-000-minimum-fine-for-neglect-despite-nanny",
+    "queries": [
+      "Abu Dhabi court",
+      "Abu Dhabi skyline",
+      "nanny child"
+    ],
+    "found": {
+      "wikimedia": 17,
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abudhabi Judicial Authority(Sharia Court) area UAE - panoramio (10).jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-27T06:36:12.595Z",
+    "slug": "israeli-strike-south-of-beirut-targets-senior-hezbollah-commander",
+    "queries": [
+      "Beirut airport",
+      "Beirut",
+      "departures board"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T06:35:32.521Z",
+    "slug": "31-police-injured-as-pro-netanyahu-protest-turns-violent-in-tel-aviv",
+    "queries": [
+      "Ayalon Highway",
+      "Tel Aviv",
+      "water cannon"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Police water cannon in protests against Netanyahu.png\" (CC BY-SA 3.0)"
+  },
+  {
     "at": "2026-12-26T22:59:15.137Z",
     "slug": "iran-s-navy-says-third-tanker-ablaze-after-mine-strike-near-hormuz",
     "queries": [
@@ -2263,238 +2526,5 @@
     ],
     "previews_ok": 8,
     "result": "chose wikimedia \"Kite Beach in Dubai.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T22:41:16.351Z",
-    "slug": "fta-directive-sets-vat-treatment-for-registered-musataha-contracts",
-    "queries": [
-      "Dubai Land Department",
-      "Dubai skyline",
-      "construction site",
-      "Dubai Land"
-    ],
-    "found": {},
-    "errors": [
-      "construction site: Openverse HTTP 429",
-      "Dubai Land: Openverse HTTP 429"
-    ],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T22:39:39.716Z",
-    "slug": "dubai-regulator-proposes-75-cut-in-base-capital-for-some-difc-dealers",
-    "queries": [
-      "DIFC",
-      "Dubai skyline",
-      "trading screen"
-    ],
-    "found": {
-      "wikimedia": 3,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 4,
-    "result": "chose openverse \"trading screen\" (CC0)"
-  },
-  {
-    "at": "2026-12-17T22:38:55.280Z",
-    "slug": "israel-s-new-government-advances-3-028-settler-homes-in-west-bank",
-    "queries": [
-      "West Bank settlement",
-      "Jerusalem",
-      "construction crane",
-      "West Bank"
-    ],
-    "found": {
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 1,
-    "result": "Photo Editor chose none of 1: The only photo is a stylised red crane against a New York City high-rise, which has nothing to do with the West Bank and could mislead readers about a politically sensitive story."
-  },
-  {
-    "at": "2026-12-17T22:36:26.762Z",
-    "slug": "eu-s-22nd-russia-sanctions-package-adds-three-uae-entities-to-export-curbs",
-    "queries": [
-      "European Commission",
-      "Brussels",
-      "oil tanker"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T22:35:08.400Z",
-    "slug": "putin-says-sarmat-missile-regiment-on-combat-duty-vows-new-nuclear-arms",
-    "queries": [
-      "Moscow Kremlin",
-      "Moscow",
-      "ballistic missile"
-    ],
-    "found": {
-      "wikimedia": 4
-    },
-    "errors": [],
-    "previews_ok": 4,
-    "result": "Photo Editor chose none of 4: Photos 0 and 2 are diagrams with text, Photo 1 is a US missile defence test site unrelated to Russia, and Photo 3 is a 3D render of a Chinese tactical missile system, so none honestly illustrates Russia's Sarmat ICBM."
-  },
-  {
-    "at": "2026-12-17T22:32:43.411Z",
-    "slug": "uae-condemns-renewed-iranian-drone-attack-on-kuwait",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T18:21:45.374Z",
-    "slug": "uk-s-burnham-plans-senate-to-replace-house-of-lords-palace-responds",
-    "queries": [
-      "House of Lords",
-      "Palace of Westminster",
-      "Buckingham Palace"
-    ],
-    "found": {
-      "wikimedia": 18
-    },
-    "errors": [
-      "House of Lords: Openverse HTTP 429",
-      "Palace of Westminster: Openverse HTTP 429",
-      "Buckingham Palace: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"House of Lords - November 2007.jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-17T18:20:37.614Z",
-    "slug": "icp-and-mofa-launch-joint-online-service-to-issue-and-attest-documents",
-    "queries": [
-      "UAE passport",
-      "Abu Dhabi skyline",
-      "document stamp"
-    ],
-    "found": {
-      "wikimedia": 19
-    },
-    "errors": [
-      "UAE passport: Openverse HTTP 429",
-      "document stamp: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"UAE passports.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T18:18:57.014Z",
-    "slug": "ras-al-khaimah-plans-4-000-drone-new-year-s-eve-show-with-record-bid",
-    "queries": [
-      "Marjan Island",
-      "Ras Al Khaimah",
-      "drone light show"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [
-      "Marjan Island: Openverse HTTP 429",
-      "Ras Al Khaimah: Openverse HTTP 429",
-      "drone light show: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Sea view, Marjan island, Ras al Khaimah, UAE.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T18:17:49.532Z",
-    "slug": "abu-dhabi-lets-families-split-jointly-owned-land-under-unified-rules",
-    "queries": [
-      "Al Ain villas",
-      "Abu Dhabi skyline",
-      "residential land plot"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [
-      "Al Ain villas: Openverse HTTP 429",
-      "residential land plot: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T18:15:52.250Z",
-    "slug": "dewa-says-move-to-connects-new-dubai-homes-within-15-working-hours",
-    "queries": [
-      "DEWA",
-      "Dubai skyline",
-      "electricity meter"
-    ],
-    "found": {
-      "wikimedia": 11
-    },
-    "errors": [
-      "DEWA: Openverse HTTP 429",
-      "electricity meter: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T18:15:40.954Z",
-    "slug": "uae-grocery-ai-startup-retailhub-raises-1-2m-led-by-21-ventures",
-    "queries": [
-      "Hub71",
-      "Abu Dhabi skyline",
-      "supermarket shelves"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [
-      "Hub71: Openverse HTTP 429",
-      "supermarket shelves: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T18:13:34.087Z",
-    "slug": "ras-al-khaimah-plans-4-000-drone-new-year-s-eve-show-with-record-bid",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T18:13:33.578Z",
-    "slug": "abu-dhabi-lets-families-split-jointly-owned-land-under-unified-rules",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T18:13:18.801Z",
-    "slug": "khazna-secures-up-to-dh4-9bn-for-ai-data-centres-in-ajman-and-abu-dhabi",
-    "queries": [
-      "Ajman",
-      "Abu Dhabi skyline",
-      "data centre"
-    ],
-    "found": {
-      "wikimedia": 12
-    },
-    "errors": [
-      "data centre: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Ajman Nov. 2010 -24.jpg\" (CC BY-SA 3.0)"
   }
 ]

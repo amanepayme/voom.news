@@ -14,124 +14,126 @@
     "YE"
   ],
   "published_at": "2026-12-26T13:47:02.920Z",
-  "updated_at": "2026-12-26T17:54:26.414Z",
+  "updated_at": "2026-12-27T06:35:52.527Z",
   "updates": [
     {
       "at": "2026-12-26T17:54:26.414Z",
       "note": "Saudi Civil Defence now says debris from the intercepted missile killed an Egyptian and a Syrian woman and injured 24 in Riyadh, and Yemen's government blames a Houthi drone for the Taiz school strike."
+    },
+    {
+      "at": "2026-12-27T06:35:52.527Z",
+      "note": "Leads with condemnations from the UAE, Qatar, Kuwait, Bahrain, Jordan and others, and adds the Houthi claim that Saudi strikes hit Sanaa's presidential palace."
     }
   ],
   "sources": [
     {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422"
+    },
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/saudi-arabia/arab-states-condemn-deadly-houthi-missile-attack-on-riyadh-3017877"
+    },
+    {
+      "name": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/middle-east/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa/4172130"
+    },
+    {
+      "name": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2647627/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa"
+    },
+    {
+      "name": "Iran International",
+      "url": "https://www.iranintl.com/en/202612264324"
+    },
+    {
+      "name": "The Peninsula",
+      "url": "https://thepeninsulaqatar.com/article/26/12/2026/qatar-strongly-condemns-houthi-attack-on-saudi-arabias-riyadh-region"
+    },
+    {
+      "name": "Arab Times",
+      "url": "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/"
+    },
+    {
       "name": "Arab News",
       "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856"
-    },
-    {
-      "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-riyadh-houthi-missile-debris-dead-injured"
-    },
-    {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/"
-    },
-    {
-      "name": "Business Standard (PTI)",
-      "url": "https://www.business-standard.com/world-news/2-killed-24-injured-in-saudi-as-intercepted-missile-debris-hits-homes-126122600856_1.html"
-    },
-    {
-      "name": "Asharq Al-Awsat",
-      "url": "https://english.aawsat.com/gulf/5357151-civil-defense-2-women-killed-24-injured-debris-intercepted-houthi-missile-riyadh"
-    },
-    {
-      "name": "Gulf News",
-      "url": "https://gulfnews.com/world/gulf/saudi/two-women-killed-24-injured-by-debris-from-intercepted-houthi-missile-in-riyadh-1.500796910"
-    },
-    {
-      "name": "dpa via Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/debris-intercepted-houthi-missile-kills-164823360.html"
-    },
-    {
-      "name": "AP via CTV News",
-      "url": "https://www.ctvnews.ca/world/article/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis/"
     }
   ],
   "en": {
-    "headline": "Intercepted missile debris kills two women, injures 24 in Riyadh",
-    "dek": "Saudi Civil Defence said an Egyptian and a Syrian woman died, and the injured include Indian, Filipino and Bangladeshi nationals, after debris from an intercepted cruise missile fell.",
+    "headline": "Arab states condemn Riyadh attack as Houthis say Sanaa palace was hit",
+    "dek": "The UAE, Qatar, Kuwait, Bahrain and Jordan condemned the deadly attack on Riyadh blamed on the Houthis, while the group said Saudi strikes hit Sanaa's presidential palace, injuring seven.",
     "key_points": [
-      "Debris from an intercepted Houthi cruise missile killed two women and injured 24 people in Riyadh on Saturday, Saudi Civil Defence said.",
-      "One woman was Egyptian and the other Syrian, and 16 of the injured are foreign nationals from seven countries, authorities said.",
-      "The Houthis did not immediately confirm firing the missile but said they targeted two Riyadh power stations that day, according to The National and dpa."
+      "The UAE, Qatar, Kuwait, Bahrain and Jordan condemned an attack on Riyadh that Saudi authorities blamed on the Houthis and that killed two women.",
+      "The Houthis said on Sunday that Saudi strikes hit Sanaa's presidential palace, a power plant and a warehouse, injuring seven people.",
+      "Saudi authorities had not commented on the Houthi claims, which have not been independently verified, according to Arab Times."
     ],
     "what_happened": [
-      "Two women were killed and 24 people were injured when debris from an intercepted Houthi cruise missile fell in Riyadh on Saturday, 26 December, the Saudi Civil Defence said, according to Arab News, Khaleej Times and The National. Asharq Al-Awsat reported that the General Directorate of Civil Defence said the missile was intercepted and destroyed before the debris came down on the city. Khaleej Times and The National described the location as the Riyadh region, while other outlets referred to the city itself; no district has been named.",
-      "According to the authorities, one of the women who died was Egyptian and the other was Syrian. Of the 24 injured, eight are Saudi citizens and the remaining 16 are from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia, Arab News and Khaleej Times reported. No breakdown by nationality has been released, and the Press Trust of India said Indians were among the injured without giving a number.",
-      "Civil Defence said the debris caused \"limited material damage\" to civilian property and that authorities responded immediately, following set procedures to protect lives and property. Press Trust of India and Gulf News reported that the debris fell on residential or civilian properties. A Civil Defence spokesperson said the response came at 2.03pm on Saturday, according to PTI, which did not state the time zone.",
-      "Earlier, Turki Al Malki, spokesman for the Saudi-led coalition, said the kingdom's air defences had intercepted a cruise missile, The National reported. The Houthis did not immediately confirm responsibility, according to The National, but dpa reported that the group said it had targeted two power stations in Riyadh and a radar installation in Khamis Mushait, in south-western Saudi Arabia, that day. No source links those claims to this missile."
+      "The UAE, Qatar, Kuwait, Bahrain and Jordan each issued foreign ministry statements on Saturday, 26 December, condemning the attack on Riyadh, according to Iran International. Arab News reported that Egypt, Palestine, the Gulf Cooperation Council (GCC) and the Muslim World League also condemned it, though its list did not include Kuwait. A Times of Oman headline said Oman condemned attacks on Saudi Arabia and Kuwait, but the text of its statement was not available.",
+      "The UAE Ministry of Foreign Affairs condemned the attack \"in the strongest terms\", saying it killed two people and injured several civilians, and called it a \"flagrant violation\" of Saudi sovereignty, according to Gulf News and Arab News. Qatar's foreign ministry said the attack on the \"Riyadh region\" killed two women and caused limited material damage, and described it as a \"clear breach of international law\", The Peninsula reported. Kuwait said Saudi security is integral to its own and to the GCC's and called for \"a firm international response\", according to Iran International, while Bahrain urged \"decisive action\" by the UN Security Council and restated Saudi Arabia's right to self-defence under Article 51 of the UN Charter, Arab News reported.",
+      "On Sunday, 27 December, the Houthis said Saudi Arabia had struck the presidential palace in Sanaa's Tahrir district, a power plant and a clothing warehouse, according to Anadolu Agency, The Express Tribune and Arab Times. The Houthi-run Saba news agency said three civil defence workers and four civilians were hurt at the warehouse on Sittin Street in the Bani al-Harith district. A Middle East Eye headline said the Houthis attributed 197 air raids on Sanaa and 11 governorates to the Saudi-led coalition; the period covered was not given.",
+      "Saudi authorities described the weapon used in the Riyadh attack as a cruise missile, and debris from it killed the two women, Arab News reported. A summary on Gulf News's live blog referred to an intercepted Houthi drone aimed at Riyadh, and it is not clear whether this was the same incident. Houthi military spokesman Yahya Sarea said on Al Masirah TV that the group attacked Riyadh's Power Station No. 8 and Power Station No. 5 and a radar site in Khamis Mushait, Gulf News reported, citing Xinhua, but the Houthis have not specifically claimed the missile behind the deaths."
     ],
     "why_it_matters": [
-      "Both women who died and 16 of the 24 injured are foreign nationals, according to the authorities, making the attack a direct concern for expatriate communities in the Saudi capital, including people from Egypt, Syria, India, the Philippines and Bangladesh. The National said these are the first deaths in Riyadh linked to the fighting in weeks. Authorities have not said how seriously the 24 were hurt or where they are being treated, and no embassy statements have been reported.",
-      "The deaths follow earlier incidents in the capital. On 3 December, debris from an intercepted Houthi missile fell on an office tower in Riyadh and injured four people, two Saudis and two Egyptian residents, according to the Saudi Press Agency as reported by Gulf News; Khaleej Times has separately reported 13 people hurt in an earlier attack on Kingdom Tower. In Yemen, government military spokesperson Majed Abdullah Al Nuzaily said a Houthi drone struck a school sheltering displaced people in Taiz, killing seven civilians and wounding 60, The National reported, adding that a Taiz official told Reuters the Houthis launched the drone; the Houthis did not immediately comment. The coalition also said it had \"dealt with\" four ships it accused of supplying the Houthi-held port of Ras Isa in breach of UN inspection rules, though The National did not say when this happened or what action was taken."
+      "The statements show Gulf capitals framing the attack as a threat to collective security. Qatar and Kuwait both said Saudi security is part of their own and of the GCC's, and Bahrain cited the GCC Joint Defence Agreement alongside the UN Charter, according to The Peninsula, Iran International and Arab News. GCC Secretary-General Jasem Al-Budaiwi called for urgent international action, saying that targeting civilians seriously breaches international humanitarian law, Arab News reported. The attack came days after a drone attack on Kuwait on Thursday, 24 December, which Kataeb Hezbollah, an Iran-backed armed group in Iraq, claimed and which Jordan, Bahrain, the GCC and the Arab League condemned, according to Gulf News.",
+      "Sarea said the Houthi attacks were a response to Saudi airstrikes on Yemeni power stations and warned they would escalate until the strikes stop and what the group calls a blockade is lifted, according to Gulf News and Iran International. Separately, coalition spokesman Turki Al Maliki said on X on Saturday that the coalition had \"taken action\" against four ships carrying supplies to the Houthis through Ras Isa port, saying they breached the UN inspection mechanism; he did not describe the action. It remains unknown whether the Riyadh power stations were damaged or whether power supply was affected."
     ],
     "whats_next": [
-      "Watch for the Saudi authorities to release further details, including where in Riyadh the debris fell, the condition of the injured and the nationality breakdown, as well as any statements from the Egyptian, Syrian, Indian, Philippine or Bangladeshi embassies. It also remains unclear whether the Houthis will claim this missile, whether the power stations they say they targeted were hit, and whether there is any effect on flights, power supply or advice to residents."
+      "Watch for any Saudi or coalition response to the Houthi claims about Sanaa, including whether anyone was killed there, and for the full texts of Oman's and Kuwait's statements. It is also unclear whether the UN Security Council will respond to Bahrain's call for action. Saudi authorities have yet to update the condition of those injured in Riyadh or confirm whether the power stations the Houthis named were hit."
     ],
-    "meta_description": "Debris from an intercepted Houthi missile killed two women and injured 24 in Riyadh, Saudi Civil Defence said. Injured include Indians and Filipinos.",
+    "meta_description": "The UAE, Qatar, Kuwait, Bahrain and Jordan condemned the Houthi attack on Riyadh as the Houthis claimed Saudi strikes hit Sanaa's presidential palace.",
     "keywords": [
-      "Houthi missile Riyadh",
+      "Houthi attack Riyadh",
+      "UAE condemns Houthi attack",
+      "Sanaa presidential palace strike",
       "Riyadh missile debris",
-      "Riyadh debris deaths",
-      "Houthi attack Saudi Arabia",
-      "Saudi Civil Defence Riyadh",
-      "Indians injured Riyadh",
-      "Filipinos injured Riyadh",
-      "Taiz school strike"
+      "Qatar condemns Riyadh attack",
+      "GCC Houthi condemnation",
+      "Saudi coalition Yemen strikes"
     ]
   },
   "ar": {
-    "headline": "مقتل امرأتين وإصابة 24 شخصاً بشظايا صاروخ معترض في الرياض",
-    "dek": "أعلن الدفاع المدني السعودي أن المتوفيتين مصرية وسورية، وأن بين المصابين هنوداً وفلبينيين وبنغلاديشيين، إثر سقوط شظايا صاروخ كروز جرى اعتراضه.",
+    "headline": "دول عربية تدين هجوم الرياض والحوثيون يعلنون استهداف قصر في صنعاء",
+    "dek": "أدانت الإمارات وقطر والكويت والبحرين والأردن الهجوم الدامي على الرياض المنسوب إلى الحوثيين، فيما قالت الجماعة إن غارات سعودية أصابت القصر الرئاسي في صنعاء وأوقعت سبعة جرحى.",
     "key_points": [
-      "أعلن الدفاع المدني السعودي أن شظايا صاروخ كروز حوثي معترض أودت بحياة امرأتين وأصابت 24 شخصاً في الرياض يوم السبت.",
-      "أفادت السلطات بأن إحدى المتوفيتين مصرية والأخرى سورية، وأن 16 من المصابين أجانب ينتمون إلى سبع دول.",
-      "لم يؤكد الحوثيون فوراً إطلاق الصاروخ، لكنهم قالوا إنهم استهدفوا محطتين للكهرباء في الرياض ذلك اليوم، وفق ذا ناشيونال ووكالة الأنباء الألمانية."
+      "أدانت الإمارات وقطر والكويت والبحرين والأردن هجوماً على الرياض نسبته السلطات السعودية إلى الحوثيين وأسفر عن مقتل امرأتين.",
+      "قال الحوثيون يوم الأحد إن غارات سعودية أصابت القصر الرئاسي في صنعاء ومحطة كهرباء ومستودعاً، ما أدى إلى إصابة سبعة أشخاص.",
+      "لم تعلّق السلطات السعودية على ادعاءات الحوثيين التي لم يتسنَّ التحقق منها بشكل مستقل، بحسب صحيفة عرب تايمز."
     ],
     "what_happened": [
-      "لقيت امرأتان حتفهما وأصيب 24 شخصاً جراء سقوط شظايا صاروخ كروز حوثي جرى اعتراضه في الرياض يوم السبت 26 ديسمبر، بحسب ما أعلنه الدفاع المدني السعودي وفق صحف عرب نيوز وخليج تايمز وذا ناشيونال. وذكرت صحيفة الشرق الأوسط أن المديرية العامة للدفاع المدني أوضحت أن الصاروخ اعتُرض ودُمّر قبل أن تتساقط شظاياه على المدينة. ووصفت خليج تايمز وذا ناشيونال الموقع بأنه منطقة الرياض، فيما أشارت وسائل إعلام أخرى إلى المدينة نفسها، ولم يُحدَّد أي حي.",
-      "وبحسب السلطات، فإن إحدى المتوفيتين مصرية الجنسية والأخرى سورية. ومن بين المصابين الـ24، ثمانية مواطنين سعوديين، فيما ينتمي الـ16 الآخرون إلى اليمن وسوريا ومصر وبنغلاديش والفلبين والهند وإثيوبيا، وفق ما أوردته عرب نيوز وخليج تايمز. ولم يُكشف عن توزيع المصابين بحسب الجنسية، وذكرت وكالة برس ترست أوف إنديا أن بين المصابين هنوداً دون أن تحدد عددهم.",
-      "وقال الدفاع المدني إن الشظايا ألحقت \"أضراراً مادية محدودة\" بممتلكات مدنية، وإن الجهات المختصة باشرت الاستجابة فوراً وفق الإجراءات المعتمدة لحماية الأرواح والممتلكات. وأفادت برس ترست أوف إنديا وغلف نيوز بأن الشظايا سقطت على ممتلكات سكنية أو مدنية. ونقلت الوكالة الهندية عن متحدث باسم الدفاع المدني أن الاستجابة جرت عند الساعة 2:03 بعد ظهر السبت، دون أن تحدد المنطقة الزمنية.",
-      "وفي وقت سابق، قال العميد تركي المالكي، المتحدث باسم التحالف بقيادة السعودية، إن الدفاعات الجوية للمملكة اعترضت صاروخ كروز، بحسب ذا ناشيونال. ولم يعلن الحوثيون مسؤوليتهم فوراً، وفق الصحيفة نفسها، غير أن وكالة الأنباء الألمانية ذكرت أن الجماعة قالت إنها استهدفت في اليوم ذاته محطتين للكهرباء في الرياض ومنشأة رادار في خميس مشيط جنوب غربي السعودية. ولم يربط أي مصدر بين هذه المزاعم وهذا الصاروخ."
+      "أصدرت وزارات خارجية الإمارات وقطر والكويت والبحرين والأردن بيانات منفصلة يوم السبت 26 ديسمبر تدين الهجوم على الرياض، وفقاً لموقع إيران إنترناشيونال. وذكرت صحيفة عرب نيوز أن مصر وفلسطين ومجلس التعاون لدول الخليج العربية ورابطة العالم الإسلامي أدانت الهجوم أيضاً، غير أن قائمتها لم تتضمن الكويت. وأشار عنوان في صحيفة تايمز أوف عُمان إلى أن سلطنة عُمان أدانت الهجمات على السعودية والكويت، لكن نص بيانها لم يكن متاحاً.",
+      "وأدانت وزارة الخارجية الإماراتية الهجوم «بأشد العبارات»، مشيرة إلى أنه أودى بحياة شخصين وأصاب عدداً من المدنيين، ووصفته بأنه «انتهاك صارخ» لسيادة المملكة العربية السعودية، بحسب غلف نيوز وعرب نيوز. وقالت وزارة الخارجية القطرية إن الهجوم على «منطقة الرياض» أسفر عن مقتل امرأتين وأضرار مادية محدودة، ووصفته بأنه «خرق واضح للقانون الدولي»، وفق صحيفة ذا بنينسولا. وأكدت الكويت أن أمن السعودية جزء لا يتجزأ من أمنها وأمن دول مجلس التعاون، ودعت إلى «رد دولي حازم»، بحسب إيران إنترناشيونال، فيما حثّت البحرين مجلس الأمن الدولي على اتخاذ «إجراء حاسم»، وجدّدت التأكيد على حق السعودية في الدفاع عن النفس بموجب المادة 51 من ميثاق الأمم المتحدة، وفق عرب نيوز.",
+      "ويوم الأحد 27 ديسمبر، قال الحوثيون إن السعودية قصفت القصر الرئاسي في مديرية التحرير بصنعاء ومحطة كهرباء ومستودعاً للملابس، بحسب وكالة الأناضول وصحيفتي إكسبريس تريبيون وعرب تايمز. وذكرت وكالة سبأ التابعة للحوثيين أن ثلاثة من عناصر الدفاع المدني وأربعة مدنيين أصيبوا في المستودع الواقع في شارع الستين بمديرية بني الحارث. وأفاد عنوان في موقع ميدل إيست آي بأن الحوثيين نسبوا إلى التحالف بقيادة السعودية 197 غارة جوية على صنعاء و11 محافظة، من دون تحديد الفترة الزمنية.",
+      "ووصفت السلطات السعودية السلاح المستخدم في هجوم الرياض بأنه صاروخ كروز، وقد تسبب حطامه في مقتل المرأتين، بحسب عرب نيوز. وأشار ملخص في التغطية المباشرة لغلف نيوز إلى اعتراض طائرة مسيّرة حوثية كانت متجهة نحو الرياض، ولم يتضح ما إذا كانت الحادثة ذاتها. وقال المتحدث العسكري باسم الحوثيين يحيى سريع عبر قناة المسيرة إن الجماعة هاجمت محطة الكهرباء رقم 8 ومحطة الكهرباء رقم 5 في الرياض وموقع رادار في خميس مشيط، وفق غلف نيوز نقلاً عن وكالة شينخوا، إلا أن الحوثيين لم يتبنوا تحديداً الصاروخ الذي تسبب في الوفاتين."
     ],
     "why_it_matters": [
-      "تُعد المتوفيتان و16 من المصابين الـ24 من الأجانب، بحسب السلطات، ما يجعل الحادث مصدر قلق مباشر للجاليات المقيمة في العاصمة السعودية، ومنها الجاليات المصرية والسورية والهندية والفلبينية والبنغلاديشية. وذكرت ذا ناشيونال أن هاتين الوفاتين هما الأوليان في الرياض المرتبطتان بالقتال منذ أسابيع. ولم توضح السلطات مدى خطورة الإصابات أو أماكن علاج المصابين، ولم تُسجَّل أي بيانات من السفارات.",
-      "وتأتي الوفاتان في أعقاب حوادث سابقة في العاصمة؛ ففي 3 ديسمبر، سقطت شظايا صاروخ حوثي معترض على برج مكاتب في الرياض وأصابت أربعة أشخاص، هم سعوديان ومقيمان مصريان، وفق وكالة الأنباء السعودية كما نقلت غلف نيوز، فيما أوردت خليج تايمز بشكل منفصل إصابة 13 شخصاً في هجوم سابق على برج المملكة. وفي اليمن، قال المتحدث العسكري باسم الحكومة ماجد عبدالله النزيلي إن طائرة مسيّرة حوثية ضربت مدرسة تؤوي نازحين في تعز، ما أسفر عن مقتل سبعة مدنيين وإصابة 60، بحسب ذا ناشيونال، التي أضافت أن مسؤولاً في تعز أبلغ رويترز بأن الحوثيين أطلقوا المسيّرة، ولم يعلّق الحوثيون فوراً. كما أعلن التحالف أنه \"تعامل\" مع أربع سفن اتهمها بإمداد ميناء رأس عيسى الخاضع للحوثيين بما يخالف قواعد التفتيش الأممية، دون أن توضح ذا ناشيونال توقيت ذلك أو طبيعة الإجراء المتخذ."
+      "تكشف البيانات أن العواصم الخليجية تتعامل مع الهجوم بوصفه تهديداً للأمن الجماعي، إذ أكدت كل من قطر والكويت أن أمن السعودية جزء من أمنهما وأمن مجلس التعاون، واستندت البحرين إلى اتفاقية الدفاع المشترك لدول المجلس إلى جانب ميثاق الأمم المتحدة، بحسب ذا بنينسولا وإيران إنترناشيونال وعرب نيوز. ودعا الأمين العام لمجلس التعاون جاسم البديوي إلى تحرك دولي عاجل، مؤكداً أن استهداف المدنيين يمثل انتهاكاً جسيماً للقانون الدولي الإنساني، وفق عرب نيوز. وجاء الهجوم بعد أيام من هجوم بطائرة مسيّرة على الكويت يوم الخميس 24 ديسمبر، تبنّته كتائب حزب الله، وهي جماعة مسلحة مدعومة من إيران في العراق، وأدانه الأردن والبحرين ومجلس التعاون وجامعة الدول العربية، بحسب غلف نيوز.",
+      "وقال سريع إن هجمات الحوثيين جاءت رداً على غارات سعودية استهدفت محطات كهرباء يمنية، محذراً من تصعيدها حتى تتوقف الغارات ويُرفع ما تصفه الجماعة بالحصار، وفق غلف نيوز وإيران إنترناشيونال. وفي سياق منفصل، قال المتحدث باسم التحالف تركي المالكي عبر منصة إكس يوم السبت إن التحالف «اتخذ إجراءات» بحق أربع سفن تنقل إمدادات إلى الحوثيين عبر ميناء رأس عيسى، مشيراً إلى أنها خالفت آلية التفتيش الأممية، من دون أن يوضح طبيعة هذه الإجراءات. ولا يزال غير معروف ما إذا كانت محطات الكهرباء في الرياض قد تضررت أو تأثرت إمدادات الطاقة."
     ],
     "whats_next": [
-      "يُترقب أن تكشف السلطات السعودية مزيداً من التفاصيل، بما في ذلك موقع سقوط الشظايا في الرياض وحالة المصابين وتوزيعهم بحسب الجنسية، إضافة إلى أي بيانات من سفارات مصر وسوريا والهند والفلبين وبنغلاديش. كما لا يزال من غير الواضح ما إذا كان الحوثيون سيتبنّون هذا الصاروخ، وما إذا أُصيبت محطتا الكهرباء اللتان قالوا إنهم استهدفوهما، وما إذا كان للحادث أي أثر على الرحلات الجوية أو إمدادات الكهرباء أو التوجيهات الموجهة للسكان."
+      "يُترقب أي رد سعودي أو من التحالف على ادعاءات الحوثيين بشأن صنعاء، بما في ذلك ما إذا سقط قتلى هناك، إضافة إلى صدور النصوص الكاملة لبياني عُمان والكويت. كما لم يتضح بعد ما إذا كان مجلس الأمن الدولي سيستجيب لدعوة البحرين إلى التحرك. ولم تُصدر السلطات السعودية حتى الآن أي تحديث بشأن حالة المصابين في الرياض، ولم تؤكد ما إذا كانت محطات الكهرباء التي ذكرها الحوثيون قد أصيبت."
     ],
-    "meta_description": "أعلن الدفاع المدني السعودي مقتل امرأتين وإصابة 24 شخصاً بشظايا صاروخ حوثي معترض في الرياض، بينهم مصابون من الهند والفلبين وبنغلاديش ومصر وسوريا.",
+    "meta_description": "الإمارات وقطر والكويت والبحرين والأردن تدين الهجوم الحوثي على الرياض، والحوثيون يعلنون أن غارات سعودية أصابت القصر الرئاسي في صنعاء وأوقعت 7 جرحى.",
     "keywords": [
-      "صاروخ حوثي الرياض",
-      "شظايا صاروخ الرياض",
-      "الدفاع المدني السعودي",
-      "وفاة امرأتين الرياض",
-      "هجوم الحوثي على السعودية",
-      "اعتراض صاروخ كروز الرياض",
-      "مصابون هنود وفلبينيون الرياض",
-      "قصف مدرسة تعز"
+      "هجوم الحوثيين على الرياض",
+      "الإمارات تدين هجوم الرياض",
+      "قصف القصر الرئاسي في صنعاء",
+      "حطام صاروخ الرياض",
+      "قطر تدين الهجوم على الرياض",
+      "مجلس التعاون يدين الحوثيين",
+      "غارات التحالف على اليمن"
     ]
   },
   "social": {
-    "x": "Debris from an intercepted Houthi cruise missile killed two women, one Egyptian and one Syrian, and injured 24 in Riyadh, Saudi Civil Defence says. Injured include Indian, Filipino and Bangladeshi nationals. #Riyadh #SaudiArabia",
-    "telegram": "🚨 Houthi missile debris kills two women in Riyadh\nAn Egyptian and a Syrian woman died; 24 injured, 16 of them foreign nationals.\nSaudi Civil Defence reports limited damage to civilian property.",
-    "facebook": "Two women, one Egyptian and one Syrian, were killed and 24 people injured when debris from an intercepted Houthi cruise missile fell in Riyadh on Saturday, Saudi Civil Defence said. The injured include Saudis and nationals of India, the Philippines, Bangladesh, Egypt, Syria, Yemen and Ethiopia.",
-    "instagram": "Missile debris turns deadly in Riyadh.\nTwo women, one Egyptian and one Syrian, were killed.\n24 people injured, including Indian, Filipino and Bangladeshi nationals.\nThe cruise missile was intercepted before debris fell, Saudi Civil Defence said.\nFull story: link in bio\n#Riyadh #SaudiArabia #Houthis #GulfNews #Expats",
-    "linkedin": "Saudi Civil Defence says debris from an intercepted Houthi cruise missile killed two women and injured 24 people in Riyadh on Saturday. Two-thirds of the injured are foreign nationals, from countries including India, the Philippines and Bangladesh, underlining the exposure of the capital's expatriate workforce. Authorities reported limited damage to civilian property, while the Houthis said they targeted two Riyadh power stations the same day. Employers and community groups will be watching for further official guidance.",
-    "whatsapp": "Houthi missile debris kills two women, injures 24 in Riyadh.\nMost of the injured are expatriates, including Indians, Filipinos and Bangladeshis."
+    "x": "The UAE, Qatar, Kuwait, Bahrain and Jordan condemn the Houthi attack on Riyadh that killed two women. The Houthis say Saudi strikes hit Sanaa's presidential palace; Riyadh has not commented. #Riyadh #Yemen",
+    "telegram": "🇸🇦 UAE, Qatar, Kuwait, Bahrain and Jordan condemn the Houthi attack on Riyadh that killed two women.\nHouthis claim Saudi strikes hit Sanaa's presidential palace, injuring seven.\nSaudi authorities have not commented on the claim.",
+    "facebook": "Gulf and Arab states have condemned Saturday's Houthi attack on Riyadh, in which two women were killed and 24 people injured. The Houthis now say Saudi strikes hit the presidential palace in Sanaa, a claim Saudi authorities have not addressed.",
+    "instagram": "Arab states unite in condemning the Riyadh attack.\nThe UAE, Qatar, Kuwait, Bahrain and Jordan issued statements.\nTwo women were killed and 24 injured in Riyadh, Saudi authorities said.\nHouthis claim Saudi strikes hit Sanaa's presidential palace.\nFull story: link in bio\n#Riyadh #SaudiArabia #Yemen #GCC #UAE",
+    "linkedin": "Five Gulf and Arab states condemned Saturday's deadly Houthi attack on Riyadh, with Qatar and Kuwait describing Saudi security as integral to GCC collective security. Bahrain called for UN Security Council action and cited the GCC Joint Defence Agreement. The Houthis have warned of further attacks and named Riyadh power stations as targets, though no damage has been confirmed. The Saudi-led coalition also said it acted against four ships supplying the Houthis via Ras Isa port.",
+    "whatsapp": "Arab states condemn deadly Houthi attack on Riyadh as Houthis claim Sanaa palace was hit. Gulf states call Saudi security part of GCC collective security."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Taiz school strike dated 'on Saturday' in Why it matters; the fact sheet gives no date for that strike. Date removed.; 'without saying when or how' wrongly says the coalition withheld these details. The fact sheet only says The National does not report when or what action was taken. Reattributed to The National.; Turki Al Malki's rank is unclear: The National calls him both 'Maj Gen' and 'Brig Gen' in the same article. 'Major General' was presented as certain, so the rank has been dropped until confirmed.; Key point 3 said the Houthis 'have not confirmed', a firmer and timeless claim than the source supports. The source says they 'did not immediately confirm'. The point also lacked attribution to The National and dpa. Fixed.; Headline stated Houthi responsibility as fact, but the Houthis have not confirmed it and it is the Saudi authorities' attribution. Headline made neutral, with attribution kept in the key points and body.; 'large expatriate communities' is not in the fact sheet. Removed.; The Taiz official's Reuters comment was not attributed to The National, which reported it. Fixed.; Why it matters paragraph 2 was overlong and mixed several stories. Tightened, and the Kingdom Tower attack is now described as an earlier, separately reported incident so it does not suggest a link to the 3 December case.; 2.03pm response time is kept without conversion to GST because the source gives no time zone. This is correctly caveated and should be confirmed before converting."
+    "score": 8,
+    "notes": "Paragraph 4: the Egyptian and Syrian nationalities of the women killed are not in the fact sheet. Removed.; Why it matters: the claim that 16 of the 24 injured are foreign nationals, and that both women were foreign nationals, is not in the fact sheet and is unattributable. Removed.; Paragraph 4: 'Saudi Civil Defence' is not named in the fact sheet, which says only 'Saudi authorities' (via Arab News). Changed and attributed to Arab News.; Paragraph 4: 'intercepted cruise missile' is unsupported. The fact sheet says Saudi authorities described a cruise missile and that debris killed the women; interception is mentioned only for a drone in the Gulf News summary. Reworded.; Paragraph 4: the figure of 24 injured comes from the earlier version, not from any source cited in this fact sheet. Removed from the body and from What's next.; Key point 1: 'Saturday's Houthi attack' gives an attack date not in the fact sheet. Only the condemnations are dated Saturday. Fixed.; Key point 1 and dek: the attack is stated as a Houthi attack without attribution, but the Houthis have not specifically claimed the missile behind the deaths. Reworded as 'blamed on the Houthis' by Saudi authorities.; Why it matters: 'Bahrain invoked the GCC Joint Defence Agreement' overstates the source, which says Bahrain restated Saudi Arabia's right to self-defence under that agreement. Reworded.; Why it matters: the expatriate angle relied on invented nationality data. Replaced with the sourced regional context of the Kataeb Hezbollah drone attack on Kuwait (Gulf News)."
   },
   "breaking": true,
   "status": "published",

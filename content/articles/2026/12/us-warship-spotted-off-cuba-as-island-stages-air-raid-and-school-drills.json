@@ -29,14 +29,30 @@
     "TT"
   ],
   "published_at": "2026-12-26T06:50:26.274Z",
-  "updated_at": "2026-12-26T22:31:59.768Z",
+  "updated_at": "2026-12-27T06:40:28.129Z",
   "updates": [
     {
       "at": "2026-12-26T22:31:59.768Z",
       "note": "Updated to lead with the Dominican Republic's US-backed seizure of Cuba-bound diesel and AFP data showing 19 US tanker planes moved to Florida, replacing earlier warship-sighting details."
+    },
+    {
+      "at": "2026-12-27T06:40:28.129Z",
+      "note": "Updated to lead with President Díaz-Canel's \"no surrender\" remarks and Mike Waltz's \"most isolated\" comment, and to raise the AFP tanker aircraft count from 19 to at least 22."
     }
   ],
   "sources": [
+    {
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/world/cuban-president-says-will-not-surrender-in-face-of-us-aggression-3017889"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+    },
     {
       "name": "Arab News (AFP)",
       "url": "https://www.arabnews.com/world/dominican-republic-seizes-fuel-shipment-bound-for-cuba-3017879"
@@ -56,94 +72,83 @@
     {
       "name": "Excélsior",
       "url": "https://www.excelsior.com.mx/internacional/republica-dominicana-decomisa-diesel-con-destino-cuba-con-apoyo-eu"
-    },
-    {
-      "name": "Reuters (via Yahoo News)",
-      "url": "https://www.yahoo.com/news/articles/us-warship-spotted-off-cuba-011416091.html"
-    },
-    {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
-    },
-    {
-      "name": "Free Malaysia Today (Reuters)",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount"
     }
   ],
   "en": {
-    "headline": "Dominican Republic seizes Cuba-bound diesel; US moves 19 tanker planes",
-    "dek": "Dominican authorities, working with US agencies, held 70,200 gallons of diesel declared for Cuba, as an AFP review of flight data showed 19 US military tanker planes landing in Florida.",
+    "headline": "Cuba's Díaz-Canel vows 'no surrender' as US envoy calls island isolated",
+    "dek": "The Cuban president's remarks came as AFP flight data showed at least 22 US military tanker aircraft moving to Florida bases over 24 hours, with no official link to Cuba.",
     "key_points": [
-      "The Dominican Republic seized 70,200 gallons of Cuba-bound diesel at the port of Haina with US support, its Industry Ministry said on Saturday.",
-      "AFP flight-data analysis found 19 US military tanker planes moved to two Florida airfields within 24 hours; Southern Command would not explain why.",
-      "President Trump told NBC News on Thursday he would decide in the \"next couple of weeks\" whether military operations against Cuba were necessary."
+      "Cuban President Miguel Díaz-Canel said on Saturday that Cuba will not surrender in the face of US aggression, state newspaper Granma reported.",
+      "US Ambassador to the UN Mike Waltz said Cuba is \"the most diplomatically isolated it has ever been,\" according to Al Jazeera.",
+      "AFP flight-data analysis found at least 22 US military tanker aircraft moved to Florida bases in 24 hours, revising an earlier count of 19."
     ],
     "what_happened": [
-      "The Dominican Republic seized a fuel shipment bound for Cuba with support from US government agencies, the country's Industry Ministry said on Saturday (26 December), according to AFP. The ministry said authorities took 10 containers holding 70,200 gallons (265,000 litres) of diesel linked to a Comoros-flagged vessel that had entered the port of Haina, which serves Santo Domingo, with Cuba as its declared destination. Dominican outlets El Dinero and Noticias SIN named the ship as the MV Grace, in international transit at Haina.",
-      "The Ministry of Industry, Commerce and MSMEs acted through its fuel and goods-trade control unit, Ceccom, and the Public Prosecutor's Office, El Dinero reported. It said the containers were inspected with the Dominican customs authority and the US agencies Homeland Security Investigations and Customs and Border Protection, and that seals had been tampered with and did not match the manifest. El Dinero valued the cargo at RD$31,621,778, while Noticias SIN described the diesel as contraband and said transport permits were missing.",
-      "Accounts differ on the details. Noticias SIN reported the diesel was in five containers that were due to be loaded at Haina, suggesting it had not yet been put on board, while El Dinero said five containers held earlier at Las Calderas, Baní, were a separate seizure. It is unclear whether the ship itself was detained, and no arrests, owners or intended recipients have been reported.",
-      "Separately, an AFP review of ADS-B Exchange tracking data found 19 KC-135 Stratotanker and KC-46A aircraft landed at MacDill Air Force Base in Tampa and Cecil Airport in Jacksonville over 24 hours, some flying from as far as Fairchild Air Force Base in Washington state. A US Southern Command spokesperson said the command does not \"confirm or deny the location or movements of US military assets\" for operational security reasons."
+      "Cuban President Miguel Díaz-Canel said on Saturday (26 December) that Cuba will not surrender in the face of US aggression, according to the state newspaper Granma, whose report was carried by AFP. He was speaking to municipal delegates in Villa Clara province, central Cuba, Granma's website said. \"We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here,\" he said.",
+      "Díaz-Canel said Cuba faces intense economic pressure as well as a \"psychological war and speculation about the nation's future,\" and that it would respond with \"intelligence and serenity,\" Granma reported. Separately, Mike Waltz, the US Ambassador to the UN, said Cuba is \"the most diplomatically isolated it has ever been,\" according to Al Jazeera. Al Jazeera said the remark followed the sighting of a US Navy warship off Cuba's coast, amid speculation that Washington may be weighing military action to remove Cuba's communist government; when and in what setting Waltz spoke is not clear.",
+      "AFP's analysis of flight-tracking data on Saturday found that the US military had moved at least 22 tanker aircraft to bases in Florida over the previous 24 hours, revising an earlier count of 19. US Southern Command has not explained the movements, and nothing officially links the aircraft to Cuba.",
+      "Several US media outlets have reported that the White House and the Pentagon are drafting plans for possible action in Cuba, AFP said. US Southern Command said on Tuesday (22 December) that US forces had held exercises near Cuba earlier in the week, including near the US naval base at Guantanamo. Al Jazeera has also reported that the Dominican Republic seized a Cuba-bound fuel shipment of diesel aboard the MV Grace."
     ],
     "why_it_matters": [
-      "The seizure comes as Cuba faces a diesel shortage that AFP said has lasted since the start of the year, hurting its economy and causing long power cuts. According to AFP, Washington blocked nearly all oil imports to the island in January and barred Venezuela, Cuba's former supplier, from shipping oil after the US captured Venezuelan President Nicolás Maduro that month.",
-      "AFP said speculation is growing about a possible US operation against Cuba's government, citing media reports that the White House and Pentagon are drawing up plans for possible action, though Southern Command gave no reason for the tanker movements and nothing officially links them to Cuba. Cuba lies 90 miles (145km) from Florida, and AFP said a US military vessel is sailing less than 20km off its coast. Southern Command said US forces held war games near Cuba on Tuesday (22 December), including near US Naval Station Guantanamo Bay. Cuban President Miguel Díaz-Canel has said he does not want a military clash with the US but warned that Havana had prepared to make it \"hell on Earth for any invader\", AFP reported."
+      "Cuba lies 90 miles (145km) from Florida, and the latest US military movements add to pressure on an island already under severe economic strain. Since January, Washington has kept a near-total oil embargo on Cuba and has sanctioned Cuban institutions and officials, which AFP said has deepened an economic crisis that has brought the country \"to the brink of collapse.\"",
+      "The prospect of US military action is also being debated in Washington. An Al Jazeera story dated 26 December was headlined \"US lawmakers increasingly warn Trump against taking military action in Cuba,\" and Democratic Representatives Jonathan Jackson of Illinois and Jim McGovern of Massachusetts joined faith leaders at a news conference and prayer vigil outside the US Capitol on 22 December, where participants urged diplomacy, according to Al Jazeera."
     ],
     "whats_next": [
-      "US President Donald Trump told NBC News on Thursday (24 December) that he would decide in the \"next couple of weeks\" whether military operations against Cuba were necessary, according to AFP. Watch for any charges or further detail from Dominican prosecutors on the MV Grace cargo, any reaction from Havana or the US State Department to the seizure, and any explanation from Southern Command of the tanker deployment."
+      "President Donald Trump said on Thursday (24 December) that he would decide \"in the coming weeks\" whether military operations against Cuba were necessary, according to AFP; an NBC News report quoted him as saying the \"next couple of weeks\". No date has been set. Watch for any reply from Havana to Waltz's remarks, any explanation from Southern Command of the tanker deployment, any comment from Havana or Washington on the fuel seizure, and further debate in the US Congress over possible action."
     ],
-    "meta_description": "Dominican Republic seizes Cuba-bound diesel with US support as the US military moves 19 tanker planes to Florida and Trump weighs action on Cuba.",
+    "meta_description": "Cuban President Díaz-Canel says there will be no surrender to US aggression as US envoy Mike Waltz calls Cuba the most diplomatically isolated ever.",
     "keywords": [
-      "Cuba fuel seizure",
-      "Dominican Republic diesel Cuba",
-      "US tanker planes Florida",
+      "Cuba US tensions",
+      "Díaz-Canel no surrender",
+      "Mike Waltz Cuba",
       "Trump Cuba military action",
-      "US Cuba tensions",
-      "Cuba diesel shortage"
+      "US tanker planes Florida",
+      "Cuba news today",
+      "Cuba fuel seizure"
     ]
   },
   "ar": {
-    "headline": "الدومينيكان تضبط ديزل متجهاً إلى كوبا وواشنطن تنقل 19 طائرة تزويد بالوقود",
-    "dek": "احتجزت السلطات الدومينيكانية بالتعاون مع وكالات أمريكية 70,200 غالون من الديزل المصرّح بنقله إلى كوبا، فيما أظهرت بيانات طيران راجعتها فرانس برس هبوط 19 طائرة تزويد عسكرية أمريكية في فلوريدا.",
+    "headline": "دياز كانيل: لا استسلام لكوبا والمبعوث الأمريكي يصفها بالمعزولة",
+    "dek": "جاءت تصريحات الرئيس الكوبي بينما أظهرت بيانات رحلات حللتها فرانس برس انتقال 22 طائرة تزويد بالوقود عسكرية أمريكية على الأقل إلى قواعد فلوريدا خلال 24 ساعة، دون صلة رسمية بكوبا.",
     "key_points": [
-      "ضبطت جمهورية الدومينيكان 70,200 غالون من الديزل المتجه إلى كوبا في ميناء هاينا بدعم أمريكي، بحسب وزارة الصناعة يوم السبت.",
-      "رصد تحليل فرانس برس لبيانات الطيران انتقال 19 طائرة تزويد عسكرية أمريكية إلى مطارين في فلوريدا خلال 24 ساعة دون تفسير من القيادة الجنوبية.",
-      "قال الرئيس ترامب لشبكة NBC News يوم الخميس إنه سيقرر خلال \"الأسبوعين المقبلين\" ما إذا كانت العمليات العسكرية ضد كوبا ضرورية."
+      "قال الرئيس الكوبي ميغيل دياز كانيل يوم السبت إن كوبا لن تستسلم أمام العدوان الأمريكي، وفق صحيفة غرانما الرسمية.",
+      "قال مايك والتز، سفير الولايات المتحدة لدى الأمم المتحدة، إن كوبا \"في أشد عزلة دبلوماسية عرفتها على الإطلاق\"، بحسب الجزيرة.",
+      "وجد تحليل لفرانس برس أن 22 طائرة تزويد بالوقود عسكرية أمريكية على الأقل انتقلت إلى قواعد فلوريدا خلال 24 ساعة، بعد تقدير سابق بلغ 19."
     ],
     "what_happened": [
-      "أعلنت وزارة الصناعة في جمهورية الدومينيكان يوم السبت (26 ديسمبر) ضبط شحنة وقود متجهة إلى كوبا بدعم من وكالات حكومية أمريكية، وفقاً لوكالة فرانس برس. وأوضحت الوزارة أن السلطات استولت على 10 حاويات تضم 70,200 غالون (265,000 لتر) من الديزل مرتبطة بسفينة ترفع علم جزر القمر دخلت ميناء هاينا الذي يخدم العاصمة سانتو دومينغو، وكانت كوبا وجهتها المعلنة. وذكرت وسيلتا الإعلام الدومينيكانيتان El Dinero وNoticias SIN أن السفينة هي MV Grace، وكانت في عبور دولي بميناء هاينا.",
-      "وأفادت El Dinero بأن وزارة الصناعة والتجارة والمنشآت متناهية الصغر والصغيرة والمتوسطة تحركت عبر وحدة الرقابة على تجارة الوقود والسلع (Ceccom) والنيابة العامة. وأضافت أن الحاويات فُحصت بالتعاون مع هيئة الجمارك الدومينيكانية والوكالتين الأمريكيتين لتحقيقات الأمن الداخلي والجمارك وحماية الحدود، وتبين أن الأختام عُبث بها ولا تتطابق مع بيان الشحن. وقدّرت الصحيفة قيمة الشحنة بـ31,621,778 بيزو دومينيكاني، بينما وصفت Noticias SIN الديزل بأنه مهرّب وقالت إن تصاريح النقل كانت غائبة.",
-      "وتتباين الروايات بشأن التفاصيل، إذ ذكرت Noticias SIN أن الديزل كان في خمس حاويات كان من المقرر تحميلها في هاينا، ما يشير إلى أنه لم يُشحن على متن السفينة بعد، في حين قالت El Dinero إن خمس حاويات احتُجزت سابقاً في لاس كالديراس بمنطقة باني تمثل عملية ضبط منفصلة. ولم يتضح ما إذا كانت السفينة نفسها قد احتُجزت، ولم يُعلن عن أي اعتقالات أو هوية المالكين أو الجهات المستلمة.",
-      "وفي سياق منفصل، أظهرت مراجعة أجرتها فرانس برس لبيانات التتبع من موقع ADS-B Exchange أن 19 طائرة من طرازي KC-135 ستراتوتانكر وKC-46A هبطت في قاعدة ماكديل الجوية في تامبا ومطار سيسيل في جاكسونفيل خلال 24 ساعة، وقدم بعضها من مسافات بعيدة كقاعدة فيرتشايلد الجوية في ولاية واشنطن. وقال متحدث باسم القيادة الجنوبية الأمريكية إن القيادة لا \"تؤكد أو تنفي مواقع أو تحركات الأصول العسكرية الأمريكية\" لدواعٍ تتعلق بأمن العمليات."
+      "أكد الرئيس الكوبي ميغيل دياز كانيل يوم السبت (26 ديسمبر) أن كوبا لن تستسلم في مواجهة العدوان الأمريكي، وفقاً لصحيفة غرانما الرسمية التي نقلت وكالة فرانس برس تقريرها. وأوضح الموقع الإلكتروني للصحيفة أنه كان يتحدث أمام مندوبين بلديين في مقاطعة فيلا كلارا وسط البلاد. وقال: \"ندرك تماماً التحديات التي نواجهها والخطر الكامن لعدوان على البلاد، وهو سيناريو نستعد له، لأنه لن يكون هنا استسلام ولا مفاجآت\".",
+      "وأشار دياز كانيل إلى أن كوبا تتعرض لضغوط اقتصادية شديدة، إضافة إلى \"حرب نفسية وتكهنات بشأن مستقبل الأمة\"، مؤكداً أنها سترد \"بذكاء وهدوء\"، بحسب غرانما. وفي سياق منفصل، قال مايك والتز، سفير الولايات المتحدة لدى الأمم المتحدة، إن كوبا \"في أشد عزلة دبلوماسية عرفتها على الإطلاق\"، وفق قناة الجزيرة، التي ذكرت أن التصريح جاء بعد رصد سفينة حربية تابعة للبحرية الأمريكية قبالة السواحل الكوبية، وسط تكهنات بأن واشنطن قد تدرس عملاً عسكرياً لإزاحة الحكومة الشيوعية في كوبا. ولم يتضح متى أدلى والتز بتصريحه ولا في أي مناسبة.",
+      "وأظهر تحليل أجرته فرانس برس لبيانات تتبع الرحلات يوم السبت أن الجيش الأمريكي نقل ما لا يقل عن 22 طائرة تزويد بالوقود إلى قواعد في فلوريدا خلال الساعات الأربع والعشرين السابقة، بعد تقدير سابق بلغ 19 طائرة. ولم تقدم القيادة الجنوبية الأمريكية تفسيراً لهذه التحركات، ولا يوجد ما يربط الطائرات رسمياً بكوبا.",
+      "وأفادت فرانس برس بأن عدداً من وسائل الإعلام الأمريكية ذكر أن البيت الأبيض ووزارة الدفاع (البنتاغون) يعدان خططاً لتحرك محتمل في كوبا. وكانت القيادة الجنوبية الأمريكية قد أعلنت يوم الثلاثاء (22 ديسمبر) أن القوات الأمريكية أجرت تدريبات قرب كوبا في وقت سابق من الأسبوع، بما في ذلك قرب القاعدة البحرية الأمريكية في غوانتانامو. كما أفادت الجزيرة بأن جمهورية الدومينيكان صادرت شحنة ديزل متجهة إلى كوبا على متن السفينة \"إم في غريس\"."
     ],
     "why_it_matters": [
-      "تأتي عملية الضبط في وقت تعاني فيه كوبا نقصاً في الديزل قالت فرانس برس إنه مستمر منذ بداية العام، ما أضر باقتصادها وتسبب في انقطاعات طويلة للكهرباء. وبحسب الوكالة، منعت واشنطن في يناير معظم واردات النفط إلى الجزيرة، وحظرت على فنزويلا، المورّد السابق لكوبا، شحن النفط بعد أن اعتقلت الولايات المتحدة الرئيس الفنزويلي نيكولاس مادورو في الشهر ذاته.",
-      "وذكرت فرانس برس أن التكهنات تتزايد بشأن عملية أمريكية محتملة ضد الحكومة الكوبية، مستندة إلى تقارير إعلامية تفيد بأن البيت الأبيض والبنتاغون يعدّان خططاً لتحرك محتمل، رغم أن القيادة الجنوبية لم تقدم سبباً لتحركات طائرات التزويد ولا يوجد ما يربطها رسمياً بكوبا. وتقع كوبا على بعد 90 ميلاً (145 كيلومتراً) من فلوريدا، وأشارت الوكالة إلى أن سفينة عسكرية أمريكية تبحر على مسافة تقل عن 20 كيلومتراً من سواحلها. وقالت القيادة الجنوبية إن القوات الأمريكية أجرت مناورات حربية قرب كوبا يوم الثلاثاء (22 ديسمبر)، بما في ذلك بالقرب من القاعدة البحرية الأمريكية في خليج غوانتانامو. ونقلت فرانس برس عن الرئيس الكوبي ميغيل دياز كانيل قوله إنه لا يريد مواجهة عسكرية مع الولايات المتحدة، لكنه حذّر من أن هافانا استعدت لجعلها \"جحيماً على الأرض لأي غازٍ\"."
+      "تقع كوبا على بعد 90 ميلاً (145 كيلومتراً) من فلوريدا، وتضيف التحركات العسكرية الأمريكية الأخيرة مزيداً من الضغط على جزيرة تعاني أصلاً من ضائقة اقتصادية حادة. فمنذ يناير، تفرض واشنطن حظراً نفطياً شبه كامل على كوبا، وفرضت عقوبات على مؤسسات ومسؤولين كوبيين، ما عمّق بحسب فرانس برس أزمة اقتصادية أوصلت البلاد إلى \"حافة الانهيار\".",
+      "كما يدور نقاش في واشنطن حول احتمال القيام بعمل عسكري، إذ حمل تقرير للجزيرة مؤرخ في 26 ديسمبر عنوان \"مشرعون أمريكيون يحذرون ترامب بشكل متزايد من القيام بعمل عسكري في كوبا\". وانضم النائبان الديمقراطيان جوناثان جاكسون عن ولاية إلينوي وجيم ماكغفرن عن ولاية ماساتشوستس إلى قادة دينيين في مؤتمر صحفي ووقفة صلاة أمام مبنى الكابيتول في 22 ديسمبر، دعا خلالهما المشاركون إلى الدبلوماسية، وفق الجزيرة."
     ],
     "whats_next": [
-      "قال الرئيس الأمريكي دونالد ترامب لشبكة NBC News يوم الخميس (24 ديسمبر) إنه سيقرر خلال \"الأسبوعين المقبلين\" ما إذا كانت العمليات العسكرية ضد كوبا ضرورية، وفقاً لفرانس برس. ويُترقب صدور أي اتهامات أو تفاصيل إضافية من النيابة الدومينيكانية بشأن شحنة السفينة MV Grace، وأي رد من هافانا أو وزارة الخارجية الأمريكية على عملية الضبط، وأي توضيح من القيادة الجنوبية بشأن نشر طائرات التزويد بالوقود."
+      "قال الرئيس الأمريكي دونالد ترامب يوم الخميس (24 ديسمبر) إنه سيقرر \"في الأسابيع المقبلة\" ما إذا كانت العمليات العسكرية ضد كوبا ضرورية، بحسب فرانس برس، فيما نقل تقرير لشبكة إن بي سي نيوز عنه قوله \"خلال الأسبوعين المقبلين\". ولم يُحدد أي موعد. ويُنتظر رصد أي رد من هافانا على تصريحات والتز، وأي توضيح من القيادة الجنوبية بشأن نشر طائرات التزويد بالوقود، وأي تعليق من هافانا أو واشنطن على مصادرة شحنة الوقود، إلى جانب مزيد من النقاش في الكونغرس الأمريكي حول تحرك محتمل."
     ],
-    "meta_description": "الدومينيكان تضبط شحنة ديزل متجهة إلى كوبا بدعم أمريكي، والجيش الأمريكي ينقل 19 طائرة تزويد بالوقود إلى فلوريدا وترامب يدرس تحركاً عسكرياً ضد كوبا.",
+    "meta_description": "الرئيس الكوبي دياز كانيل يؤكد أن لا استسلام أمام العدوان الأمريكي، فيما يصف المبعوث الأمريكي مايك والتز كوبا بأنها في أشد عزلة دبلوماسية بتاريخها.",
     "keywords": [
-      "ضبط ديزل كوبا",
-      "الدومينيكان كوبا وقود",
-      "ترامب كوبا عمل عسكري",
-      "التوتر الأمريكي الكوبي",
-      "طائرات تزويد بالوقود فلوريدا",
-      "أزمة الوقود في كوبا",
-      "أخبار كوبا اليوم"
+      "كوبا وأمريكا",
+      "دياز كانيل لا استسلام",
+      "مايك والتز كوبا",
+      "ترامب عمل عسكري كوبا",
+      "طائرات أمريكية فلوريدا",
+      "أخبار كوبا اليوم",
+      "مصادرة شحنة وقود كوبا"
     ]
   },
   "social": {
-    "x": "The Dominican Republic has seized 70,200 gallons of Cuba-bound diesel with US support, as flight data shows 19 US military tanker planes moved to Florida in 24 hours. #Cuba #DominicanRepublic",
-    "telegram": "⛽ Dominican Republic seizes 70,200 gallons of Cuba-bound diesel at Haina port, with US agencies assisting.\n19 US military tanker planes landed in Florida in 24 hours, AFP flight data shows.\nTrump says a decision on Cuba will come within weeks.",
-    "facebook": "Dominican authorities have seized 70,200 gallons of diesel declared for Cuba, with help from US agencies, as the island struggles with fuel shortages and power cuts. Separately, AFP flight data shows 19 US military refuelling tankers moved to Florida, though US Southern Command will not say why.",
-    "instagram": "Pressure on Cuba is building.\nThe Dominican Republic seized 70,200 gallons of Cuba-bound diesel.\nUS agencies helped inspect the containers at Haina port.\n19 US tanker planes moved to Florida in 24 hours.\nFull story: link in bio\n#Cuba #DominicanRepublic #USA #Caribbean #WorldNews",
-    "linkedin": "The Dominican Republic has seized 70,200 gallons of Cuba-bound diesel with US agency support, citing permit and documentation irregularities, according to local reports. The move comes as Washington maintains a near-total block on oil imports to Cuba, which has faced a diesel shortage and long power cuts this year. Separately, AFP flight data shows 19 US military tankers repositioned to Florida, while President Trump says he will decide on possible action against Cuba within weeks.",
-    "whatsapp": "Dominican Republic seizes Cuba-bound diesel as US moves 19 tanker planes to Florida.\nCuba's fuel squeeze tightens as Trump weighs a decision on military action within weeks."
+    "x": "Cuba's President Díaz-Canel says there will be \"no surrender\" to US aggression, as US UN envoy Mike Waltz calls Cuba the most isolated it has ever been. AFP counts at least 22 US tanker planes moved to Florida. #Cuba #US",
+    "telegram": "🇨🇺 Cuba's Díaz-Canel: \"there will be no surrender and no surprises here\"\nUS envoy Mike Waltz says Cuba is the most diplomatically isolated it has ever been\nAFP: at least 22 US military tanker planes moved to Florida in 24 hours",
+    "facebook": "Cuban President Miguel Díaz-Canel says the island will not surrender in the face of US aggression, while US Ambassador to the UN Mike Waltz says Cuba is the most isolated it has ever been. AFP flight data shows at least 22 US tanker aircraft moved to Florida as President Trump weighs possible military action.",
+    "instagram": "Cuba says it will not surrender as US pressure builds.\n🇨🇺 Díaz-Canel: \"no surrender and no surprises here\"\n🇺🇸 US UN envoy Waltz: Cuba \"the most diplomatically isolated it has ever been\"\n✈️ At least 22 US tanker planes moved to Florida, AFP says\nFull story: link in bio\n#Cuba #USA #Havana #WorldNews #VoomNews",
+    "linkedin": "Tensions between Washington and Havana escalated further on Saturday as Cuban President Miguel Díaz-Canel said Cuba would not surrender to US aggression and US UN Ambassador Mike Waltz described the island as more diplomatically isolated than ever. AFP flight data shows at least 22 US military tanker aircraft repositioned to Florida, while a near-total US oil embargo since January has deepened Cuba's economic crisis. President Trump has said he will decide within weeks on possible military operations, as US lawmakers increasingly urge diplomacy.",
+    "whatsapp": "Cuba's Díaz-Canel vows \"no surrender\" as US envoy calls Cuba most isolated ever.\nWhy it matters: Trump is weighing military action within weeks as US tanker planes mass in Florida."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Headline: 'tankers' is ambiguous in a fuel story and could be read as oil tankers. Changed to 'tanker planes'. The 'as' linking the two events was replaced with a semicolon because no source connects them.; What happened, para 1: it said the ministry reported the 10 containers were taken 'from' the Comoros-flagged vessel. The fact sheet flags this as disputed: Noticias SIN suggests the containers had not been loaded, and it is unclear whether the ship was detained. Reworded to 'linked to' the vessel so it no longer contradicts para 3.; Why it matters, para 1: 'The seizure tightens pressure on Cuba's fuel supply' is unattributed analysis that no source supports. Reframed as context attributed to AFP.; 'President Nicolás Maduro' appeared directly after a reference to Cuba and was ambiguous. Changed to 'Venezuelan President Nicolás Maduro'.; Why it matters, para 2: 'The aircraft movements add to speculation' was unattributed. Now attributed to AFP, with the caveat that Southern Command gave no reason and nothing officially links the move to Cuba.; What's next: the claim that lawmakers are warning Trump came only from headlines of Al Jazeera, CNN, The Hill and NBC articles that were not read, and it was attributed vaguely to 'news headlines'. Removed as unverified.; First body mention of Trump lacked his title. Changed to 'US President Donald Trump' and kept the NBC News attribution.; Dek: 'AFP flight data' misdescribes the source. AFP published a review of ADS-B Exchange flight data, so changed to 'an AFP review of flight data'.; Key point 2: 'refuelling tankers' changed to 'tanker planes' to match the source wording.; Key point 3: added that Trump spoke on Thursday, for clarity."
+    "notes": "Tanker aircraft types (KC-135 Stratotankers, KC-46As) and landing sites (MacDill Air Force Base in Tampa, Cecil Airport in Jacksonville) are not in the fact sheet. Removed.; The US Southern Command spokesperson quote ('confirm or deny the location or movements of US military assets') is not in the fact sheet. Replaced with the fact sheet's statement that Southern Command has not explained the movements.; Dominican seizure details are not in the fact sheet: Industry Ministry statement, US agency support, 10 containers, 70,200 gallons (265,000 litres), Comoros flag, port of Haina, Dominican outlets naming the ship, and no arrests reported. Reduced to Al Jazeera's report of a Cuba-bound fuel shipment seizure and the ship name MV Grace.; 'Diesel shortages causing long power cuts' is not in the fact sheet. Removed.; 'AFP has reported a US military vessel sailing less than 20km off its coast': the fact sheet attributes the 20km detail only to our earlier version, not to AFP. Removed as an unsupported attribution.; Trump quote is misattributed. The article credits 'next couple of weeks' (NBC wording) to AFP and says Trump 'told NBC News on Thursday', but AFP's wording is 'in the coming weeks'. Corrected, and both versions are now attributed.; 'Dominican prosecutors' in What's next is not in the fact sheet. Removed.; Third key point was 25 words; the limit is under 25. Shortened.; What happened paragraph 2 had four sentences and mixed the Díaz-Canel and Waltz threads. Restructured to 2 to 3 sentences per paragraph.; Dek implied Waltz spoke at the same time as Díaz-Canel, but the timing of Waltz's remarks is unconfirmed. Dek rewritten around the tanker update.; Phrasing close to the Al Jazeera snippet ('considering military action to topple Cuba's communist government') was reworded to avoid copying.; Meta description dropped 'diplomatically', which misrepresents Waltz's quote. Fixed; now 148 characters.; Headline changed from 'US says' to 'US envoy calls' for accuracy, since the remark was Waltz's (71 characters)."
   },
   "breaking": false,
   "status": "published"
