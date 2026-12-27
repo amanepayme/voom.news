@@ -1,5 +1,113 @@
 [
   {
+    "at": "2026-12-27T22:54:36.422Z",
+    "slug": "mena-startup-funding-falls-to-20-96m-in-week-to-26-december",
+    "queries": [
+      "Riyadh skyline",
+      "Dubai skyline",
+      "laptop meeting"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [
+      "Riyadh skyline: Openverse HTTP 429",
+      "laptop meeting: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": ""
+  },
+  {
+    "at": "2026-12-27T22:53:54.781Z",
+    "slug": "alec-fitout-says-it-won-about-dh400-million-of-uae-contracts-in-q4",
+    "queries": [
+      "Ras Al Khaimah",
+      "Dubai skyline",
+      "hotel interior",
+      "Ras Al"
+    ],
+    "found": {},
+    "errors": [
+      "Ras Al: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T22:53:17.529Z",
+    "slug": "uae-ministry-s-housing-pulse-lets-emiratis-track-home-builds-and-loans",
+    "queries": [
+      "UAE Pass",
+      "Abu Dhabi villas",
+      "villa construction"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Abu Dhabi villas (8715056942).jpg\" (CC BY 2.0)"
+  },
+  {
+    "at": "2026-12-27T22:51:58.574Z",
+    "slug": "dubai-passes-original-2030-clean-energy-target-four-years-early",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T22:49:47.003Z",
+    "slug": "ukraine-says-it-struck-russia-using-only-its-own-missiles-for-first-time",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T22:48:54.835Z",
+    "slug": "student-backed-saicic-declares-victory-in-serbia-presidential-election",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T22:43:48.007Z",
+    "slug": "10-uae-federal-decree-laws-take-effect-on-1-january-2027",
+    "queries": [
+      "DIFC",
+      "Abu Dhabi skyline",
+      "legal documents",
+      "Abu Dhabi"
+    ],
+    "found": {
+      "openverse": 1,
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T22:42:56.364Z",
+    "slug": "tanker-hit-by-unknown-projectile-off-oman-s-khasab-crew-safe-ukmto-says",
+    "queries": [
+      "Strait of Hormuz",
+      "Musandam Oman",
+      "oil tanker"
+    ],
+    "found": {
+      "wikimedia": 4
+    },
+    "errors": [],
+    "previews_ok": 4,
+    "result": "chose wikimedia \"تابش آفتاب از بین ابرها - panoramio.jpg\" (CC BY 3.0)"
+  },
+  {
     "at": "2026-12-27T18:35:55.385Z",
     "slug": "yaounde-stadium-crush-before-tiakola-concert-kills-at-least-21",
     "queries": [
@@ -2393,141 +2501,5 @@
     "errors": [],
     "previews_ok": 8,
     "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-18T17:55:48.240Z",
-    "slug": "new-uae-laws-in-2027-what-changes-on-roads-menus-rent-and-tax",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-18T17:55:30.614Z",
-    "slug": "magnitude-7-2-earthquake-strikes-off-hokkaido-japan-no-tsunami-alert",
-    "queries": [
-      "Nemuro",
-      "Hokkaido",
-      "seismograph"
-    ],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-18T13:47:05.824Z",
-    "slug": "uae-breaks-up-drug-network-with-39-suspects-seizes-or-freezes-dh90m",
-    "queries": [
-      "UAE courthouse",
-      "Abu Dhabi skyline",
-      "handcuffs"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [
-      "UAE courthouse: Openverse HTTP 429",
-      "Abu Dhabi skyline: Openverse HTTP 429",
-      "handcuffs: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-18T13:45:27.451Z",
-    "slug": "ukraine-strikes-kerch-bridge-halting-crimea-trains-days-before-truce",
-    "queries": [
-      "Crimean Bridge",
-      "Kerch Strait",
-      "railway bridge"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [
-      "Crimean Bridge: Openverse HTTP 429",
-      "Kerch Strait: Openverse HTTP 429",
-      "railway bridge: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Крымский мост 13 сентября 2019 года (1).jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-18T13:43:22.794Z",
-    "slug": "guggenheim-abu-dhabi-opens-on-saadiyat-island-after-about-20-years",
-    "queries": [
-      "Guggenheim Abu Dhabi",
-      "Saadiyat Island",
-      "art museum",
-      "Guggenheim Abu"
-    ],
-    "found": {},
-    "errors": [
-      "Guggenheim Abu Dhabi: Openverse HTTP 429",
-      "Saadiyat Island: Openverse HTTP 429",
-      "art museum: Openverse HTTP 429",
-      "Guggenheim Abu: Openverse HTTP 429"
-    ],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-18T13:40:24.210Z",
-    "slug": "dubai-luxury-villa-resale-median-holds-at-dh16m-as-sales-drop",
-    "queries": [
-      "Dubai Land Department",
-      "Dubai skyline",
-      "luxury villa"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [
-      "Dubai Land Department: Openverse HTTP 429",
-      "Dubai skyline: Openverse HTTP 429",
-      "luxury villa: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-18T13:40:10.625Z",
-    "slug": "aldar-estates-to-add-122-robots-taking-abu-dhabi-fleet-to-330",
-    "queries": [
-      "Aldar headquarters",
-      "Abu Dhabi skyline",
-      "cleaning robot"
-    ],
-    "found": {
-      "wikimedia": 9
-    },
-    "errors": [
-      "Aldar headquarters: Openverse HTTP 429",
-      "Abu Dhabi skyline: Openverse HTTP 429",
-      "cleaning robot: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Abu dhabi skylines 2014.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-18T13:36:25.734Z",
-    "slug": "mashreq-adds-crypto-trading-to-its-mobile-app-through-aquanow",
-    "queries": [
-      "Mashreq",
-      "Dubai skyline",
-      "mobile banking"
-    ],
-    "found": {
-      "wikimedia": 9
-    },
-    "errors": [
-      "Mashreq: Openverse HTTP 429",
-      "Dubai skyline: Openverse HTTP 429",
-      "mobile banking: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Banca móvil.jpg\" (CC BY-SA 4.0)"
   }
 ]

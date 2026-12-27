@@ -14,7 +14,7 @@
     "YE"
   ],
   "published_at": "2026-12-26T13:47:02.920Z",
-  "updated_at": "2026-12-27T18:17:39.305Z",
+  "updated_at": "2026-12-27T22:43:28.206Z",
   "updates": [
     {
       "at": "2026-12-26T17:54:26.414Z",
@@ -31,117 +31,121 @@
     {
       "at": "2026-12-27T18:17:39.305Z",
       "note": "The coalition has now confirmed the Houthi attack on a Jeddah substation transformer, and Houthi-run TV reports 11 killed in a Saudi strike on a Taiz market."
+    },
+    {
+      "at": "2026-12-27T22:43:28.206Z",
+      "note": "Two women were confirmed killed in the Riyadh attack, the Houthis claimed four new strikes, the Taiz toll rose to 18, and Yemen's government blamed a Houthi missile."
     }
   ],
   "sources": [
     {
       "name": "Arab News",
-      "url": "https://www.arabnews.com/saudi-arabia/houthis-target-power-facility-in-jeddah-coalition-says-3017944"
+      "url": "https://www.arabnews.com/saudi-arabia/riyadh-deputy-governor-leads-funeral-prayers-for-two-women-killed-in-houthi-attack-3017983"
     },
     {
-      "name": "ThePrint (Reuters)",
-      "url": "https://theprint.in/world/eleven-killed-in-saudi-strike-in-yemen-houthi-run-tv-reports/3137754/"
+      "name": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-4-attacks-on-vital-facilities-military-sites-in-saudi-arabia/4172774"
     },
     {
-      "name": "Jerusalem Post (Reuters)",
-      "url": "https://www.jpost.com/middle-east/article-919508"
+      "name": "tafs.uz",
+      "url": "https://tafs.uz/en/2026/12/28/houthis-claim-four-attacks-on-sites-in-riyadh-jeddah-and-jizan"
     },
     {
-      "name": "TASS",
-      "url": "https://tass.com/world/2241711"
+      "name": "Reuters via Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/eleven-killed-saudi-strike-yemen-150957837.html"
     },
     {
-      "name": "Israel.com",
-      "url": "https://israel.com/news/houthi-tv-says-saudi-strike-on-taiz-market-killed-11-and-wounded-21"
+      "name": "Reuters via Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/least-18-killed-saudi-strike-yemen-houthi-run-tv-reports"
     },
     {
-      "name": "Clash Report",
-      "url": "https://clashreport.com/world/articles/strike-on-taiz-market-reportedly-kills-11-as-houthis-blame-saudi-arabia-w53pl623p7s"
+      "name": "Türkiye Today",
+      "url": "https://www.turkiyetoday.com/region/houthis-say-saudi-strike-killed-18-at-yemen-market-as-government-blames-rebel-missile-3235371"
     },
     {
-      "name": "News USA Today",
-      "url": "https://news-usa.today/coalition-vows-firm-response-houthi-jeddah-power-station-attack/"
+      "name": "The Standard",
+      "url": "https://www.standardmedia.co.ke/world/article/2001564994/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame"
     },
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/27/live-iran-war-tanker-strikes-saudi-arabia/"
+      "name": "gCaptain",
+      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
     }
   ],
   "en": {
-    "headline": "Houthis targeted Jeddah power substation, Saudi-led coalition says",
-    "dek": "Houthi-run TV said on Sunday that a Saudi strike on a market in Yemen's Taiz killed 11 people, after missile debris injured 24 people in Riyadh.",
+    "headline": "Riyadh funeral held for two women killed in Houthi attack",
+    "dek": "The Houthis claimed four new attacks on Saudi sites, while Houthi-run TV said a Saudi strike killed at least 18 at a Yemeni market; Yemen's government blamed a Houthi missile.",
     "key_points": [
-      "The Saudi-led coalition said the Houthis attacked an electricity transformer at a Jeddah substation on Sunday and vowed a firm response.",
-      "Houthi-run Al Masirah TV said a Saudi strike on a market in Taiz killed 11 people and wounded 21; Saudi Arabia has not commented.",
-      "The reports come after missile debris injured 24 people in Riyadh, among them Bangladeshi, Filipino and Indian nationals, according to TASS."
+      "Riyadh's deputy governor led funeral prayers on Sunday for an Egyptian woman and a Syrian woman killed in a Houthi attack on the capital.",
+      "The Houthis claimed four attacks on sites in Riyadh, Jeddah and Jazan; the Saudi side has confirmed only an attack on a Jeddah transformer.",
+      "Houthi-run TV said a Saudi strike killed at least 18 at a Taiz market, while Yemen's government said a Houthi missile fell there."
     ],
     "what_happened": [
-      "The Coalition to Restore Legitimacy in Yemen said the Houthis targeted an electricity transformer at a substation in Jeddah on Sunday, 27 December, Arab News reported. Coalition spokesman Maj. Gen. Turki Al-Maliki said on X that the coalition would deliver a \"firm response\" to \"systematic Houthi attacks\" on civilians and civilian infrastructure. In his statement carried by the Saudi Press Agency, as quoted by TASS, he said: \"One of the electrical transformers at a power transmission station in Jeddah came under attack by the Houthi militia.\"",
-      "The extent of any damage is not clear. The Makkah-based Muslim World League, which condemned what it called a \"terrorist\" attack, said a transformer was damaged, while the coalition gave no casualty or damage figures, according to tafs.uz as cited by the aggregator News USA Today. The same aggregator, citing Anews and tafs.uz, said the attack came hours after Saudi air defences intercepted two Houthi drones heading for western Saudi Arabia, a link not confirmed by other sources.",
-      "In Yemen, Houthi-run Al Masirah TV said on Sunday that a Saudi strike on a market in Taiz governorate killed 11 people and wounded 21, according to Reuters. Reuters said Saudi Arabia did not immediately respond to a request for comment, noting the kingdom has previously said the coalition takes all necessary measures to avoid civilian casualties. Israel.com said no date was given for the strike, and the aggregator Clash Report gave a different Al Masirah toll of at least 11 killed and 33 wounded across Yemen on Sunday, mostly in Taiz.",
-      "Arab News said the Jeddah attack came a day after Saudi air defences reportedly intercepted and destroyed a Houthi cruise missile launched towards Riyadh; AP described the weapon only as a missile. Missile debris injured 24 people in Riyadh, according to earlier reports."
+      "Riyadh Deputy Governor Prince Mohammed bin Abdulrahman bin Abdulaziz led funeral prayers on Sunday, 27 December, for two women killed in a Houthi attack on civilian targets in the Saudi capital, according to the Saudi Press Agency as reported by Arab News. One woman was Egyptian and the other Syrian, and the prayers were held after the Asr prayer at Al-Rajhi Mosque. These are the first reported deaths in Riyadh; earlier reports mentioned 24 people injured by missile debris, and it is not clear whether the women were among them or exactly when and where they were killed.",
+      "Egyptian Ambassador to Saudi Arabia Hatem Abdel Qader, Syrian Consul General Mohammed Nahed Muhayari, the women's families, officials and members of the public attended, Arab News said. Prince Mohammed conveyed condolences from King Salman and Crown Prince Mohammed bin Salman, and the families thanked the Saudi leadership and the deputy governor, according to the report.",
+      "Also on Sunday, the Houthis claimed four attacks on what they called \"vital facilities\" and military sites in Riyadh, Jeddah and Jazan, and said they would continue, Anadolu Agency reported. They said they hit a power station, a warehouse, an oil tank and a container terminal target at Jeddah port, causing significant damage, without naming their weapons; it is unclear how these four Jeddah targets relate to the four attacks claimed. Saudi Arabia did not immediately comment, and the only attack confirmed so far by the Saudi side is one on a transformer in Jeddah, announced by the Saudi-led coalition earlier on Sunday.",
+      "In Yemen, Houthi-run Al Masirah TV said a Saudi airstrike hit the Mafraq market southeast of Taiz city, giving preliminary figures of at least 18 dead and 21 wounded, children among them, according to Reuters and Türkiye Today; an earlier Al Masirah figure was 11 dead. On Sunday evening, Saudi-backed Yemeni government forces said a Houthi ballistic missile fired towards Taiz fell on the market, without giving a casualty figure. Saudi Arabia did not immediately respond to a Reuters request for comment, and reports differ on whether Al Masirah said the incident took place on Sunday."
     ],
     "why_it_matters": [
-      "The coalition's statement points to Houthi attacks reaching civilian power infrastructure in western Saudi Arabia, shortly after the Riyadh incident. TASS reported that the Houthis stepped up cross-border attacks on Saudi air bases and energy infrastructure after an escalation in 2026, and that the Saudi air force has responded with large strikes on Houthi positions. According to TASS, those injured in Riyadh included nationals of Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia.",
-      "Muslim World League secretary-general Sheikh Mohammad bin Abdulkarim Al-Issa said the attacks \"confirm the criminal approach of this militia, which deliberately targets civilians and civilian facilities\", and pledged support for any measures Saudi Arabia takes to protect its citizens and residents. On the Yemeni side, the Taiz casualty figures come only from Houthi-run media. Clash Report also said Yemen's internationally recognised government blamed the Houthis for a drone strike on a Taiz school sheltering displaced people on Saturday that killed seven civilians, while a Houthi official blamed Saudi warplanes; these details have not been independently confirmed."
+      "The two women who died were Egyptian and Syrian nationals, according to Arab News, so the Houthi attacks on Saudi cities have now been reported to cost foreign nationals their lives, not only cause injuries. The Houthis say the attacks respond to Saudi airstrikes in Yemen and have said they will keep attacking, with claimed targets including a power station and an oil tank at Jeddah port.",
+      "Shipping is also affected. Coalition spokesperson Turki al-Maliki said the coalition had \"dealt with\" four ships at Ras Isa port that it accused of smuggling supplies to the Houthis, following action against three ships on 19 December, according to Yeni Şafak and gCaptain; after the first operation, the Houthis threatened Saudi Red Sea ports and told shipping companies to withdraw, gCaptain reported. Separately, UKMTO said on Sunday that an unknown projectile hit a tanker 69 nautical miles northeast of Jubail, causing a fire, with all crew safe, Reuters reported via the Jerusalem Post."
     ],
     "whats_next": [
-      "Watch for official details on whether power was cut in Jeddah, which weapon was used and whether there were casualties, and whether the Houthis claim the Jeddah attack or the Riyadh missile. It is not yet known what the coalition's promised firm response will involve; a New York Post headline said Saudi-led forces hit Houthi ballistic missile and drone workshops, but no place, date or source has been confirmed. Also watch for any coalition response to the Taiz market report, updates on the 24 injured in Riyadh, and any news on the tanker off Jubail."
+      "Watch for whether Saudi authorities confirm any Houthi claims beyond the Jeddah transformer, and for updates on the others injured in Riyadh. It is not yet known what the coalition's promised \"firm response\" will involve, who hit the tanker off Jubail, or which four ships were targeted at Ras Isa. No independent casualty count for the Taiz market has been published and the coalition has not commented on it, as fighting continues around Taiz after the Houthis said they took Mount al-Arous, which overlooks the city."
     ],
-    "meta_description": "The Saudi-led coalition says the Houthis attacked a Jeddah substation transformer, as Houthi TV reports 11 killed in a Saudi strike on a Taiz market.",
+    "meta_description": "Funeral prayers were held in Riyadh for two women killed in a Houthi attack, as the Houthis claimed four strikes and Houthi TV reported 18 dead in Taiz.",
     "keywords": [
-      "Jeddah substation attack",
-      "Houthi attack Jeddah",
-      "Jeddah power station Houthis",
+      "Houthi attack Riyadh",
+      "Riyadh funeral Houthi victims",
+      "Houthi claims Jeddah port attack",
       "Taiz market strike",
-      "Houthi missile debris Riyadh",
       "Saudi Houthi escalation",
-      "Turki Al-Maliki coalition"
+      "Ras Isa ships coalition",
+      "Jubail tanker attack"
     ]
   },
   "ar": {
-    "headline": "التحالف: الحوثيون استهدفوا محطة كهرباء في جدة",
-    "dek": "قناة تابعة للحوثيين أفادت الأحد بمقتل 11 شخصاً في غارة سعودية على سوق في تعز اليمنية، بعد إصابة 24 شخصاً بشظايا صاروخ في الرياض.",
+    "headline": "الرياض تشيّع امرأتين قضتا في هجوم حوثي على العاصمة",
+    "dek": "الحوثيون يعلنون أربع هجمات جديدة على مواقع سعودية، وقناة تابعة لهم تتحدث عن مقتل 18 على الأقل بغارة سعودية على سوق في تعز، والحكومة اليمنية تتهم صاروخاً حوثياً.",
     "key_points": [
-      "أعلن التحالف بقيادة السعودية أن الحوثيين هاجموا محوّلاً كهربائياً في محطة بجدة يوم الأحد، متوعداً برد حازم.",
-      "قالت قناة المسيرة التابعة للحوثيين إن غارة سعودية على سوق في تعز أسفرت عن 11 قتيلاً و21 جريحاً، ولم تعلّق السعودية.",
-      "تأتي هذه التطورات بعد إصابة 24 شخصاً بشظايا صاروخ في الرياض، بينهم مواطنون من بنغلاديش والفلبين والهند، وفق وكالة تاس."
+      "أمّ نائب أمير منطقة الرياض يوم الأحد صلاة الجنازة على امرأتين مصرية وسورية قضتا في هجوم حوثي على العاصمة السعودية.",
+      "أعلن الحوثيون أربع هجمات على مواقع في الرياض وجدة وجازان، فيما لم يؤكد الجانب السعودي سوى استهداف محول كهربائي في جدة.",
+      "قالت قناة تابعة للحوثيين إن غارة سعودية قتلت 18 على الأقل في سوق بتعز، بينما قالت الحكومة اليمنية إن صاروخاً حوثياً سقط عليه."
     ],
     "what_happened": [
-      "أعلن تحالف دعم الشرعية في اليمن أن الحوثيين استهدفوا محوّلاً كهربائياً في محطة تحويل بجدة يوم الأحد 27 ديسمبر، بحسب صحيفة عرب نيوز. وقال المتحدث باسم التحالف اللواء الركن تركي المالكي عبر منصة إكس إن التحالف سيقدّم \"رداً حازماً\" على \"الهجمات الحوثية الممنهجة\" ضد المدنيين والبنية التحتية المدنية. وجاء في بيانه الذي نقلته وكالة الأنباء السعودية، وفق ما أوردته وكالة تاس: \"تعرّض أحد المحولات الكهربائية في محطة لنقل الكهرباء بجدة لهجوم من ميليشيا الحوثي\".",
-      "ولا يزال حجم الأضرار غير واضح؛ إذ ذكرت رابطة العالم الإسلامي، ومقرها مكة المكرمة، والتي دانت ما وصفته بالهجوم \"الإرهابي\"، أن محوّلاً تضرر، في حين لم يقدّم التحالف أي أرقام عن الإصابات أو الأضرار، بحسب موقع tafs.uz كما نقله موقع التجميع News USA Today. وأفاد الموقع ذاته، نقلاً عن Anews وtafs.uz، بأن الهجوم وقع بعد ساعات من اعتراض الدفاعات الجوية السعودية طائرتين مسيّرتين حوثيتين كانتا متجهتين نحو غرب المملكة، وهو ربط لم تؤكده مصادر أخرى.",
-      "وفي اليمن، قالت قناة المسيرة التابعة للحوثيين يوم الأحد إن غارة سعودية على سوق في محافظة تعز أودت بحياة 11 شخصاً وأصابت 21 آخرين، وفقاً لوكالة رويترز. وأشارت رويترز إلى أن السعودية لم تردّ فوراً على طلب للتعليق، لافتة إلى أن المملكة سبق أن أكدت أن التحالف يتخذ جميع الإجراءات اللازمة لتجنب سقوط ضحايا مدنيين. وذكر موقع Israel.com أنه لم يُحدَّد تاريخ للغارة، فيما أورد موقع التجميع Clash Report حصيلة مختلفة منسوبة إلى المسيرة تبلغ 11 قتيلاً على الأقل و33 جريحاً في أنحاء اليمن يوم الأحد، معظمهم في تعز.",
-      "وأوضحت عرب نيوز أن هجوم جدة جاء بعد يوم من إعلان الدفاعات الجوية السعودية، بحسب التقارير، اعتراض وتدمير صاروخ كروز حوثي أُطلق باتجاه الرياض، بينما وصفت وكالة أسوشيتد برس السلاح بأنه صاروخ فقط. وكانت تقارير سابقة قد أفادت بإصابة 24 شخصاً بشظايا الصاروخ في الرياض."
+      "أمّ صاحب السمو الأمير محمد بن عبدالرحمن بن عبدالعزيز، نائب أمير منطقة الرياض، يوم الأحد 27 ديسمبر، صلاة الجنازة على امرأتين قضتا في هجوم حوثي استهدف أهدافاً مدنية في العاصمة السعودية، وفق وكالة الأنباء السعودية بحسب ما نقلته صحيفة عرب نيوز. والمتوفاتان إحداهما مصرية والأخرى سورية، وأقيمت الصلاة عقب صلاة العصر في جامع الراجحي. وهاتان أولى الوفيات المعلنة في الرياض، إذ تحدثت تقارير سابقة عن إصابة 24 شخصاً بشظايا صواريخ، ولم يتضح ما إذا كانت المرأتان من بينهم، ولا توقيت ومكان وفاتهما بدقة.",
+      "وحضر الصلاة السفير المصري لدى المملكة حاتم عبدالقادر، والقنصل العام السوري محمد ناهض محيري، وذوو المتوفاتين، إلى جانب مسؤولين ومواطنين، بحسب عرب نيوز. ونقل الأمير محمد تعازي خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود وصاحب السمو الملكي الأمير محمد بن سلمان ولي العهد، فيما عبّرت العائلتان عن شكرهما للقيادة السعودية ولنائب أمير المنطقة، وفق التقرير.",
+      "وفي اليوم ذاته، أعلن الحوثيون تنفيذ أربع هجمات على ما وصفوه بـ\"منشآت حيوية\" ومواقع عسكرية في الرياض وجدة وجازان، مؤكدين أنها ستتواصل، بحسب وكالة الأناضول. وقالوا إنهم أصابوا محطة كهرباء ومستودعاً وخزان نفط وهدفاً في محطة الحاويات بميناء جدة، ملحقين بها أضراراً كبيرة، دون تحديد الأسلحة المستخدمة، ولم يتضح كيف ترتبط هذه الأهداف الأربعة في جدة بالهجمات الأربع المعلنة. ولم تعلّق السعودية على الفور، والهجوم الوحيد الذي أكده الجانب السعودي حتى الآن هو استهداف محول كهربائي في جدة، أعلنه التحالف بقيادة السعودية في وقت سابق من الأحد.",
+      "وفي اليمن، قالت قناة المسيرة التابعة للحوثيين إن غارة جوية سعودية أصابت سوق المفرق جنوب شرقي مدينة تعز، مشيرة في حصيلة أولية إلى مقتل 18 شخصاً على الأقل وإصابة 21 بينهم أطفال، بحسب رويترز وموقع تركيا اليوم، بعدما كانت القناة قد أعلنت في وقت سابق مقتل 11. ومساء الأحد، قالت القوات الحكومية اليمنية المدعومة سعودياً إن صاروخاً باليستياً حوثياً أُطلق باتجاه تعز سقط على السوق، دون ذكر حصيلة للضحايا. ولم ترد السعودية على الفور على طلب رويترز للتعليق، وتتباين التقارير حول ما إذا كانت المسيرة قد ذكرت أن الحادثة وقعت يوم الأحد."
     ],
     "why_it_matters": [
-      "يشير بيان التحالف إلى أن الهجمات الحوثية باتت تطال البنية التحتية المدنية للكهرباء في غرب السعودية، بعد وقت قصير من حادثة الرياض. وذكرت وكالة تاس أن الحوثيين كثّفوا هجماتهم العابرة للحدود على القواعد الجوية ومنشآت الطاقة السعودية إثر تصعيد في عام 2026، وأن سلاح الجو السعودي ردّ بضربات واسعة على مواقع الحوثيين. ووفقاً لتاس، شمل المصابون في الرياض مواطنين من اليمن وسوريا ومصر وبنغلاديش والفلبين والهند وإثيوبيا.",
-      "وقال الأمين العام لرابطة العالم الإسلامي الشيخ الدكتور محمد بن عبدالكريم العيسى إن هذه الهجمات \"تؤكد النهج الإجرامي لهذه الميليشيا التي تتعمد استهداف المدنيين والمنشآت المدنية\"، معلناً تأييد أي إجراءات تتخذها المملكة لحماية مواطنيها والمقيمين على أرضها. وعلى الجانب اليمني، تصدر أرقام ضحايا تعز عن وسائل إعلام حوثية فقط. كما ذكر موقع Clash Report أن الحكومة اليمنية المعترف بها دولياً حمّلت الحوثيين مسؤولية هجوم بطائرة مسيّرة على مدرسة في تعز تؤوي نازحين يوم السبت أسفر عن مقتل سبعة مدنيين، بينما اتهم مسؤول حوثي الطائرات الحربية السعودية، ولم يتسنَّ التحقق من هذه التفاصيل بشكل مستقل."
+      "المتوفاتان تحملان الجنسيتين المصرية والسورية، بحسب عرب نيوز، ما يعني أن الهجمات الحوثية على المدن السعودية باتت، وفق التقارير، تودي بحياة مقيمين أجانب ولا تقتصر على الإصابات. ويقول الحوثيون إن هجماتهم رد على الغارات السعودية في اليمن، وأكدوا أنهم سيواصلونها، ومن بين الأهداف التي أعلنوها محطة كهرباء وخزان نفط في ميناء جدة.",
+      "وتطال التداعيات الملاحة البحرية أيضاً، إذ قال المتحدث باسم التحالف العميد تركي المالكي إن التحالف \"تعامل\" مع أربع سفن في ميناء رأس عيسى اتهمها بتهريب إمدادات إلى الحوثيين، وذلك بعد إجراء ضد ثلاث سفن في 19 ديسمبر، بحسب يني شفق وموقع جي كابتن. وعقب العملية الأولى، هدد الحوثيون موانئ السعودية على البحر الأحمر وطالبوا شركات الشحن بالانسحاب، وفق جي كابتن. وفي سياق منفصل، أفادت هيئة عمليات التجارة البحرية البريطانية يوم الأحد بأن مقذوفاً مجهولاً أصاب ناقلة على بعد 69 ميلاً بحرياً شمال شرقي الجبيل، ما أدى إلى اندلاع حريق، مع سلامة جميع أفراد الطاقم، بحسب رويترز نقلاً عن جيروزاليم بوست."
     ],
     "whats_next": [
-      "تتجه الأنظار إلى صدور تفاصيل رسمية بشأن ما إذا كانت الكهرباء قد انقطعت في جدة، ونوع السلاح المستخدم، ووجود إصابات من عدمه، وما إذا كان الحوثيون سيتبنون هجوم جدة أو صاروخ الرياض. ولم يُعرف بعد ما سيتضمنه الرد الحازم الذي توعد به التحالف؛ إذ أفاد عنوان في صحيفة نيويورك بوست بأن القوات بقيادة السعودية ضربت ورشاً حوثية للصواريخ الباليستية والطائرات المسيّرة، دون تأكيد المكان أو التاريخ أو المصدر. ويُرتقب كذلك أي رد من التحالف على تقرير سوق تعز، وتحديثات بشأن المصابين الـ24 في الرياض، وأي مستجدات حول الناقلة قبالة الجبيل."
+      "تتجه الأنظار إلى ما إذا كانت السلطات السعودية ستؤكد أياً من الادعاءات الحوثية عدا استهداف محول جدة، وإلى مستجدات حالة بقية المصابين في الرياض. ولم يُعرف بعد ما الذي سيتضمنه \"الرد الحازم\" الذي توعّد به التحالف، ولا الجهة التي استهدفت الناقلة قبالة الجبيل، ولا هوية السفن الأربع المستهدفة في رأس عيسى. كما لم تُنشر أي حصيلة مستقلة لضحايا سوق تعز ولم يعلّق التحالف عليها، في وقت يتواصل فيه القتال حول تعز بعدما أعلن الحوثيون سيطرتهم على جبل العروس المطل على المدينة."
     ],
-    "meta_description": "التحالف بقيادة السعودية يعلن استهداف الحوثيين محولاً كهربائياً في محطة بجدة، وقناة المسيرة تتحدث عن 11 قتيلاً في غارة على سوق في تعز اليمنية.",
+    "meta_description": "تشييع امرأتين مصرية وسورية في الرياض قضتا في هجوم حوثي، والحوثيون يعلنون أربع هجمات على مواقع سعودية، وقناة المسيرة تتحدث عن 18 قتيلاً في سوق بتعز.",
     "keywords": [
-      "هجوم الحوثي على جدة",
-      "محطة كهرباء جدة",
-      "استهداف محول كهربائي جدة",
-      "غارة سوق تعز",
-      "شظايا صاروخ الرياض",
-      "تركي المالكي التحالف",
-      "التصعيد السعودي الحوثي"
+      "هجوم الحوثي على الرياض",
+      "ضحايا الهجوم الحوثي الرياض",
+      "هجوم الحوثيين على ميناء جدة",
+      "قصف سوق المفرق تعز",
+      "التصعيد بين السعودية والحوثيين",
+      "سفن رأس عيسى التحالف",
+      "استهداف ناقلة قبالة الجبيل"
     ]
   },
   "social": {
-    "x": "Saudi-led coalition says the Houthis attacked a transformer at a Jeddah power substation and vows a firm response. Houthi TV says a Saudi strike on a Taiz market killed 11. #Jeddah #Yemen",
-    "telegram": "⚡ Coalition: Houthis attacked a transformer at a Jeddah power substation on Sunday.\nHouthi TV says a Saudi strike on a Taiz market killed 11 and wounded 21.\nComes a day after missile debris killed two women in Riyadh.",
-    "facebook": "The Saudi-led coalition says the Houthis attacked an electricity transformer at a substation in Jeddah on Sunday and has vowed a firm response. In Yemen, Houthi-run TV says a Saudi strike on a market in Taiz killed 11 people; Saudi Arabia has not commented.",
-    "instagram": "Jeddah power substation targeted, coalition says.\n⚡ The Saudi-led coalition says the Houthis attacked a transformer on Sunday.\n🇾🇪 Houthi TV says a Saudi strike on a Taiz market killed 11.\n🏙️ Missile debris killed two women in Riyadh on Saturday.\nFull story: link in bio\n#Jeddah #SaudiArabia #Yemen #Houthis #GulfNews",
-    "linkedin": "The Saudi-led coalition says the Houthis attacked an electricity transformer at a Jeddah substation, the latest reported strike on civilian energy infrastructure in the kingdom. It follows missile debris that killed two women and injured 24 people, most of them foreign nationals, in Riyadh. AP has reported that the attacks have hurt Saudi Arabia's economy and led to some investment and other events being postponed. Details of any damage or power cuts in Jeddah have not yet been released.",
-    "whatsapp": "Coalition says Houthis attacked a Jeddah power substation; Houthi TV says Saudi strike in Taiz killed 11.\nAttacks on Saudi civilian infrastructure are widening, a day after deadly debris fell in Riyadh."
+    "x": "Funeral prayers held in Riyadh for an Egyptian woman and a Syrian woman killed in a Houthi attack. Houthis claim four new strikes on Saudi sites; Houthi TV says 18 killed at a Taiz market. #Riyadh #Yemen",
+    "telegram": "🕌 Riyadh holds funeral prayers for two women killed in a Houthi attack.\nHouthis claim four attacks on Riyadh, Jeddah and Jazan; Saudi Arabia confirms only the Jeddah transformer.\nHouthi TV says 18 killed at Taiz market; Yemen's government blames a Houthi missile.",
+    "facebook": "Riyadh's deputy governor led funeral prayers on Sunday for an Egyptian woman and a Syrian woman killed in a Houthi attack on the Saudi capital. The Houthis have since claimed four attacks on sites in Riyadh, Jeddah and Jazan, which Saudi Arabia has not confirmed. In Yemen, Houthi-run TV says 18 died at a Taiz market, while the government says a Houthi missile fell there.",
+    "instagram": "Two women killed in Houthi attack on Riyadh laid to rest.\nFuneral prayers held at Al-Rajhi Mosque on Sunday.\nHouthis claim four attacks on Riyadh, Jeddah and Jazan.\nHouthi TV reports 18 killed at a Taiz market; Yemen's government blames a Houthi missile.\nFull story: link in bio\n#Riyadh #SaudiArabia #Yemen #Houthis #GulfNews",
+    "linkedin": "Houthi attacks on Saudi Arabia have now caused deaths in Riyadh, with funeral prayers held on Sunday for two foreign residents. The Houthis also claim strikes on Jeddah port facilities including a power station, an oil tank and a container terminal, though Saudi Arabia has confirmed only an attack on a Jeddah transformer. Maritime risk is rising too, with the coalition acting against four ships at Ras Isa and a tanker hit by a projectile off Jubail. Businesses with Red Sea and Gulf exposure will be watching for official confirmation and the coalition's response.",
+    "whatsapp": "Riyadh funeral held for two women killed in Houthi attack. Houthis claim new strikes on Saudi cities as the conflict widens to ports and shipping."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Dek: 'missile debris killed two women in Riyadh on Saturday' is not in the fact sheet. The deaths are not sourced. Replaced with the 24 injured, which the sheet supports.; Key point 3: the two women's deaths and the attribution to 'Saudi Civil Defence' are not in the fact sheet. Rewritten using the 24 injured and the TASS nationality list.; What happened, paragraph 4: these details are not in the fact sheet and were removed: two women killed (one Egyptian, one Syrian), 'eight Saudis and 16 people', Saudi Civil Defence as the source, the 26 December date for the debris, and AP saying these were 'the first deaths in Riyadh linked to the fighting since October'.; What happened, paragraph 4: replaced with the sourced Arab News line about the reported cruise missile interception and AP's 'missile' wording, which the conflicts section records as a disagreement.; Why it matters: 'deadly debris fell on homes in the capital' is unsupported. No deaths or homes appear in the sheet, and 'deadly' adds unsourced weight.; Why it matters: the AP claim that the attacks hurt Saudi Arabia's economy and led to postponed investment and other events is not in the fact sheet. Removed.; Why it matters: the claim that the expatriate workforce 'made up most of those injured in Riyadh' is unsupported. TASS lists nationalities but gives no breakdown. Rewritten as a list of nationalities attributed to TASS.; Why it matters: added the TASS detail that the escalation dates from 2026, for accuracy of attribution.; What's next: 'the missile behind the Riyadh deaths' assumes deaths that are not sourced. Changed to 'the Riyadh missile'.; What's next: 'tanker reported hit off Jubail' adds a detail ('hit') that is not in the fact sheet. Softened to 'the tanker off Jubail'.; Spelling: the article uses 'Al-Maliki' (the Arab News form), but the fact sheet notes the current live version says 'Al Maliki'. The live story must be aligned to one spelling before publishing."
+    "score": 9,
+    "notes": "What happened P1 links the two deaths to the attack that 'injured 24 people through missile debris'. The fact sheet lists as UNKNOWN whether the women were among the 24, and when and where they were killed. The sentence is reworded to say this is unclear.; Why it matters P1: 'Saudi Arabia is home to large Egyptian, Syrian and South Asian communities' is not in the fact sheet. Removed.; Why it matters P1: 'earlier reports said nationals of several countries were among those injured in Riyadh' is not in the fact sheet. Removed.; Why it matters P1: 'mark a new stage in Houthi attacks' is unsourced editorial judgement. Removed.; Why it matters P1: 'foreign residents' is not supported, because the source gives only nationality, not residency. Changed to 'nationals'.; What happened P4 has 4 sentences, above the 2 to 3 sentence limit. Restructured into 3 sentences.; What happened P3 implies the four claimed attacks and the four Jeddah port targets are consistent. The fact sheet flags that it is unclear how the two counts fit together. This is now noted.; What happened P3: 'electricity transformer' adds a detail the fact sheet does not give, which says only 'Jeddah transformer'. Changed to 'transformer'. 'Saudi Arabia has confirmed' is refined to 'confirmed so far by the Saudi side'.; What happened P4 omits that Saudi Arabia did not respond to Reuters' request for comment. This is relevant given the Taiz attribution is disputed, so it has been added.; Why it matters: 'The fighting is also spreading to shipping' is an unsourced characterisation. Reworded, and the sourced Houthi threat to Saudi Red Sea ports has been added.; Dek says 'killed 18'. The source figure is 'at least 18', so the dek now reads 'at least 18'."
   },
   "breaking": true,
   "status": "published",

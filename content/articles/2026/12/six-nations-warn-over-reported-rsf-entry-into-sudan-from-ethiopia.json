@@ -34,109 +34,122 @@
     "TR"
   ],
   "published_at": "2026-12-27T18:20:11.677Z",
-  "updated_at": "2026-12-27T18:20:11.677Z",
-  "updates": [],
+  "updated_at": "2026-12-27T22:48:37.764Z",
+  "updates": [
+    {
+      "at": "2026-12-27T22:48:37.764Z",
+      "note": "Sudan has since recalled its ambassador to Ethiopia, closed the Gallabat-Metema crossing and requested a UN Security Council briefing reportedly due Monday, while Ethiopia has rejected the accusations."
+    }
+  ],
   "sources": [
     {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/6-nations-warn-of-escalation-after-armed-incursion-on-sudans-eastern-border-3017958"
+      "name": "Arab News (Reuters)",
+      "url": "https://www.arabnews.com/world/sudan-says-it-recalled-ambassador-in-ethiopia-after-border-conflict-3017975"
     },
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks"
     },
     {
-      "name": "Arab News (AFP)",
-      "url": "https://www.arabnews.com/middle-east/sudan-calls-ethiopia-aggressor-state-as-thousands-flee-border-fighting-3017946"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias"
     },
     {
-      "name": "Arab News Pakistan",
-      "url": "https://www.arabnews.pk/pakistan/pakistan-5-other-muslim-states-voice-concern-amid-fighting-near-sudan-ethiopia-border-3011220"
-    },
-    {
-      "name": "The Express Tribune",
-      "url": "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan"
+      "name": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322831"
     },
     {
       "name": "Radio Tamazuj",
-      "url": "https://www.radiotamazuj.org/en/news/article/eight-countries-warn-of-escalation-rsf-buildup-on-sudans-eastern-border"
+      "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
+    },
+    {
+      "name": "Tafs.uz",
+      "url": "https://tafs.uz/en/2026/12/28/sudan-recalls-ambassador-from-ethiopia-and-accuses-its-aircraft-of-attacks-on-eastern-border"
+    },
+    {
+      "name": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/"
+    },
+    {
+      "name": "Dawan Africa",
+      "url": "https://www.dawan.africa/news/us-urges-sudans-neighbours-to-halt-material-support-for-war"
     }
   ],
   "en": {
-    "headline": "Six nations warn over reported RSF entry into Sudan from Ethiopia",
-    "dek": "Saudi Arabia, Qatar, Kuwait, Egypt, Pakistan and Turkiye spoke out as Sudan's Kasala state declared general mobilisation and thousands of civilians fled fighting around Gedaref.",
+    "headline": "Sudan recalls ambassador to Ethiopia and shuts Gallabat border crossing",
+    "dek": "Sudan's Security and Defence Council declared Ethiopia an \"aggressor state\" over RSF attacks it says came from Ethiopian territory, a claim Addis Ababa denies.",
     "key_points": [
-      "Six countries said on Sunday they were \"deeply concerned\" by reports that RSF fighters had entered Sudan from Ethiopian territory.",
-      "Kasala's governor declared general mobilisation and high alert, while Sudan's government declared Ethiopia an aggressor nation.",
-      "The UN says thousands of civilians have fled in recent days, putting refugees and displaced people in Gedaref at risk."
+      "Sudan recalled its ambassador in Addis Ababa for consultations on Sunday and closed the Gallabat-Metema border crossing, its foreign minister said.",
+      "Sudan's Security and Defence Council declared Ethiopia an aggressor state, while Ethiopia denies that the RSF attacked from its territory.",
+      "The UN Security Council is due to hold an emergency briefing on Monday at Sudan's request, according to Dawan Africa."
     ],
     "what_happened": [
-      "Saudi Arabia, Egypt, Kuwait, Pakistan, Qatar and Turkiye said on Sunday, 27 December, that they were \"deeply concerned\" by reports that Rapid Support Forces (RSF) fighters had entered Sudan from Ethiopia, according to a joint statement released by the Saudi Foreign Ministry and reported by Arab News. The six warned that armed fighters moving across Sudan's eastern border could have \"serious consequences\" for Sudan and the wider region. Pakistan also issued the statement as an official press release, The Express Tribune reported.",
-      "The countries restated their \"full and absolute\" support for Sudan's sovereignty, unity and territorial integrity, and said no country's territory should be used to launch military action against a neighbour, Arab News reported. They urged all sides to avoid widening the conflict and called on Sudan's neighbours to cooperate on border security and halt cross-border military support. The statement, as reported by Arab News and Arab News Pakistan, does not name Ethiopia.",
-      "According to AFP, fighting broke out on Friday, 25 December, near the border town of Gallabat, after Sudan's army said RSF fighters crossed from Ethiopia and attacked its positions; Arab News said fighting erupted on Saturday. The army says it repelled the attack and an RSF-aligned alliance says it captured Gallabat, claims AFP said could not be independently verified. The National reported that the RSF had seized a major land crossing with Ethiopia in Gedaref state.",
-      "In Kasala state, north of Gedaref, Governor Rashad Ismail, an army general, declared general mobilisation and high alert to \"face the aggression to which the country is subjected\", The National reported. On Sunday, Sudan declared Ethiopia an \"aggressor nation\" after a meeting of the Council of Defence and Security chaired by armed forces chief Gen Abdel Fattah Al Burhan, according to The National; an AFP headline described it as an \"aggressor state\". Ethiopia denied any role on Saturday and promised to prevent its territory being used for attacks, AFP reported."
+      "Sudan recalled its ambassador in Addis Ababa \"for consultations\" on Sunday, 27 December, the Sudanese foreign minister said, according to Reuters as published by Arab News. Foreign Minister Mohieddin Salim also said Sudan had closed the Gallabat-Metema border crossing with Ethiopia, Radio Tamazuj and Sudan Tribune reported, with Sudan Tribune quoting him describing the attack as \"Ethiopian aggression\". A day earlier, Salim had called the attack a \"declaration of war\" by Ethiopia, according to MENAFN and Addis Standard.",
+      "Salim announced the recall at a joint press conference with Defence Minister Hassan Daud Kabrun, after Sudan's Security and Defence Council declared Ethiopia an \"aggressor state\", according to Tafs.uz, a less established outlet. The council said it had enough evidence that the attack was launched from Ethiopian territory, Radio Tamazuj reported, and Salim said Sudan had submitted evidence to the UN, according to Sudan Tribune. Salim also said Sudan was consulting African countries on whether Ethiopia is neutral and suitable to host the African Union headquarters, and urged leaders to lift Sudan's suspension from AU activities, the two outlets reported.",
+      "Kabrun said the border was now clear and that surviving attackers were withdrawing into Ethiopia, adding that Ethiopia was no longer eligible to share the Eastern Africa Standby Force with Sudan, Sudan Tribune reported. Tafs.uz reported that Sudan also accused Ethiopian aircraft of taking part in the attacks; no other source carries that claim. The Rapid Support Forces (RSF) say they captured Gallabat, according to Dawan Africa, and neither side's account of who holds the area has been independently verified.",
+      "Ethiopia rejects the accusations. In a statement on Saturday, its Foreign Ministry said it \"categorically rejects attempts to attribute the RSF's actions to the Ethiopian state\", MENAFN reported, and Ethiopia's Minister Advisor for East African Affairs denied that the RSF launched an attack from Ethiopian territory, according to an Al Jazeera video summary. Ethiopia says it is neutral and has offered peace talks, and a day earlier it said it had ordered RSF fighters to stay away from the border, according to Tafs.uz."
     ],
     "why_it_matters": [
-      "The clashes threaten an area already sheltering large numbers of people uprooted by war. UN humanitarian coordinator Denise Brown said on Sunday that thousands had fled in recent days and that the fighting endangers more than 55,000 refugees and 150,000 displaced people in Gedaref, AFP reported. The IOM said nearly 5,000 people left Gallabat on Friday alone, and AFP and The National describe Gedaref's rain-fed farmland as important to Sudan's food security. About 14 million of Sudan's prewar population of roughly 50 million have been displaced, according to The National.",
-      "The episode also raises the risk of the war drawing in neighbouring states. The National said Kasala is the gateway to eastern Sudan and could serve as a launch point for an attack on Port Sudan, the government's wartime seat on the Red Sea. Sudan accuses Ethiopia of backing the RSF, while Ethiopia accuses Sudan of supporting Ethiopian rebel groups; each denies the other's allegations. Egypt, which backs Sudan's military-aligned government and has a long-running dispute with Ethiopia over the Grand Ethiopian Renaissance Dam, separately called Friday's attack a \"flagrant aggression\" on Sudan's sovereignty, The National reported."
+      "Sudan's government has warned for weeks that the RSF was massing forces inside Ethiopia to open a new eastern front in the three-year war, which Reuters says has killed tens of thousands and displaced millions. A Sudan Tribune headline cites the IOM as saying more than 6,000 people have fled the Gallabat areas after the RSF attack; that figure differs from the nearly 5,000 reported on Friday, and the full report has not been seen. It is not yet known how closing the Gallabat-Metema crossing will affect trade or people trying to flee.",
+      "The dispute also widens the diplomatic stakes around the war. The US State Department's Bureau of African Affairs said on Saturday it was \"deeply concerned\" by RSF ground and drone attacks on 25 December in Gedaref and Blue Nile states launched \"from across international borders\", without naming a country, and called on \"all neighboring and regional states to halt any material support for this conflict\". The bureau noted the attacks came a day after Ethiopia and Sudan committed to easing border tensions, while Egypt has accused Ethiopia of backing the RSF and of plotting a \"despicable aggression\" that began in Gedaref, The Defense Post reported."
     ],
     "whats_next": [
-      "No date has been reported for any UN Security Council meeting or mediation effort, and Ethiopia's response to Sunday's statement and to Sudan's \"aggressor nation\" declaration is not yet known. Watch for who controls the Gallabat crossing, what Kasala's mobilisation means in practice, and whether further governments, including other Gulf states, add their voices after an earlier eight-nation statement that also included Oman and Somalia."
+      "The UN Security Council is due to hold an emergency briefing on the border tensions on Monday, 28 December, at Sudan's request, according to Dawan Africa; it is not clear whether the briefing has been confirmed or at what time. Sudan has also asked for emergency meetings of the AU Peace and Security Council and the Arab League, The Defense Post reported. Watch for whether Ethiopia responds to the recall and the crossing closure, what evidence Sudan presents at the UN, and who controls Gallabat."
     ],
-    "meta_description": "Saudi Arabia, Qatar and four other nations warn of escalation after reports RSF fighters crossed into Sudan from Ethiopia, as Kasala declares mobilisation.",
+    "meta_description": "Sudan recalls ambassador to Ethiopia and closes the Gallabat-Metema crossing, calling Ethiopia an aggressor state over RSF attacks. Ethiopia denies it.",
     "keywords": [
-      "Sudan Ethiopia border",
-      "RSF Sudan news",
-      "Saudi Arabia Sudan statement",
-      "Kasala mobilisation",
-      "Gedaref fighting",
+      "Sudan recalls ambassador Ethiopia",
+      "Sudan Ethiopia aggressor state",
+      "Gallabat Metema crossing",
+      "RSF Ethiopia border attack",
       "Sudan war latest",
-      "Gallabat RSF"
+      "UN Security Council Sudan",
+      "Gedaref fighting"
     ]
   },
   "ar": {
-    "headline": "ست دول تحذر من تقارير عن دخول الدعم السريع إلى السودان من إثيوبيا",
-    "dek": "أبدت السعودية وقطر والكويت ومصر وباكستان وتركيا قلقها، فيما أعلنت ولاية كسلا السودانية التعبئة العامة وفرّ آلاف المدنيين من المعارك المحيطة بالقضارف.",
+    "headline": "السودان يستدعي سفيره لدى إثيوبيا ويغلق معبر القلابات",
+    "dek": "أعلن مجلس الأمن والدفاع السوداني إثيوبيا \"دولة معتدية\" بسبب هجمات لقوات الدعم السريع يقول إنها انطلقت من أراضيها، وهو ما تنفيه أديس أبابا.",
     "key_points": [
-      "أعربت ست دول يوم الأحد عن \"قلقها البالغ\" إزاء تقارير عن دخول مقاتلين من قوات الدعم السريع إلى السودان من الأراضي الإثيوبية.",
-      "أعلن والي كسلا التعبئة العامة ورفع حالة التأهب، في حين أعلنت الحكومة السودانية إثيوبيا دولة معتدية.",
-      "تقول الأمم المتحدة إن آلاف المدنيين فرّوا خلال الأيام الماضية، ما يعرّض اللاجئين والنازحين في القضارف للخطر."
+      "استدعى السودان يوم الأحد سفيره في أديس أبابا للتشاور وأغلق معبر القلابات-المتمة الحدودي، بحسب وزير خارجيته.",
+      "أعلن مجلس الأمن والدفاع السوداني إثيوبيا دولة معتدية، فيما تنفي إثيوبيا أن قوات الدعم السريع هاجمت انطلاقاً من أراضيها.",
+      "من المقرر أن يعقد مجلس الأمن الدولي إحاطة طارئة يوم الاثنين بطلب من السودان، وفقاً لموقع داوان أفريكا."
     ],
     "what_happened": [
-      "أعربت كل من السعودية ومصر والكويت وباكستان وقطر وتركيا، يوم الأحد 27 ديسمبر، عن \"قلقها البالغ\" إزاء تقارير تفيد بدخول مقاتلين من قوات الدعم السريع إلى السودان قادمين من إثيوبيا، وذلك وفق بيان مشترك نشرته وزارة الخارجية السعودية ونقلته صحيفة عرب نيوز. وحذرت الدول الست من أن تحرك مقاتلين مسلحين عبر الحدود الشرقية للسودان قد تترتب عليه \"عواقب وخيمة\" على السودان والمنطقة بأسرها. كما أصدرت باكستان البيان في صورة بيان صحفي رسمي، بحسب صحيفة إكسبريس تريبيون.",
-      "وجددت الدول تأكيد دعمها \"الكامل والمطلق\" لسيادة السودان ووحدته وسلامة أراضيه، مشددة على أنه لا ينبغي استخدام أراضي أي دولة منطلقاً لعمل عسكري ضد دولة مجاورة، وفق عرب نيوز. ودعت جميع الأطراف إلى تجنب توسيع رقعة الصراع، وحثت جيران السودان على التعاون في تأمين الحدود ووقف الدعم العسكري العابر لها. ولا يذكر البيان إثيوبيا بالاسم، بحسب ما نقلته عرب نيوز وعرب نيوز باكستان.",
-      "وبحسب وكالة الصحافة الفرنسية، اندلع القتال يوم الجمعة 25 ديسمبر قرب بلدة القلابات الحدودية، بعدما أعلن الجيش السوداني أن مقاتلين من الدعم السريع عبروا من إثيوبيا وهاجموا مواقعه، بينما أفادت عرب نيوز بأن القتال اندلع يوم السبت. ويقول الجيش إنه صدّ الهجوم، في حين يقول تحالف موالٍ للدعم السريع إنه سيطر على القلابات، وهي ادعاءات أشارت الوكالة إلى تعذر التحقق منها بشكل مستقل. وذكرت صحيفة ذا ناشونال أن قوات الدعم السريع استولت على معبر بري رئيسي مع إثيوبيا في ولاية القضارف.",
-      "وفي ولاية كسلا الواقعة شمال القضارف، أعلن الوالي رشاد إسماعيل، وهو لواء في الجيش، التعبئة العامة ورفع حالة التأهب القصوى \"لمواجهة العدوان الذي تتعرض له البلاد\"، بحسب ذا ناشونال. ويوم الأحد، أعلن السودان إثيوبيا \"دولة معتدية\" عقب اجتماع لمجلس الأمن والدفاع ترأسه قائد القوات المسلحة الفريق أول عبد الفتاح البرهان، وفق ذا ناشونال، فيما استخدم عنوان لوكالة الصحافة الفرنسية وصف \"دولة معتدية\" كذلك. ونفت إثيوبيا يوم السبت أي دور لها، وتعهدت بمنع استخدام أراضيها لشن هجمات، بحسب الوكالة."
+      "استدعى السودان سفيره في أديس أبابا \"للتشاور\" يوم الأحد 27 ديسمبر، بحسب ما أعلنه وزير الخارجية السوداني وفق ما نقلته وكالة رويترز ونشرته صحيفة عرب نيوز. وقال وزير الخارجية محيي الدين سالم أيضاً إن السودان أغلق معبر القلابات-المتمة الحدودي مع إثيوبيا، بحسب راديو تمازج وسودان تريبيون، إذ نقلت الأخيرة عنه وصفه الهجوم بأنه \"عدوان إثيوبي\". وكان سالم قد وصف الهجوم قبل يوم بأنه \"إعلان حرب\" من جانب إثيوبيا، وفقاً لموقعي مينافن وأديس ستاندرد.",
+      "وجاء إعلان سالم عن الاستدعاء خلال مؤتمر صحفي مشترك مع وزير الدفاع حسن داود كبرون، عقب إعلان مجلس الأمن والدفاع السوداني إثيوبيا \"دولة معتدية\"، بحسب موقع Tafs.uz الأقل رسوخاً. وأفاد راديو تمازج بأن المجلس قال إن لديه أدلة كافية على أن الهجوم انطلق من الأراضي الإثيوبية، فيما قال سالم إن السودان قدّم أدلة إلى الأمم المتحدة، وفقاً لسودان تريبيون. وأضاف سالم أن السودان يتشاور مع دول أفريقية حول مدى حياد إثيوبيا وأهليتها لاستضافة مقر الاتحاد الأفريقي، وحثّ القادة على رفع تعليق عضوية السودان في أنشطة الاتحاد، بحسب الموقعين.",
+      "وقال كبرون إن الحدود باتت خالية وإن المهاجمين الناجين ينسحبون إلى داخل إثيوبيا، مضيفاً أن إثيوبيا لم تعد مؤهلة لمشاركة السودان في قوة شرق أفريقيا الاحتياطية، وفقاً لسودان تريبيون. وأورد موقع Tafs.uz أن السودان اتهم أيضاً طائرات إثيوبية بالمشاركة في الهجمات، وهو ادعاء لم يرد في أي مصدر آخر. وتقول قوات الدعم السريع إنها سيطرت على القلابات، بحسب داوان أفريكا، ولم يتسنَّ التحقق بشكل مستقل من رواية أي من الطرفين بشأن الجهة المسيطرة على المنطقة.",
+      "وترفض إثيوبيا هذه الاتهامات، إذ قالت وزارة خارجيتها في بيان يوم السبت إنها \"ترفض رفضاً قاطعاً محاولات نسب أفعال قوات الدعم السريع إلى الدولة الإثيوبية\"، بحسب مينافن. كما نفى الوزير المستشار الإثيوبي لشؤون شرق أفريقيا أن تكون قوات الدعم السريع قد شنّت هجوماً من الأراضي الإثيوبية، وفقاً لملخص مصوّر لقناة الجزيرة. وتؤكد إثيوبيا أنها محايدة وعرضت إجراء محادثات سلام، وكانت قد قالت قبل يوم إنها أمرت مقاتلي الدعم السريع بالابتعاد عن الحدود، بحسب Tafs.uz."
     ],
     "why_it_matters": [
-      "تهدد الاشتباكات منطقة تؤوي أعداداً كبيرة ممن شردتهم الحرب. وقالت منسقة الشؤون الإنسانية للأمم المتحدة دينيس براون يوم الأحد إن الآلاف فروا خلال الأيام الأخيرة، وإن القتال يعرّض أكثر من 55,000 لاجئ و150,000 نازح في القضارف للخطر، وفق وكالة الصحافة الفرنسية. وأفادت المنظمة الدولية للهجرة بأن نحو 5,000 شخص غادروا القلابات يوم الجمعة وحده، فيما تصف الوكالة وذا ناشونال الأراضي الزراعية المطرية في القضارف بأنها مهمة للأمن الغذائي في السودان. ونزح نحو 14 مليوناً من سكان السودان الذين كان عددهم قبل الحرب نحو 50 مليون نسمة، بحسب ذا ناشونال.",
-      "كما يرفع ما يجري احتمال انجرار دول الجوار إلى الحرب. وذكرت ذا ناشونال أن كسلا تمثل بوابة شرق السودان، ويمكن أن تتحول إلى نقطة انطلاق لهجوم على بورتسودان، مقر الحكومة خلال الحرب على البحر الأحمر. ويتهم السودان إثيوبيا بدعم قوات الدعم السريع، في حين تتهم إثيوبيا السودان بدعم جماعات متمردة إثيوبية، وينفي كل طرف اتهامات الآخر. وفي موقف منفصل، وصفت مصر، التي تدعم الحكومة السودانية المتحالفة مع الجيش وتخوض نزاعاً طويلاً مع إثيوبيا بشأن سد النهضة الإثيوبي الكبير، هجوم الجمعة بأنه \"عدوان سافر\" على سيادة السودان، وفق ذا ناشونال."
+      "حذّرت الحكومة السودانية على مدى أسابيع من أن قوات الدعم السريع تحشد قواتها داخل إثيوبيا لفتح جبهة شرقية جديدة في الحرب المستمرة منذ ثلاث سنوات، والتي تقول رويترز إنها أودت بحياة عشرات الآلاف وشرّدت الملايين. ويشير عنوان في سودان تريبيون إلى أن المنظمة الدولية للهجرة أفادت بفرار أكثر من 6,000 شخص من مناطق القلابات عقب هجوم الدعم السريع، وهو رقم يختلف عن نحو 5,000 أُعلن عنهم يوم الجمعة، ولم يُطّلع على التقرير الكامل. ولم يتضح بعد أثر إغلاق معبر القلابات-المتمة على التجارة أو على الفارين من القتال.",
+      "كما يوسّع النزاع الأبعاد الدبلوماسية للحرب، إذ أعرب مكتب الشؤون الأفريقية في وزارة الخارجية الأمريكية يوم السبت عن \"قلق بالغ\" إزاء هجمات برية وبطائرات مسيّرة شنّتها قوات الدعم السريع في 25 ديسمبر على ولايتي القضارف والنيل الأزرق انطلاقاً \"من عبر الحدود الدولية\"، دون أن يسمّي دولة بعينها، داعياً \"جميع الدول المجاورة والإقليمية إلى وقف أي دعم مادي لهذا الصراع\". وأشار المكتب إلى أن الهجمات وقعت بعد يوم من التزام إثيوبيا والسودان بتخفيف التوترات الحدودية، فيما اتهمت مصر إثيوبيا بدعم قوات الدعم السريع والتخطيط لـ\"عدوان دنيء\" بدأ في القضارف، بحسب موقع ذا ديفنس بوست."
     ],
     "whats_next": [
-      "لم يُعلن أي موعد لاجتماع لمجلس الأمن الدولي أو لجهود وساطة، ولم يُعرف بعد رد إثيوبيا على بيان الأحد أو على إعلان السودان إياها \"دولة معتدية\". وتتجه الأنظار إلى الجهة التي ستسيطر على معبر القلابات، وما تعنيه التعبئة في كسلا على أرض الواقع، وما إذا كانت حكومات أخرى، بينها دول خليجية، ستنضم إلى المواقف المعلنة، بعد بيان سابق لثماني دول شمل أيضاً سلطنة عمان والصومال."
+      "من المقرر أن يعقد مجلس الأمن الدولي إحاطة طارئة بشأن التوترات الحدودية يوم الاثنين 28 ديسمبر بطلب من السودان، وفقاً لداوان أفريكا، ولم يتضح ما إذا كانت الإحاطة قد تأكدت أو موعدها. كما طلب السودان عقد اجتماعات طارئة لمجلس السلم والأمن التابع للاتحاد الأفريقي وجامعة الدول العربية، بحسب ذا ديفنس بوست. ويُترقّب ما إذا كانت إثيوبيا سترد على استدعاء السفير وإغلاق المعبر، والأدلة التي سيعرضها السودان في الأمم المتحدة، والجهة التي تسيطر على القلابات."
     ],
-    "meta_description": "السعودية وقطر وأربع دول أخرى تحذر من التصعيد بعد تقارير عن عبور قوات الدعم السريع إلى السودان من إثيوبيا، وكسلا تعلن التعبئة العامة وسط نزوح الآلاف.",
+    "meta_description": "السودان يستدعي سفيره لدى إثيوبيا ويغلق معبر القلابات-المتمة، ويعلن إثيوبيا دولة معتدية بسبب هجمات الدعم السريع، فيما تنفي أديس أبابا الاتهامات بشكل قاطع.",
     "keywords": [
-      "السودان وإثيوبيا",
-      "قوات الدعم السريع",
-      "بيان السعودية بشأن السودان",
-      "التعبئة العامة في كسلا",
-      "معارك القضارف",
+      "السودان يستدعي سفيره لدى إثيوبيا",
+      "إثيوبيا دولة معتدية",
+      "معبر القلابات المتمة",
+      "هجوم الدعم السريع من إثيوبيا",
       "آخر أخبار حرب السودان",
-      "القلابات الدعم السريع"
+      "مجلس الأمن السودان إثيوبيا",
+      "معارك القضارف"
     ]
   },
   "social": {
-    "x": "Saudi Arabia, Qatar, Kuwait, Egypt, Pakistan and Turkiye warn of escalation after reports RSF fighters crossed into Sudan from Ethiopia. Kasala declares mobilisation as thousands flee Gedaref. #Sudan #RSF",
-    "telegram": "🇸🇩 Six nations including Saudi Arabia and Qatar warn of escalation over reported RSF entry into Sudan from Ethiopia.\nKasala state declares general mobilisation; Sudan calls Ethiopia an aggressor nation.\nUN says thousands have fled fighting around Gedaref.",
-    "facebook": "Saudi Arabia, Qatar, Kuwait, Egypt, Pakistan and Turkiye say they are deeply concerned by reports that RSF fighters crossed into Sudan from Ethiopia. Sudan's Kasala state has declared general mobilisation, and the UN says thousands of civilians have fled fighting near Gedaref. Ethiopia denies involvement.",
-    "instagram": "Six nations warn Sudan's war could spread across its eastern border.\nSaudi Arabia, Qatar, Kuwait, Egypt, Pakistan and Turkiye voice deep concern over a reported RSF crossing from Ethiopia.\nKasala state declares general mobilisation and high alert.\nThe UN says thousands have fled fighting around Gedaref.\nFull story: link in bio\n#Sudan #Ethiopia #SaudiArabia #HornOfAfrica #WorldNews",
-    "linkedin": "Six governments, Saudi Arabia, Qatar, Kuwait, Egypt, Pakistan and Turkiye, have jointly warned that a reported RSF crossing from Ethiopia into Sudan risks serious consequences for regional security. The statement urges Sudan's neighbours to secure borders and end cross-border military support, describing Sudan's stability as a pillar of security in the Horn of Africa. Kasala's mobilisation and the area's proximity to Port Sudan, the government's Red Sea seat, add to concerns about a wider conflict. Gedaref's farmland, important to Sudan's food security, is also in the path of the fighting.",
-    "whatsapp": "Six nations warn of escalation after reported RSF entry into Sudan from Ethiopia. Thousands have fled Gedaref and Kasala has declared mobilisation, raising fears of a wider regional conflict."
+    "x": "Sudan has recalled its ambassador to Ethiopia, closed the Gallabat-Metema crossing and declared Ethiopia an aggressor state over an alleged RSF attack. Ethiopia denies any role. UN Security Council briefing reportedly due Monday. #Sudan #Ethiopia",
+    "telegram": "🇸🇩 Sudan recalls its ambassador to Ethiopia and shuts the Gallabat-Metema crossing.\nIt calls Ethiopia an aggressor state over an RSF attack; Ethiopia denies it.\nIOM: more than 6,000 have fled Gallabat areas.",
+    "facebook": "Sudan has recalled its ambassador in Addis Ababa and closed a key border crossing after declaring Ethiopia an aggressor state over an alleged RSF attack from Ethiopian territory. Ethiopia categorically rejects the accusation, while the IOM says more than 6,000 people have fled the Gallabat area.",
+    "instagram": "Sudan and Ethiopia's border dispute escalates.\nSudan recalled its ambassador to Ethiopia on Sunday.\nIt closed the Gallabat-Metema crossing and called Ethiopia an aggressor state.\nEthiopia denies the RSF attacked from its territory.\nFull story: link in bio\n#Sudan #Ethiopia #RSF #HornOfAfrica #WorldNews",
+    "linkedin": "Sudan has recalled its ambassador to Ethiopia and closed the Gallabat-Metema border crossing after its Security and Defence Council declared Ethiopia an aggressor state over an alleged cross-border RSF attack, which Ethiopia denies. Sudan is also questioning Ethiopia's suitability to host the African Union headquarters and has sought emergency meetings at the UN, AU and Arab League. The US has urged regional states to halt material support for the conflict. A UN Security Council briefing is reportedly due on Monday.",
+    "whatsapp": "Sudan recalls ambassador to Ethiopia and closes Gallabat border crossing.\nThe row risks widening Sudan's war as thousands flee the border area."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "What happened paragraph 3 has four sentences, breaking the 2-to-3-sentence rule. Ethiopia's denial has been moved to paragraph 4.; The fact sheet flags a conflict over when fighting began. Arab News says Saturday; AFP and political.org say Friday, 25 December. The draft ignored this, and both versions are now attributed.; The phrase \"aggressor nation\" comes from The National. AFP's headline uses \"aggressor state\". This variance is now noted.; Key point 1 and the draft's Ethiopia-denial sentence closely copied fact sheet wording (more than 8 consecutive words). Both have been rephrased.; \"Sudan and Ethiopia accuse each other of backing rebel groups\" is inaccurate. Sudan accuses Ethiopia of backing the RSF, and Ethiopia accuses Sudan of backing Ethiopian rebel groups. This is now corrected and attributed.; Egypt's \"flagrant aggression\" quote and its background on the dam dispute were unattributed. They are now attributed to The National.; The claim about Gedaref's farmland and food security was unattributed. It is now attributed to AFP and The National.; \"Deeply concerned\" in key point 1 is a direct quote from the statement and now appears in quotation marks.; Optional context in the fact sheet was omitted: Sudan's UN letter, Khartoum calling the attacks a \"declaration of war\", the Gallabat crossing closure and the UAE-related allegations. Leaving out the unverified UAE allegations is the correct, legally safer choice."
+    "score": 8,
+    "notes": "Why it matters: the claim that UN humanitarian coordinator Denise Brown said the clashes endanger more than 55,000 refugees and 150,000 displaced people in Gedaref (AFP) is not in the fact sheet. Removed.; Why it matters: the six-nation statement (Saudi Arabia, Qatar, Kuwait, Egypt, Pakistan, Turkiye) released by the Saudi Foreign Ministry is not in the fact sheet. The fact sheet only names the earlier story in its title. Removed.; Why it matters: 'up from the nearly 5,000 the agency reported leaving on Friday alone' invents an IOM attribution for the 5,000 figure. It also presents as a rising trend what the fact sheet lists as a conflict between figures. Rewritten as a discrepancy.; Why it matters: 'an area already sheltering many uprooted by Sudan's three-year war' is not supported by the fact sheet. Removed.; IOM figure of more than 6,000: only a Sudan Tribune headline was seen. The dek stated it as 'the IOM reported' without that caveat. Removed from the dek; kept in the body with headline-only attribution.; Dek: credits the declaration to 'Sudan's government', but the source says the Security and Defence Council made it. Corrected.; Key point 2: 'categorically denies that the RSF attacked from its territory' merges two separate Ethiopian statements. 'Categorically rejects' refers to attributing RSF actions to the Ethiopian state; the territory denial came from the minister adviser. Corrected.; What happened: 'told Al Jazeera' overstates the source. Only an Al Jazeera video summary was seen. Reworded.; What happened, paragraph 2: the final sentence (AU host neutrality, lifting Sudan's suspension) had no attribution. Added Radio Tamazuj and Sudan Tribune.; Tafs.uz caveat ('less established outlet') appeared only at the second mention. Moved to the first mention.; Meta description: 'an RSF attack Addis Ababa denies' wrongly implies Ethiopia denies the attack itself. Ethiopia denies it came from its territory or involved the state. Rewritten (151 characters).; What's next: the fact sheet lists confirmation of the UNSC briefing as unknown. Added that it is unclear whether it has been confirmed.; Minor: the foreign minister's name is spelled three ways across sources (Mohieddin Salim, Mohieldin Salim, Mohieddin Salem). Kept Mohieddin Salim, per Radio Tamazuj.; Overall caution: most new facts come from search snippets, not full articles. Every claim is now attributed to its outlet."
   },
   "breaking": false,
   "status": "published"

@@ -27,9 +27,26 @@
     "AE"
   ],
   "published_at": "2026-12-27T14:08:39.867Z",
-  "updated_at": "2026-12-27T14:08:39.867Z",
-  "updates": [],
+  "updated_at": "2026-12-27T22:46:28.875Z",
+  "updates": [
+    {
+      "at": "2026-12-27T22:46:28.875Z",
+      "note": "WAM now confirms a three-month window, extendable once, to register existing leases, and new details cover Rental Disputes Centre judges, claim limits, appeals, mediation refunds and eviction without notice."
+    }
+  ],
   "sources": [
+    {
+      "name": "TRENDS MENA (citing WAM)",
+      "url": "https://trendsmena.com/dubai-requires-all-leases-to-be-registered-under-new-rental-laws/"
+    },
+    {
+      "name": "Weekly Real Estate News (WRE News)",
+      "url": "https://wrenews.com/dubai-ruler-issues-laws-cutting-landlord-eviction-notice-period-to-three-months-and-overhauling-rental-disputes-center/"
+    },
+    {
+      "name": "Pakistan Era",
+      "url": "https://pakera.pk/dubai-rental-law-eviction-notice/"
+    },
     {
       "name": "Gulf Business",
       "url": "https://gulfbusiness.com/en/2026/dubai/dubai-new-rental-laws-eviction-notice-landlords-tenant/"
@@ -49,87 +66,84 @@
     {
       "name": "GCC Business News",
       "url": "https://www.gccbusinessnews.com/dubai-laws-rental-dispute-system/"
-    },
-    {
-      "name": "Khaleej Times via MENAFN",
-      "url": "https://menafn.com/1112164491/Dubai-Mandates-Lease-Registration-Shifts-Rental-Disputes-To-Judges-Under-New-Laws"
     }
   ],
   "en": {
-    "headline": "Dubai rental law amendments make DLD lease registration mandatory",
-    "dek": "The Ruler of Dubai's two new laws also set a three-month minimum eviction notice and place rental disputes before judges from 1 January 2027.",
+    "headline": "Dubai sets three-month window to register leases under new rental law",
+    "dek": "The Dubai Land Department's Director General can extend the deadline by three more months, while a restructured Rental Disputes Centre under the Dubai Judicial Council gains fast-track eviction powers.",
     "key_points": [
-      "Under Law No. 31 of 2026, all Dubai tenancy contracts and amendments must be registered with the Dubai Land Department, Emirates 24|7 reports.",
-      "Gulf Business reports that claims under unregistered leases are barred, and landlords must give at least three months' notice, with reasons, to evict.",
-      "Law No. 25, governing the Rental Disputes Centre, takes effect on 1 January 2027; Khaleej Times says only judges will hear rental cases."
+      "Anyone holding an unregistered Dubai lease will have three months from Law No. 31's effective date to register it, WAM reports.",
+      "A Rental Disputes Centre judge can order an eviction without notice if continued occupancy endangers life or property, according to WAM and WRE News.",
+      "Under Law No. 25, from 1 January 2027, single judges will hear rental claims up to Dh100,000, with three-judge panels handling larger claims."
     ],
     "what_happened": [
-      "His Highness Sheikh Mohammed bin Rashid Al Maktoum, Vice President and Prime Minister of the UAE and Ruler of Dubai, has issued two laws governing Dubai's rental market, according to Emirates 24|7 and GCC Business News. Law No. 25 of 2026 covers the Rental Disputes Centre, while Law No. 31 of 2026 amends parts of Law No. 26 of 2007, which governs landlord and tenant relations in Dubai.",
-      "Khaleej Times reported that both laws were issued on Friday, 25 December, while law firm Habib Al Mulla and Partners said Law No. 31 was issued on 17 December 2026. Law No. 25 takes effect on 1 January 2027, and Law No. 31 takes effect on the date it is published in the Official Gazette, according to Gulf Business and Emirates 24|7. No source has given a publication date.",
-      "Under Law No. 31, every tenancy contract, along with any annexes and amendments, must be registered with the Dubai Land Department (DLD), and claims for payments or compensation under unregistered contracts are not permitted, Emirates 24|7 reported. Gulf Business said landlords seeking eviction must give at least three months' notice stating the reason, unless both sides agree a different period. The DLD also replaces the Real Estate Regulatory Agency (RERA) in all matters relating to how the tenancy law is applied, according to Habib Al Mulla and Khaleej Times.",
-      "Law No. 25 sets up the Rental Disputes Centre as an independent legal entity affiliated with the Dubai Judicial Council, according to GCC Business News and Gulf News as cited by News.az. Khaleej Times reported that all rental cases will be heard only by judges, and that regulations issued under the earlier 2013 decree remain in force until replaced, provided they do not conflict with the new law."
+      "His Highness Sheikh Mohammed bin Rashid Al Maktoum, Vice President and Prime Minister of the UAE and Ruler of Dubai, has issued two laws reshaping Dubai's rental market, the Emirates News Agency (WAM) reported, as cited by TRENDS MENA. Under Law No. 31 of 2026, anyone with an unregistered tenancy contract has three months from the date the law takes effect to record it in the Real Property Register, and the Director General of the Dubai Land Department (DLD) may extend that period by a further three months. Pakistan Era reports that this extension can be granted once.",
+      "Law No. 31 takes effect on publication in the Official Gazette, for which no source has given a date, while Law No. 25 of 2026 takes effect on 1 January 2027. WRE News says the Government of Dubai Media Office announced the laws on 25 December; Khaleej Times earlier gave 25 December as the issue date and Habib Al Mulla gave 17 December, and the 25 December date may reflect the announcement rather than the signing. All contracts, annexes and amendments must be registered with the DLD, claims for payment or compensation under unregistered contracts are not allowed, and the DLD takes over from the Real Estate Regulatory Agency (RERA) on all matters under the 2007 tenancy law, according to WAM and WRE News.",
+      "Landlords seeking eviction must give three months' notice stating their reasons, unless both sides agree otherwise. WRE News, citing Gulf News, describes this as a sharp reduction from the previous 12 months. WRE News also reports that an interim-matters judge at the Rental Disputes Centre can order an eviction with no prior notice where continued occupancy threatens life or property, based either on a report from a competent government authority or at the owner's request; TRENDS MENA, citing WAM, refers only to \"a judge\".",
+      "Law No. 25 places the Rental Disputes Centre under the Dubai Judicial Council and replaces Decree No. 26 of 2013, under which the centre sat within the DLD, according to WAM. The centre will hear rental disputes across Dubai, including free zones, jointly owned property and shared housing management contracts, but not finance leases, lease-to-own contracts or hotel-type accommodation, and only judges will decide cases. According to WAM and WRE News, claims of Dh100,000 or less go to a single judge and larger or unvalued claims go to a three-judge panel, with 15 days to appeal; WAM says appeals are allowed for claims above Dh100,000 and for any ruling ordering an eviction or upholding a tenant's right to stay, while WRE News refers only to \"qualifying judgments\"."
     ],
     "why_it_matters": [
-      "Gulf Business says the law bars financial claims under unregistered leases, which makes DLD registration a condition for pursuing payment or compensation claims under a lease. The sources do not say whether the bar applies to tenants' claims as well as landlords'. According to Gulf Business, contracts can be registered or renewed through the Dubai REST app, and the Ejari certificate can be downloaded from the DLD website.",
-      "Gulf Business says that for owners selling a rented home, the standard notice at lease expiry falls from 12 months to three. Article 25 of the 2007 law, which contains the 12-month rule, has not been expressly repealed, but lawyers at Habib Al Mulla and Partners say the three-month minimum takes precedence while the legal grounds for eviction stay the same, according to Gulf Business. The firm, which described the law as \"short but significant\", notes there is no transitional rule and that a 12-month notice already served is longer than the new minimum."
+      "Because claims under unregistered leases are barred, DLD registration effectively becomes a precondition for pursuing payment or compensation disputes. The new window gives landlords and tenants a defined period to put existing contracts in order. The sources do not say whether the bar also covers tenants' claims, such as deposits, or how claims filed during the window will be handled.",
+      "For owners planning to sell or reclaim a rented home, the notice period at lease expiry falls to three months. Pakistan Era's reading of the 2007 law notes that Article 25 still lists four eviction grounds: demolition or additions with permits, major repairs backed by a Dubai Municipality report, the owner's or a first-degree relative's own use, and sale. Habib Al Mulla has said the law contains no transitional rule on eviction notices, though WAM now confirms a transition period for lease registration. Under the restructured centre, settlements reached through its new Mediation and Conciliation Department and approved by the supervising judge will be enforceable, with half the case registration fee refunded, according to WAM and WRE News. The centre said in October it had settled 2,350 cases worth Dh401 million amicably in the first nine months of 2026, according to WAM."
     ],
     "whats_next": [
-      "The key dates to watch are 1 January 2027, when Law No. 25 on the Rental Disputes Centre takes effect, and the still-unannounced publication of Law No. 31 in the Official Gazette, which will bring the registration and notice rules into force. News.az, citing Gulf News, reports a three-month compliance window for existing contracts, but this has not been confirmed elsewhere, and Habib Al Mulla says the law contains no transitional rule on eviction notices. Further detail on a fast-track eviction route for cases of imminent danger, new appeal procedures and any official DLD guidance is still awaited."
+      "The first fixed date is 1 January 2027, when Law No. 25 brings the Rental Disputes Centre under the Dubai Judicial Council. The publication of Law No. 31 in the Official Gazette, still unannounced, will start the three-month registration clock. Landlords and tenants should watch for official DLD or centre guidance on late-registration penalties and fee schedules, and on how notices already served under the 12-month rule will be treated. Separately, Pakistan Era notes that Dubai's shared housing law gives existing operators until September 2027 to comply."
     ],
-    "meta_description": "Dubai's new rental laws require DLD registration of all leases, set a three-month minimum eviction notice and send rental disputes to judges.",
+    "meta_description": "Dubai rental law: tenants and landlords get three months to register existing leases with the DLD, plus new eviction and Rental Disputes Centre rules.",
     "keywords": [
       "Dubai rental law 2027",
-      "Dubai tenancy law amendment",
-      "Ejari registration Dubai",
+      "Dubai lease registration deadline",
+      "Dubai Land Department lease registration",
       "Dubai eviction notice three months",
       "Rental Disputes Centre Dubai",
       "Law No. 31 of 2026 Dubai",
-      "Dubai Land Department tenancy"
+      "Dubai tenancy law amendment"
     ]
   },
   "ar": {
-    "headline": "تعديلات قانون الإيجارات في دبي تُلزم بتسجيل العقود لدى دائرة الأراضي",
-    "dek": "يحدد القانونان الجديدان اللذان أصدرهما حاكم دبي مهلة إخلاء لا تقل عن ثلاثة أشهر، ويُسندان النظر في المنازعات الإيجارية إلى القضاة اعتباراً من 1 يناير 2027.",
+    "headline": "دبي تمنح مهلة 3 أشهر لتسجيل عقود الإيجار بموجب القانون الجديد",
+    "dek": "يحق لمدير عام دائرة الأراضي والأملاك في دبي تمديد المهلة 3 أشهر إضافية، فيما يمنح مركز فض المنازعات الإيجارية بعد إعادة هيكلته وتبعيته للمجلس القضائي صلاحيات إخلاء عاجلة.",
     "key_points": [
-      "يُلزم القانون رقم 31 لسنة 2026 بتسجيل جميع عقود الإيجار وتعديلاتها في دبي لدى دائرة الأراضي والأملاك، بحسب «الإمارات 24|7».",
-      "أفادت «غلف بزنس» بعدم قبول المطالبات الناشئة عن عقود غير مسجلة، وبوجوب إخطار المستأجر قبل ثلاثة أشهر على الأقل مع ذكر السبب لإخلائه.",
-      "يسري القانون رقم 25 بشأن مركز فض المنازعات الإيجارية في 1 يناير 2027، وتقول «خليج تايمز» إن القضاة وحدهم سينظرون في القضايا الإيجارية."
+      "يُمنح كل من لديه عقد إيجار غير مسجل في دبي مهلة 3 أشهر من تاريخ نفاذ القانون رقم 31 لتسجيله، وفق وكالة أنباء الإمارات (وام).",
+      "يجوز لقاضٍ في مركز فض المنازعات الإيجارية الأمر بالإخلاء دون إخطار إذا شكّل استمرار الإشغال خطراً على الأرواح أو الممتلكات، بحسب وام وWRE News.",
+      "بموجب القانون رقم 25، ينظر قاضٍ فرد اعتباراً من 1 يناير 2027 في الدعاوى الإيجارية حتى 100,000 درهم، وتتولى هيئة من 3 قضاة ما يزيد على ذلك."
     ],
     "what_happened": [
-      "أصدر صاحب السمو الشيخ محمد بن راشد آل مكتوم، نائب رئيس الدولة رئيس مجلس الوزراء حاكم دبي، قانونين ينظمان سوق الإيجارات في الإمارة، وفقاً لـ«الإمارات 24|7» و«جي سي سي بزنس نيوز». ويتناول القانون رقم 25 لسنة 2026 مركز فض المنازعات الإيجارية، فيما يعدّل القانون رقم 31 لسنة 2026 بعض أحكام القانون رقم 26 لسنة 2007 بشأن تنظيم العلاقة بين مؤجري ومستأجري العقارات في دبي.",
-      "وذكرت «خليج تايمز» أن القانونين صدرا يوم الجمعة 25 ديسمبر، بينما قال مكتب المحاماة «حبيب الملا وشركاه» إن القانون رقم 31 صدر في 17 ديسمبر 2026. ويُعمل بالقانون رقم 25 اعتباراً من 1 يناير 2027، أما القانون رقم 31 فيسري من تاريخ نشره في الجريدة الرسمية، بحسب «غلف بزنس» و«الإمارات 24|7»، ولم يحدد أي مصدر موعد النشر.",
-      "وبموجب القانون رقم 31، يجب تسجيل كل عقد إيجار مع ملاحقه وتعديلاته لدى دائرة الأراضي والأملاك، ولا تُقبل المطالبة بأي مبالغ أو تعويضات استناداً إلى عقود غير مسجلة، بحسب «الإمارات 24|7». وأوضحت «غلف بزنس» أن على المؤجر الراغب في الإخلاء توجيه إخطار قبل ثلاثة أشهر على الأقل يتضمن السبب، ما لم يتفق الطرفان على مدة مختلفة. كما تحل الدائرة محل مؤسسة التنظيم العقاري (ريرا) في كل ما يتعلق بتطبيق قانون الإيجارات، وفقاً لـ«حبيب الملا» و«خليج تايمز».",
-      "ويُنشئ القانون رقم 25 مركز فض المنازعات الإيجارية بوصفه جهة ذات شخصية اعتبارية مستقلة تتبع المجلس القضائي في دبي، بحسب «جي سي سي بزنس نيوز» و«غلف نيوز» نقلاً عن موقع «نيوز.أز». وأفادت «خليج تايمز» بأن القضايا الإيجارية كافة سينظر فيها القضاة دون غيرهم، وأن اللوائح الصادرة بموجب مرسوم 2013 السابق تظل سارية إلى حين استبدالها، شريطة ألا تتعارض مع القانون الجديد."
+      "أصدر صاحب السمو الشيخ محمد بن راشد آل مكتوم، نائب رئيس الدولة رئيس مجلس الوزراء حاكم دبي، رعاه الله، قانونين يعيدان تنظيم سوق الإيجارات في دبي، وفق ما أوردته وكالة أنباء الإمارات (وام) ونقلته TRENDS MENA. وبموجب القانون رقم 31 لسنة 2026، يُمنح كل من لديه عقد إيجار غير مسجل مهلة 3 أشهر من تاريخ نفاذ القانون لقيده في السجل العقاري، ويجوز لمدير عام دائرة الأراضي والأملاك في دبي تمديدها 3 أشهر أخرى. وذكرت Pakistan Era أن هذا التمديد يُمنح مرة واحدة.",
+      "ويسري القانون رقم 31 من تاريخ نشره في الجريدة الرسمية، ولم يحدد أي مصدر موعد ذلك، بينما يسري القانون رقم 25 لسنة 2026 اعتباراً من 1 يناير 2027. وأفادت WRE News بأن المكتب الإعلامي لحكومة دبي أعلن القانونين في 25 ديسمبر، في حين ذكرت صحيفة خليج تايمز في وقت سابق أن تاريخ الإصدار هو 25 ديسمبر، وذكر حبيب الملا أنه 17 ديسمبر، وقد يعكس تاريخ 25 ديسمبر موعد الإعلان لا التوقيع. ووفق وام وWRE News، يجب تسجيل جميع العقود وملاحقها وتعديلاتها لدى الدائرة، ولا تُقبل مطالبات السداد أو التعويض المستندة إلى عقود غير مسجلة، كما تحل الدائرة محل مؤسسة التنظيم العقاري (ريرا) في جميع المسائل المتعلقة بقانون الإيجارات لعام 2007.",
+      "ويتعين على المؤجر الراغب في الإخلاء توجيه إخطار مدته 3 أشهر يتضمن أسبابه، ما لم يتفق الطرفان على خلاف ذلك. ووصفت WRE News، نقلاً عن غلف نيوز، ذلك بأنه تقليص كبير مقارنة بمدة الـ12 شهراً السابقة. كما أفادت بأن قاضي الأمور المستعجلة في مركز فض المنازعات الإيجارية يحق له الأمر بالإخلاء دون إخطار مسبق إذا هدد استمرار الإشغال الأرواح أو الممتلكات، بناءً على تقرير من جهة حكومية مختصة أو بطلب من المالك، بينما اكتفت TRENDS MENA، نقلاً عن وام، بالإشارة إلى «قاضٍ».",
+      "وبحسب وام، يُلحق القانون رقم 25 مركز فض المنازعات الإيجارية بالمجلس القضائي في دبي، ويحل محل المرسوم رقم 26 لسنة 2013 الذي كان المركز بموجبه تابعاً لدائرة الأراضي والأملاك. وسينظر المركز في المنازعات الإيجارية في أنحاء دبي، بما فيها المناطق الحرة والعقارات المشتركة وعقود إدارة السكن المشترك، دون عقود الإيجار التمويلي والإيجار المنتهي بالتملك والإقامة الفندقية، ويقتصر الفصل في القضايا على القضاة. ووفق وام وWRE News، تُحال الدعاوى التي لا تتجاوز 100,000 درهم إلى قاضٍ فرد، والأعلى منها أو غير مقدرة القيمة إلى هيئة من 3 قضاة، مع مهلة 15 يوماً للاستئناف؛ وذكرت وام أن الاستئناف متاح للدعاوى التي تزيد على 100,000 درهم ولأي حكم بالإخلاء أو بتثبيت حق المستأجر في البقاء، في حين أشارت WRE News فقط إلى «الأحكام المستوفية للشروط»."
     ],
     "why_it_matters": [
-      "تقول «غلف بزنس» إن القانون يمنع المطالبات المالية المستندة إلى عقود غير مسجلة، ما يجعل التسجيل لدى الدائرة شرطاً للمطالبة بأي مبالغ أو تعويضات بموجب عقد الإيجار. ولم توضح المصادر ما إذا كان هذا المنع يشمل مطالبات المستأجرين إلى جانب المؤجرين. وبحسب «غلف بزنس»، يمكن تسجيل العقود أو تجديدها عبر تطبيق «دبي ريست»، وتنزيل شهادة «إيجاري» من الموقع الإلكتروني للدائرة.",
-      "وتشير «غلف بزنس» إلى أن مهلة الإخطار المعتادة عند انتهاء العقد بالنسبة للمالكين الراغبين في بيع عقار مؤجر تنخفض من 12 شهراً إلى ثلاثة أشهر. ورغم أن المادة 25 من قانون 2007، التي تنص على مهلة الـ12 شهراً، لم تُلغَ صراحة، يرى محامو «حبيب الملا وشركاه» أن الحد الأدنى الجديد البالغ ثلاثة أشهر هو الذي يُطبق، مع بقاء الأسباب القانونية للإخلاء كما هي، وفقاً لـ«غلف بزنس». ووصف المكتب القانون بأنه «موجز لكنه مهم»، مشيراً إلى غياب أي حكم انتقالي، وإلى أن إخطار الـ12 شهراً الذي سبق توجيهه يتجاوز الحد الأدنى الجديد."
+      "نظراً إلى عدم قبول المطالبات المستندة إلى عقود غير مسجلة، يصبح التسجيل لدى الدائرة عملياً شرطاً مسبقاً لرفع دعاوى السداد أو التعويض. وتمنح المهلة الجديدة المؤجرين والمستأجرين فترة محددة لتسوية أوضاع عقودهم القائمة. ولم توضح المصادر ما إذا كان هذا المنع يشمل مطالبات المستأجرين، كالتأمينات، أو كيفية التعامل مع الدعاوى المرفوعة خلال المهلة.",
+      "وبالنسبة للملاك الراغبين في بيع وحدات مؤجرة أو استردادها، تنخفض مدة الإخطار عند انتهاء العقد إلى 3 أشهر. وتشير قراءة Pakistan Era لقانون 2007 إلى أن المادة 25 لا تزال تحدد 4 أسباب للإخلاء: الهدم أو الإضافة بموجب تصاريح، والصيانة الجوهرية المدعومة بتقرير من بلدية دبي، والاستخدام الشخصي للمالك أو أحد أقاربه من الدرجة الأولى، والبيع. وذكر حبيب الملا أن القانون لا يتضمن حكماً انتقالياً بشأن إخطارات الإخلاء، غير أن وام أكدت وجود فترة انتقالية لتسجيل العقود. ووفق وام وWRE News، ستكون التسويات التي تتم عبر إدارة الوساطة والتوفيق الجديدة في المركز ويعتمدها القاضي المشرف واجبة النفاذ، مع رد نصف رسوم قيد الدعوى. وأعلن المركز في أكتوبر أنه سوّى ودياً 2,350 قضية بقيمة 401 مليون درهم في الأشهر التسعة الأولى من 2026، بحسب وام."
     ],
     "whats_next": [
-      "أبرز المواعيد المرتقبة هو 1 يناير 2027، تاريخ سريان القانون رقم 25 بشأن مركز فض المنازعات الإيجارية، إضافة إلى نشر القانون رقم 31 في الجريدة الرسمية، الذي لم يُعلن موعده بعد، وبه تدخل قواعد التسجيل والإخطار حيز التنفيذ. ويذكر موقع «نيوز.أز» نقلاً عن «غلف نيوز» وجود مهلة ثلاثة أشهر لتوفيق أوضاع العقود القائمة، إلا أن ذلك لم يتأكد من مصادر أخرى، فيما يقول مكتب «حبيب الملا» إن القانون لا يتضمن حكماً انتقالياً بشأن إخطارات الإخلاء. ولا تزال التفاصيل منتظرة بشأن مسار الإخلاء العاجل في حالات الخطر الوشيك، وإجراءات الاستئناف الجديدة، وأي إرشادات رسمية من دائرة الأراضي والأملاك."
+      "أول موعد محدد هو 1 يناير 2027، حين يُلحق القانون رقم 25 مركز فض المنازعات الإيجارية بالمجلس القضائي في دبي، فيما يبدأ احتساب مهلة التسجيل البالغة 3 أشهر بنشر القانون رقم 31 في الجريدة الرسمية، وهو موعد لم يُعلن بعد. ويُنتظر أن تصدر الدائرة أو المركز إرشادات رسمية بشأن غرامات التأخر في التسجيل وجداول الرسوم، وكيفية التعامل مع الإخطارات الموجهة سابقاً وفق مدة الـ12 شهراً. وبشكل منفصل، أشارت Pakistan Era إلى أن قانون السكن المشترك في دبي يمنح المشغلين الحاليين مهلة حتى سبتمبر 2027 لتوفيق أوضاعهم."
     ],
-    "meta_description": "قانون الإيجارات الجديد في دبي يُلزم بتسجيل جميع عقود الإيجار لدى دائرة الأراضي والأملاك، ويحدد مهلة إخلاء 3 أشهر، ويُسند المنازعات الإيجارية إلى القضاة.",
+    "meta_description": "قانون الإيجارات الجديد في دبي: مهلة 3 أشهر لتسجيل عقود الإيجار لدى دائرة الأراضي والأملاك، وقواعد جديدة للإخلاء ومركز فض المنازعات الإيجارية.",
     "keywords": [
-      "قانون الإيجارات دبي 2027",
-      "تعديل قانون الإيجار في دبي",
-      "تسجيل عقد الإيجار إيجاري",
-      "مهلة الإخلاء 3 أشهر دبي",
+      "قانون الإيجارات الجديد دبي",
+      "تسجيل عقد الإيجار دبي",
+      "مهلة تسجيل عقود الإيجار",
+      "إخطار الإخلاء 3 أشهر دبي",
       "مركز فض المنازعات الإيجارية دبي",
+      "دائرة الأراضي والأملاك دبي إيجار",
       "القانون رقم 31 لسنة 2026",
-      "دائرة الأراضي والأملاك عقود الإيجار"
+      "إيجاري دبي"
     ]
   },
   "social": {
-    "x": "Dubai's new rental laws: every lease must be registered with the DLD, eviction needs at least 3 months' notice with reasons, and a judge-led disputes centre opens 1 Jan 2027. #Dubai #DubaiProperty",
-    "telegram": "🏠 Dubai amends its rental law: all leases must be registered with the DLD.\nEviction notice set at a minimum of three months, with reasons.\nNew judge-led Rental Disputes Centre starts 1 January 2027.",
-    "facebook": "Dubai has issued two laws changing how renting works in the emirate. All tenancy contracts must be registered with the Dubai Land Department, claims under unregistered leases are barred, and landlords must give at least three months' notice to evict. A new Rental Disputes Centre, with cases heard by judges, opens on 1 January 2027.",
-    "instagram": "Renting in Dubai? The rules are changing.\nAll leases must be registered with the DLD.\nEviction notice: at least three months, with a reason.\nNew judge-led Rental Disputes Centre from 1 January 2027.\nFull story: link in bio\n#Dubai #DubaiRent #DubaiProperty #Ejari #UAE",
-    "linkedin": "Dubai has issued Law No. 25 and Law No. 31 of 2026, reshaping the emirate's tenancy framework. Lease registration with the Dubai Land Department becomes mandatory, financial claims under unregistered leases are barred, and the DLD replaces RERA in applying the tenancy law. Lawyers at Habib Al Mulla and Partners read the new three-month minimum eviction notice as taking precedence over the previous 12-month rule for sale-related evictions. A judge-led Rental Disputes Centre under the Dubai Judicial Council begins work on 1 January 2027.",
-    "whatsapp": "Dubai makes lease registration with the DLD mandatory and sets a three-month minimum eviction notice. Unregistered leases could leave tenants and landlords unable to claim money in disputes."
+    "x": "Dubai's new rental law gives anyone with an unregistered lease three months to register it with the DLD, extendable once by three more, WAM reports. Judges can also order emergency evictions without notice. #Dubai #DubaiRentalLaw",
+    "telegram": "🏠 Dubai confirms a three-month window to register existing leases with the DLD, extendable by three months.\nJudges can order eviction without notice where life or property is at risk.\nRental Disputes Centre moves under the Dubai Judicial Council from 1 January 2027.",
+    "facebook": "Renting in Dubai? Under Law No. 31 of 2026, unregistered leases must be recorded with the Dubai Land Department within three months of the law taking effect, with one possible three-month extension, WAM reports. The Rental Disputes Centre is also being restructured, with only judges deciding cases from 1 January 2027.",
+    "instagram": "Dubai tenants and landlords: the lease registration clock is coming.\n📝 Three months to register existing leases with the DLD, extendable once\n⚖️ Eviction without notice possible if life or property is at risk\n🏛️ Claims up to Dh100,000 go to a single judge from 1 January 2027\nFull story: link in bio\n#Dubai #DubaiRentalLaw #DubaiProperty #Ejari #UAETenants",
+    "linkedin": "Dubai's rental law overhaul now has a confirmed compliance window: holders of unregistered leases will have three months from Law No. 31's effective date to register them with the Dubai Land Department, extendable by three months, according to WAM. With claims under unregistered contracts barred, registration becomes central to enforcing any lease. Law No. 25 moves the Rental Disputes Centre under the Dubai Judicial Council from 1 January 2027, with judge-only rulings, Dh100,000 claim thresholds and a half-fee refund for mediated settlements. Landlords, property managers and portfolio investors should watch for the Gazette publication date and DLD guidance.",
+    "whatsapp": "Dubai gives three months to register existing leases with the DLD under new rental law.\nUnregistered leases cannot be used to claim payments, so check your Ejari status."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Key point 1 said contracts 'must now be registered', but Law No. 31 takes effect only on publication in the Official Gazette. No publication date is known, and a possible three-month compliance window is unconfirmed. The point was also 25 words, over the limit.; Key point 3 called the Rental Disputes Centre 'new' and credited the 1 January 2027 start date to Khaleej Times. The fact sheet takes the date from Gulf Business, Emirates 24|7 and News.az, and describes the existing Special Tribunal being renamed and the 2013 decree replaced, not a brand-new body.; Dek used the short form 'Sheikh Mohammed' on first mention, without the full title.; Why it matters said an unregistered contract 'may leave either side unable to recover money'. The fact sheet lists as unknown whether the bar covers tenants' claims as well as landlords'. This is speculation and was corrected.; 'Residents should confirm their current lease appears in DLD records' is unsourced advice. The status of existing unregistered contracts is unknown. Removed.; 'Registration is no longer a formality' and 'The notice change matters most to owners selling a rented home' are unattributed editorial judgements. Reworded and attributed.; 'Investment firm W Capital' is an invented descriptor that is not in the fact sheet. The W Capital claim rests only on an unfetched Zawya headline, with no speaker, quote or reasoning. Removed as too thin to publish.; 'This is information, not investment advice' is an unnecessary disclaimer and not Voom style. Removed.; 'Reshaping Dubai's rental market' is a mildly evaluative verb. Replaced with neutral wording.; What's next said the Rental Disputes Centre 'begins operating' on 1 January 2027. Sources only say Law No. 25 takes effect that day. Reworded.; Meta description credited the judge-led centre to the 'amended rental law', but the centre falls under Law No. 25, not the amendment law. Rewritten (141 characters).; Habib Al Mulla's point that a 12-month notice already served is longer than the new minimum was missing from the eviction discussion. Added with attribution."
+    "score": 9,
+    "notes": "Unsupported fact: 'Gulf Business has previously reported that contracts can be registered or renewed through the Dubai REST app.' Gulf Business and the Dubai REST app are not in the fact sheet. Removed.; Unsupported detail: the firm name 'Habib Al Mulla and Partners' is not in the fact sheet, which gives only 'Habib Al Mulla'. Changed in both places.; Unsupported detail: the fact sheet records Habib Al Mulla's 17 December issue date but does not say it refers specifically to Law No. 31. Reworded to a general issue date, with a note that 25 December is the announcement date and not necessarily the signing date.; Unsupported claim in What's next: Gazette publication of Law No. 31 would 'bring the new notice rules into force'. The fact sheet does not say which law contains the three-month notice rule. Removed.; Incomplete body text: What happened gave the Dh100,000 single-judge threshold but left out the three-judge panel for larger or unvalued claims, even though the panel appears in the key points. Added, with attribution.; Key point 3 had no attribution. Added 'under Law No. 25'.; Pakistan Era's wording is that the extension can be given 'once'. Softened 'only once' to 'once' to match the source.; Dek said 'The Dubai Land Department can extend'. The power sits with the DLD's Director General. Corrected.; Keyword 'Ejari registration Dubai' introduces a system not named in the fact sheet. Replaced with 'Dubai Land Department lease registration'."
   },
   "breaking": false,
   "status": "published"

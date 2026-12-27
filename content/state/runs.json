@@ -1,5 +1,40 @@
 [
   {
+    "started_at": "2026-12-27T22:39:18.445Z",
+    "edition": "update",
+    "wire_items": 340,
+    "published": [
+      "tanker-hit-by-unknown-projectile-off-oman-s-khasab-crew-safe-ukmto-says",
+      "10-uae-federal-decree-laws-take-effect-on-1-january-2027",
+      "student-backed-saicic-declares-victory-in-serbia-presidential-election",
+      "ukraine-says-it-struck-russia-using-only-its-own-missiles-for-first-time",
+      "dubai-passes-original-2030-clean-energy-target-four-years-early",
+      "uae-ministry-s-housing-pulse-lets-emiratis-track-home-builds-and-loans",
+      "alec-fitout-says-it-won-about-dh400-million-of-uae-contracts-in-q4",
+      "mena-startup-funding-falls-to-20-96m-in-week-to-26-december"
+    ],
+    "updated": [
+      "coalition-destroys-houthi-cruise-missile-fired-towards-riyadh",
+      "israeli-strike-south-of-beirut-targets-senior-hezbollah-commander",
+      "uae-airlines-cancel-beirut-flights-as-etihad-extends-saudi-suspension",
+      "dubai-rental-law-amendments-make-dld-lease-registration-mandatory",
+      "six-nations-warn-over-reported-rsf-entry-into-sudan-from-ethiopia",
+      "bangladesh-prosecutor-says-sheikh-hasina-will-be-arrested-if-she-returns"
+    ],
+    "held": [
+      {
+        "story": "us-cuba-tensions-caricom-mediation",
+        "reason": "fact-check score 7: Publication risk: the headline, the first key point and the opening paragraph rest on the CARICOM statement, which comes only from a brief summary [S]. The researcher could not open the Arab News or Al Jazeera pages, and no one has seen the statement's issuer, wording or terms. Verify before publishing.; Trump's 'We have a chance to free Cuba' quote and the drones and missiles claim come from a summary of a blocked Guardian page. They are also second-hand, as Yingst's account of a private call. The fact sheet says this must be checked before publication.; The NPR material on Díaz-Canel, sanctions and the continuing exercises is also summary-only [S] and needs checking.; Key point 3 said Trump spoke 'in a phone call with Fox News'. It was a call with correspondent Trey Yingst, and the quote is Yingst's account. Reworded.; Key point 2 had no attribution. It also matched the source wording for 9 consecutive words ('without approval from Congress would be illegal and could'). Rewritten and attributed to Reuters.; Copying: 'several maritime and amphibious drills in the Caribbean, including near its naval base at Guantanamo Bay' repeated the source for 15+ words. Rewritten.; Copying: 'Cuba has stepped up its defence preparations in response' repeated the source for 9 words. Rewritten.; Copying: 'accused Trump of breaking his promise to end forever wars' repeated the source for 10 words. Rewritten.; Copying: 'Caribbean leaders are joining other governments in calling for restraint while' repeated the source for 11 words. Rewritten.; Copying: 'wants to help the two countries hold diplomatic talks' repeated the source for 9 words. Rewritten.; Why it matters: 'close to American shores' is not in the fact sheet. 'While the US-Israeli war with Iran... is still under way' is also unsupported, because the fact sheet says only that the war began in February. Both removed.; Why it matters: 'For Cuba, pressure is already high' was an unattributed characterisation. Rewritten as attributed fact.; Format: What happened paragraphs 1, 2 and 4 had 4 to 5 sentences each, against a limit of 2 to 3. Restructured into 4 paragraphs of 3 sentences each.; Thursday Rubio remark: the article said Trump 'told reporters' about Rubio. The fact sheet ties 'told reporters' only to the regime-change question. Adjusted.; Quotation marks were inconsistent (single and double). Standardised to double."
+      }
+    ],
+    "errors": [
+      {
+        "story": "real-madrid-foundation-charity-gala-dubai",
+        "error": "400 You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC. (request_id: req_011CiT45kxmUakRAKNAxgjSt, path: /v1/messages, type: invalid_request_error)"
+      }
+    ]
+  },
+  {
     "started_at": "2026-12-27T18:13:49.643Z",
     "edition": "update",
     "wire_items": 412,

@@ -1,0 +1,111 @@
+{
+  "id": "527d3467fd0a",
+  "slug": "mena-startup-funding-falls-to-20-96m-in-week-to-26-december",
+  "image_queries": [
+    "Riyadh skyline",
+    "Dubai skyline",
+    "laptop meeting"
+  ],
+  "photo_tries": 1,
+  "story_key": "mena-startup-funding-fourth-week-december",
+  "category": "fintech",
+  "countries": [
+    "SA",
+    "AE",
+    "BH",
+    "EG"
+  ],
+  "published_at": "2026-12-27T22:54:12.911Z",
+  "updated_at": "2026-12-27T22:54:12.911Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "entARABI (English)",
+      "url": "https://entarabi.com/en/2026/12/during-the-fourth-week-of-december-2026-startup-investments-in-the-gulf-and/"
+    },
+    {
+      "name": "entARABI (Arabic, November monthly report)",
+      "url": "https://entarabi.com/2026/12/استثمارات-الشركات-الناشئة-تقفز-إلى-5-7-م/"
+    }
+  ],
+  "en": {
+    "headline": "MENA startup funding falls to $20.96m in week to 26 December",
+    "dek": "Saudi startups raised $16 million of the total across two deals, while UAE-based Byzanlink closed a $4.7 million seed round, according to entARABI's weekly tracker.",
+    "key_points": [
+      "Startups in the Arab region and Middle East raised more than $20.96 million across five deals between 20 and 26 December, according to entARABI.",
+      "That was $83.3 million less than the previous week's $104.26 million, entARABI's figures show, a drop of about 80 per cent.",
+      "Saudi Arabia led for a third straight week with $16 million, while the UAE's only deal was Byzanlink's $4.7 million seed round."
+    ],
+    "what_happened": [
+      "Startups in the Arab region and the Middle East raised more than $20.96 million across five deals in the week of 20 to 26 December 2026, according to entARABI's weekly investments report. The value of one deal was not disclosed, so the total reflects four funding rounds.",
+      "Startups raised $104.26 million the previous week, entARABI said, meaning the weekly total fell by $83.3 million, or about 80 per cent based on those figures. Saudi Arabia topped the country rankings for the third week in a row with $16 million, about 76 per cent of the total, from two private funding rounds.",
+      "Moneymoon, a Saudi fintech company offering person-to-person consumer lending, raised SAR23 million ($6 million) in a Series A round led by Alistithmar Capital through its S60 Ventures fund, with Al Jazira Capital, venture capital firms and family offices also taking part, according to the report. SPICE, a Saudi company offering restaurant discovery, reservations and digital payments, raised $10 million in a pre-seed round from Sukna Ventures, 500 Global, Palm Ventures and strategic angel investors, entARABI said.",
+      "The UAE's only deal was a $4.7 million seed round for Byzanlink, which uses blockchain and artificial intelligence for asset tokenisation, digital financial infrastructure and investment management, taking its total funding to $6 million, entARABI said; its backers were MH Ventures, Moonhill Capital, Smart IT Frame, and angel investors and family offices from the US and the Middle East and North Africa. In Bahrain, health tech company Saleem, which arranges treatment abroad for patients, received $260,000 after winning first place in the sixth batch of the Women in Tech programme, run by Standard Chartered with Village Capital, Bahrain FinTech Bay and the Innovate for Bahrain Foundation. In Egypt, climate tech company Texula, which turns banana-stem waste into textile fibres, received an undisclosed sum from the Catalyst Fund, according to the report."
+    ],
+    "why_it_matters": [
+      "The week's money was concentrated in a narrow group of deals. entARABI grouped fintech, blockchain and restaurant technology together at $20.7 million across three deals, or 98.75 per cent of the total. Healthcare technology came second by value with Saleem's single $260,000 deal, while waste recycling had one deal of undisclosed size. For the UAE, Byzanlink's round was the country's only entry of the week. entARABI linked it to digital assets and investment management and described AI and blockchain as UAE government priorities.",
+      "For context, entARABI reported that new startup deals across the Middle East, Africa and the Gulf passed $5.7 billion in November, across 28 deals in seven Arab countries. According to the report's headline, AI took 92 per cent of that money, though that report covers a different region from the weekly one. entARABI did not explain why activity slowed in late December. Its totals may also differ from other regional trackers because of how each defines the region and collects data."
+    ],
+    "whats_next": [
+      "entARABI's December monthly report is expected to give the full month's funding total, though no publication date has been given. Points to watch include whether Saudi Arabia keeps its lead in the weekly rankings and how many UAE startups close disclosed rounds in the coming weeks."
+    ],
+    "meta_description": "MENA startup funding fell to $20.96 million across five deals in the fourth week of December 2026, with Saudi startups taking 76% of the total.",
+    "keywords": [
+      "MENA startup funding",
+      "UAE startup funding December 2026",
+      "Byzanlink seed round",
+      "Saudi startup investment",
+      "Gulf venture capital",
+      "Moneymoon Series A",
+      "SPICE pre-seed funding",
+      "fintech funding Middle East"
+    ]
+  },
+  "ar": {
+    "headline": "تمويل الشركات الناشئة في المنطقة يتراجع إلى 20.96 مليون دولار أسبوعياً",
+    "dek": "استحوذت الشركات الناشئة السعودية على 16 مليون دولار من الإجمالي عبر صفقتين، فيما أغلقت «بيزنلينك» الإماراتية جولة تمويل أولية بقيمة 4.7 مليون دولار، وفق التقرير الأسبوعي لمنصة «عربي إنتربرينور».",
+    "key_points": [
+      "جمعت الشركات الناشئة في المنطقة العربية والشرق الأوسط أكثر من 20.96 مليون دولار عبر خمس صفقات بين 20 و26 ديسمبر، بحسب «عربي إنتربرينور».",
+      "يقل هذا المبلغ بـ83.3 مليون دولار عن حصيلة الأسبوع السابق البالغة 104.26 مليون دولار، أي بتراجع يقارب 80 في المئة وفق أرقام المنصة.",
+      "تصدرت السعودية للأسبوع الثالث على التوالي بـ16 مليون دولار، فيما اقتصرت صفقات الإمارات على جولة «بيزنلينك» الأولية بقيمة 4.7 مليون دولار."
+    ],
+    "what_happened": [
+      "جمعت الشركات الناشئة في المنطقة العربية والشرق الأوسط أكثر من 20.96 مليون دولار من خلال خمس صفقات خلال الأسبوع الممتد من 20 إلى 26 ديسمبر 2026، وفقاً لتقرير الاستثمارات الأسبوعي الصادر عن منصة «عربي إنتربرينور». ولم يُكشف عن قيمة إحدى الصفقات، ما يعني أن الإجمالي يعكس أربع جولات تمويلية فقط.",
+      "وأوضحت المنصة أن الشركات الناشئة جمعت 104.26 مليون دولار في الأسبوع السابق، ما يعني انخفاض الحصيلة الأسبوعية بمقدار 83.3 مليون دولار، أي بنحو 80 في المئة استناداً إلى هذه الأرقام. وحافظت المملكة العربية السعودية على صدارة ترتيب الدول للأسبوع الثالث توالياً بـ16 مليون دولار، تمثل نحو 76 في المئة من الإجمالي، جاءت من جولتي تمويل خاصتين.",
+      "وبحسب التقرير، جمعت «مني مون»، وهي شركة سعودية للتقنية المالية تقدّم خدمات الإقراض الاستهلاكي بين الأفراد، 23 مليون ريال (6 ملايين دولار) في جولة تمويل من الفئة «أ» قادتها «الاستثمار كابيتال» عبر صندوقها «إس 60 فنتشرز»، بمشاركة «الجزيرة كابيتال» وشركات رأس مال جريء ومكاتب عائلية. كما جمعت «سبايس»، الشركة السعودية المتخصصة في اكتشاف المطاعم والحجوزات والمدفوعات الرقمية، 10 ملايين دولار في جولة تمويل ما قبل التأسيسية من «سكنى فنتشرز» و«500 غلوبال» و«بالم فنتشرز» ومستثمرين ملائكيين استراتيجيين، بحسب المنصة.",
+      "وفي الإمارات، كانت الصفقة الوحيدة جولة تمويل أولية بقيمة 4.7 مليون دولار لشركة «بيزنلينك» التي توظف تقنيات البلوك تشين والذكاء الاصطناعي في ترميز الأصول والبنية التحتية المالية الرقمية وإدارة الاستثمارات، ليرتفع إجمالي تمويلها إلى 6 ملايين دولار، وشارك فيها كل من «إم إتش فنتشرز» و«مونهيل كابيتال» و«سمارت آي تي فريم» ومستثمرون ملائكيون ومكاتب عائلية من الولايات المتحدة ومنطقة الشرق الأوسط وشمال أفريقيا، وفق المنصة. وفي البحرين، حصلت شركة التقنية الصحية «سليم»، التي تنظّم العلاج في الخارج للمرضى، على 260 ألف دولار بعد فوزها بالمركز الأول في الدفعة السادسة من برنامج «المرأة في التكنولوجيا» الذي يديره «ستاندرد تشارترد» بالتعاون مع «فيليج كابيتال» و«خليج البحرين للتكنولوجيا المالية» ومؤسسة «ابتكر من أجل البحرين». وفي مصر، حصلت شركة التقنية المناخية «تكسولا»، التي تحوّل مخلفات سيقان الموز إلى ألياف نسيجية، على مبلغ غير معلن من صندوق «كاتاليست»، بحسب التقرير."
+    ],
+    "why_it_matters": [
+      "تركّزت أموال الأسبوع في عدد محدود من الصفقات، إذ صنّفت «عربي إنتربرينور» قطاعات التقنية المالية والبلوك تشين وتقنيات المطاعم معاً بقيمة 20.7 مليون دولار عبر ثلاث صفقات، أي 98.75 في المئة من الإجمالي. وحلّت التقنية الصحية ثانية من حيث القيمة بصفقة «سليم» الوحيدة البالغة 260 ألف دولار، فيما سجّل قطاع إعادة تدوير النفايات صفقة واحدة غير معلنة القيمة. وبالنسبة إلى الإمارات، مثّلت جولة «بيزنلينك» المشاركة الوحيدة للدولة هذا الأسبوع، وربطتها المنصة بالأصول الرقمية وإدارة الاستثمارات، مشيرة إلى أن الذكاء الاصطناعي والبلوك تشين من أولويات حكومة الإمارات.",
+      "وللمقارنة، أفادت «عربي إنتربرينور» بأن صفقات الشركات الناشئة الجديدة في الشرق الأوسط وأفريقيا والخليج تجاوزت 5.7 مليار دولار في نوفمبر، عبر 28 صفقة في سبع دول عربية. وبحسب عنوان ذلك التقرير، استحوذ الذكاء الاصطناعي على 92 في المئة من تلك الأموال، علماً بأنه يغطي نطاقاً جغرافياً مختلفاً عن التقرير الأسبوعي. ولم توضح المنصة أسباب تباطؤ النشاط في أواخر ديسمبر، وقد تختلف أرقامها عن أرقام منصات الرصد الإقليمية الأخرى بسبب اختلاف تعريف المنطقة وطرق جمع البيانات."
+    ],
+    "whats_next": [
+      "يُتوقع أن يكشف التقرير الشهري لـ«عربي إنتربرينور» عن شهر ديسمبر إجمالي التمويل للشهر كاملاً، من دون تحديد موعد لنشره. ومن أبرز ما يجدر ترقبه ما إذا كانت السعودية ستحافظ على صدارتها في الترتيب الأسبوعي، وعدد الشركات الناشئة الإماراتية التي ستغلق جولات تمويل معلنة خلال الأسابيع المقبلة."
+    ],
+    "meta_description": "تراجع تمويل الشركات الناشئة في الشرق الأوسط وشمال أفريقيا إلى 20.96 مليون دولار عبر 5 صفقات في الأسبوع الأخير من ديسمبر 2026، مع استحواذ السعودية على 76% من الإجمالي وتسجيل الإمارات صفقة واحدة.",
+    "keywords": [
+      "تمويل الشركات الناشئة",
+      "تمويل الشركات الناشئة في الإمارات",
+      "الشركات الناشئة السعودية",
+      "بيزنلينك",
+      "مني مون",
+      "رأس المال الجريء في الخليج",
+      "استثمارات التقنية المالية",
+      "عربي إنتربرينور"
+    ]
+  },
+  "social": {
+    "x": "MENA startups raised $20.96m across five deals in the fourth week of December, down $83.3m on the week before, per entARABI. Saudi startups took $16m; UAE-based Byzanlink closed a $4.7m seed round. #Startups #UAE",
+    "telegram": "📉 MENA startup funding fell to $20.96m in the week of 20–26 December, per entARABI.\nSaudi startups Moneymoon and SPICE raised $16m between them.\nUAE-based Byzanlink closed a $4.7m seed round.",
+    "facebook": "Startups in the Arab region and Middle East raised $20.96 million across five deals in the fourth week of December, down from $104.26 million the week before, according to entARABI. Saudi Arabia led for a third week with $16 million, while UAE-based tokenisation firm Byzanlink raised $4.7 million.",
+    "instagram": "MENA startup funding slowed in the last full week of December.\n💰 $20.96m raised across five deals, per entARABI\n🇸🇦 Saudi startups took $16m of the total\n🇦🇪 UAE-based Byzanlink closed a $4.7m seed round\nFull story: link in bio\n#Startups #MENA #Fintech #UAE #SaudiArabia",
+    "linkedin": "Weekly startup funding in the Arab region and Middle East fell to $20.96 million across five deals between 20 and 26 December, $83.3 million below the previous week, according to entARABI. Fintech, blockchain and restaurant technology accounted for 98.75 per cent of the total, led by Saudi rounds for Moneymoon ($6 million Series A) and SPICE ($10 million pre-seed). In the UAE, asset tokenisation firm Byzanlink raised a $4.7 million seed round, taking its total funding to $6 million. The December monthly figures from entARABI will show how the month compares with November's reported $5.7 billion.",
+    "whatsapp": "MENA startup funding drops to $20.96m in fourth week of December. Saudi startups took $16m, and UAE-based Byzanlink raised $4.7m."
+  },
+  "factcheck": {
+    "score": 9,
+    "notes": "Headline closely followed the Arageek headline wording (seven consecutive matching words). It has been reworded to avoid near-copying an unfetched source.; What happened, paragraph 2 repeated entARABI's '397.4 per cent' decline. The fact sheet says to use the dollar figures instead, so the erroneous percentage was removed and the roughly 80 per cent fall was kept as a calculation from the reported figures.; What happened, paragraph 1 called entARABI a 'regional platform'. That description is not in the fact sheet and was removed.; What happened, paragraph 4 had four sentences, over the 2 to 3 sentence limit, and carried no attribution. It was condensed and attributed to entARABI.; Why it matters described the week's money as 'concentrated in finance-linked businesses'. That is inaccurate because restaurant technology is part of the grouped figure, so the sectors are now named as entARABI grouped them.; Why it matters said Byzanlink's round 'shows investor appetite for tokenisation'. That is an unsupported inference, rewritten as factual description attributed to entARABI.; Why it matters called November 'a much larger month', a mild value judgement. It was reframed neutrally as context, with a note that the November report covers a different region.; What's next asserted what 'founders and investors will be watching'. That is speculation about reactions not in the sources, rephrased as what to watch for.; Key point 2 lacked attribution. It is now attributed to entARABI's figures."
+  },
+  "breaking": false,
+  "status": "published"
+}
