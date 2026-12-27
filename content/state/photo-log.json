@@ -1,5 +1,209 @@
 [
   {
+    "at": "2026-12-27T18:35:55.385Z",
+    "slug": "yaounde-stadium-crush-before-tiakola-concert-kills-at-least-21",
+    "queries": [
+      "Yaoundé stadium",
+      "Yaoundé Cameroon",
+      "football stadium crowd"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Yaoundé stadium: Openverse HTTP 429",
+      "Yaoundé Cameroon: Openverse HTTP 429",
+      "football stadium crowd: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "Photo Editor chose none of 7: None of the photos shows Yaoundé or Cameroon, and using packed crowds from unrelated stadiums for a deadly crush story would be misleading and insensitive to the victims."
+  },
+  {
+    "at": "2026-12-27T18:33:51.310Z",
+    "slug": "dr-congo-ebola-cases-top-14-000-as-death-toll-passes-7-000",
+    "queries": [
+      "Ebola treatment centre",
+      "Kinshasa",
+      "protective suit",
+      "Ebola treatment"
+    ],
+    "found": {},
+    "errors": [
+      "Ebola treatment centre: Openverse HTTP 429",
+      "Kinshasa: Openverse HTTP 429",
+      "protective suit: Openverse HTTP 429",
+      "Ebola treatment: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T18:32:14.708Z",
+    "slug": "dubai-hosts-second-world-sports-summit-with-over-2-000-sports-figures",
+    "queries": [
+      "Madinat Jumeirah",
+      "Dubai skyline",
+      "sports stadium"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Madinat Jumeirah: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "sports stadium: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-27T18:27:52.247Z",
+    "slug": "leela-palaces-plans-27-hotels-with-first-resort-abroad-on-palm-jumeirah",
+    "queries": [
+      "Palm Jumeirah",
+      "Dubai skyline",
+      "luxury hotel"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [
+      "Palm Jumeirah: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "luxury hotel: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Palm jumeirah core.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T18:27:49.686Z",
+    "slug": "alcaraz-and-djokovic-headline-riyadh-s-six-kings-slam-from-27-december",
+    "queries": [
+      "Riyadh Season",
+      "Riyadh skyline",
+      "tennis court"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [
+      "Riyadh Season: Openverse HTTP 429",
+      "Riyadh skyline: Openverse HTTP 429",
+      "tennis court: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T18:27:31.241Z",
+    "slug": "saudi-central-bank-licenses-fund-me-for-debt-based-crowdfunding",
+    "queries": [
+      "Saudi Central Bank",
+      "Riyadh skyline",
+      "Saudi riyal"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "Saudi Central Bank: Openverse HTTP 429",
+      "Riyadh skyline: Openverse HTTP 429",
+      "Saudi riyal: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T18:25:21.135Z",
+    "slug": "dubai-hosts-second-world-sports-summit-with-over-2-000-sports-figures",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T18:24:41.811Z",
+    "slug": "uae-weather-fair-to-partly-cloudy-monday-liwa-to-reach-27-c",
+    "queries": [
+      "Jebel Jais",
+      "Dubai skyline",
+      "desert clouds"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [
+      "Dubai skyline: Openverse HTTP 429",
+      "desert clouds: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Skyline from Offshore La Mer.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T18:23:38.233Z",
+    "slug": "dr-congo-ebola-cases-top-14-000-as-death-toll-passes-7-000",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T18:22:51.389Z",
+    "slug": "sharjah-bus-crash-5-victims-flown-home-8-more-to-be-repatriated-monday",
+    "queries": [
+      "Emirates Road",
+      "Sharjah",
+      "ambulance"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Sharjah city skyline in 2015.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T18:20:56.507Z",
+    "slug": "abu-dhabi-and-rak-chase-world-records-with-new-year-s-eve-2027-shows",
+    "queries": [
+      "Marjan Island",
+      "Ras Al Khaimah",
+      "fireworks"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Sea view, Marjan island, Ras al Khaimah, UAE.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T18:20:34.154Z",
+    "slug": "six-nations-warn-over-reported-rsf-entry-into-sudan-from-ethiopia",
+    "queries": [
+      "Port Sudan",
+      "Sudan",
+      "refugee camp"
+    ],
+    "found": {
+      "wikimedia": 14
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"PortSudan center harbour.jpg\" (CC BY 3.0)"
+  },
+  {
+    "at": "2026-12-27T18:17:13.971Z",
+    "slug": "yaounde-stadium-crush-before-tiakola-concert-kills-at-least-21",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-27T14:25:20.638Z",
     "slug": "uae-airlines-cancel-beirut-flights-as-etihad-extends-saudi-suspension",
     "queries": [
@@ -2325,235 +2529,5 @@
     ],
     "previews_ok": 8,
     "result": "chose wikimedia \"Banca móvil.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-18T13:36:23.315Z",
-    "slug": "bitget-says-it-has-full-dubai-vara-licence-plans-mena-hub-in-city",
-    "queries": [
-      "Dubai World Trade Centre",
-      "Dubai skyline",
-      "cryptocurrency trading"
-    ],
-    "found": {
-      "wikimedia": 11
-    },
-    "errors": [
-      "Dubai World Trade Centre: Openverse HTTP 429",
-      "Dubai skyline: Openverse HTTP 429",
-      "cryptocurrency trading: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai World Trade Centre and skyline.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-18T13:34:11.020Z",
-    "slug": "guggenheim-abu-dhabi-opens-on-saadiyat-island-after-about-20-years",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-18T13:32:29.282Z",
-    "slug": "japan-approves-record-411bn-defence-plan-keeps-china-as-top-challenge",
-    "queries": [
-      "National Diet Building",
-      "Tokyo",
-      "submarine"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [
-      "National Diet Building: Openverse HTTP 429",
-      "Tokyo: Openverse HTTP 429",
-      "submarine: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Diet of Japan Kokkai 2009.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-18T13:32:23.784Z",
-    "slug": "eight-nations-including-saudi-arabia-meet-in-berlin-on-shipping-threats",
-    "queries": [
-      "Strait of Hormuz",
-      "Berlin",
-      "oil tanker"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [
-      "Strait of Hormuz: Openverse HTTP 429",
-      "Berlin: Openverse HTTP 429",
-      "oil tanker: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"تابش آفتاب از بین ابرها - panoramio.jpg\" (CC BY 3.0)"
-  },
-  {
-    "at": "2026-12-18T13:29:55.602Z",
-    "slug": "ukraine-strikes-kerch-bridge-halting-crimea-trains-days-before-truce",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-18T13:26:50.072Z",
-    "slug": "uae-extends-victim-data-confidentiality-to-all-crimes-in-law-update",
-    "queries": [
-      "Public Prosecution",
-      "Abu Dhabi",
-      "gavel"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [
-      "Public Prosecution: Openverse HTTP 429",
-      "Abu Dhabi: Openverse HTTP 429",
-      "gavel: Openverse HTTP 429"
-    ],
-    "previews_ok": 7,
-    "result": "chose wikimedia \"Legal Gavel (27571702173).jpg\" (CC BY 2.0)"
-  },
-  {
-    "at": "2026-12-18T13:26:08.963Z",
-    "slug": "uae-breaks-up-drug-network-with-39-suspects-seizes-or-freezes-dh90m",
-    "queries": [
-      "Dubai Police",
-      "Dubai skyline",
-      "police car"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [
-      "Dubai Police: Openverse HTTP 429",
-      "Dubai skyline: Openverse HTTP 429",
-      "police car: Openverse HTTP 429"
-    ],
-    "previews_ok": 6,
-    "result": "Photo Editor chose none of 6: Every photo shows a clearly marked foreign police force (Thai, Swedish, Scottish, Amtrak, Bulgarian, French), so any of them would wrongly suggest that force was involved in a UAE operation by the National Drug Enforcement Authority."
-  },
-  {
-    "at": "2026-12-18T06:15:52.333Z",
-    "slug": "iran-hit-at-least-eight-tankers-in-a-day-two-near-fujairah-reuters",
-    "queries": [
-      "Fujairah port",
-      "Strait of Hormuz",
-      "oil tanker"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [
-      "Fujairah port: Openverse HTTP 429",
-      "Strait of Hormuz: Openverse HTTP 429",
-      "oil tanker: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Oil tanks, Fujairah Port.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-18T06:13:44.750Z",
-    "slug": "coalmine-blast-in-eastern-india-kills-42-as-toxic-gases-slow-rescue",
-    "queries": [
-      "Asansol",
-      "West Bengal coal",
-      "coal mine",
-      "West Bengal"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [
-      "Asansol: Openverse HTTP 429",
-      "West Bengal coal: Openverse HTTP 429",
-      "coal mine: Openverse HTTP 429",
-      "West Bengal: Openverse HTTP 429"
-    ],
-    "previews_ok": 6,
-    "result": "Photo Editor chose none of 6: All photos show insects and a bird in West Bengal wildlife settings, which have no connection to a deadly coalmine explosion and would trivialise the story."
-  },
-  {
-    "at": "2026-12-18T06:12:04.011Z",
-    "slug": "zelensky-says-trump-is-taking-russia-s-side-as-eu-leaders-back-kyiv",
-    "queries": [
-      "UN General Assembly",
-      "Kyiv",
-      "Ukrainian flag"
-    ],
-    "found": {
-      "wikimedia": 16
-    },
-    "errors": [
-      "UN General Assembly: Openverse HTTP 429",
-      "Kyiv: Openverse HTTP 429",
-      "Ukrainian flag: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"United Nations General Assembly 2024.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-18T06:10:55.915Z",
-    "slug": "saudi-workforce-housing-startup-mnzil-raises-61-4m-in-series-b",
-    "queries": [
-      "worker accommodation",
-      "Jeddah skyline",
-      "apartment building"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [
-      "Jeddah skyline: Openverse HTTP 429",
-      "apartment building: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Jeddah skyline February 2020.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-18T06:09:17.762Z",
-    "slug": "dubai-s-new-year-2027-plans-cirque-du-soleil-katy-perry-and-fireworks",
-    "queries": [
-      "Burj Khalifa fireworks",
-      "Dubai skyline night",
-      "fireworks"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [
-      "Burj Khalifa fireworks: Openverse HTTP 429",
-      "Dubai skyline night: Openverse HTTP 429",
-      "fireworks: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyscrapers at night 2011.jpg\" (CC0)"
-  },
-  {
-    "at": "2026-12-18T06:07:08.269Z",
-    "slug": "abl-corporation-to-build-dh147m-aviation-facility-at-dubai-south",
-    "queries": [
-      "Al Maktoum Airport",
-      "Dubai South",
-      "passenger jet",
-      "Al Maktoum"
-    ],
-    "found": {
-      "wikimedia": 4
-    },
-    "errors": [
-      "Al Maktoum Airport: Openverse HTTP 429",
-      "Dubai South: Openverse HTTP 429",
-      "passenger jet: Openverse HTTP 429",
-      "Al Maktoum: Openverse HTTP 429"
-    ],
-    "previews_ok": 4,
-    "result": "chose wikimedia \"United Airlines B777-200 N780UA.jpg\" (CC BY-SA 2.0)"
   }
 ]

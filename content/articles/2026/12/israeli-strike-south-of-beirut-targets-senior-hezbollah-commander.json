@@ -14,7 +14,7 @@
     "IL"
   ],
   "published_at": "2026-12-26T22:29:14.308Z",
-  "updated_at": "2026-12-27T14:02:36.326Z",
+  "updated_at": "2026-12-27T18:17:50.952Z",
   "updates": [
     {
       "at": "2026-12-27T06:35:48.906Z",
@@ -23,117 +23,121 @@
     {
       "at": "2026-12-27T14:02:36.326Z",
       "note": "Israel has named the commander as Hezbollah chief of staff Bilal Abu Issa, struck the Bekaa after an evacuation warning, President Aoun has condemned the attacks, and Beirut airport flights have resumed."
+    },
+    {
+      "at": "2026-12-27T18:17:50.952Z",
+      "note": "Updated with the Lebanese army's statement that the Nabi Sheet strikes hit civilian homes, details of the Hezbollah funeral and the health ministry's confirmation that the commander was among three killed."
     }
   ],
   "sources": [
     {
-      "name": "Khaleej Times (AFP)",
-      "url": "https://www.khaleejtimes.com/world/mena/israel-strikes-east-lebanon-aoun-condemns-agreement-violation"
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/middle-east/lebanon-army-says-israeli-strikes-in-east-targeted-civilian-homes-3017957"
     },
     {
-      "name": "Arab News (Reuters & AFP)",
-      "url": "https://www.arabnews.com/middle-east/lebanons-president-aoun-condemns-israeli-strikes-that-targeted-hezbollah-3017897"
+      "name": "Al-Monitor (Reuters)",
+      "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military"
+    },
+    {
+      "name": "Daily Sabah (Reuters)",
+      "url": "https://www.dailysabah.com/world/mid-east/israel-strikes-bekaa-valley-day-after-killing-hezbollah-commander"
     },
     {
       "name": "France 24",
-      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+      "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
     },
     {
-      "name": "Yahoo News (dpa)",
-      "url": "https://www.yahoo.com/news/world/articles/flights-resume-beirut-airport-hezbollah-091838294.html"
+      "name": "Yahoo News (AFP)",
+      "url": "https://www.yahoo.com/news/world/articles/israel-pounds-lebanon-bekaa-killing-112435228.html"
     },
     {
-      "name": "The Daily Star (AFP)",
-      "url": "https://www.thedailystar.net/news/world/news/hezbollah-supporters-suspend-airport-blockade-after-israel-kills-commander-4370851"
+      "name": "SABC News (Reuters)",
+      "url": "https://sabcnews.com/sabcnews/israel-launches-wave-of-strikes-on-eastern-lebanon"
     },
     {
-      "name": "Asharq Al-Awsat",
-      "url": "https://english.aawsat.com/arab-world/5357266-hezbollah-suspends-beirut-airport-road-blockade-after-senior-commander-killed"
+      "name": "HNGN",
+      "url": "https://www.hngn.com/articles/274250/20261227/hezbollah-confirms-military-chief-killed-israel-strikes-bekaa.htm"
     },
     {
-      "name": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog_entry/beirut-flights-to-resume-as-hezbollah-airport-protest-ends-say-authorities/"
-    },
-    {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/hezbollah-says-will-suspend-beirut-airport-road-blockade-on-sunday-3017878"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike"
     }
   ],
   "en": {
-    "headline": "Israel names slain Hezbollah chief of staff, strikes eastern Lebanon",
-    "dek": "Israel's military struck sites in the Bekaa after its first evacuation warning since September, and Lebanese President Joseph Aoun called the attacks a dangerous escalation breaking a US-backed agreement.",
+    "headline": "Hezbollah buries commander as Lebanese army says Israel hit homes",
+    "dek": "Lebanon's army said Israeli strikes on Nabi Sheet in the Bekaa hit the homes of a soldier and his retired brother, disputing Israel's claim it struck Hezbollah military sites.",
     "key_points": [
-      "Israel said the commander killed near Beirut late on Saturday was Bilal Abu Issa, whom it described as Hezbollah's chief of staff.",
-      "On Sunday Israel warned residents of Nabi Sheet to evacuate, then said it hit two Hezbollah military sites in the Bekaa.",
-      "President Joseph Aoun condemned the strikes as a violation of an agreement reached under US auspices, while Beirut airport flights resumed."
+      "Lebanon's army said Israeli strikes on Nabi Sheet hit civilian homes with \"no military use whatsoever\", rejecting Israel's account of Hezbollah targets.",
+      "Hezbollah held a funeral in Beirut's southern suburbs for the commander killed in an Israeli strike near the capital on Saturday.",
+      "Lebanon's health ministry said that strike killed three people, and AFP said the commander was among them."
     ],
     "what_happened": [
-      "Israel's military confirmed on Sunday 27 December that it targeted Bilal Abu Issa in a strike near Beirut late on Saturday, saying he had \"assumed the position of Hezbollah's Chief of Staff approximately one year ago\", AFP reported via Khaleej Times. The military said he was the third Hezbollah military leader Israel has killed since war with the group broke out in October 2023, and AFP identifies him as Mohammad Ali Sharaf, also known as Bilal Abu Issa. AFP said it was the first strike near the capital since mid-June, and the Times of Israel, citing an unnamed official, said the US was informed beforehand.",
-      "Hezbollah, which called the killing \"a treacherous Israeli attack\", said Sharaf was appointed its military commander last year and was \"overseeing planning and efforts to rebuild\" its capabilities after the war, according to AFP. Israel said it hit him at a hideout in the Mount Lebanon area, France 24 reported, while Asharq Al-Awsat placed the strike in Dohat al-Hoss. Lebanon's health ministry said three people were killed on Beirut's southern outskirts, though it was unclear whether the commander was among them.",
-      "On Sunday, the Israeli army posted on X a satellite image marking a building in Nabi Sheet, eastern Lebanon, telling residents they were near Hezbollah facilities and should evacuate immediately, according to AFP and Reuters. It was Israel's first evacuation warning since September. Lebanon's National News Agency (NNA) said Israeli warplanes then struck the identified building, and Israel's military later said it hit two Hezbollah sites in the Bekaa, described as \"components within a military site\" and a \"weapons storage facility\", Arab News reported.",
-      "Israeli Prime Minister Gadi Eisenkot and Defence Minister Avigdor Liberman praised the military and the Shin Bet in a joint statement, which also cited the killing of Hamas West Bank operations chief Shakeb Owewi in a Gaza strike, AFP said. \"Israel will act with force and determination against every enemy who intends to harm Israeli citizens and Israel's security,\" they said. President Aoun's office said the strikes added to \"a series of Israeli violations of the framework agreement reached under US auspices\", and Reuters reported he called the Bekaa strike a \"dangerous escalation\"."
+      "Lebanon's army said on Sunday 27 December that Israeli air strikes on Nabi Sheet, in the Baalbek area of eastern Lebanon, hit civilian houses, after Israel said it had attacked Hezbollah targets there, AFP reported via Arab News. The army said the strikes targeted \"civilian residential homes belonging to a member of the army and his brother, a retired military man\", accused Israel of \"false claims about the presence of military facilities\" and said the site \"has no military use whatsoever\". Reuters reported the army also accused Israel of breaching Lebanon's sovereignty, international law and existing ceasefire arrangements.",
+      "Israel's military said one target was \"components within a military site used by the Hezbollah terrorist organization, which was previously used for missile production\", adding that it acted to remove immediate threats to its civilians and forces, according to Reuters. Three security officials told Reuters that two strikes hit a building in the village, which Reuters spells Nabi Chit, while two officials and witnesses said more than 17 strikes involving eight fighter jets hit the nearby Shaara Heights. Lebanon's National News Agency (NNA) said the strikes went beyond the area named in Israel's evacuation warning; no source has reported casualties in the area so far.",
+      "On the same day, Hezbollah held a funeral in Beirut's southern suburbs for the commander killed on Saturday 26 December in a strike on Dohat al-Hoss, which AP placed southeast of Beirut and Reuters south of the capital. AFP names him Mohammad Ali Sharaf (Hajj Abu Issa), Reuters writes Mohammed Ali Sharf (Abu Issa) and Israel calls him Bilal Abu Issa; Al Jazeera described him as Hezbollah's military chief of staff. Masked fighters marched past the flag-draped coffin and mourners carried portraits of him and of late Hezbollah leader Hassan Nasrallah, according to AFP and Reuters photo captions, while HNGN reported that an unnamed senior Hezbollah official said the group was keeping \"all options\" open.",
+      "Lebanon's health ministry said the Saturday strike killed three people, including a woman, and AFP said Sharaf was one of them. According to AFP, no Hezbollah commander of his rank had been killed since Israel killed Abu Ali al-Tabatabai in 2025, and Reuters said it was the closest strike to Beirut since the June ceasefire. Aoun, described by Reuters as US-backed, called the strikes \"a dangerous escalation and a flagrant violation of Lebanon's sovereignty and territorial integrity\", while France 24 said Hezbollah warned the killing would have \"dangerous consequences\" for Lebanon and the region."
     ],
     "why_it_matters": [
-      "Lebanon's president has described the strikes as a dangerous escalation, and they come as Hezbollah keeps up weeks-long protests against the Lebanese authorities, according to Arab News. At the commander's funeral in Beirut's southern suburbs, Hezbollah executive council head Ali Damoush said the killing \"opens a new phase in Lebanon and the region\" with consequences for the whole region, and vowed to keep up action against \"the government's unjust decisions\", Arab News reported. Iran's foreign ministry called the killing a \"terrorist act\".",
-      "For travellers, including those flying between the Gulf and Lebanon, access to Beirut's airport was cut by an 18-hour road blockade by Hezbollah supporters. The organisers suspended it so supporters could attend the funeral at 14:30 Beirut time (16:30 GST), according to Asharq Al-Awsat. Airport authorities had announced a suspension of flights from 06:00 to 12:00 Beirut time on Sunday, and Middle East Airlines (MEA) cancelled more than 30 flights, AFP reported. Lebanon's civil aviation directorate later said regular flights had resumed, and NNA said the airport access road had reopened, according to dpa."
+      "Reuters described the strikes as an escalation in Israeli military action in Lebanon since Prime Minister Gadi Eisenkot took office earlier this month, and noted that Israel has kept striking Lebanon despite the ceasefire agreed in June. The dispute over Nabi Sheet comes as Aoun's government pushes Hezbollah to disarm, according to Reuters. The Washington Post framed the moment around fears of renewed fighting, and France 24 reported that Israel vowed to continue strikes with an \"iron fist and without mercy\", without saying who made the remark.",
+      "For travellers, Hezbollah suspended its sit-in on the roads to Beirut airport so supporters could attend the funeral, AFP and Reuters reported. According to Reuters, the protest had cut off travellers' access to the airport for hours and led to flight cancellations."
     ],
     "whats_next": [
-      "Hezbollah has said its protests against the authorities will continue, but it has not said when the airport road blockade could return. It is not yet known whether anyone was hurt in the Bekaa strikes, whether Israel plans further warnings or strikes, or how the US, under whose auspices the agreement Aoun cited was reached, will respond. Travellers on Gulf carriers to Beirut should check with their airline, as the state of individual routes has not been confirmed."
+      "It is not yet known whether anyone was hurt in Nabi Sheet or the Shaara Heights, whether Israel's military will respond to the Lebanese army's account, or whether Hezbollah will act on its warnings. Readers should also watch for any statement from the US or the ceasefire monitoring mechanism, and for whether the airport-road sit-in resumes now the funeral has taken place; travellers should check with their airline before flying to Beirut."
     ],
-    "meta_description": "Israel names the Hezbollah commander killed near Beirut as chief of staff Bilal Abu Issa and strikes the Bekaa, as President Aoun condemns the escalation.",
+    "meta_description": "Lebanon's army says Israeli strikes on Nabi Sheet hit civilian homes, not Hezbollah sites, as the group holds a Beirut funeral for its slain commander.",
     "keywords": [
-      "Hezbollah commander killed",
-      "Bilal Abu Issa",
+      "Lebanon army Nabi Sheet",
+      "Hezbollah commander funeral",
       "Israel strike Lebanon",
-      "Bekaa strike",
-      "Beirut airport flights",
-      "Joseph Aoun",
+      "Bekaa strikes",
+      "Mohammad Ali Sharaf",
+      "Beirut airport road",
       "Lebanon news"
     ]
   },
   "ar": {
-    "headline": "إسرائيل تكشف هوية رئيس أركان حزب الله وتقصف شرق لبنان",
-    "dek": "قصف الجيش الإسرائيلي مواقع في البقاع بعد أول إنذار إخلاء منذ سبتمبر، فيما وصف الرئيس اللبناني جوزاف عون الهجمات بأنها تصعيد خطير يخرق اتفاقاً برعاية أمريكية.",
+    "headline": "حزب الله يشيّع قائده والجيش اللبناني: الغارات الإسرائيلية أصابت منازل",
+    "dek": "أعلن الجيش اللبناني أن الغارات الإسرائيلية على النبي شيت في البقاع استهدفت منزلي عسكري وشقيقه المتقاعد، نافياً رواية إسرائيل عن ضرب مواقع عسكرية لحزب الله.",
     "key_points": [
-      "أعلنت إسرائيل أن القيادي الذي قُتل قرب بيروت مساء السبت هو بلال أبو عيسى، ووصفته بأنه رئيس أركان حزب الله.",
-      "وجّهت إسرائيل يوم الأحد إنذاراً لسكان النبي شيت بالإخلاء، ثم أعلنت قصف موقعين عسكريين لحزب الله في البقاع.",
-      "دان الرئيس جوزاف عون الضربات باعتبارها خرقاً لاتفاق تم برعاية أمريكية، في حين استؤنفت الرحلات في مطار بيروت."
+      "قال الجيش اللبناني إن الغارات الإسرائيلية على النبي شيت أصابت منازل مدنية \"لا تُستخدم لأي غرض عسكري\"، رافضاً الرواية الإسرائيلية عن أهداف لحزب الله.",
+      "شيّع حزب الله في الضاحية الجنوبية لبيروت قائده الذي قُتل السبت في غارة إسرائيلية قرب العاصمة.",
+      "أفادت وزارة الصحة اللبنانية بأن تلك الغارة أسفرت عن مقتل 3 أشخاص، وذكرت وكالة فرانس برس أن القائد كان بينهم."
     ],
     "what_happened": [
-      "أكد الجيش الإسرائيلي يوم الأحد 27 ديسمبر أنه استهدف بلال أبو عيسى في غارة قرب بيروت مساء السبت، قائلاً إنه \"تولى منصب رئيس أركان حزب الله قبل نحو عام\"، بحسب ما نقلته وكالة فرانس برس عبر صحيفة خليج تايمز. وأوضح الجيش أنه ثالث قائد عسكري في الحزب تقتله إسرائيل منذ اندلاع الحرب مع الحزب في أكتوبر 2023، فيما عرّفته فرانس برس بأنه محمد علي شرف المعروف ببلال أبو عيسى. وذكرت الوكالة أنها أول غارة قرب العاصمة منذ منتصف يونيو، بينما نقلت صحيفة تايمز أوف إسرائيل عن مسؤول لم تسمّه أن الولايات المتحدة أُبلغت مسبقاً.",
-      "ووصف حزب الله عملية الاغتيال بأنها \"اعتداء إسرائيلي غادر\"، مشيراً إلى أن شرف عُيّن قائداً عسكرياً للحزب العام الماضي وكان \"يشرف على التخطيط وجهود إعادة بناء\" قدراته بعد الحرب، وفق فرانس برس. وقالت إسرائيل إنها استهدفته في مخبأ بمنطقة جبل لبنان، بحسب قناة فرانس 24، في حين حددت صحيفة الشرق الأوسط موقع الغارة في دوحة الحص. وأعلنت وزارة الصحة اللبنانية مقتل ثلاثة أشخاص في الضاحية الجنوبية لبيروت، دون أن يتضح ما إذا كان القيادي من بينهم.",
-      "ويوم الأحد، نشر الجيش الإسرائيلي على منصة إكس صورة بالأقمار الاصطناعية تحدد مبنى في بلدة النبي شيت شرق لبنان، داعياً السكان إلى الإخلاء فوراً لقربهم من منشآت تابعة لحزب الله، بحسب فرانس برس ورويترز، وهو أول إنذار إخلاء إسرائيلي منذ سبتمبر. وأفادت الوكالة الوطنية للإعلام بأن طائرات حربية إسرائيلية قصفت المبنى المحدد، ثم أعلن الجيش الإسرائيلي ضرب موقعين للحزب في البقاع وصفهما بأنهما \"مكونات داخل موقع عسكري\" و\"منشأة لتخزين الأسلحة\"، وفق صحيفة عرب نيوز.",
-      "وأشاد رئيس الوزراء الإسرائيلي غادي آيزنكوت ووزير الدفاع أفيغدور ليبرمان بالجيش وجهاز الشاباك في بيان مشترك، أشار أيضاً إلى مقتل شاكب عويوي، مسؤول عمليات حماس في الضفة الغربية، في غارة على غزة، بحسب فرانس برس. وقالا: \"ستتحرك إسرائيل بقوة وعزم ضد كل عدو ينوي إيذاء المواطنين الإسرائيليين وأمن إسرائيل\". من جهتها، قالت الرئاسة اللبنانية إن الضربات تضاف إلى \"سلسلة من الخروقات الإسرائيلية للاتفاق الإطاري الذي تم التوصل إليه برعاية أمريكية\"، فيما نقلت رويترز عن الرئيس عون وصفه ضربة البقاع بأنها \"تصعيد خطير\"."
+      "أعلن الجيش اللبناني يوم الأحد 27 ديسمبر أن الغارات الجوية الإسرائيلية على بلدة النبي شيت في منطقة بعلبك شرقي لبنان أصابت منازل مدنية، وذلك بعدما قالت إسرائيل إنها هاجمت أهدافاً لحزب الله هناك، بحسب ما نقلته صحيفة عرب نيوز عن وكالة فرانس برس. وأوضح الجيش أن الغارات استهدفت \"منازل سكنية مدنية تعود لعسكري في الجيش وشقيقه العسكري المتقاعد\"، متهماً إسرائيل بإطلاق \"ادعاءات كاذبة بشأن وجود منشآت عسكرية\"، ومؤكداً أن الموقع \"لا يُستخدم لأي غرض عسكري على الإطلاق\". وذكرت وكالة رويترز أن الجيش اتهم إسرائيل أيضاً بانتهاك سيادة لبنان والقانون الدولي وترتيبات وقف إطلاق النار القائمة.",
+      "وقال الجيش الإسرائيلي إن أحد الأهداف كان \"مكونات داخل موقع عسكري تستخدمه منظمة حزب الله الإرهابية، وكان يُستخدم سابقاً لإنتاج الصواريخ\"، مضيفاً أنه تحرك لإزالة تهديدات فورية لمدنييه وقواته، وفق رويترز. وأفاد ثلاثة مسؤولين أمنيين لرويترز بأن غارتين أصابتا مبنى في البلدة، فيما قال مسؤولان وشهود إن أكثر من 17 غارة نفذتها ثماني طائرات حربية استهدفت مرتفعات الشعرة المجاورة. وذكرت الوكالة الوطنية للإعلام أن الغارات تجاوزت المنطقة المحددة في الإنذار الإسرائيلي بالإخلاء، ولم يُبلغ أي مصدر حتى الآن عن وقوع إصابات في المنطقة.",
+      "وفي اليوم نفسه، أقام حزب الله في الضاحية الجنوبية لبيروت مراسم تشييع القائد الذي قُتل يوم السبت 26 ديسمبر في غارة على دوحة الحص، التي حددت وكالة أسوشيتد برس موقعها جنوب شرقي بيروت، فيما قالت رويترز إنها جنوب العاصمة. وتسميه فرانس برس محمد علي شرف (الحاج أبو عيسى)، وتكتبه رويترز محمد علي شرف (أبو عيسى)، بينما تسميه إسرائيل بلال أبو عيسى، ووصفته قناة الجزيرة بأنه رئيس أركان حزب الله العسكري. وبحسب تعليقات صور فرانس برس ورويترز، سار مقاتلون ملثمون أمام النعش الملفوف بالعلم، وحمل المشيعون صوره وصور الأمين العام الراحل لحزب الله حسن نصر الله، فيما أفاد موقع HNGN بأن مسؤولاً كبيراً في الحزب، لم يُكشف اسمه، قال إن الحزب يُبقي \"جميع الخيارات\" مفتوحة.",
+      "وقالت وزارة الصحة اللبنانية إن غارة السبت أودت بحياة 3 أشخاص بينهم امرأة، وذكرت فرانس برس أن شرف كان أحدهم. ووفقاً لفرانس برس، لم يُقتل أي قائد في حزب الله بهذه الرتبة منذ اغتيال إسرائيل أبو علي الطبطبائي عام 2025، فيما قالت رويترز إنها الغارة الأقرب إلى بيروت منذ وقف إطلاق النار في يونيو. ووصف الرئيس عون، الذي تصفه رويترز بأنه مدعوم أمريكياً، الغارات بأنها \"تصعيد خطير وانتهاك صارخ لسيادة لبنان وسلامة أراضيه\"، بينما ذكرت فرانس 24 أن حزب الله حذّر من أن عملية الاغتيال ستكون لها \"عواقب خطيرة\" على لبنان والمنطقة."
     ],
     "why_it_matters": [
-      "وصف الرئيس اللبناني الضربات بأنها تصعيد خطير، وهي تأتي في وقت يواصل فيه حزب الله منذ أسابيع احتجاجات ضد السلطات اللبنانية، وفق عرب نيوز. وخلال تشييع القيادي في الضاحية الجنوبية لبيروت، قال رئيس المجلس التنفيذي في حزب الله علي دعموش إن الاغتيال \"يفتح مرحلة جديدة في لبنان والمنطقة\" ستكون لها تداعيات على المنطقة بأسرها، متعهداً بمواصلة التحرك ضد \"قرارات الحكومة الجائرة\"، بحسب الصحيفة. ووصفت وزارة الخارجية الإيرانية عملية الاغتيال بأنها \"عمل إرهابي\".",
-      "وعلى صعيد السفر، بما في ذلك الرحلات بين دول الخليج ولبنان، انقطع الوصول إلى مطار بيروت جراء قطع أنصار حزب الله الطريق لمدة 18 ساعة، قبل أن يعلّق المنظمون التحرك ليتمكن المناصرون من حضور التشييع عند الساعة 14:30 بتوقيت بيروت (16:30 بتوقيت الإمارات)، وفق صحيفة الشرق الأوسط. وكانت سلطات المطار قد أعلنت تعليق الرحلات من الساعة 06:00 حتى 12:00 بتوقيت بيروت يوم الأحد، وألغت شركة طيران الشرق الأوسط أكثر من 30 رحلة، بحسب فرانس برس. وأعلنت المديرية العامة للطيران المدني لاحقاً استئناف الرحلات المنتظمة، فيما أفادت الوكالة الوطنية للإعلام بإعادة فتح طريق المطار، وفق وكالة الأنباء الألمانية."
+      "وصفت رويترز الغارات بأنها تصعيد في العمليات العسكرية الإسرائيلية في لبنان منذ تولي رئيس الوزراء غادي آيزنكوت منصبه في وقت سابق من هذا الشهر، مشيرة إلى أن إسرائيل واصلت ضرب لبنان رغم وقف إطلاق النار المتفق عليه في يونيو. ويأتي الخلاف حول النبي شيت في وقت تدفع فيه حكومة عون حزب الله نحو نزع سلاحه، بحسب رويترز. وتناولت صحيفة واشنطن بوست المرحلة من زاوية المخاوف من تجدد القتال، فيما أفادت فرانس 24 بأن إسرائيل تعهدت بمواصلة الضربات \"بقبضة من حديد ودون رحمة\"، من دون تحديد قائل هذه العبارة.",
+      "وبالنسبة للمسافرين، علّق حزب الله اعتصامه على الطرق المؤدية إلى مطار بيروت لتمكين أنصاره من حضور التشييع، وفق فرانس برس ورويترز. وبحسب رويترز، كان الاعتصام قد قطع وصول المسافرين إلى المطار لساعات وتسبب في إلغاء رحلات."
     ],
     "whats_next": [
-      "أكد حزب الله أن احتجاجاته ضد السلطات ستتواصل، لكنه لم يحدد موعداً لاحتمال عودة قطع طريق المطار. ولم يُعرف بعد ما إذا كانت ضربات البقاع قد أوقعت إصابات، أو ما إذا كانت إسرائيل تعتزم توجيه إنذارات أو ضربات إضافية، ولا كيف سترد الولايات المتحدة التي جرى الاتفاق الذي أشار إليه عون برعايتها. ويُنصح المسافرون على متن شركات الطيران الخليجية إلى بيروت بمراجعة شركاتهم، إذ لم يتأكد بعد وضع كل خط على حدة."
+      "لم يتضح بعد ما إذا كان أحد قد أصيب في النبي شيت أو مرتفعات الشعرة، ولا ما إذا كان الجيش الإسرائيلي سيرد على رواية الجيش اللبناني، أو ما إذا كان حزب الله سيترجم تحذيراته إلى أفعال. ويُرتقب أيضاً صدور أي بيان عن الولايات المتحدة أو آلية مراقبة وقف إطلاق النار، ومعرفة ما إذا كان الاعتصام على طريق المطار سيُستأنف بعد انتهاء التشييع، ويُنصح المسافرون بمراجعة شركات الطيران قبل التوجه إلى بيروت."
     ],
-    "meta_description": "إسرائيل تعلن أن القيادي الذي اغتالته قرب بيروت هو رئيس أركان حزب الله بلال أبو عيسى، وتقصف البقاع شرق لبنان، والرئيس جوزاف عون يدين التصعيد الخطير.",
+    "meta_description": "الجيش اللبناني يؤكد أن الغارات الإسرائيلية على النبي شيت في البقاع أصابت منازل مدنية لا مواقع لحزب الله، فيما يشيّع الحزب قائده في الضاحية الجنوبية لبيروت.",
     "keywords": [
-      "اغتيال قائد حزب الله",
-      "بلال أبو عيسى",
+      "غارات النبي شيت",
+      "الجيش اللبناني",
+      "تشييع قائد حزب الله",
+      "محمد علي شرف",
       "غارة إسرائيلية على لبنان",
-      "قصف البقاع",
-      "رحلات مطار بيروت",
-      "جوزاف عون",
+      "طريق مطار بيروت",
       "أخبار لبنان اليوم"
     ]
   },
   "social": {
-    "x": "Israel says the commander it killed near Beirut was Hezbollah chief of staff Bilal Abu Issa, then strikes the Bekaa after an evacuation warning. President Aoun calls it a dangerous escalation. #Lebanon #Hezbollah",
-    "telegram": "🔴 Israel names slain Hezbollah commander as chief of staff Bilal Abu Issa\nIsraeli jets strike Bekaa sites after first evacuation warning since September\nAoun condemns violation of US-backed agreement; Beirut flights resume",
-    "facebook": "Israel has named the commander killed near Beirut as Bilal Abu Issa, whom it calls Hezbollah's chief of staff, and struck two sites in eastern Lebanon on Sunday. Lebanese President Joseph Aoun called the attacks a dangerous escalation that breaks an agreement reached under US auspices. Flights at Beirut airport have resumed after an 18-hour road blockade.",
-    "instagram": "Israel names the Hezbollah commander it killed near Beirut.\nIsrael says Bilal Abu Issa was Hezbollah's chief of staff.\nJets struck two sites in the Bekaa after an evacuation warning.\nPresident Aoun calls it a dangerous escalation.\nFull story: link in bio\n#Lebanon #Hezbollah #Beirut #Israel #MiddleEast",
-    "linkedin": "Israel has confirmed it killed Bilal Abu Issa, described as Hezbollah's chief of staff, in the first strike near Beirut since mid-June, and followed it with strikes in the Bekaa. Lebanon's presidency said the attacks violate a framework agreement reached under US auspices. Beirut airport, closed for six hours on Sunday by a road blockade, has resumed regular flights, but Hezbollah says its protests against the government will continue. Businesses with exposure to Lebanon should watch for further disruption to travel and security.",
-    "whatsapp": "Israel names slain Hezbollah commander as chief of staff, strikes eastern Lebanon. Aoun calls it a dangerous escalation; Beirut flights have resumed."
+    "x": "Lebanon's army says Israeli strikes on Nabi Sheet hit the homes of a soldier and his retired brother, not Hezbollah sites, as Hezbollah buries its slain commander in Beirut. #Lebanon #Hezbollah",
+    "telegram": "🇱🇧 Lebanon's army says Israeli strikes on Nabi Sheet hit civilian homes, not military sites.\nIsrael says it hit a former Hezbollah missile-production site.\nHezbollah held a funeral in Beirut for its slain commander.",
+    "facebook": "Lebanon's army says Israeli strikes on Nabi Sheet in the Bekaa hit the homes of a serving soldier and his retired brother, disputing Israel's claim that it struck Hezbollah military sites. On the same day, Hezbollah held a funeral in Beirut's southern suburbs for the commander killed in an Israeli strike near the capital.",
+    "instagram": "Lebanon's army disputes Israel's account of its Bekaa strikes.\nThe army says Nabi Sheet strikes hit a soldier's family homes.\nIsrael says it targeted a former Hezbollah missile site.\nHezbollah held a Beirut funeral for its slain commander.\nFull story: link in bio\n#Lebanon #Hezbollah #Israel #Beirut #MiddleEast",
+    "linkedin": "Lebanon's army has publicly rejected Israel's account of strikes on Nabi Sheet, saying they hit civilian homes with no military use. The dispute comes as Hezbollah buries a senior commander killed near Beirut and as President Joseph Aoun's government presses the group to disarm. Reuters describes the strikes as an escalation since Israel's new prime minister took office, testing the ceasefire agreed in June. Travel to Beirut was also disrupted by a Hezbollah sit-in on airport roads, suspended for the funeral.",
+    "whatsapp": "Lebanon's army says Israeli strikes on Nabi Sheet hit civilian homes as Hezbollah buries its commander.\nThe dispute adds to fears that the June ceasefire could unravel."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Why it matters: 'The strikes mark a sharp escalation' was an unattributed editorial judgement. Aoun's 'dangerous escalation' wording is now attributed to him, and 'sharp' is removed.; Why it matters: 'the government is also in a standoff with Hezbollah supporters' characterised the situation beyond the fact sheet. Rewritten to the sourced fact that Hezbollah promised to keep up weeks-long protests against the authorities (Arab News).; What happened, paragraph 2: had four sentences, over the Voom limit of 2 to 3. Content redistributed so every paragraph has 2 or 3 sentences.; What happened, paragraph 1: 'settling earlier differences in reports over his name' came from an internal newsroom note, not a sourced fact. Removed; the AFP identification stands on its own.; Why it matters, paragraph 2: 'Flights were halted from 6am to noon' stated the suspension as fact. The fact sheet says airport authorities announced a suspension from 0400 to 1000 GMT. Reworded to the announcement and put in consistent Beirut local time (06:00 to 12:00).; Funeral time: added 16:30 GST alongside 14:30 Beirut time, as the fact sheet supports, for Gulf readers.; What happened, paragraph 4: added 'Israeli' to Prime Minister Gadi Eisenkot's title for clarity on first mention.; What's next: 'the US, as sponsor of the agreement' changed to 'under whose auspices' to match Aoun's wording, since the fact sheet only supports 'under US auspices'.; Note for the desk: the location differs by source (Mount Lebanon area per France 24 summary, Dohat al-Hoss per Asharq Al-Awsat, Beirut's southern outskirts per the health ministry). Each version is kept separately attributed. The France 24 material is from a summary only."
+    "score": 8,
+    "notes": "The fact sheet gives only the surname 'Aoun' and the descriptions 'US-backed' and 'his government'. The full name 'Joseph Aoun' and the title 'President' are not in the fact sheet. I removed them; restore them only after checking the published version.; The draft said Israel describes the commander as 'Hezbollah's chief of staff'. The fact sheet does not attribute that description to Israel. Al Jazeera calls him the military chief of staff. Reattributed to Al Jazeera.; The location conflict was only partly reflected. Reuters says 'south of Beirut' while AP says 'southeast'. Added the Reuters version.; The line on Abu Ali al-Tabatabai repeated the source wording word for word (well over 8 words). Rephrased.; The line on the airport sit-in ('the sit-in had blocked travellers' access for hours and forced the airport to cancel flights') matched the source wording too closely. Rephrased.; Why it matters: 'put Lebanon's army publicly at odds with Israel' was the editor's own interpretation, not attributed. Replaced with an attributed, factual link to the disarmament push.; Why it matters: 'including those flying between the Gulf and Beirut' was a Gulf angle the sources do not support. No source mentions Gulf flights. Removed.; The meta description stated 'amid fears of escalation' as fact. That is the Washington Post's framing, not attributed. Rewrote it at 151 characters.; No casualties at Nabi Sheet are reported in any source. The draft handles this correctly by saying none had been reported.; Several facts come only from search excerpts: the Reuters strike counts, the HNGN 'all options' line, and the France 24 'iron fist' line. They are correctly attributed, but the desk should confirm them against the full pages before publishing."
   },
   "breaking": false,
   "status": "published",

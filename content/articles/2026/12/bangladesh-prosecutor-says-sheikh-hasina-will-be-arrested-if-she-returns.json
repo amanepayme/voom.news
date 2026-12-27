@@ -14,117 +14,124 @@
     "IN"
   ],
   "published_at": "2026-12-27T14:07:59.133Z",
-  "updated_at": "2026-12-27T14:07:59.133Z",
-  "updates": [],
+  "updated_at": "2026-12-27T18:22:11.555Z",
+  "updates": [
+    {
+      "at": "2026-12-27T18:22:11.555Z",
+      "note": "Updated to name West Bengal and its chief minister Suvendu Adhikari as the source of the security pledge, add Dhaka's demand for formal extradition and new details of Monday's planned crossing."
+    }
+  ],
   "sources": [
     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
-    },
-    {
       "name": "France 24",
-      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
+      "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government"
     },
     {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says"
+      "name": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40455508/indian-state-promises-security-for-sheikh-hasinas-planned-bangladesh-return"
     },
     {
-      "name": "ANI",
-      "url": "https://www.aninews.in/news/world/asia/bangladesh-steps-up-security-at-beenapole-border-crime-tribunal-prosecutors-to-seek-hasina-arrest-if-she-returns20261227083116/"
+      "name": "Yahoo News (Reuters)",
+      "url": "https://www.yahoo.com/news/articles/indian-state-promises-security-sheikh-130533013.html"
     },
     {
-      "name": "The Korea Times (AFP)",
-      "url": "https://www.koreatimes.co.kr/world/20261227/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh"
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/india/story/complete-security-bengal-cms-assurance-as-sheikh-hasina-eyes-bangladesh-return-575793-2026-12-27"
     },
     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+      "name": "Oneindia",
+      "url": "https://www.oneindia.com/india/sheikh-hasina-reaches-west-bengal-set-to-enter-bangladesh-via-petrapole-on-monday-8301597.html"
     },
     {
-      "name": "NewsBytes",
-      "url": "https://www.newsbytesapp.com/news/world/immediate-arrest-awaits-sheikh-hasina-in-bangladesh/story"
+      "name": "NorthEast Now",
+      "url": "https://nenow.in/neighbour/bangladesh/sheikh-hasina-to-return-to-bangladesh-via-west-bengal-border-on-monday-says-former-fm.html"
     },
     {
-      "name": "Particle",
-      "url": "https://particle.news/story/hasina-plans-monday-return-at-benapolepetrapole-border"
+      "name": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/nation/speculation-mounts-over-hasinas-presence-in-bengal-ahead-of-bangladesh-return-2017858"
+    },
+    {
+      "name": "Daily Jagran",
+      "url": "https://www.thedailyjagran.com/world/news/sheikh-hasina-bangladesh-return-on-monday-latest-updates-urges-awami-league-to-reach-benapole-amid-tight-security-10341501"
     }
   ],
   "en": {
-    "headline": "Bangladesh prosecutor says Sheikh Hasina will be arrested if she returns",
-    "dek": "The International Crimes Tribunal's chief prosecutor gave the warning a day before the ousted prime minister's Awami League party says she will cross from India at Benapole.",
+    "headline": "West Bengal promises Hasina security as Dhaka threatens arrest",
+    "dek": "The Indian state's chief minister pledged police protection for Sheikh Hasina's planned Monday crossing at Petrapole-Benapole, while Bangladesh says she can only return through formal extradition.",
     "key_points": [
-      "Bangladesh's tribunal chief prosecutor says Sheikh Hasina will be arrested immediately if she returns from exile in India.",
-      "Her Awami League party says she plans to enter through the Benapole land crossing on Monday 28 December 2026.",
-      "Security has been tightened at the border, and India has made no public commitment to hand her over."
+      "West Bengal's chief minister, Suvendu Adhikari, says state police will provide full security if Sheikh Hasina travels through the state.",
+      "Bangladesh warns Hasina will be arrested immediately and wants India to formally extradite her after a court sentenced her to death.",
+      "Awami League leaders say she will cross at Petrapole-Benapole on Monday morning, but officials have not confirmed her whereabouts."
     ],
     "what_happened": [
-      "Md Aminul Islam, chief prosecutor of Bangladesh's International Crimes Tribunal (ICT), warned on Sunday 27 December that ousted prime minister Sheikh Hasina will be detained as soon as she returns from India, according to AFP and France 24. Speaking in Jessore (Jashore), he said: \"The law requires us to arrest them, whatever means they may resort to,\" France 24 reported. One aggregator described the official as Bangladesh's attorney general, but most outlets identify him as the ICT chief prosecutor.",
-      "The warning came one day before Hasina's planned return. In a post on X on Friday, the Awami League said she would come back through the Benapole Land Port on the morning of 28 December, Al Jazeera reported. The party has urged supporters to gather at the crossing in large numbers, according to France 24 and AFP.",
-      "A 12-member ICT delegation led by Aminul Islam visited the Benapole border to prepare for a possible arrest, ANI and NewsBytes reported. NewsBytes said he also stated that Dhaka has repeatedly asked India to extradite \"fugitive offenders\".",
-      "Security has been stepped up at the crossing, known as Petrapole on the Indian side, and along the wider border, according to France 24 and Al Jazeera. AFP reported armed guards patrolling the crossing and said Bangladesh Nationalist Party (BNP) members and supporters protested nearby on Sunday. On the Indian side, a local clearing agents' association official said trade at the border remained normal, according to ANI."
+      "Suvendu Adhikari, chief minister of the Indian state of West Bengal, said on Sunday 27 December that authorities there would ensure Sheikh Hasina's safety if she passes through the state on her way back to Bangladesh, Reuters reported. He said the state police chief had been given instructions about her possible journey, but added that he did not know whether or when she would travel. \"Sheikh Hasina is a highly respected personality. The state police will take full charge of the security arrangements,\" he said, according to Business Today.",
+      "Bangladesh wants New Delhi to formally extradite Hasina after a Bangladeshi court sentenced her to death, Reuters reported, quoting an official identified only as Obaed telling reporters in Dhaka: \"There is no other way for Sheikh Hasina or others like her currently staying in India to return.\" France 24 reported that Bangladesh has warned she will be arrested immediately if she tries to come back from exile in India. Daily Jagran said Prime Minister Tarique Rahman's government has reportedly told New Delhi it will not accept her return \"through an informal route\".",
+      "Hasan Mahmud, a former Bangladesh foreign minister from the Awami League, says Hasina will travel from Kolkata to the Petrapole-Benapole crossing on Monday, NorthEast Now reported, noting that neither India's government nor West Bengal's has confirmed she is in Kolkata. A senior party leader told the Hindustan Times she had already reached West Bengal, according to Oneindia, which said no official had confirmed this. Deccan Chronicle quoted an unnamed speaker saying the group would leave Kolkata around 8am local time, and reported that Hasina plans to walk across with hundreds of supporters and to speak to party leaders and media from a marquee near the border post after reaching it.",
+      "Security has been increased on both sides. Border Security Force personnel and local police in North 24 Parganas district have stepped up patrols, barricades and checks, NorthEast Now reported, while Oneindia said smaller bunkers have been set up at key points along the 102-km border in Jashore on the Bangladeshi side. France 24 reported tightened security at Benapole, where her supporters are being asked to gather."
     ],
     "why_it_matters": [
-      "Hasina led Bangladesh for 15 years until a student-led uprising forced her to leave for India on 5 August 2024, according to ANI. She has since been sentenced to death in absentia for crimes against humanity over the 2024 crackdown on protesters, charges she denies, France 24 reported. Bangladesh's then-interim Health Ministry said in October 2024 that more than 1,000 people were killed in the crackdown, according to Al Jazeera.",
-      "India and Bangladesh have a bilateral extradition treaty, Al Jazeera reported. Al Jazeera also said authorities tightened security because they fear fresh unrest after recent deadly clashes between Hasina's supporters and security forces."
+      "Reuters said West Bengal's promise and Dhaka's arrest threat set up a confrontation that could further strain relations between India and Bangladesh and lead to more violent unrest. The pledge comes from a state government; the reports reviewed carried no comment from India's central government in New Delhi.",
+      "Hasina, 79, fled to India in August 2024, according to Reuters. She was sentenced to death in absentia for crimes against humanity over the deadly 2024 crackdown on protesters, charges she rejects, France 24 reported."
     ],
     "whats_next": [
-      "The focus is on Benapole on Monday morning, local time, and on whether India allows Hasina to travel to the border or cross it. A Dubai Eye 103.8 headline said an Indian state had promised security for her planned return, without naming the state. Dhaka has formally asked India to extradite her, according to the aggregator Particle, while AFP and NewsBytes reported that India has made no public commitment to hand her over. Watch for statements from New Delhi, Bangladesh's government and Hasina herself, and for any disturbances at the crossing."
+      "Attention turns to Petrapole-Benapole on Monday morning, local time, though neither Hasina nor her party has given an exact crossing time, according to Daily Jagran. Hasina had first said she would return on 16 December, Bangladesh's Victory Day, ETV Bharat reported. Watch for any statement from India's Ministry of External Affairs, for how Bangladesh's border guards and tribunal officials respond at the crossing, and for official confirmation of where Hasina is."
     ],
-    "meta_description": "Bangladesh's ICT chief prosecutor says Sheikh Hasina will be arrested immediately if she returns from India at the Benapole crossing on Monday.",
+    "meta_description": "West Bengal promises security for Sheikh Hasina's planned Monday return via Petrapole-Benapole, while Bangladesh says she will be arrested on return.",
     "keywords": [
       "Sheikh Hasina",
       "Sheikh Hasina return Bangladesh",
       "Sheikh Hasina arrest",
+      "West Bengal Hasina security",
       "Benapole border",
+      "Petrapole",
       "Awami League",
-      "Bangladesh news",
-      "Bangladesh India border"
+      "Bangladesh India relations"
     ]
   },
   "ar": {
-    "headline": "الادعاء في بنغلاديش: الشيخة حسينة ستُعتقل فور عودتها إلى البلاد",
-    "dek": "حذّر رئيس الادعاء في المحكمة الجنائية الدولية في بنغلاديش قبل يوم من موعد أعلنه حزب رابطة عوامي لعبور رئيسة الوزراء المخلوعة من الهند عبر منفذ بينابول.",
+    "headline": "البنغال الغربية تتعهد بحماية حسينة ودكا تتوعد باعتقالها",
+    "dek": "تعهد رئيس وزراء الولاية الهندية بتوفير حماية الشرطة لعبور الشيخة حسينة المزمع يوم الاثنين عبر معبر بيترابول-بينابول، فيما تؤكد بنغلاديش أن عودتها لن تتم إلا عبر التسليم الرسمي.",
     "key_points": [
-      "قال رئيس الادعاء في المحكمة الجنائية الدولية في بنغلاديش إن الشيخة حسينة ستُعتقل فوراً إذا عادت من منفاها في الهند.",
-      "أعلن حزب رابطة عوامي أنها تعتزم الدخول عبر منفذ بينابول البري يوم الاثنين 28 ديسمبر 2026.",
-      "شُدّدت الإجراءات الأمنية على الحدود، فيما لم تتعهد الهند علناً بتسليمها."
+      "قال رئيس وزراء ولاية البنغال الغربية سوفيندو أديكاري إن شرطة الولاية ستوفر حماية كاملة للشيخة حسينة إذا مرت عبر الولاية.",
+      "تحذر بنغلاديش من اعتقال حسينة فور عودتها، وتطالب الهند بتسليمها رسمياً بعد أن أصدرت محكمة حكماً بإعدامها.",
+      "يقول قادة رابطة عوامي إنها ستعبر من بيترابول-بينابول صباح الاثنين، لكن المسؤولين لم يؤكدوا مكان وجودها."
     ],
     "what_happened": [
-      "حذّر محمد أمين الإسلام، رئيس الادعاء في المحكمة الجنائية الدولية في بنغلاديش، يوم الأحد 27 ديسمبر، من أن رئيسة الوزراء المخلوعة الشيخة حسينة ستُحتجز بمجرد عودتها من الهند، بحسب وكالة الصحافة الفرنسية وقناة فرانس 24. ونقلت فرانس 24 عنه قوله في مدينة جيسور (جاشور): \"القانون يُلزمنا باعتقالهم، أياً كانت الوسائل التي قد يلجؤون إليها\". ووصفت إحدى منصات تجميع الأخبار المسؤول بأنه النائب العام لبنغلاديش، غير أن معظم وسائل الإعلام تُعرّفه بأنه رئيس الادعاء في المحكمة.",
-      "وجاء التحذير قبل يوم واحد من العودة المقررة لحسينة، إذ أعلن حزب رابطة عوامي في منشور على منصة إكس يوم الجمعة أنها ستعود عبر منفذ بينابول البري صباح 28 ديسمبر، وفق ما أوردته قناة الجزيرة. ودعا الحزب أنصاره إلى التجمع بأعداد كبيرة عند المنفذ، بحسب فرانس 24 ووكالة الصحافة الفرنسية.",
-      "وأفادت وكالة إيه إن آي وموقع نيوزبايتس بأن وفداً من المحكمة مؤلفاً من 12 عضواً برئاسة أمين الإسلام زار حدود بينابول للاستعداد لاعتقال محتمل. وذكر موقع نيوزبايتس أنه أشار أيضاً إلى أن دكا طلبت من الهند مراراً تسليم \"المطلوبين الفارين\".",
-      "وعُزّزت الإجراءات الأمنية عند المنفذ، الذي يُعرف باسم بيترابول على الجانب الهندي، وعلى امتداد الحدود، وفق فرانس 24 والجزيرة. وأفادت وكالة الصحافة الفرنسية بأن حراساً مسلحين يسيّرون دوريات في المنفذ، وأن أعضاء وأنصاراً من الحزب الوطني البنغلاديشي نظموا احتجاجاً قريباً منه يوم الأحد. وعلى الجانب الهندي، قال مسؤول في رابطة محلية لوكلاء التخليص إن حركة التجارة عبر الحدود لا تزال طبيعية، بحسب وكالة إيه إن آي."
+      "قال سوفيندو أديكاري، رئيس وزراء ولاية البنغال الغربية الهندية، يوم الأحد 27 ديسمبر، إن السلطات في الولاية ستضمن سلامة الشيخة حسينة إذا عبرت أراضيها في طريق عودتها إلى بنغلاديش، وفقاً لوكالة رويترز. وأوضح أن قائد شرطة الولاية تلقى تعليمات بشأن رحلتها المحتملة، مضيفاً أنه لا يعلم ما إذا كانت ستسافر أو متى. ونقل موقع بيزنس توداي عنه قوله: \"الشيخة حسينة شخصية تحظى باحترام كبير، وستتولى شرطة الولاية المسؤولية الكاملة عن الترتيبات الأمنية\".",
+      "وتطالب بنغلاديش نيودلهي بتسليم حسينة رسمياً بعد أن أصدرت محكمة بنغلاديشية حكماً بإعدامها، بحسب رويترز التي نقلت عن مسؤول عُرّف باسم عبيد فقط قوله للصحفيين في دكا: \"لا توجد طريقة أخرى لعودة الشيخة حسينة أو غيرها ممن يقيمون حالياً في الهند\". وذكرت قناة فرانس 24 أن بنغلاديش حذرت من أنها ستُعتقل فوراً إذا حاولت العودة من منفاها في الهند. وأفادت صحيفة دينيك جاغران بأن حكومة رئيس الوزراء طارق رحمن أبلغت نيودلهي، وفق التقارير، بأنها لن تقبل عودتها \"عبر طريق غير رسمي\".",
+      "وقال حسن محمود، وزير خارجية بنغلاديش الأسبق والقيادي في رابطة عوامي، إن حسينة ستتوجه من كولكاتا إلى معبر بيترابول-بينابول يوم الاثنين، بحسب موقع نورث إيست ناو، الذي أشار إلى أن أياً من الحكومة الهندية أو حكومة البنغال الغربية لم يؤكد وجودها في كولكاتا. وأفاد موقع وان إنديا بأن قيادياً بارزاً في الحزب أبلغ صحيفة هندوستان تايمز بأنها وصلت بالفعل إلى البنغال الغربية، مشيراً إلى عدم تأكيد أي مسؤول لذلك. ونقلت صحيفة ديكان كرونيكل عن متحدث لم تسمه أن المجموعة ستغادر كولكاتا نحو الساعة 8 صباحاً بالتوقيت المحلي، وذكرت أن حسينة تعتزم العبور سيراً على الأقدام برفقة مئات من أنصارها، ومخاطبة قادة الحزب ووسائل الإعلام من سرادق قرب المركز الحدودي بعد وصولها.",
+      "وعُززت الإجراءات الأمنية على جانبي الحدود، إذ كثّف عناصر قوة أمن الحدود والشرطة المحلية في منطقة شمال 24 برغنات الدوريات والحواجز وعمليات التفتيش، وفق نورث إيست ناو، فيما ذكر وان إنديا أن مخابئ صغيرة أُقيمت في نقاط رئيسية على امتداد الحدود البالغ طولها 102 كيلومتر في جيسور على الجانب البنغلاديشي. وأفادت فرانس 24 بتشديد الأمن في بينابول، حيث يُطلب من أنصارها التجمع."
     ],
     "why_it_matters": [
-      "قادت حسينة بنغلاديش 15 عاماً إلى أن أجبرتها انتفاضة قادها الطلاب على المغادرة إلى الهند في 5 أغسطس 2024، بحسب وكالة إيه إن آي. ومنذ ذلك الحين صدر بحقها حكم غيابي بالإعدام بتهم ارتكاب جرائم ضد الإنسانية على خلفية قمع المحتجين عام 2024، وهي تهم تنفيها، وفق فرانس 24. وأعلنت وزارة الصحة في الحكومة المؤقتة آنذاك في أكتوبر 2024 أن أكثر من 1,000 شخص قُتلوا خلال حملة القمع، بحسب الجزيرة.",
-      "وذكرت الجزيرة أن بين الهند وبنغلاديش معاهدة ثنائية لتسليم المطلوبين، مضيفة أن السلطات شددت الأمن خشية اندلاع اضطرابات جديدة بعد اشتباكات دامية وقعت مؤخراً بين أنصار حسينة وقوات الأمن."
+      "رأت رويترز أن تعهد البنغال الغربية وتهديد دكا بالاعتقال يمهدان لمواجهة قد تزيد توتر العلاقات بين الهند وبنغلاديش وتؤدي إلى مزيد من الاضطرابات العنيفة. ويصدر هذا التعهد عن حكومة ولاية، ولم تتضمن التقارير التي جرت مراجعتها أي تعليق من الحكومة المركزية الهندية في نيودلهي.",
+      "وكانت حسينة، البالغة من العمر 79 عاماً، قد فرت إلى الهند في أغسطس 2024، بحسب رويترز. وصدر بحقها حكم غيابي بالإعدام بتهمة ارتكاب جرائم ضد الإنسانية على خلفية حملة القمع الدامية ضد المحتجين عام 2024، وهي تهم تنفيها، وفق فرانس 24."
     ],
     "whats_next": [
-      "تتجه الأنظار إلى منفذ بينابول صباح الاثنين بالتوقيت المحلي، وإلى ما إذا كانت الهند ستسمح لحسينة بالتوجه إلى الحدود أو عبورها. وأشار عنوان نشرته إذاعة دبي آي 103.8 إلى أن ولاية هندية تعهدت بتوفير الأمن لعودتها المقررة، دون تسمية الولاية. وبحسب منصة تجميع الأخبار بارتيكل، طلبت دكا رسمياً من الهند تسليمها، في حين أفادت وكالة الصحافة الفرنسية وموقع نيوزبايتس بأن الهند لم تقدم أي تعهد علني بذلك. ويُترقب صدور بيانات من نيودلهي وحكومة بنغلاديش وحسينة نفسها، إضافة إلى أي اضطرابات قد تشهدها نقطة العبور."
+      "تتجه الأنظار إلى معبر بيترابول-بينابول صباح الاثنين بالتوقيت المحلي، رغم أن حسينة وحزبها لم يحددا موعداً دقيقاً للعبور، بحسب دينيك جاغران. وكانت حسينة قد أعلنت في البداية أنها ستعود في 16 ديسمبر، يوم النصر في بنغلاديش، وفق موقع إي تي في بهارات. ويُرتقب صدور أي بيان عن وزارة الشؤون الخارجية الهندية، ورد فعل حرس الحدود البنغلاديشي ومسؤولي المحكمة عند المعبر، إضافة إلى تأكيد رسمي لمكان وجود حسينة."
     ],
-    "meta_description": "رئيس الادعاء في المحكمة الجنائية الدولية في بنغلاديش يؤكد أن الشيخة حسينة ستُعتقل فوراً إذا عادت من الهند عبر منفذ بينابول يوم الاثنين، وسط تشديد أمني.",
+    "meta_description": "البنغال الغربية تتعهد بتأمين عودة الشيخة حسينة المزمعة يوم الاثنين عبر معبر بيترابول-بينابول، فيما تؤكد بنغلاديش أنها ستعتقلها فور عودتها إلى البلاد.",
     "keywords": [
       "الشيخة حسينة",
       "عودة الشيخة حسينة إلى بنغلاديش",
       "اعتقال الشيخة حسينة",
-      "منفذ بينابول",
-      "حزب رابطة عوامي",
-      "أخبار بنغلاديش",
-      "الحدود بين الهند وبنغلاديش"
+      "البنغال الغربية",
+      "معبر بينابول",
+      "رابطة عوامي",
+      "العلاقات الهندية البنغلاديشية",
+      "أخبار بنغلاديش"
     ]
   },
   "social": {
-    "x": "Bangladesh's tribunal chief prosecutor says ousted PM Sheikh Hasina will be arrested immediately if she returns from India via the Benapole crossing on Monday, as her party plans. #Bangladesh #SheikhHasina",
-    "telegram": "🇧🇩 Bangladesh says Sheikh Hasina faces immediate arrest if she returns from India.\nHer Awami League plans a Monday crossing at Benapole.\nSecurity tightened along the border.",
-    "facebook": "Bangladesh's International Crimes Tribunal chief prosecutor says ousted prime minister Sheikh Hasina will be arrested immediately if she returns from India. Her Awami League party says she will cross at Benapole on Monday 28 December, and security has been tightened at the border.",
-    "instagram": "Sheikh Hasina plans to return to Bangladesh. Dhaka says she will be arrested.\nHer party says she will cross from India at Benapole on Monday.\nShe was sentenced to death in absentia over the 2024 crackdown, which she denies.\nSecurity has been tightened along the border.\nFull story: link in bio\n#Bangladesh #SheikhHasina #Dhaka #India #WorldNews",
-    "linkedin": "Bangladesh's International Crimes Tribunal says ousted prime minister Sheikh Hasina will be arrested immediately if she attempts to return from India on Monday via the Benapole land port. The crossing is a key trade route with India, though an Indian traders' association said business at Petrapole remained normal on Sunday. India has made no public commitment on Dhaka's extradition request, making the episode a test of bilateral relations and of Bangladesh's political stability.",
-    "whatsapp": "Bangladesh says Sheikh Hasina will be arrested if she returns from India on Monday.\nHer planned Benapole crossing tests Dhaka-Delhi ties and raises fears of fresh unrest."
+    "x": "West Bengal's chief minister promises police security for Sheikh Hasina's planned Monday crossing at Petrapole-Benapole. Dhaka says she will be arrested and wants formal extradition from India. #Bangladesh #SheikhHasina",
+    "telegram": "🇧🇩 West Bengal pledges full police security for Sheikh Hasina's planned return to Bangladesh.\nDhaka says she will be arrested immediately and wants India to extradite her.\nHer party says she crosses at Petrapole-Benapole on Monday morning.",
+    "facebook": "The Indian state of West Bengal says its police will keep Sheikh Hasina safe if she travels through on her way home. Bangladesh says the former prime minister will be arrested at the border and can only return through formal extradition. Her party says she plans to cross at Petrapole-Benapole on Monday morning.",
+    "instagram": "Sheikh Hasina's planned return sets up a border showdown.\nWest Bengal's chief minister promises full police security.\nDhaka says she will be arrested immediately.\nHer party says she crosses at Petrapole-Benapole on Monday.\nFull story: link in bio\n#SheikhHasina #Bangladesh #WestBengal #India #WorldNews",
+    "linkedin": "West Bengal's chief minister has pledged state police security for Sheikh Hasina's planned return to Bangladesh, while Dhaka insists she can only come back through formal extradition and will be arrested on arrival. Reuters said the standoff could further strain India-Bangladesh relations and risk more unrest. Notably, the commitment comes from a state government, with no public comment found from New Delhi. Monday's events at the Petrapole-Benapole crossing will be a test for the bilateral relationship.",
+    "whatsapp": "West Bengal promises Hasina security as Dhaka vows to arrest her at the border.\nThe standoff could strain India-Bangladesh ties ahead of Monday's planned crossing."
   },
   "factcheck": {
     "score": 9,
-    "notes": "Meta description was empty; the format requires 140 to 155 characters including the main keyword.; Why it matters, paragraph 2: 'a test for Bangladesh's authorities and for relations with India' is unsourced editorial analysis. Removed.; Why it matters, paragraph 2: 'raising concern over stability in a country of key importance to South Asia' is unsourced and judgemental. Removed.; What's next: the formal extradition request comes from Particle [9], not AFP or NewsBytes. Attribution corrected.; What's next: the fact sheet refers to a 'then-interim' government in October 2024, so whether the government is still interim in December 2026 is unclear. Changed to 'Bangladesh's government'.; What happened, paragraph 4: the BNP protest was not clearly attributed. It is now attributed to AFP, the source [6].; Headline: 'Bangladesh says' turned one prosecutor's warning into a statement by the state. Changed to 'Bangladesh prosecutor says' (72 characters).; Added the Dubai Eye 103.8 headline about an Indian state promising security. It is attributed as a headline only, with the state unnamed, as the fact sheet allows.; Minor: added the Jashore spelling alongside Jessore, since both appear in the sources."
+    "notes": "Invented name and title: 'Md Aminul Islam, chief prosecutor of the International Crimes Tribunal' does not appear in the fact sheet. France 24 attributes the arrest warning only to 'Bangladesh', with no named official and no day. Removed and re-attributed to Bangladesh per France 24.; Unsupported claim: 'Dhaka's position has not changed' is not in the fact sheet and reads as editorial framing. Removed.; Missing hedge: Daily Jagran says the Tarique Rahman government has 'reportedly' told New Delhi it will not accept an informal return. The article dropped 'reportedly' and the quote marks around 'through an informal route'. Restored both.; Unsupported claim: 'which handles foreign relations and extradition' (about New Delhi) is background not found in the fact sheet. Removed.; Sequence inferred: the article said Hasina would walk across and 'then' address leaders from a marquee. Deccan Chronicle says she would speak from a marquee near the border post after reaching it. Reworded to match the source.; Headline and meta description said Dhaka 'vows arrest at border'. The sources say Bangladesh warns of immediate arrest if she tries to return; 'at the border' is not stated. Headline now uses 'threatens arrest', which matches Reuters' 'arrest threat'. Meta description reworded to 'on return' (149 characters).; 'Jashore district' changed to 'Jashore' to match the source wording.; Obaed is now described as an official 'identified only as Obaed', because his full name and title are unknown.; Correctly handled: unverified claims that Benapole port is shut, the airport is locked down, drones are deployed and border crossings are suspended are rightly left out, pending confirmation from the full Reuters and Business Today articles."
   },
   "breaking": false,
   "status": "published",

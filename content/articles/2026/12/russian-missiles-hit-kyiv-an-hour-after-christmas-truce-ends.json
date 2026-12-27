@@ -28,7 +28,7 @@
     "RU"
   ],
   "published_at": "2026-12-26T06:41:33.446Z",
-  "updated_at": "2026-12-27T14:07:47.136Z",
+  "updated_at": "2026-12-27T18:19:31.031Z",
   "updates": [
     {
       "at": "2026-12-26T13:53:26.323Z",
@@ -45,117 +45,121 @@
     {
       "at": "2026-12-27T14:07:47.136Z",
       "note": "Updated with a new toll of at least 10 dead and 36 injured across Ukraine and Ukraine's reported strike on the Elektrodetal Iskander parts plant in Bryansk region."
+    },
+    {
+      "at": "2026-12-27T18:19:31.031Z",
+      "note": "The death toll rose from 10 to 12 with deaths in Kyiv and Mykolaiv, and new details were added on drone incursions in Moldova and Poland, Bryansk casualties and planned ceasefires."
     }
   ],
   "sources": [
     {
-      "name": "Kyiv Independent",
-      "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
-    },
-    {
-      "name": "Kyiv Independent",
-      "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
-    },
-    {
-      "name": "Ukrinform",
-      "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html"
-    },
-    {
-      "name": "Ukrainska Pravda",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069589/"
-    },
-    {
-      "name": "United24 Media",
-      "url": "https://united24media.com/war-in-ukraine/ukraine-strikes-the-factory-behind-russias-iskanders-with-its-own-fp-7-ballistic-missile-25588"
-    },
-    {
-      "name": "TLDR Daily News",
-      "url": "https://tldrdailynews.com/news/world/conflict/zelenskyy-warns-of-massive-russian-strike-before-new-year-ceasefire-ebxvcrspf"
-    },
-    {
-      "name": "Arab News (Reuters)",
-      "url": "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865"
+      "name": "Arab News (AP)",
+      "url": "https://www.arabnews.com/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-incursions-3017960"
     },
     {
       "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+    },
+    {
+      "name": "RTÉ",
+      "url": "https://www.rte.ie/news/world/2026/1227/1604118-ukraine-russia/"
+    },
+    {
+      "name": "Kyiv Post",
+      "url": "https://kyivpost.com/post/94059"
+    },
+    {
+      "name": "TVP World",
+      "url": "https://tvpworld.com/97243465/three-drones-violate-moldovas-airspace-one-explodes-near-mihaileni"
+    },
+    {
+      "name": "Defence Blog",
+      "url": "https://defence-blog.com/russian-drone-crashes-in-poland-another-explodes-in-moldova/"
+    },
+    {
+      "name": "CTV News (AP)",
+      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"
+    },
+    {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
     }
   ],
   "en": {
-    "headline": "Russian attacks kill 10 in Ukraine as Zelensky warns of massive strike",
-    "dek": "Ukraine says it hit a Russian plant making Iskander and Kinzhal missile parts in Bryansk region using only its own missiles, including the new FP-7 ballistic missile.",
+    "headline": "Russian strikes kill 12 in Ukraine as drones enter Poland and Moldova",
+    "dek": "Zelensky said Ukraine struck Russia's Bryansk region using only its own missiles for the first time, and that Russia launched more than 1,750 drones at Ukraine in a week.",
     "key_points": [
-      "At least 10 people were killed and 36 injured in Russian attacks across Ukraine in the past day, local authorities said on 27 December.",
-      "Ukrainian President Volodymyr Zelensky said intelligence shows Russia may launch another massive attack a few days before the New Year ceasefire.",
-      "Ukraine said it struck the Elektrodetal plant in Russia's Bryansk region, which Kyiv says makes parts for Iskander and Kinzhal missiles."
+      "Russian attacks across Ukraine killed 12 people, including a pregnant woman in Mykolaiv and one person in Kyiv, officials said on 27 December.",
+      "Moldova said three drones violated its airspace, one crashing in a northern village, hours after Poland reported a likely Russian drone crash.",
+      "Zelensky said Ukraine had struck Russia using only domestically made missiles for the first time, while Bryansk's governor said four people were wounded."
     ],
     "what_happened": [
-      "At least 10 people were killed and 36 injured, two of them children, in Russian attacks across Ukraine in the past day, local authorities said on Sunday 27 December, according to the Kyiv Independent. The outlet reported that parts of six regions lost power. It said a 65-year-old man in Ivano-Frankivsk region died of injuries from a Russian attack that morning, and a building burned after an attack in Zaporizhzhia region.",
-      "The deaths came two days after the short Christmas ceasefire ended, according to The Boston Report, which cited the Kyiv Independent and the BBC. Citing Euronews, TLDR Daily News said the post-truce strikes involved 11 ballistic missiles and dozens of drones. In his evening address on Saturday 26 December, Ukrainian President Volodymyr Zelensky said intelligence showed Russia was preparing another \"massive attack\", possibly a few days before the New Year ceasefire.",
-      "Zelensky said on Telegram that Ukraine had struck the Elektrodetal plant, which he said \"produced critical components for the Iskander and Kinzhal missiles that Russia uses to terrorize our cities and villages\", Ukrinform reported. Ukrainska Pravda and United24 Media said the plant is in Karachev, Bryansk region, and was hit on the night of 26 to 27 December. Ukrinform said the plant also makes parts for Russian nuclear submarines, while Ukrainska Pravda said it is under US, Canadian, EU, Swiss and Ukrainian sanctions.",
-      "Zelensky said that \"for the first time\" Ukraine had hit a target on Russian territory using only its own missiles, naming the FP-5, Neptune, Sapsan and FP-7, according to Ukrinform. Ukrainska Pravda, citing open-source monitors, and United24 Media listed Neptune, FP-5 Flamingo and FP-7, without mentioning Sapsan. Fire Point, the Ukrainian company that makes the FP-5 and FP-7, said the strike targeted Russia's missile supply chain, and its co-founder posted launch footage promising \"more to come!\", the Kyiv Independent reported."
+      "Russian attacks across Ukraine killed 12 people, officials said on Sunday 27 December, according to AP. Al Jazeera put the toll at \"at least 12\" and said the deaths came days after a 48-hour ceasefire ended on Christmas Day. Some earlier reports, including headlines from The Hill, gave a figure of 10, before later deaths in Kyiv and Mykolaiv were reported.",
+      "Four people were killed in Donetsk region, where regional head Vadym Filashkin said two high-rise apartment blocks were partly destroyed and 10 others were damaged, AP reported. Four more died in Kharkiv region, according to regional military administration head Oleh Syniehubov, and one each in Zaporizhzhia and Ivano-Frankivsk regions. In Kyiv, Mayor Vitali Klitschko said a daytime Russian drone strike on a five-storey apartment block killed one person, while Mykolaiv Mayor Oleksandr Senkevych said an airstrike killed a pregnant woman and another strike damaged a tram carrying passengers.",
+      "Moldova's Defence Ministry said three drones violated its airspace, AP reported, and Kyiv Post said they came from the direction of Ukraine overnight during Russian airstrikes. Police said one crashed in the northern village of Mihaileni and resembled a Geran-type drone, though neither police nor the Defence Ministry said who was responsible, and the Foreign Ministry called the incursions \"unacceptable\". In Poland, Defence Minister Wladyslaw Kosiniak-Kamysz said on Saturday that a drone that crashed near the Ukrainian border was likely Russian and had been knocked off course by Ukraine's military.",
+      "Ukrainian President Volodymyr Zelensky said Ukraine had hit Russia using only its own missiles for the first time, Reuters reported, and named the FP-5, Neptune, Sapsan and FP-7, according to AP. \"This was our task for 2026 — to put Ukrainian ballistic missiles into operational use — and we have achieved it,\" he wrote on X. AP described the Elektrodetal plant, which it linked to the strike in Bryansk region, as a maker of electronic components, and Bryansk Governor Egor Kovalchuk said Ukrainian attacks wounded four people and damaged homes, schools and kindergartens."
     ],
     "why_it_matters": [
-      "The toll is well above the Guardian's earlier report of at least one person killed in Kyiv on Boxing Day, 26 December, and parts of six regions are without power in winter. Accounts differ on the period covered: the Kyiv Independent says the 10 deaths occurred over the past day, while TLDR Daily News says they came since the ceasefire ended. It is not clear whether the earlier Kyiv death is included.",
-      "The Bryansk strike is the second known combat use of the FP-7, after Zelensky announced its first successful strike on a Russian military target on 22 December. Zelensky said Ukraine's goal for 2026 had been to put its own ballistic missiles into actual use, and that this had now been achieved. Ukrainska Pravda and United24 Media said Ukraine previously struck the same plant on 29 September 2025."
+      "According to Zelensky, Russia fired more than 1,750 attack drones and close to 1,000 guided aerial bombs at Ukraine in the past week, including during the 48-hour Christmas ceasefire, AP and Al Jazeera reported. Zelensky said a drone partly destroyed a Red Cross warehouse in Odesa region, and a CNN headline said strikes on Kyiv left large parts of the city without water and power.",
+      "The incidents brought drones linked to the war into the airspace of Poland, a NATO member, and Moldova. Kyiv Post said NATO monitored the Polish crash. AP reported that Finland's defence minister said a Russian military aircraft may have entered Finnish airspace late on 25 December, shortly after Finland downed an object it believed to be a Russian missile."
     ],
     "whats_next": [
-      "The New Year ceasefire is due to begin at 11.01pm Kyiv time on 30 December, but it is not known whether it will hold or whether Russia will carry out the attack Zelensky warned of beforehand. Russia had not commented on the Bryansk strike when reports were published, according to Pollar, which cited Deutsche Welle, and the damage has not been independently confirmed. Watch for any response from Russia's Defence Ministry or the Kremlin, a regional breakdown of the death toll, and whether Fire Point's promise of \"more to come\" is followed by new strikes."
+      "AP reported that two more pauses in fighting are planned, from 31 December to 2 January and from 6 to 8 January for Orthodox Christmas, calling them a tentative sign of progress in the latest White House-led talks. An earlier Voom report gave the New Year pause a start time of 11.01pm Kyiv time on 30 December, and the exact timing has not been confirmed. Watch for whether Russia carries out the large attack Zelensky warned of before the pause, any Kremlin response to the Bryansk strike and the drone incursions, and whether Poland or Moldova take diplomatic or NATO steps."
     ],
-    "meta_description": "Russian attacks killed at least 10 across Ukraine as Zelensky warned of a massive strike and Kyiv said it hit an Iskander parts plant in Bryansk.",
+    "meta_description": "Russian strikes killed 12 people across Ukraine as Poland and Moldova reported drone incursions and Zelensky said Ukraine used only its own missiles.",
     "keywords": [
       "Russia Ukraine war news",
-      "Zelensky New Year warning",
-      "Ukraine attacks death toll",
-      "FP-7 missile Ukraine",
-      "Iskander plant Bryansk strike",
-      "Ukraine ceasefire New Year",
-      "Elektrodetal Karachev"
+      "Ukraine death toll today",
+      "Moldova drone incursion",
+      "Poland Russian drone crash",
+      "Zelensky Ukrainian missiles",
+      "Ukraine New Year ceasefire",
+      "Kyiv drone attack"
     ]
   },
   "ar": {
-    "headline": "مقتل 10 بهجمات روسية في أوكرانيا وزيلينسكي يحذر من ضربة واسعة",
-    "dek": "أوكرانيا تعلن استهداف مصنع روسي في منطقة بريانسك ينتج مكونات صواريخ إسكندر وكينجال، مستخدمةً صواريخها المحلية فقط، ومنها الصاروخ الباليستي الجديد FP-7.",
+    "headline": "مقتل 12 بضربات روسية في أوكرانيا ومسيّرات تخترق أجواء بولندا ومولدوفا",
+    "dek": "زيلينسكي أعلن أن أوكرانيا ضربت منطقة بريانسك الروسية بصواريخ محلية الصنع حصراً لأول مرة، وأن روسيا أطلقت أكثر من 1,750 مسيّرة على أوكرانيا خلال أسبوع.",
     "key_points": [
-      "لقي 10 أشخاص على الأقل حتفهم وأصيب 36 في هجمات روسية على أوكرانيا خلال اليوم الماضي، بحسب السلطات المحلية في 27 ديسمبر.",
-      "قال الرئيس الأوكراني فولوديمير زيلينسكي إن معلومات استخباراتية تشير إلى هجوم روسي واسع محتمل قبل أيام من هدنة رأس السنة.",
-      "أعلنت أوكرانيا ضرب مصنع إلكتروديتال في منطقة بريانسك الروسية، الذي تقول كييف إنه ينتج مكونات لصواريخ إسكندر وكينجال."
+      "أسفرت هجمات روسية في أنحاء أوكرانيا عن مقتل 12 شخصاً، بينهم امرأة حامل في ميكولايف وشخص في كييف، بحسب مسؤولين في 27 ديسمبر.",
+      "أعلنت مولدوفا أن ثلاث مسيّرات انتهكت أجواءها وسقطت إحداها في قرية شمالية، بعد ساعات من إعلان بولندا سقوط مسيّرة يُرجّح أنها روسية.",
+      "قال زيلينسكي إن أوكرانيا ضربت روسيا بصواريخ محلية الصنع حصراً لأول مرة، فيما أعلن حاكم بريانسك إصابة أربعة أشخاص."
     ],
     "what_happened": [
-      "أفادت السلطات المحلية يوم الأحد 27 ديسمبر بمقتل 10 أشخاص على الأقل وإصابة 36 آخرين، بينهم طفلان، جراء هجمات روسية طالت مناطق مختلفة من أوكرانيا خلال اليوم الماضي، وفقاً لصحيفة كييف إندبندنت. وذكرت الصحيفة أن الكهرباء انقطعت عن أجزاء من ست مناطق، وأن رجلاً يبلغ 65 عاماً توفي متأثراً بجروحه في هجوم روسي صباحاً بمنطقة إيفانو فرانكيفسك، فيما احترق مبنى إثر هجوم في منطقة زابوريجيا.",
-      "وجاءت هذه الوفيات بعد يومين من انتهاء هدنة عيد الميلاد القصيرة، بحسب موقع ذا بوسطن ريبورت نقلاً عن كييف إندبندنت وهيئة الإذاعة البريطانية (بي بي سي). ونقل موقع TLDR Daily News عن يورونيوز أن الضربات التي أعقبت الهدنة شملت 11 صاروخاً باليستياً وعشرات المسيّرات. وقال زيلينسكي في خطابه المسائي يوم السبت 26 ديسمبر إن المعلومات الاستخباراتية تُظهر أن روسيا تُعدّ لـ\"هجوم واسع\" آخر، ربما قبل أيام من هدنة رأس السنة.",
-      "وأعلن زيلينسكي عبر تلغرام أن أوكرانيا ضربت مصنع إلكتروديتال الذي قال إنه \"كان ينتج مكونات حيوية لصواريخ إسكندر وكينجال التي تستخدمها روسيا لترويع مدننا وقرانا\"، بحسب وكالة يوكرينفورم. وذكرت صحيفة أوكراينسكا برافدا وموقع يونايتد24 ميديا أن المصنع يقع في مدينة كاراتشيف بمنطقة بريانسك، وأنه استُهدف ليلة 26 إلى 27 ديسمبر. وأشارت يوكرينفورم إلى أن المصنع ينتج أيضاً قطعاً للغواصات النووية الروسية، فيما قالت أوكراينسكا برافدا إنه خاضع لعقوبات أمريكية وكندية وأوروبية وسويسرية وأوكرانية.",
-      "وقال زيلينسكي إن أوكرانيا ضربت \"للمرة الأولى\" هدفاً داخل الأراضي الروسية مستخدمةً صواريخها المحلية فقط، وذكر منها FP-5 ونبتون وسابسان وFP-7، وفقاً ليوكرينفورم. غير أن أوكراينسكا برافدا، نقلاً عن مراقبين يعتمدون المصادر المفتوحة، ويونايتد24 ميديا أوردتا نبتون وFP-5 فلامينغو وFP-7 دون ذكر سابسان. وقالت شركة فاير بوينت الأوكرانية المصنّعة لصاروخي FP-5 وFP-7 إن الضربة استهدفت سلسلة إمداد الصواريخ الروسية، ونشر أحد مؤسسيها مقطعاً لعملية الإطلاق متوعداً بـ\"المزيد قادم!\"، بحسب كييف إندبندنت."
+      "قُتل 12 شخصاً في هجمات روسية طالت مناطق مختلفة من أوكرانيا، وفق ما أعلنه مسؤولون يوم الأحد 27 ديسمبر بحسب وكالة أسوشيتد برس. وذكرت قناة الجزيرة أن الحصيلة بلغت \"12 على الأقل\"، مشيرة إلى أن الوفيات جاءت بعد أيام من انتهاء هدنة استمرت 48 ساعة يوم عيد الميلاد. وكانت تقارير سابقة، منها عناوين نشرتها صحيفة ذا هيل، قد تحدثت عن 10 قتلى قبل الإعلان عن وفيات لاحقة في كييف وميكولايف.",
+      "وأفادت أسوشيتد برس بمقتل أربعة أشخاص في منطقة دونيتسك، حيث قال رئيس الإدارة الإقليمية فاديم فيلاشكين إن مبنيين سكنيين مرتفعين دُمّرا جزئياً وتضرر 10 مبانٍ أخرى. كما قُتل أربعة آخرون في منطقة خاركيف، بحسب رئيس الإدارة العسكرية الإقليمية أوليه سينيهوبوف، إضافة إلى قتيل في كل من منطقتي زابوريجيا وإيفانو فرانكيفسك. وفي كييف، قال رئيس البلدية فيتالي كليتشكو إن ضربة روسية بمسيّرة نهاراً استهدفت مبنى سكنياً من خمسة طوابق وأودت بحياة شخص، فيما قال رئيس بلدية ميكولايف أولكسندر سينكيفيتش إن غارة جوية قتلت امرأة حاملاً، وإن ضربة أخرى ألحقت أضراراً بترام كان يقل ركاباً.",
+      "وذكرت أسوشيتد برس أن وزارة الدفاع المولدوفية أعلنت انتهاك ثلاث مسيّرات لأجواء البلاد، فيما قالت صحيفة كييف بوست إنها قدمت من اتجاه أوكرانيا ليلاً خلال الغارات الروسية. وقالت الشرطة إن إحداها سقطت في قرية ميهايليني شمالي البلاد وتشبه مسيّرات من طراز \"غيران\"، دون أن تحدد الشرطة أو وزارة الدفاع الجهة المسؤولة، بينما وصفت وزارة الخارجية عمليات الاختراق بأنها \"غير مقبولة\". وفي بولندا، قال وزير الدفاع فلاديسلاف كوسينياك كاميش يوم السبت إن مسيّرة سقطت قرب الحدود الأوكرانية يُرجّح أنها روسية، وإن الجيش الأوكراني حرفها عن مسارها.",
+      "وقال الرئيس الأوكراني فولوديمير زيلينسكي إن بلاده ضربت روسيا بصواريخها الخاصة حصراً لأول مرة، بحسب رويترز، وسمّى صواريخ FP-5 ونبتون وسابسان وFP-7، وفق أسوشيتد برس. وكتب على منصة إكس: \"كانت هذه مهمتنا لعام 2026، أي إدخال الصواريخ الباليستية الأوكرانية في الاستخدام العملياتي، وقد حققناها\". ووصفت أسوشيتد برس مصنع \"إلكتروديتال\"، الذي ربطته بالضربة على منطقة بريانسك، بأنه منتج لمكونات إلكترونية، فيما قال حاكم بريانسك إيغور كوفالتشوك إن الهجمات الأوكرانية أصابت أربعة أشخاص وألحقت أضراراً بمنازل ومدارس ورياض أطفال."
     ],
     "why_it_matters": [
-      "تتجاوز هذه الحصيلة بكثير ما أوردته صحيفة الغارديان سابقاً عن مقتل شخص واحد على الأقل في كييف يوم 26 ديسمبر، في وقت تعاني فيه أجزاء من ست مناطق انقطاع الكهرباء في فصل الشتاء. وتتباين الروايات حول الفترة المشمولة؛ إذ تقول كييف إندبندنت إن الوفيات العشر وقعت خلال اليوم الماضي، بينما يقول موقع TLDR Daily News إنها وقعت منذ انتهاء الهدنة، ولم يتضح ما إذا كانت حالة الوفاة السابقة في كييف مشمولة بها.",
-      "وتُعدّ ضربة بريانسك ثاني استخدام قتالي معروف لصاروخ FP-7، بعد أن أعلن زيلينسكي في 22 ديسمبر أول ضربة ناجحة له على هدف عسكري روسي. وقال زيلينسكي إن هدف أوكرانيا لعام 2026 كان إدخال صواريخها الباليستية المحلية في الاستخدام الفعلي، وإن هذا الهدف قد تحقق. وذكرت أوكراينسكا برافدا ويونايتد24 ميديا أن أوكرانيا سبق أن استهدفت المصنع نفسه في 29 سبتمبر 2025."
+      "بحسب زيلينسكي، أطلقت روسيا خلال الأسبوع الماضي أكثر من 1,750 مسيّرة هجومية ونحو 1,000 قنبلة جوية موجهة على أوكرانيا، بما في ذلك خلال هدنة عيد الميلاد التي استمرت 48 ساعة، وفق أسوشيتد برس والجزيرة. وقال زيلينسكي إن مسيّرة دمّرت جزئياً مستودعاً للصليب الأحمر في منطقة أوديسا، فيما أشار عنوان لشبكة سي إن إن إلى أن الضربات على كييف تركت أجزاء واسعة من المدينة دون مياه وكهرباء.",
+      "وأدت هذه الحوادث إلى دخول مسيّرات مرتبطة بالحرب أجواء بولندا، العضو في حلف شمال الأطلسي (الناتو)، ومولدوفا. وذكرت كييف بوست أن الحلف تابع حادثة السقوط في بولندا. كما نقلت أسوشيتد برس عن وزير الدفاع الفنلندي قوله إن طائرة عسكرية روسية ربما دخلت الأجواء الفنلندية في وقت متأخر من 25 ديسمبر، بعد وقت قصير من إسقاط فنلندا جسماً اعتقدت أنه صاروخ روسي."
     ],
     "whats_next": [
-      "من المقرر أن تبدأ هدنة رأس السنة الساعة 11:01 مساءً بتوقيت كييف يوم 30 ديسمبر، لكن لا يُعرف ما إذا كانت ستصمد أو ما إذا كانت روسيا ستنفذ الهجوم الذي حذّر منه زيلينسكي قبلها. ولم تكن روسيا قد علّقت على ضربة بريانسك حتى وقت نشر التقارير، بحسب موقع بولار نقلاً عن دويتشه فيله، كما لم يُتحقق من الأضرار بشكل مستقل. وتتجه الأنظار إلى أي رد من وزارة الدفاع الروسية أو الكرملين، وإلى توزيع حصيلة الضحايا حسب المناطق، وإلى ما إذا كان وعد فاير بوينت بـ\"المزيد\" سيتبعه ضربات جديدة."
+      "أفادت أسوشيتد برس بأن هدنتين إضافيتين مقررتان، الأولى من 31 ديسمبر إلى 2 يناير، والثانية من 6 إلى 8 يناير بمناسبة عيد الميلاد الأرثوذكسي، ووصفتهما بأنهما مؤشر أولي على تقدم في أحدث المحادثات التي يقودها البيت الأبيض. وكان تقرير سابق لـ\"فوم\" قد حدد موعد بدء هدنة رأس السنة عند الساعة 11:01 مساءً بتوقيت كييف في 30 ديسمبر، فيما لم يتأكد التوقيت الدقيق بعد. وتتجه الأنظار إلى ما إذا كانت روسيا ستنفذ الهجوم الكبير الذي حذّر منه زيلينسكي قبل الهدنة، وأي رد من الكرملين على ضربة بريانسك واختراقات المسيّرات، وما إذا كانت بولندا أو مولدوفا ستتخذان خطوات دبلوماسية أو عبر حلف الناتو."
     ],
-    "meta_description": "مقتل 10 أشخاص على الأقل بهجمات روسية في أوكرانيا، وزيلينسكي يحذر من هجوم واسع قبل هدنة رأس السنة، وكييف تعلن ضرب مصنع لمكونات صواريخ إسكندر في بريانسك.",
+    "meta_description": "مقتل 12 شخصاً بضربات روسية في أوكرانيا، ومسيّرات تخترق أجواء بولندا ومولدوفا، وزيلينسكي يعلن ضرب روسيا بصواريخ أوكرانية الصنع لأول مرة في بريانسك.",
     "keywords": [
       "أخبار الحرب الروسية الأوكرانية",
-      "زيلينسكي هجوم روسي واسع",
+      "ضربات روسية على أوكرانيا اليوم",
+      "مسيرة روسية بولندا",
+      "اختراق أجواء مولدوفا",
+      "زيلينسكي صواريخ أوكرانية",
       "هدنة رأس السنة أوكرانيا",
-      "صاروخ FP-7 الأوكراني",
-      "ضربة مصنع بريانسك",
-      "صواريخ إسكندر وكينجال",
-      "قتلى الهجمات الروسية على أوكرانيا"
+      "هجوم مسيرات كييف"
     ]
   },
   "social": {
-    "x": "Russian attacks killed at least 10 people and injured 36 across Ukraine, officials say. Zelensky warns of a possible massive strike before New Year, as Kyiv says it hit an Iskander parts plant in Bryansk. #Ukraine #Russia",
-    "telegram": "🇺🇦 Russian attacks kill at least 10 and injure 36 across Ukraine; six regions partly without power.\nZelensky warns of a possible massive strike before the New Year ceasefire.\nUkraine says its own missiles hit an Iskander parts plant in Bryansk.",
-    "facebook": "Russian attacks have killed at least 10 people and injured 36, including two children, across Ukraine, local authorities say. President Zelensky warned Russia may launch a massive strike before the New Year ceasefire, as Ukraine said it hit a Bryansk plant making Iskander missile parts with its own missiles.",
-    "instagram": "Deadly strikes in Ukraine after the Christmas truce.\nAt least 10 killed and 36 injured, officials say.\nZelensky warns of a massive attack before New Year.\nUkraine says it hit an Iskander parts plant in Russia.\nFull story: link in bio\n#Ukraine #Russia #Zelensky #WorldNews #VoomNews",
-    "linkedin": "Russian attacks killed at least 10 people across Ukraine and left six regions partly without power, local authorities said on 27 December. President Zelensky warned of a possible massive strike before the New Year ceasefire. Separately, Ukraine said it struck a sanctioned Bryansk plant that makes Iskander and Kinzhal missile parts using only domestically built missiles, including the FP-7. The strike signals Ukraine's push to field its own long-range capability and target Russia's missile supply chain.",
-    "whatsapp": "Russian attacks kill 10 across Ukraine as Zelensky warns of New Year strike.\nUkraine says its own missiles hit a Russian Iskander parts plant, raising stakes before the 30 December truce."
+    "x": "Russian strikes killed 12 across Ukraine on Sunday, officials said, as Moldova and Poland reported drone incursions. Zelensky says Ukraine hit Russia using only its own missiles for the first time. #Ukraine #Russia",
+    "telegram": "🇺🇦 Russian attacks killed 12 people across Ukraine, including a pregnant woman in Mykolaiv.\nMoldova says three drones entered its airspace; one exploded near a village.\nZelensky says Ukraine struck Russia with only domestic missiles for the first time.",
+    "facebook": "Russian attacks killed 12 people across Ukraine on Sunday, according to officials, with deaths in Donetsk, Kharkiv, Kyiv, Mykolaiv and other regions. Moldova and Poland both reported drone incursions near the Ukrainian border. Zelensky said Ukraine had hit Russia using only its own missiles for the first time.",
+    "instagram": "Russian strikes kill 12 across Ukraine.\nDeaths reported in Donetsk, Kharkiv, Kyiv and Mykolaiv.\nDrones crossed into Moldova and Poland.\nZelensky: Ukraine hit Russia with only its own missiles.\nFull story: link in bio\n#Ukraine #Russia #Moldova #Poland #WorldNews",
+    "linkedin": "Russian attacks killed 12 people across Ukraine on 27 December, officials said, while Zelensky reported more than 1,750 attack drones launched in a single week. Drone incursions into Moldova and NATO member Poland underline the security risks for Ukraine's neighbours. Kyiv also said it struck Russia using only domestically produced missiles for the first time, a milestone for its defence industry. Two further pauses in fighting are planned around New Year and Orthodox Christmas amid White House-led talks.",
+    "whatsapp": "Russian strikes kill 12 in Ukraine as drones cross into Poland and Moldova.\nThe incidents raise security concerns for Ukraine's neighbours ahead of planned New Year ceasefire talks."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Paragraph 4 of 'What happened' had four sentences; the Voom limit is 2 to 3. It was split and trimmed, and the material moved to other sections.; Why it matters: 'which would reduce its reliance on foreign-supplied long-range weapons' is not in the fact sheet. Removed as unsourced analysis.; Why it matters: the earlier 'one death in Kyiv' figure was unattributed. It is now attributed to the Guardian's Boxing Day report.; Why it matters: 'add to pressure on civilians' is unsourced interpretation. Softened to a factual description of the power cuts.; 'Ukraine previously struck the same plant on 29 September 2025' was unattributed. It is now attributed to Ukrainska Pravda and United24 Media.; 'according to reports' is vague attribution for the claim that the deaths came two days after the ceasefire ended. It is now attributed to The Boston Report, which cited the Kyiv Independent and the BBC.; 'Russia had not commented' was unattributed. It is now attributed to Pollar, citing Deutsche Welle.; What's next: 'Fire Point's promise of more FP-7 launches' overstates the source, which only says 'more to come!'. Corrected.; Key point 2 lacked the official title on first mention of Zelensky. 'Ukrainian President' added.; Headline: 'warns of New Year strike' could be read as a strike on New Year's Day. Changed to 'massive strike', matching Zelensky's quoted words.; Key point 1 and the Ivano-Frankivsk sentence reproduced source wording almost verbatim. Rephrased to avoid copying runs of more than eight words.; Meta description said 'killed 10' and stated the plant strike as fact. Changed to 'at least 10' and 'Kyiv said it hit'; it is still within the 140 to 155 character limit."
+    "score": 9,
+    "notes": "Key point 2 said Moldova's incursion came 'a day after' the Poland crash. The Poland crash was at 7.24pm on Saturday and the Moldova incursion was overnight into Sunday, so it was hours later. Changed to 'hours after', with Poland attributed as the source of the 'likely Russian' assessment.; What happened para 4 credited AP with the claim that Ukraine used only domestic missiles for the first time. In the fact sheet, that line comes from Reuters. AP supplied the X quote and the missile list. Attribution corrected.; 'The target was the Elektrodetal plant in Bryansk region' is stated as fact, but the fact sheet only gives AP's description of Elektrodetal under the Bryansk heading. Rephrased so the claim is attributed to AP's reporting.; What happened para 3 had four sentences; the format allows 2 to 3. Merged sentences.; 'No authority named who was responsible' overstated the source. The fact sheet says only that neither the police nor the Defence Ministry named anyone. Made precise.; Why it matters para 2 said the incidents 'show the war spilling into neighbouring states'. This is unattributed analysis, so it was rewritten neutrally.; 'In midwinter' does not appear in the fact sheet. Removed. The Kyiv water and power claim is now attributed to a CNN headline, since no details are available.; What's next attributed the 30 December 11.01pm start time to 'earlier reports'. It actually comes from our own earlier version, not a cited source. Attribution corrected and flagged as unconfirmed.; Close copying from the fact sheet wording on three passages: the Donetsk apartment blocks, the 1,750 drones and 1,000 bombs, and Finland's shootdown. All rephrased.; Meta description said 'Kyiv used', which could be confused with the Kyiv strikes. Changed to 'Ukraine used'; the length is now 149 characters."
   },
   "breaking": false,
   "status": "published"

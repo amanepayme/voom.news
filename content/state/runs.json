@@ -1,5 +1,35 @@
 [
   {
+    "started_at": "2026-12-27T18:13:49.643Z",
+    "edition": "update",
+    "wire_items": 412,
+    "published": [
+      "yaounde-stadium-crush-before-tiakola-concert-kills-at-least-21",
+      "six-nations-warn-over-reported-rsf-entry-into-sudan-from-ethiopia",
+      "abu-dhabi-and-rak-chase-world-records-with-new-year-s-eve-2027-shows",
+      "sharjah-bus-crash-5-victims-flown-home-8-more-to-be-repatriated-monday",
+      "dr-congo-ebola-cases-top-14-000-as-death-toll-passes-7-000",
+      "dubai-hosts-second-world-sports-summit-with-over-2-000-sports-figures",
+      "uae-weather-fair-to-partly-cloudy-monday-liwa-to-reach-27-c",
+      "saudi-central-bank-licenses-fund-me-for-debt-based-crowdfunding",
+      "leela-palaces-plans-27-hotels-with-first-resort-abroad-on-palm-jumeirah"
+    ],
+    "updated": [
+      "coalition-destroys-houthi-cruise-missile-fired-towards-riyadh",
+      "israeli-strike-south-of-beirut-targets-senior-hezbollah-commander",
+      "russian-missiles-hit-kyiv-an-hour-after-christmas-truce-ends",
+      "bangladesh-prosecutor-says-sheikh-hasina-will-be-arrested-if-she-returns",
+      "alcaraz-and-djokovic-headline-riyadh-s-six-kings-slam-from-27-december"
+    ],
+    "held": [
+      {
+        "story": "uae-investors-exit-world-liberty-financial-trust-bank",
+        "reason": "fact-check score 7: Sourcing caveat: the fact sheet is built only from search summaries of crypto and aggregator sites, not the original WSJ or CNBC reports or the UAE government statement. The researcher says these facts should be checked before publication. Because the story involves a senior member of the ruling family, verify against WSJ, CNBC and any official or WAM statement before publishing.; Headline said 'US bank'. The stake was in the parent company of a proposed bank that has only preliminary conditional approval. Changed to 'planned US bank'.; Key point 1 was 25 words, not under 25. Trimmed.; Key point 3 said 'it had encouraged', which is ambiguous. Clarified that the government did the encouraging.; 'CNBC reported on 24 December' relies on a weekday the researcher calculated. The fact sheet's Conflicts section says the sources do not state that date. Removed the specific date.; The CNBC quote 'fully exited, bank included' came via The Block's summary, but the article gave no secondary attribution. Added 'The Block reported'.; Why it matters: 'making this one of the most prominent Gulf-linked positions in a US crypto venture' is unsupported editorial judgement. Removed.; The WAM sentence was reworded so it describes only Voom's own search, without implying the statement does not exist.; Meta description and keywords were empty. Added both; meta description is 143 characters.; Added background from the fact sheet that Donald Trump announced World Liberty Financial in September 2024, for international readers."
+      }
+    ],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-27T13:58:30.899Z",
     "edition": "update",
     "wire_items": 417,

@@ -1,0 +1,62 @@
+{
+  "id": "b3640e5cf123",
+  "slug": "uae-investors-give-up-49-stakes-in-world-liberty-and-planned-us-bank",
+  "image_queries": [],
+  "photo_tries": 0,
+  "story_key": "uae-investors-exit-world-liberty-financial-trust-bank",
+  "category": "fintech",
+  "countries": [
+    "AE",
+    "US"
+  ],
+  "published_at": "2026-12-27T18:25:33.323Z",
+  "updated_at": "2026-12-27T18:25:33.323Z",
+  "updates": [],
+  "sources": [],
+  "en": {
+    "headline": "UAE investors give up 49% stakes in World Liberty and planned US bank",
+    "dek": "Aryam Investment 1 donated its World Liberty Financial stake to a US charitable trust, according to reports citing the Wall Street Journal, and a UAE government statement confirmed the divestment.",
+    "key_points": [
+      "Aryam Investment 1, backed by Sheikh Tahnoon bin Zayed Al Nahyan, reportedly donated its 49% World Liberty Financial stake to a US charitable trust.",
+      "CNBC reported that the UAE investors also gave up a 49% stake in the parent of World Liberty Trust Company, a proposed US bank.",
+      "A UAE government statement confirmed the divestment and said the government had encouraged the investors to exit, according to reports."
+    ],
+    "what_happened": [
+      "Aryam Investment 1, a company backed by His Highness Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's National Security Adviser, has given away its 49% stake in US crypto firm World Liberty Financial, according to Cointelegraph and TokenPost. The outlets said the stake went to a US charitable trust as a donation rather than a sale. The Wall Street Journal first reported the exit on 23 December 2026, according to Cointelegraph and The Crypto Times.",
+      "A UAE government statement confirmed the divestment and said the government had encouraged the investors to exit, according to Cointelegraph, TokenPost and Bitcoin.com News. WiseVoter reported that the statement described the investors as tied to the ruling family and said a government-linked company paid $500 million for the stake shortly before President Donald Trump's second inauguration in January 2025. The reports Voom reviewed do not name the body that issued the statement, and Voom could not find a record of it from WAM, the UAE state news agency.",
+      "The recipient is the newly formed US Health and Education Trust, according to TokenPost, Bitcoin.com News and WiseVoter, which said former US Senator Tom Harkin, an Iowa Democrat, will oversee its distributions. TokenPost said the trust will receive payouts from the stake until the shares are sold. World Liberty Financial said it was \"grateful\" to have worked with the Emirati investors, Bitcoin.com News reported.",
+      "Separately, CNBC later reported that the UAE investors had also given up their 49% stake in the parent company of World Liberty Trust Company, the firm's proposed national trust bank, according to The Block, TokenPost and The Crypto Times. \"The UAE investors are fully exited, bank included,\" a person familiar with the deal told CNBC, The Block reported. The Block said CNBC did not specify who received the bank stake or whether it was donated, and that point remains unconfirmed."
+    ],
+    "why_it_matters": [
+      "Investors backed by Sheikh Tahnoon had held the largest outside stakes in both World Liberty Financial and its planned bank, according to The Crypto Times. TokenPost reported that World Liberty Trust Company has preliminary conditional approval from the Office of the Comptroller of the Currency, the US regulator for national banks. It also reported that the bank plans to issue and redeem USD1, a dollar-pegged stablecoin. World Liberty Financial keeps a 38% stake in the planned bank, according to The Crypto Times. Donald Trump announced the company in September 2024 as a crypto venture his sons would enter, and Eric Trump co-founded it.",
+      "The exit comes as US lawmakers prepare to examine the deal. Cointelegraph said it came ahead of expected congressional investigations. CNBC reported that the bank exit came less than two weeks before Democrats gain subpoena power in Congress, according to The Crypto Times. None of the reports Voom reviewed indicate any wider effect on other UAE or Gulf crypto investments."
+    ],
+    "whats_next": [
+      "Senator Richard Blumenthal has given World Liberty a January deadline to respond, Cointelegraph reported. WiseVoter said the incoming chair of the Senate Permanent Subcommittee on Investigations has requested records on the deal. It added that the incoming chair of the Senate Banking Committee plans to examine how quickly regulators approved World Liberty's banking licence. Readers should watch for clarity on who now holds the bank stake and when the donated World Liberty shares will be sold."
+    ],
+    "meta_description": "UAE investors backed by Sheikh Tahnoon have given up 49% stakes in World Liberty Financial and its planned US trust bank, according to reports.",
+    "keywords": [
+      "World Liberty Financial",
+      "Sheikh Tahnoon",
+      "Aryam Investment 1",
+      "UAE investors World Liberty",
+      "World Liberty Trust Company",
+      "USD1 stablecoin",
+      "Trump crypto UAE"
+    ]
+  },
+  "social": {
+    "x": "",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "whatsapp": ""
+  },
+  "factcheck": {
+    "score": 7,
+    "notes": "Sourcing caveat: the fact sheet is built only from search summaries of crypto and aggregator sites, not the original WSJ or CNBC reports or the UAE government statement. The researcher says these facts should be checked before publication. Because the story involves a senior member of the ruling family, verify against WSJ, CNBC and any official or WAM statement before publishing.; Headline said 'US bank'. The stake was in the parent company of a proposed bank that has only preliminary conditional approval. Changed to 'planned US bank'.; Key point 1 was 25 words, not under 25. Trimmed.; Key point 3 said 'it had encouraged', which is ambiguous. Clarified that the government did the encouraging.; 'CNBC reported on 24 December' relies on a weekday the researcher calculated. The fact sheet's Conflicts section says the sources do not state that date. Removed the specific date.; The CNBC quote 'fully exited, bank included' came via The Block's summary, but the article gave no secondary attribution. Added 'The Block reported'.; Why it matters: 'making this one of the most prominent Gulf-linked positions in a US crypto venture' is unsupported editorial judgement. Removed.; The WAM sentence was reworded so it describes only Voom's own search, without implying the statement does not exist.; Meta description and keywords were empty. Added both; meta description is 143 characters.; Added background from the fact sheet that Donald Trump announced World Liberty Financial in September 2024, for international readers."
+  },
+  "breaking": false,
+  "status": "held"
+}

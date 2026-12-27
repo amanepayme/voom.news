@@ -14,7 +14,7 @@
     "YE"
   ],
   "published_at": "2026-12-26T13:47:02.920Z",
-  "updated_at": "2026-12-27T14:03:07.515Z",
+  "updated_at": "2026-12-27T18:17:39.305Z",
   "updates": [
     {
       "at": "2026-12-26T17:54:26.414Z",
@@ -27,118 +27,121 @@
     {
       "at": "2026-12-27T14:03:07.515Z",
       "note": "Updated with Saudi Civil Defence's toll of two dead and 24 injured and their nationalities, a reported Houthi attack on a Jeddah substation, a tanker hit off Jubail and Sunday's Gulf market falls."
+    },
+    {
+      "at": "2026-12-27T18:17:39.305Z",
+      "note": "The coalition has now confirmed the Houthi attack on a Jeddah substation transformer, and Houthi-run TV reports 11 killed in a Saudi strike on a Taiz market."
     }
   ],
   "sources": [
     {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/saudi-arabia/houthis-target-power-facility-in-jeddah-coalition-says-3017944"
+    },
+    {
+      "name": "ThePrint (Reuters)",
+      "url": "https://theprint.in/world/eleven-killed-in-saudi-strike-in-yemen-houthi-run-tv-reports/3137754/"
+    },
+    {
+      "name": "Jerusalem Post (Reuters)",
+      "url": "https://www.jpost.com/middle-east/article-919508"
+    },
+    {
+      "name": "TASS",
+      "url": "https://tass.com/world/2241711"
+    },
+    {
+      "name": "Israel.com",
+      "url": "https://israel.com/news/houthi-tv-says-saudi-strike-on-taiz-market-killed-11-and-wounded-21"
+    },
+    {
+      "name": "Clash Report",
+      "url": "https://clashreport.com/world/articles/strike-on-taiz-market-reportedly-kills-11-as-houthis-blame-saudi-arabia-w53pl623p7s"
+    },
+    {
+      "name": "News USA Today",
+      "url": "https://news-usa.today/coalition-vows-firm-response-houthi-jeddah-power-station-attack/"
+    },
+    {
       "name": "The National",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/27/live-iran-war-tanker-strikes-saudi-arabia/"
-    },
-    {
-      "name": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/gulf/photos-riyadh-deputy-governor-visit-injured-houthi-attack-saudi-arabia"
-    },
-    {
-      "name": "The Defense Post",
-      "url": "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/"
-    },
-    {
-      "name": "Gulf News",
-      "url": "https://gulfnews.com/world/gulf/saudi/two-women-killed-24-injured-by-debris-from-intercepted-houthi-missile-in-riyadh-1.500796910"
-    },
-    {
-      "name": "dpa via Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/debris-intercepted-houthi-missile-kills-164823360.html"
-    },
-    {
-      "name": "AP via US News",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis"
-    },
-    {
-      "name": "Astig.ph",
-      "url": "https://astig.ph/riyadh-houthi-missile-debris-two-killed-filipinos-wounded-2026"
-    },
-    {
-      "name": "Business Upturn",
-      "url": "https://businessupturn.com/asia/middle-east-asia/saudi-arabia/saudi-arabia-intercepts-two-houthi-drones-as-riyadh-reels-from-deadly-missile-attack"
     }
   ],
   "en": {
-    "headline": "Houthi missile debris kills two women and injures 24 in Riyadh",
-    "dek": "Saudi Civil Defence said the women were Egyptian and Syrian, and Filipinos, Indians and Bangladeshis were among the injured, as most Gulf stock markets fell on Sunday.",
+    "headline": "Houthis targeted Jeddah power substation, Saudi-led coalition says",
+    "dek": "Houthi-run TV said on Sunday that a Saudi strike on a market in Yemen's Taiz killed 11 people, after missile debris injured 24 people in Riyadh.",
     "key_points": [
-      "Saudi Civil Defence said debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh on Saturday.",
-      "The injured were eight Saudis and 16 people from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia, Civil Defence said.",
-      "Saudi Arabia's main index fell 0.7% on Sunday, a drop Finimize linked mainly to a tanker reported hit by a projectile off Jubail."
+      "The Saudi-led coalition said the Houthis attacked an electricity transformer at a Jeddah substation on Sunday and vowed a firm response.",
+      "Houthi-run Al Masirah TV said a Saudi strike on a market in Taiz killed 11 people and wounded 21; Saudi Arabia has not commented.",
+      "The reports come after missile debris injured 24 people in Riyadh, among them Bangladeshi, Filipino and Indian nationals, according to TASS."
     ],
     "what_happened": [
-      "Debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh on Saturday, 26 December, according to Saudi Civil Defence, as reported by The Defense Post, Gulf News and dpa. Civil Defence said one of the women was Egyptian and the other Syrian. The debris fell on civilian properties after the interception, Gulf News reported, and Civil Defence described the damage as limited, according to The Defense Post, or minor, according to dpa, without giving details.",
-      "The Saudi-led coalition said its air defences intercepted and destroyed a cruise missile launched towards the Riyadh region on Saturday, dpa and The Defense Post reported, while AP described the weapon only as a missile. AP said these were the first deaths in Riyadh linked to the fighting since October; The Defense Post, citing The New Arab, said a Houthi attack on King Khalid International Airport that month killed 13 people. Prince Mohammed bin Abdulrahman bin Abdulaziz, Deputy Governor of Riyadh Region, visited the injured, who were being treated in several Riyadh hospitals, on Saturday, according to the Saudi Press Agency, as reported by Khaleej Times.",
-      "The National carried a headline saying the Houthis had attacked an electricity substation in Jeddah, citing the Saudi-led coalition, but the full report was not available to Voom and no details of the attack or any damage have been confirmed. Separately, the coalition said Saudi air defences intercepted two Houthi drones launched towards western parts of the kingdom on Sunday, 27 December, according to Business Upturn; it is not clear whether this is linked to the Jeddah report. UK Maritime Trade Operations said a tanker reported being hit by an unknown projectile 69 nautical miles northeast of Jubail, with the projectile striking the engine room and starting a fire on the upper deck.",
-      "Most Gulf stock markets fell on Sunday, with Saudi Arabia's main index down 0.7% and Saudi Aramco shares down 0.8%, according to Finimize. Qatar's main index slipped 0.1%, while markets in Bahrain and Oman rose, Finimize said. Finimize attributed the Saudi decline mainly to the tanker incident, while a Reuters headline pointed to tanker attacks, Saudi-Houthi hostilities and Iran-related risks together."
+      "The Coalition to Restore Legitimacy in Yemen said the Houthis targeted an electricity transformer at a substation in Jeddah on Sunday, 27 December, Arab News reported. Coalition spokesman Maj. Gen. Turki Al-Maliki said on X that the coalition would deliver a \"firm response\" to \"systematic Houthi attacks\" on civilians and civilian infrastructure. In his statement carried by the Saudi Press Agency, as quoted by TASS, he said: \"One of the electrical transformers at a power transmission station in Jeddah came under attack by the Houthi militia.\"",
+      "The extent of any damage is not clear. The Makkah-based Muslim World League, which condemned what it called a \"terrorist\" attack, said a transformer was damaged, while the coalition gave no casualty or damage figures, according to tafs.uz as cited by the aggregator News USA Today. The same aggregator, citing Anews and tafs.uz, said the attack came hours after Saudi air defences intercepted two Houthi drones heading for western Saudi Arabia, a link not confirmed by other sources.",
+      "In Yemen, Houthi-run Al Masirah TV said on Sunday that a Saudi strike on a market in Taiz governorate killed 11 people and wounded 21, according to Reuters. Reuters said Saudi Arabia did not immediately respond to a request for comment, noting the kingdom has previously said the coalition takes all necessary measures to avoid civilian casualties. Israel.com said no date was given for the strike, and the aggregator Clash Report gave a different Al Masirah toll of at least 11 killed and 33 wounded across Yemen on Sunday, mostly in Taiz.",
+      "Arab News said the Jeddah attack came a day after Saudi air defences reportedly intercepted and destroyed a Houthi cruise missile launched towards Riyadh; AP described the weapon only as a missile. Missile debris injured 24 people in Riyadh, according to earlier reports."
     ],
     "why_it_matters": [
-      "Sixteen of the 24 people injured in Riyadh were foreign nationals, including people from the Philippines, India, Bangladesh, Egypt and Syria, though the number from each country has not been reported. AP reported that the attacks have hurt Saudi Arabia's economy, led to the postponement of some major investment and other events, and prompted Saudi Arabia to ask allies, including the United States, for help with its defence. AP also reported that Saudi Arabia bans filming drone and missile attacks and has detained people who did so.",
-      "The deaths follow an incident on 3 December, when debris from an intercepted Houthi missile fell on an office tower in Riyadh and injured four people, according to the Saudi Press Agency, as cited by Gulf News. The Defense Post said the Houthis have claimed strikes on Saudi refineries and a Riyadh power station since coalition strikes on Houthi military targets at Ras Isa in late November. Coalition spokesman Turki Al Maliki said the coalition will act against any ship that tries to bypass the UN mechanism and enters Yemeni ports without authorisation, The Defense Post reported."
+      "The coalition's statement points to Houthi attacks reaching civilian power infrastructure in western Saudi Arabia, shortly after the Riyadh incident. TASS reported that the Houthis stepped up cross-border attacks on Saudi air bases and energy infrastructure after an escalation in 2026, and that the Saudi air force has responded with large strikes on Houthi positions. According to TASS, those injured in Riyadh included nationals of Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia.",
+      "Muslim World League secretary-general Sheikh Mohammad bin Abdulkarim Al-Issa said the attacks \"confirm the criminal approach of this militia, which deliberately targets civilians and civilian facilities\", and pledged support for any measures Saudi Arabia takes to protect its citizens and residents. On the Yemeni side, the Taiz casualty figures come only from Houthi-run media. Clash Report also said Yemen's internationally recognised government blamed the Houthis for a drone strike on a Taiz school sheltering displaced people on Saturday that killed seven civilians, while a Houthi official blamed Saudi warplanes; these details have not been independently confirmed."
     ],
     "whats_next": [
-      "Watch for official details of the reported Jeddah substation attack, including whether power was cut, and for any update on the condition of the 24 injured in Riyadh. The tanker's name, flag and any casualties have not been released, and it is not known who fired the projectile. It also remains unclear whether the Houthis will claim the missile behind the Riyadh deaths and whether the Riyadh power station they named was hit. No source has yet reported how markets in Dubai, Abu Dhabi or Kuwait traded."
+      "Watch for official details on whether power was cut in Jeddah, which weapon was used and whether there were casualties, and whether the Houthis claim the Jeddah attack or the Riyadh missile. It is not yet known what the coalition's promised firm response will involve; a New York Post headline said Saudi-led forces hit Houthi ballistic missile and drone workshops, but no place, date or source has been confirmed. Also watch for any coalition response to the Taiz market report, updates on the 24 injured in Riyadh, and any news on the tanker off Jubail."
     ],
-    "meta_description": "Houthi missile debris killed two women and injured 24 people in Riyadh, Saudi Civil Defence said, as Saudi stocks and most Gulf markets fell on Sunday.",
+    "meta_description": "The Saudi-led coalition says the Houthis attacked a Jeddah substation transformer, as Houthi TV reports 11 killed in a Saudi strike on a Taiz market.",
     "keywords": [
+      "Jeddah substation attack",
+      "Houthi attack Jeddah",
+      "Jeddah power station Houthis",
+      "Taiz market strike",
       "Houthi missile debris Riyadh",
-      "Riyadh attack two women killed",
-      "Filipinos injured Riyadh",
-      "Saudi Civil Defence Riyadh",
-      "Saudi stock market fall",
-      "tanker hit off Jubail",
-      "Riyadh missile attack injured"
+      "Saudi Houthi escalation",
+      "Turki Al-Maliki coalition"
     ]
   },
   "ar": {
-    "headline": "حطام صاروخ حوثي يقتل امرأتين ويصيب 24 شخصاً في الرياض",
-    "dek": "أفاد الدفاع المدني السعودي بأن المرأتين مصرية وسورية، وبين المصابين فلبينيون وهنود وبنغلاديشيون، فيما تراجعت معظم أسواق الأسهم الخليجية يوم الأحد.",
+    "headline": "التحالف: الحوثيون استهدفوا محطة كهرباء في جدة",
+    "dek": "قناة تابعة للحوثيين أفادت الأحد بمقتل 11 شخصاً في غارة سعودية على سوق في تعز اليمنية، بعد إصابة 24 شخصاً بشظايا صاروخ في الرياض.",
     "key_points": [
-      "قال الدفاع المدني السعودي إن حطام صاروخ حوثي جرى اعتراضه قتل امرأتين وأصاب 24 شخصاً في الرياض يوم السبت.",
-      "أوضح الدفاع المدني أن المصابين 8 سعوديين و16 شخصاً من اليمن وسوريا ومصر وبنغلاديش والفلبين والهند وإثيوبيا.",
-      "تراجع المؤشر الرئيسي للسوق السعودية 0.7% يوم الأحد، وربطت فينيمايز الهبوط أساساً بناقلة أفيد بإصابتها بمقذوف قبالة الجبيل."
+      "أعلن التحالف بقيادة السعودية أن الحوثيين هاجموا محوّلاً كهربائياً في محطة بجدة يوم الأحد، متوعداً برد حازم.",
+      "قالت قناة المسيرة التابعة للحوثيين إن غارة سعودية على سوق في تعز أسفرت عن 11 قتيلاً و21 جريحاً، ولم تعلّق السعودية.",
+      "تأتي هذه التطورات بعد إصابة 24 شخصاً بشظايا صاروخ في الرياض، بينهم مواطنون من بنغلاديش والفلبين والهند، وفق وكالة تاس."
     ],
     "what_happened": [
-      "لقيت امرأتان حتفهما وأصيب 24 شخصاً في الرياض يوم السبت 26 ديسمبر جراء سقوط حطام صاروخ حوثي جرى اعتراضه، وفق الدفاع المدني السعودي، بحسب ما نقلته ذا ديفنس بوست وغلف نيوز ووكالة الأنباء الألمانية (د ب أ). وذكر الدفاع المدني أن إحدى المرأتين مصرية والأخرى سورية. وأفادت غلف نيوز بأن الحطام سقط على ممتلكات مدنية عقب الاعتراض، فيما وصف الدفاع المدني الأضرار بأنها محدودة بحسب ذا ديفنس بوست، أو طفيفة بحسب د ب أ، من دون تقديم تفاصيل.",
-      "وأعلن التحالف بقيادة السعودية أن دفاعاته الجوية اعترضت ودمرت صاروخ كروز أُطلق باتجاه منطقة الرياض يوم السبت، وفق ما أوردته د ب أ وذا ديفنس بوست، في حين اكتفت وكالة أسوشيتد برس بوصفه صاروخاً. وقالت أسوشيتد برس إنها أول وفيات في الرياض مرتبطة بالقتال منذ أكتوبر، بينما ذكرت ذا ديفنس بوست، نقلاً عن العربي الجديد، أن هجوماً حوثياً على مطار الملك خالد الدولي في ذلك الشهر أودى بحياة 13 شخصاً. وزار صاحب السمو الأمير محمد بن عبدالرحمن بن عبدالعزيز، نائب أمير منطقة الرياض، المصابين الذين يتلقون العلاج في عدد من مستشفيات الرياض يوم السبت، بحسب وكالة الأنباء السعودية (واس)، كما نقلت خليج تايمز.",
-      "ونشرت ذا ناشيونال عنواناً يفيد بأن الحوثيين هاجموا محطة تحويل كهرباء في جدة، نقلاً عن التحالف بقيادة السعودية، غير أن التقرير الكامل لم يكن متاحاً لـ«ووم»، ولم تتأكد أي تفاصيل عن الهجوم أو أضراره. وفي سياق منفصل، أعلن التحالف أن الدفاعات الجوية السعودية اعترضت طائرتين مسيّرتين حوثيتين أُطلقتا نحو المناطق الغربية من المملكة يوم الأحد 27 ديسمبر، وفق بزنس أبترن، ولم يتضح ما إذا كان ذلك مرتبطاً بتقرير جدة. وقالت هيئة عمليات التجارة البحرية البريطانية إن ناقلة أبلغت عن إصابتها بمقذوف مجهول على بعد 69 ميلاً بحرياً شمال شرقي الجبيل، إذ أصاب المقذوف غرفة المحركات وأشعل حريقاً على السطح العلوي.",
-      "وتراجعت معظم أسواق الأسهم الخليجية يوم الأحد، إذ انخفض المؤشر الرئيسي للسوق السعودية 0.7% وسهم أرامكو السعودية 0.8%، وفق فينيمايز. وأضافت فينيمايز أن المؤشر الرئيسي في قطر تراجع 0.1%، بينما ارتفعت سوقا البحرين وعُمان. وعزت فينيمايز الهبوط السعودي أساساً إلى حادثة الناقلة، في حين أشار عنوان لرويترز إلى الهجمات على الناقلات والأعمال العدائية بين السعودية والحوثيين والمخاطر المتعلقة بإيران مجتمعة."
+      "أعلن تحالف دعم الشرعية في اليمن أن الحوثيين استهدفوا محوّلاً كهربائياً في محطة تحويل بجدة يوم الأحد 27 ديسمبر، بحسب صحيفة عرب نيوز. وقال المتحدث باسم التحالف اللواء الركن تركي المالكي عبر منصة إكس إن التحالف سيقدّم \"رداً حازماً\" على \"الهجمات الحوثية الممنهجة\" ضد المدنيين والبنية التحتية المدنية. وجاء في بيانه الذي نقلته وكالة الأنباء السعودية، وفق ما أوردته وكالة تاس: \"تعرّض أحد المحولات الكهربائية في محطة لنقل الكهرباء بجدة لهجوم من ميليشيا الحوثي\".",
+      "ولا يزال حجم الأضرار غير واضح؛ إذ ذكرت رابطة العالم الإسلامي، ومقرها مكة المكرمة، والتي دانت ما وصفته بالهجوم \"الإرهابي\"، أن محوّلاً تضرر، في حين لم يقدّم التحالف أي أرقام عن الإصابات أو الأضرار، بحسب موقع tafs.uz كما نقله موقع التجميع News USA Today. وأفاد الموقع ذاته، نقلاً عن Anews وtafs.uz، بأن الهجوم وقع بعد ساعات من اعتراض الدفاعات الجوية السعودية طائرتين مسيّرتين حوثيتين كانتا متجهتين نحو غرب المملكة، وهو ربط لم تؤكده مصادر أخرى.",
+      "وفي اليمن، قالت قناة المسيرة التابعة للحوثيين يوم الأحد إن غارة سعودية على سوق في محافظة تعز أودت بحياة 11 شخصاً وأصابت 21 آخرين، وفقاً لوكالة رويترز. وأشارت رويترز إلى أن السعودية لم تردّ فوراً على طلب للتعليق، لافتة إلى أن المملكة سبق أن أكدت أن التحالف يتخذ جميع الإجراءات اللازمة لتجنب سقوط ضحايا مدنيين. وذكر موقع Israel.com أنه لم يُحدَّد تاريخ للغارة، فيما أورد موقع التجميع Clash Report حصيلة مختلفة منسوبة إلى المسيرة تبلغ 11 قتيلاً على الأقل و33 جريحاً في أنحاء اليمن يوم الأحد، معظمهم في تعز.",
+      "وأوضحت عرب نيوز أن هجوم جدة جاء بعد يوم من إعلان الدفاعات الجوية السعودية، بحسب التقارير، اعتراض وتدمير صاروخ كروز حوثي أُطلق باتجاه الرياض، بينما وصفت وكالة أسوشيتد برس السلاح بأنه صاروخ فقط. وكانت تقارير سابقة قد أفادت بإصابة 24 شخصاً بشظايا الصاروخ في الرياض."
     ],
     "why_it_matters": [
-      "كان 16 من أصل 24 مصاباً في الرياض من الرعايا الأجانب، بينهم أشخاص من الفلبين والهند وبنغلاديش ومصر وسوريا، دون الإعلان عن عدد المصابين من كل جنسية. وأفادت أسوشيتد برس بأن الهجمات أضرت باقتصاد السعودية، وأدت إلى تأجيل بعض الفعاليات الاستثمارية الكبرى وغيرها، ودفعت المملكة إلى طلب المساعدة الدفاعية من حلفائها، ومنهم الولايات المتحدة. كما ذكرت أسوشيتد برس أن السعودية تحظر تصوير هجمات الطائرات المسيّرة والصواريخ، وأنها احتجزت أشخاصاً قاموا بذلك.",
-      "وتأتي الوفيات بعد حادثة وقعت في 3 ديسمبر، حين سقط حطام صاروخ حوثي جرى اعتراضه على برج مكاتب في الرياض وأصاب 4 أشخاص، وفق وكالة الأنباء السعودية كما نقلت غلف نيوز. وذكرت ذا ديفنس بوست أن الحوثيين أعلنوا مسؤوليتهم عن ضربات على مصافٍ سعودية ومحطة كهرباء في الرياض منذ غارات التحالف على أهداف عسكرية حوثية في رأس عيسى أواخر نوفمبر. وقال المتحدث باسم التحالف العميد تركي المالكي إن التحالف سيتخذ إجراءات ضد أي سفينة تحاول الالتفاف على آلية الأمم المتحدة وتدخل الموانئ اليمنية من دون تصريح، بحسب ذا ديفنس بوست."
+      "يشير بيان التحالف إلى أن الهجمات الحوثية باتت تطال البنية التحتية المدنية للكهرباء في غرب السعودية، بعد وقت قصير من حادثة الرياض. وذكرت وكالة تاس أن الحوثيين كثّفوا هجماتهم العابرة للحدود على القواعد الجوية ومنشآت الطاقة السعودية إثر تصعيد في عام 2026، وأن سلاح الجو السعودي ردّ بضربات واسعة على مواقع الحوثيين. ووفقاً لتاس، شمل المصابون في الرياض مواطنين من اليمن وسوريا ومصر وبنغلاديش والفلبين والهند وإثيوبيا.",
+      "وقال الأمين العام لرابطة العالم الإسلامي الشيخ الدكتور محمد بن عبدالكريم العيسى إن هذه الهجمات \"تؤكد النهج الإجرامي لهذه الميليشيا التي تتعمد استهداف المدنيين والمنشآت المدنية\"، معلناً تأييد أي إجراءات تتخذها المملكة لحماية مواطنيها والمقيمين على أرضها. وعلى الجانب اليمني، تصدر أرقام ضحايا تعز عن وسائل إعلام حوثية فقط. كما ذكر موقع Clash Report أن الحكومة اليمنية المعترف بها دولياً حمّلت الحوثيين مسؤولية هجوم بطائرة مسيّرة على مدرسة في تعز تؤوي نازحين يوم السبت أسفر عن مقتل سبعة مدنيين، بينما اتهم مسؤول حوثي الطائرات الحربية السعودية، ولم يتسنَّ التحقق من هذه التفاصيل بشكل مستقل."
     ],
     "whats_next": [
-      "يُترقب صدور تفاصيل رسمية عن الهجوم المُبلغ عنه على محطة الكهرباء في جدة، بما في ذلك ما إذا كانت الكهرباء قد انقطعت، وأي مستجدات بشأن حالة المصابين الـ24 في الرياض. ولم يُكشف بعد عن اسم الناقلة أو علمها أو وقوع إصابات على متنها، كما لا يُعرف من أطلق المقذوف. ولا يزال غير واضح ما إذا كان الحوثيون سيعلنون مسؤوليتهم عن الصاروخ الذي تسبب في الوفيات بالرياض، وما إذا كانت محطة الكهرباء التي ذكروها في الرياض قد أصيبت فعلاً. ولم يورد أي مصدر حتى الآن أداء أسواق دبي وأبوظبي والكويت."
+      "تتجه الأنظار إلى صدور تفاصيل رسمية بشأن ما إذا كانت الكهرباء قد انقطعت في جدة، ونوع السلاح المستخدم، ووجود إصابات من عدمه، وما إذا كان الحوثيون سيتبنون هجوم جدة أو صاروخ الرياض. ولم يُعرف بعد ما سيتضمنه الرد الحازم الذي توعد به التحالف؛ إذ أفاد عنوان في صحيفة نيويورك بوست بأن القوات بقيادة السعودية ضربت ورشاً حوثية للصواريخ الباليستية والطائرات المسيّرة، دون تأكيد المكان أو التاريخ أو المصدر. ويُرتقب كذلك أي رد من التحالف على تقرير سوق تعز، وتحديثات بشأن المصابين الـ24 في الرياض، وأي مستجدات حول الناقلة قبالة الجبيل."
     ],
-    "meta_description": "حطام صاروخ حوثي يقتل امرأتين ويصيب 24 شخصاً في الرياض وفق الدفاع المدني السعودي، وسط تراجع الأسهم السعودية ومعظم الأسواق الخليجية يوم الأحد.",
+    "meta_description": "التحالف بقيادة السعودية يعلن استهداف الحوثيين محولاً كهربائياً في محطة بجدة، وقناة المسيرة تتحدث عن 11 قتيلاً في غارة على سوق في تعز اليمنية.",
     "keywords": [
-      "صاروخ حوثي الرياض",
-      "حطام صاروخ الرياض",
-      "مقتل امرأتين في الرياض",
-      "الدفاع المدني السعودي",
-      "هجوم الحوثيين على السعودية",
-      "تراجع السوق السعودية",
-      "ناقلة الجبيل",
-      "محطة كهرباء جدة"
+      "هجوم الحوثي على جدة",
+      "محطة كهرباء جدة",
+      "استهداف محول كهربائي جدة",
+      "غارة سوق تعز",
+      "شظايا صاروخ الرياض",
+      "تركي المالكي التحالف",
+      "التصعيد السعودي الحوثي"
     ]
   },
   "social": {
-    "x": "Saudi Civil Defence says debris from an intercepted Houthi missile killed two women and injured 24 in Riyadh. Filipinos, Indians and Bangladeshis among the injured; Saudi stocks fell 0.7%. #Riyadh #SaudiArabia",
-    "telegram": "🚨 Houthi missile debris killed two women and injured 24 in Riyadh, Saudi Civil Defence says.\nThe injured include people from the Philippines, India, Bangladesh, Egypt, Syria, Yemen and Ethiopia.\nSaudi stocks fell 0.7% on Sunday after a tanker was hit off Jubail.",
-    "facebook": "Debris from an intercepted Houthi missile killed two women, one Egyptian and one Syrian, and injured 24 people in Riyadh on Saturday, Saudi Civil Defence said. The injured include residents from the Philippines, India and Bangladesh. Most Gulf stock markets fell on Sunday as a tanker was hit by a projectile off Jubail.",
-    "instagram": "Two women killed by missile debris in Riyadh.\nSaudi Civil Defence says 24 people were injured, eight of them Saudis.\nThe rest came from countries including the Philippines, India and Bangladesh.\nSaudi stocks fell 0.7% as a tanker was hit off Jubail.\nFull story: link in bio\n#Riyadh #SaudiArabia #Houthis #GulfNews #VoomNews",
-    "linkedin": "Saudi Civil Defence said debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh on Saturday. On Sunday, Saudi Arabia's main index fell 0.7% and Aramco shares 0.8%, which Finimize linked mainly to a tanker hit off Jubail. AP reports the attacks have hurt the Saudi economy and led to some major investment events being postponed. Investors will watch for official details on a reported Houthi attack on a Jeddah substation.",
-    "whatsapp": "Houthi missile debris kills two women, injures 24 in Riyadh, Saudi Civil Defence says.\nFilipinos, Indians and Bangladeshis are among the injured, and Gulf stocks fell on Sunday."
+    "x": "Saudi-led coalition says the Houthis attacked a transformer at a Jeddah power substation and vows a firm response. Houthi TV says a Saudi strike on a Taiz market killed 11. #Jeddah #Yemen",
+    "telegram": "⚡ Coalition: Houthis attacked a transformer at a Jeddah power substation on Sunday.\nHouthi TV says a Saudi strike on a Taiz market killed 11 and wounded 21.\nComes a day after missile debris killed two women in Riyadh.",
+    "facebook": "The Saudi-led coalition says the Houthis attacked an electricity transformer at a substation in Jeddah on Sunday and has vowed a firm response. In Yemen, Houthi-run TV says a Saudi strike on a market in Taiz killed 11 people; Saudi Arabia has not commented.",
+    "instagram": "Jeddah power substation targeted, coalition says.\n⚡ The Saudi-led coalition says the Houthis attacked a transformer on Sunday.\n🇾🇪 Houthi TV says a Saudi strike on a Taiz market killed 11.\n🏙️ Missile debris killed two women in Riyadh on Saturday.\nFull story: link in bio\n#Jeddah #SaudiArabia #Yemen #Houthis #GulfNews",
+    "linkedin": "The Saudi-led coalition says the Houthis attacked an electricity transformer at a Jeddah substation, the latest reported strike on civilian energy infrastructure in the kingdom. It follows missile debris that killed two women and injured 24 people, most of them foreign nationals, in Riyadh. AP has reported that the attacks have hurt Saudi Arabia's economy and led to some investment and other events being postponed. Details of any damage or power cuts in Jeddah have not yet been released.",
+    "whatsapp": "Coalition says Houthis attacked a Jeddah power substation; Houthi TV says Saudi strike in Taiz killed 11.\nAttacks on Saudi civilian infrastructure are widening, a day after deadly debris fell in Riyadh."
   },
   "factcheck": {
     "score": 8,
-    "notes": "Jeddah substation claim rests only on a headline from the brief; the fetched page of The National showed a different headline and no body text. The 'On Sunday, 27 December' dating is not supported for that headline. Kept with stronger caveats, date removed, and dropped from keywords so an unverified claim is not amplified in search.; What's next mentions 'Houthi claims of strikes on Sanaa' and a possible Saudi response. No such claim is established in this fact sheet or elsewhere in the article. Removed.; Why it matters calls the 16 non-Saudi injured 'foreign residents'. The sources only give nationalities, not residency. Changed to 'foreign nationals'.; 'Communities with large populations across the Gulf' is not in the fact sheet. Removed.; 'Which residents should be aware of' is editorial advice, not a sourced fact. Rephrased neutrally.; Meta description and key point said the tanker 'was hit'. UKMTO said the tanker reported being hit. Wording aligned, and the meta description no longer implies the tanker incident happened at the same time as the Riyadh attack.; The tanker incident had no named source in key point 3 and the meta description. UKMTO attribution is kept in the body.; The line 'No source reported how markets in Dubai, Abu Dhabi or Kuwait traded' was not about why the story matters. Moved to What's next as something to watch.; The 'Riyadh power station' reference in What's next was made consistent with The Defense Post's singular wording.; The breakdown of the injured by nationality comes from The Defense Post only, citing Civil Defence. Acceptable, but it has a single source.; Some reader-facing gaps cannot be fixed from the sources: the weapon conflict (Gulf News' ballistic-missile headline and the drone in our earlier version) and the injured count changing from 'several' to 24 are not explained."
+    "notes": "Dek: 'missile debris killed two women in Riyadh on Saturday' is not in the fact sheet. The deaths are not sourced. Replaced with the 24 injured, which the sheet supports.; Key point 3: the two women's deaths and the attribution to 'Saudi Civil Defence' are not in the fact sheet. Rewritten using the 24 injured and the TASS nationality list.; What happened, paragraph 4: these details are not in the fact sheet and were removed: two women killed (one Egyptian, one Syrian), 'eight Saudis and 16 people', Saudi Civil Defence as the source, the 26 December date for the debris, and AP saying these were 'the first deaths in Riyadh linked to the fighting since October'.; What happened, paragraph 4: replaced with the sourced Arab News line about the reported cruise missile interception and AP's 'missile' wording, which the conflicts section records as a disagreement.; Why it matters: 'deadly debris fell on homes in the capital' is unsupported. No deaths or homes appear in the sheet, and 'deadly' adds unsourced weight.; Why it matters: the AP claim that the attacks hurt Saudi Arabia's economy and led to postponed investment and other events is not in the fact sheet. Removed.; Why it matters: the claim that the expatriate workforce 'made up most of those injured in Riyadh' is unsupported. TASS lists nationalities but gives no breakdown. Rewritten as a list of nationalities attributed to TASS.; Why it matters: added the TASS detail that the escalation dates from 2026, for accuracy of attribution.; What's next: 'the missile behind the Riyadh deaths' assumes deaths that are not sourced. Changed to 'the Riyadh missile'.; What's next: 'tanker reported hit off Jubail' adds a detail ('hit') that is not in the fact sheet. Softened to 'the tanker off Jubail'.; Spelling: the article uses 'Al-Maliki' (the Arab News form), but the fact sheet notes the current live version says 'Al Maliki'. The live story must be aligned to one spelling before publishing."
   },
   "breaking": true,
   "status": "published",
