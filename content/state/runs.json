@@ -1,5 +1,31 @@
 [
   {
+    "started_at": "2026-12-27T13:58:30.899Z",
+    "edition": "update",
+    "wire_items": 417,
+    "published": [
+      "uae-airlines-cancel-beirut-flights-as-etihad-extends-saudi-suspension",
+      "uae-to-assess-prisoners-income-to-set-fees-for-paid-early-release",
+      "bangladesh-prosecutor-says-sheikh-hasina-will-be-arrested-if-she-returns",
+      "dubai-rental-law-amendments-make-dld-lease-registration-mandatory",
+      "dubai-to-cap-all-buses-at-80km-h-on-every-road-from-march-1-2027",
+      "dubai-rta-trials-ai-inspection-lane-that-could-halve-vehicle-test-times",
+      "saudi-stc-to-buy-96-of-jordan-s-umniah-from-bahrain-s-beyon-for-575m",
+      "salman-khan-names-next-film-monster-as-dubai-awards-set-for-january",
+      "dubai-startups-offered-free-year-of-datadog-pro-under-chamber-deal",
+      "sheikh-zayed-grand-mosque-photo-award-returns-with-dh100-000-top-prize"
+    ],
+    "updated": [
+      "israeli-strike-south-of-beirut-targets-senior-hezbollah-commander",
+      "coalition-destroys-houthi-cruise-missile-fired-towards-riyadh",
+      "kataib-hezbollah-warns-residents-near-us-embassy-in-baghdad-after-arrests",
+      "31-police-injured-as-pro-netanyahu-protest-turns-violent-in-tel-aviv",
+      "russian-missiles-hit-kyiv-an-hour-after-christmas-truce-ends"
+    ],
+    "held": [],
+    "errors": []
+  },
+  {
     "started_at": "2026-12-27T06:31:46.435Z",
     "edition": "update",
     "wire_items": 142,

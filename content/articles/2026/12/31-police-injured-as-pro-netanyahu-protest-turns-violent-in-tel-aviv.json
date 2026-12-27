@@ -27,113 +27,123 @@
     "IL"
   ],
   "published_at": "2026-12-27T06:35:11.301Z",
-  "updated_at": "2026-12-27T06:35:11.301Z",
-  "updates": [],
+  "updated_at": "2026-12-27T14:05:53.605Z",
+  "updates": [
+    {
+      "at": "2026-12-27T14:05:53.605Z",
+      "note": "Police now put arrests at 100, Eisenkot pledged firm action at Sunday's cabinet meeting, injury figures were clarified, and Bank of Israel governor Amir Yaron announced his resignation."
+    }
+  ],
   "sources": [
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/27/31-police-injured-as-netanyahu-backed-protests-turn-violent-in-israel/"
+      "name": "Arab News (AFP report)",
+      "url": "https://www.arabnews.com/middle-east/100-arrested-31-police-injured-in-israels-anti-government-riots-3017915"
     },
     {
-      "name": "Ynetnews",
-      "url": "https://www.ynetnews.com/article/rkydett117x"
+      "name": "Arab News (Reuters report)",
+      "url": "https://www.arabnews.com/middle-east/israels-bank-governor-amir-yaron-resigns-statement-3017935"
     },
     {
-      "name": "Times of Israel",
-      "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/"
+      "name": "US News (AP report)",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-27/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news"
     },
     {
-      "name": "World Israel News",
-      "url": "https://worldisraelnews.com/123-injured-100-arrested-as-anti-eisenkot-protesters-shut-down-tel-aviv-highway/"
+      "name": "Washington Post (AP report)",
+      "url": "https://www.washingtonpost.com/world/2026/12/27/mideast-israel-gaza-yemen-saudi-iran-27-december-2026/d82b12a0-01db-11f2-8f0a-79edf4db0f21_story.html"
     },
     {
-      "name": "World Israel News",
-      "url": "https://worldisraelnews.com/45-arrested-dozens-of-cops-injured-as-police-crackdown-on-mass-anti-eisenkot-protest/"
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/article-bank-of-israel-governor-amir-yaron-unexpectedly-resigns-1001569092"
     },
     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+      "name": "JFeed",
+      "url": "https://www.jfeed.com/business-and-economy/bank-of-israel-governor-amir-yaron-resigns"
     },
     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+      "name": "Clash Report",
+      "url": "https://clashreport.com/world/articles/eisenkot-vows-firm-hand-after-protests-leave-123-hurt-about-100-arrested-3einh5y4hr1"
+    },
+    {
+      "name": "WHTC (Reuters report)",
+      "url": "https://whtc.com/2026/12/27/israels-bank-governor-amir-yaron-resigns-statement/"
     }
   ],
   "en": {
-    "headline": "31 police injured as pro-Netanyahu protest turns violent in Tel Aviv",
-    "dek": "Protesters against Prime Minister Gadi Eisenkot's new government blocked the Ayalon Highway for more than seven hours on a third consecutive Saturday, and police said about 100 were arrested.",
+    "headline": "Tel Aviv riot arrests reach 100 as Eisenkot vows a 'firm hand'",
+    "dek": "Police said 31 officers were hurt and a police horse was wounded, while Bank of Israel governor Amir Yaron separately resigned, leaving two years early according to Globes.",
     "key_points": [
-      "Police said 31 officers were injured in Tel Aviv on Saturday night during clashes with supporters of former prime minister Benjamin Netanyahu.",
-      "Protesters broke through barriers onto the Ayalon Highway, which stayed closed for more than seven hours until after 3am on Sunday.",
-      "It was the third Saturday in a row of protests against Gadi Eisenkot's government, which took office on 10 December."
+      "Israeli police said on Sunday they had arrested 100 people over the riots that followed a Saturday anti-government protest in Tel Aviv.",
+      "Prime Minister Gadi Eisenkot told his cabinet the government would take firm action against those who use violence and incitement.",
+      "In a separate development, Bank of Israel governor Amir Yaron announced his resignation, saying he would stay until March 2027 if needed."
     ],
     "what_happened": [
-      "Thirty-one police officers were injured in Tel Aviv on the night of Saturday 26 December as supporters of Benjamin Netanyahu clashed with police, according to Israeli police as reported by The National and the Times of Israel. Police said about 100 people were arrested, although Ynet reported a police figure of 29 arrests. Magen David Adom, Israel's emergency medical service, said it treated 123 people and took 74 to hospital, 23 of them officers; Ynet and World Israel News reported that the service counted 37 officers among those treated.",
-      "The protest against Prime Minister Gadi Eisenkot's government began as an approved rally at the junction of Kaplan Street and Begin Road, according to the Times of Israel. The National said thousands attended, while World Israel News cited an i24NEWS estimate of about 80,000. Hundreds left the rally for the Ayalon Highway shortly after Netanyahu, described by The National as a former prime minister and by other outlets as the opposition leader, addressed it by video, and they broke through police barriers and stopped traffic on the city's main road.",
-      "Police said protesters lit bonfires, set off fireworks and attacked officers, who used mounted units, water cannon and stun grenades to disperse the crowds, The National and the BBC reported. The Times of Israel said a police van was set alight, trees were uprooted, anti-Arab slogans were chanted and journalists were targeted, while World Israel News said a police horse was apparently stabbed. World Israel News also reported that about 2,000 officers were deployed, double the number the previous week.",
-      "Police said they distinguished between people who protested lawfully and dispersed and those who went onto the Ayalon and rioted. In his address, Netanyahu said the protests would continue until the government fell and accused it of being controlled by Arab parties, but urged supporters not to use violence, according to The National."
+      "Israeli police said on Sunday 27 December that 100 people had been arrested during riots in Tel Aviv following a protest against Prime Minister Gadi Eisenkot's government, according to an AFP report published by Arab News. A police statement said 31 officers were injured and that a police horse was \"wounded by a sharp object\". Ynet had earlier reported 29 arrests, a figure no newer source repeats.",
+      "Magen David Adom, Israel's emergency medical service, took 74 people to hospital, 23 of them police officers, and treated 49 more at the scene, including 14 officers, AFP reported, bringing the total treated to 123, of whom 37 were officers. AFP said nearly 2,000 officers were deployed with water cannon and stun grenades, a police vehicle was set alight in what it called the second such incident in Tel Aviv in a week, and the Ayalon Highway was blocked for seven hours. The unrest also spread to nearby residential areas, where fires were lit and fireworks set off near apartment buildings, according to AFP.",
+      "Opening his weekly cabinet meeting on Sunday, which Clash Report said was held in Jerusalem, Eisenkot said: \"We must take firm action against those who resort to violence, injure people and engage in dangerous incitement.\" He described the rally as \"democracy at its best\" but said it was accompanied by \"riots, attacks on the Arab population, confrontations with police officers, and a large number of injuries\", AFP reported. AP reported that he vowed a \"firm hand\" and said Israel has no tolerance for violence, while Clash Report said he announced a National Security Council discussion on incitement and called for a response involving parents, schools, enforcement and punishment.",
+      "Separately, Bank of Israel governor Amir Yaron announced his resignation on Sunday in a letter published by the central bank, according to Reuters. \"I will remain in the role as necessary until March 2027,\" he wrote, to give the government time to appoint a successor. Globes, which described the move as unexpected, said his term was due to run until December 2028, and the Prime Minister's Office said Eisenkot thanked Yaron for his \"significant contribution to the stability of the Israeli economy\"."
     ],
     "why_it_matters": [
-      "The clashes are the latest in a series of Saturday-night protests since Eisenkot's government replaced Netanyahu's on 10 December, following the October election. According to World Israel News, police reported five officers injured on 12 December and 43 on 19 December. The National reported that the protests have coincided with a series of attacks on Arab Israelis.",
-      "The protests target a coalition that the Arab-led Raam party voted for and on which the Arab-led Joint List abstained. Eisenkot said on Saturday that several Israelis had been arrested over threats against elected officials and alleged assassination plots, calling this a \"direct and immediate threat to the stability of our society\". The National reported that prosecutors have said they intend to indict a man suspected of threatening to kill him."
+      "According to AP, the riot came in the third week of large protests that police have \"struggled to calm\". Sources differ on the cause: AP links the protests to a standoff over the government's efforts to disarm Hezbollah and prosecute people accused of smuggling weapons for it, while AFP focuses on Arab parties' backing for a coalition that, it said, won its confidence vote partly through one Arab party's support and another's abstention. Arab citizens make up more than 20 percent of Israel's population, AFP said, and AP reported that Netanyahu has portrayed them as a threat.",
+      "AFP said Netanyahu, whose message was livestreamed to the crowd as on earlier Saturdays, condemned the violence but denounced \"a government controlled by supporters of terrorism who want to put an end to the Jewish state\". The National had earlier reported him as saying the government was controlled by Arab parties. In his letter, Yaron listed the Covid pandemic, the regional turmoil after Hamas's 7 October 2023 attack and the attempted judicial overhaul among the crises the economy faced during his tenure, according to Reuters. No reason for his early departure has been reported, and no source links it to the protests."
     ],
     "whats_next": [
-      "Public Security Minister Yair Golan's office said he would hold an emergency meeting with Eisenkot on Sunday 27 December on the rising violence, and Eisenkot has called a separate meeting on incitement and violence, led by the National Security Council, for the same day, The National reported. Netanyahu has vowed to keep bringing supporters onto the streets until the coalition falls, so the next point to watch is whether protesters return next Saturday night."
+      "It is not yet known how many of those arrested remain in custody or have been charged, what came out of the emergency meeting between Public Security Minister Yair Golan and Eisenkot or the National Security Council discussion on incitement, or whether new measures will be in place for next Saturday's protest. For the Bank of Israel, the government must now appoint a new governor; no successor or appointment process has been announced, and Yaron urged whoever follows him to protect the bank's independence and integrity."
     ],
-    "meta_description": "Police said 31 officers were injured as pro-Netanyahu protesters blocked Tel Aviv's Ayalon Highway for over seven hours, the third Saturday in a row.",
+    "meta_description": "Israeli police say 100 people were arrested after the Tel Aviv riot as PM Gadi Eisenkot vows a firm hand; Bank of Israel governor Amir Yaron resigns.",
     "keywords": [
       "Tel Aviv protest",
-      "Netanyahu supporters clash police",
-      "Eisenkot government",
-      "Ayalon Highway protest",
-      "Israel protests",
+      "Tel Aviv riot arrests",
       "Gadi Eisenkot",
+      "Eisenkot firm hand",
+      "Amir Yaron resigns",
+      "Bank of Israel governor",
+      "Israel protests",
       "Israel news today"
     ]
   },
   "ar": {
-    "headline": "إصابة 31 شرطياً في احتجاج عنيف لأنصار نتنياهو في تل أبيب",
-    "dek": "أغلق محتجون على حكومة رئيس الوزراء غادي آيزنكوت الجديدة طريق أيالون السريع لأكثر من سبع ساعات في ثالث يوم سبت على التوالي، وقالت الشرطة إن نحو 100 شخص اعتُقلوا.",
+    "headline": "اعتقال 100 شخص في أعمال شغب بتل أبيب وآيزنكوت يتوعد بـ\"يد حازمة\"",
+    "dek": "أعلنت الشرطة إصابة 31 من عناصرها وجرح أحد خيولها، فيما استقال محافظ بنك إسرائيل أمير يارون في تطور منفصل قبل عامين من انتهاء ولايته بحسب غلوبس.",
     "key_points": [
-      "قالت الشرطة إن 31 من أفرادها أصيبوا في تل أبيب ليل السبت خلال مواجهات مع أنصار رئيس الوزراء السابق بنيامين نتنياهو.",
-      "اخترق المحتجون الحواجز إلى طريق أيالون السريع الذي ظل مغلقاً أكثر من سبع ساعات حتى ما بعد الثالثة فجر الأحد.",
-      "شكّلت الاحتجاجات ثالث يوم سبت متتالٍ من التظاهر ضد حكومة غادي آيزنكوت التي تسلمت مهامها في 10 ديسمبر."
+      "أعلنت الشرطة الإسرائيلية يوم الأحد اعتقال 100 شخص إثر أعمال شغب أعقبت احتجاجاً مناهضاً للحكومة في تل أبيب يوم السبت.",
+      "قال رئيس الوزراء غادي آيزنكوت لحكومته إنها ستتخذ إجراءات حازمة بحق من يلجؤون إلى العنف والتحريض.",
+      "في تطور منفصل، أعلن محافظ بنك إسرائيل أمير يارون استقالته، مؤكداً أنه سيبقى في منصبه حتى مارس 2027 إذا اقتضت الحاجة."
     ],
     "what_happened": [
-      "أصيب 31 شرطياً في تل أبيب ليل السبت 26 ديسمبر خلال مواجهات بين الشرطة وأنصار بنيامين نتنياهو، بحسب الشرطة الإسرائيلية وفق ما نقلته صحيفتا ذا ناشيونال وتايمز أوف إسرائيل. وقالت الشرطة إن نحو 100 شخص اعتُقلوا، في حين أورد موقع واي نت رقماً للشرطة يبلغ 29 معتقلاً. وأفادت نجمة داوود الحمراء، خدمة الإسعاف الإسرائيلية، بأنها قدمت العلاج لـ123 شخصاً ونقلت 74 منهم إلى المستشفى بينهم 23 شرطياً، بينما ذكر موقعا واي نت ووورلد إسرائيل نيوز أن الخدمة أحصت 37 شرطياً بين من تلقوا العلاج.",
-      "وبدأ الاحتجاج على حكومة رئيس الوزراء غادي آيزنكوت تجمعاً مرخصاً عند تقاطع شارع كابلان وطريق بيغن، وفقاً لتايمز أوف إسرائيل. وقالت ذا ناشيونال إن الآلاف شاركوا، بينما نقل موقع وورلد إسرائيل نيوز تقديراً لقناة i24NEWS بنحو 80 ألف مشارك. وغادر المئات التجمع باتجاه طريق أيالون بعد وقت قصير من كلمة ألقاها نتنياهو عبر الفيديو، وهو الذي وصفته ذا ناشيونال برئيس الوزراء السابق ووصفته وسائل إعلام أخرى بزعيم المعارضة، فاخترقوا حواجز الشرطة وأوقفوا حركة السير على الطريق الرئيسي في المدينة.",
-      "وقالت الشرطة إن المحتجين أشعلوا النيران وأطلقوا الألعاب النارية واعتدوا على عناصرها، الذين استخدموا الوحدات الخيالة ومدافع المياه والقنابل الصوتية لتفريق الحشود، بحسب ذا ناشيونال وهيئة الإذاعة البريطانية (بي بي سي). وذكرت تايمز أوف إسرائيل أن مركبة للشرطة أُحرقت وأشجاراً اقتُلعت، وأن هتافات معادية للعرب رُددت وأن صحفيين استُهدفوا، فيما أفاد موقع وورلد إسرائيل نيوز بأن حصاناً للشرطة تعرض على ما يبدو للطعن. كما ذكر الموقع أن نحو 2000 شرطي نُشروا، أي ضعف عددهم في الأسبوع السابق.",
-      "وقالت الشرطة إنها ميّزت بين من احتجوا بشكل قانوني ثم تفرقوا، ومن نزلوا إلى طريق أيالون وأثاروا الشغب. وقال نتنياهو في كلمته إن الاحتجاجات ستستمر حتى سقوط الحكومة، واتهمها بأنها خاضعة لسيطرة أحزاب عربية، لكنه دعا أنصاره إلى عدم اللجوء إلى العنف، بحسب ذا ناشيونال."
+      "أعلنت الشرطة الإسرائيلية يوم الأحد 27 ديسمبر اعتقال 100 شخص خلال أعمال شغب شهدتها تل أبيب عقب احتجاج على حكومة رئيس الوزراء غادي آيزنكوت، وفق تقرير لوكالة فرانس برس نشرته صحيفة عرب نيوز. وذكر بيان للشرطة أن 31 من أفرادها أصيبوا، وأن أحد خيول الشرطة \"جُرح بأداة حادة\". وكان موقع واي نت قد أفاد في وقت سابق باعتقال 29 شخصاً، وهو رقم لم تكرره أي مصادر أحدث.",
+      "وبحسب فرانس برس، نقلت نجمة داود الحمراء، خدمة الإسعاف الإسرائيلية، 74 شخصاً إلى المستشفيات بينهم 23 شرطياً، وعالجت 49 آخرين في الموقع بينهم 14 شرطياً، ليبلغ إجمالي من تلقوا العلاج 123 شخصاً، منهم 37 من عناصر الشرطة. وأضافت الوكالة أن نحو 2,000 شرطي انتشروا مستخدمين مدافع المياه والقنابل الصوتية، وأن مركبة للشرطة أُضرمت فيها النار في ثاني حادثة من نوعها في تل أبيب خلال أسبوع، فيما أُغلق طريق أيالون السريع سبع ساعات. وامتدت الاضطرابات إلى أحياء سكنية مجاورة، حيث أُشعلت حرائق وأُطلقت ألعاب نارية قرب مبانٍ سكنية، وفق فرانس برس.",
+      "وفي افتتاح الاجتماع الأسبوعي للحكومة يوم الأحد، الذي قال موقع كلاش ريبورت إنه عُقد في القدس، قال آيزنكوت: \"يجب أن نتخذ إجراءات حازمة ضد من يلجؤون إلى العنف ويؤذون الناس وينخرطون في تحريض خطير\". ووصف التجمع بأنه \"الديمقراطية في أبهى صورها\"، لكنه قال إنه رافقته \"أعمال شغب واعتداءات على السكان العرب ومواجهات مع أفراد الشرطة وعدد كبير من الإصابات\"، بحسب فرانس برس. وأفادت وكالة أسوشيتد برس بأنه توعد بـ\"يد حازمة\" وأكد أن إسرائيل لا تتسامح مع العنف، فيما ذكر كلاش ريبورت أنه أعلن عن نقاش في مجلس الأمن القومي حول التحريض، داعياً إلى استجابة يشارك فيها الأهالي والمدارس وأجهزة إنفاذ القانون مع فرض العقوبات.",
+      "وفي تطور منفصل، أعلن محافظ بنك إسرائيل أمير يارون استقالته يوم الأحد في رسالة نشرها البنك المركزي، وفق رويترز. وكتب: \"سأبقى في المنصب حسب الحاجة حتى مارس 2027\"، لإتاحة الوقت للحكومة لتعيين خلف له. وذكرت صحيفة غلوبس، التي وصفت الخطوة بأنها غير متوقعة، أن ولايته كانت تمتد حتى ديسمبر 2028، فيما قال مكتب رئيس الوزراء إن آيزنكوت شكر يارون على \"إسهامه الكبير في استقرار الاقتصاد الإسرائيلي\"."
     ],
     "why_it_matters": [
-      "تأتي هذه المواجهات ضمن سلسلة من احتجاجات ليالي السبت منذ أن حلت حكومة آيزنكوت محل حكومة نتنياهو في 10 ديسمبر، عقب انتخابات أكتوبر. وبحسب وورلد إسرائيل نيوز، أعلنت الشرطة إصابة خمسة من أفرادها في 12 ديسمبر و43 في 19 ديسمبر. وأفادت ذا ناشيونال بأن الاحتجاجات تزامنت مع سلسلة اعتداءات على مواطنين عرب في إسرائيل.",
-      "وتستهدف الاحتجاجات ائتلافاً صوّت لصالحه حزب القائمة العربية الموحدة (راعم)، وامتنعت القائمة المشتركة ذات القيادة العربية عن التصويت عليه. وقال آيزنكوت يوم السبت إن عدداً من الإسرائيليين اعتُقلوا بسبب تهديدات لمسؤولين منتخبين ومخططات اغتيال مزعومة، واصفاً ذلك بأنه \"تهديد مباشر وفوري لاستقرار مجتمعنا\". وذكرت ذا ناشيونال أن النيابة العامة أعلنت عزمها توجيه اتهام إلى رجل يُشتبه في تهديده بقتل آيزنكوت."
+      "بحسب أسوشيتد برس، جاءت أعمال الشغب في الأسبوع الثالث من احتجاجات واسعة \"واجهت الشرطة صعوبة في تهدئتها\". وتتباين المصادر في تفسير أسبابها؛ إذ تربطها أسوشيتد برس بخلاف حول مساعي الحكومة لنزع سلاح حزب الله وملاحقة متهمين بتهريب أسلحة لصالحه، بينما تركز فرانس برس على دعم أحزاب عربية لائتلاف قالت إنه نال الثقة جزئياً بتأييد حزب عربي وامتناع آخر عن التصويت. وقالت فرانس برس إن المواطنين العرب يشكلون أكثر من 20 في المئة من سكان إسرائيل، فيما أفادت أسوشيتد برس بأن نتنياهو صوّرهم على أنهم تهديد.",
+      "وذكرت فرانس برس أن نتنياهو، الذي بُثت رسالته مباشرة للحشود كما في أيام السبت السابقة، دان العنف لكنه هاجم \"حكومة يسيطر عليها داعمو الإرهاب الذين يريدون القضاء على الدولة اليهودية\". وكانت صحيفة ذا ناشونال قد نقلت عنه سابقاً قوله إن الحكومة تسيطر عليها أحزاب عربية. وفي رسالته، عدّد يارون جائحة كوفيد والاضطرابات الإقليمية التي أعقبت هجوم حماس في 7 أكتوبر 2023 ومحاولة الإصلاح القضائي ضمن الأزمات التي واجهها الاقتصاد خلال ولايته، وفق رويترز. ولم يُعلن أي سبب لمغادرته المبكرة، ولا يربط أي مصدر بينها وبين الاحتجاجات."
     ],
     "whats_next": [
-      "أعلن مكتب وزير الأمن العام يائير غولان أنه سيعقد اجتماعاً طارئاً مع آيزنكوت يوم الأحد 27 ديسمبر لبحث تصاعد العنف، كما دعا آيزنكوت إلى اجتماع منفصل بشأن التحريض والعنف في اليوم ذاته بقيادة مجلس الأمن القومي، وفق ما أفادت ذا ناشيونال. وتعهد نتنياهو بمواصلة حشد أنصاره في الشوارع حتى سقوط الائتلاف، ما يجعل عودة المحتجين ليل السبت المقبل محل الترقب."
+      "لم يتضح بعد عدد المعتقلين الذين لا يزالون محتجزين أو وُجهت إليهم اتهامات، ولا ما أسفر عنه الاجتماع الطارئ بين وزير الأمن العام يائير غولان وآيزنكوت أو نقاش مجلس الأمن القومي حول التحريض، ولا ما إذا كانت إجراءات جديدة ستُطبق في احتجاج السبت المقبل. أما بنك إسرائيل، فيتعين على الحكومة الآن تعيين محافظ جديد، ولم يُعلن عن أي خلف أو آلية للتعيين، فيما حث يارون من سيخلفه على صون استقلالية البنك ونزاهته."
     ],
-    "meta_description": "إصابة 31 شرطياً في تل أبيب بعدما أغلق أنصار نتنياهو طريق أيالون لأكثر من سبع ساعات احتجاجاً على حكومة آيزنكوت، في ثالث يوم سبت على التوالي من التظاهرات.",
+    "meta_description": "اعتقال 100 شخص في أعمال شغب تل أبيب عقب احتجاج ضد الحكومة، ورئيس الوزراء غادي آيزنكوت يتوعد بيد حازمة، واستقالة محافظ بنك إسرائيل أمير يارون.",
     "keywords": [
       "احتجاجات تل أبيب",
-      "أنصار نتنياهو",
-      "حكومة آيزنكوت",
+      "اعتقالات تل أبيب",
       "غادي آيزنكوت",
-      "طريق أيالون",
+      "استقالة أمير يارون",
+      "محافظ بنك إسرائيل",
       "مظاهرات إسرائيل",
       "أخبار إسرائيل اليوم"
     ]
   },
   "social": {
-    "x": "Police say 31 officers were injured and about 100 people arrested as pro-Netanyahu protesters blocked Tel Aviv's Ayalon Highway for over seven hours, the third Saturday in a row of protests against PM Gadi Eisenkot. #Israel #TelAviv",
-    "telegram": "🚨 31 police injured in Tel Aviv as pro-Netanyahu protest turns violent\nProtesters held the Ayalon Highway for 7+ hours; police say about 100 arrested\nThird Saturday in a row of protests against PM Gadi Eisenkot's government",
-    "facebook": "Police in Tel Aviv say 31 officers were injured and about 100 people arrested after supporters of Benjamin Netanyahu broke onto the Ayalon Highway on Saturday night. It was the third consecutive weekend of protests against Prime Minister Gadi Eisenkot's new government, and emergency meetings on the violence are due on Sunday.",
-    "instagram": "A third Saturday of protests in Tel Aviv ends in clashes.\n31 police officers injured, according to police.\nAbout 100 people arrested and 123 treated by medics.\nAyalon Highway closed for more than seven hours.\nFull story: link in bio\n#Israel #TelAviv #Netanyahu #Eisenkot #WorldNews",
-    "linkedin": "Israel's new government under Prime Minister Gadi Eisenkot faces a third consecutive weekend of street protests led by supporters of Benjamin Netanyahu. On Saturday, police said 31 officers were injured and about 100 people arrested as Tel Aviv's main highway was shut for more than seven hours. Eisenkot has said arrests have been made over threats to elected officials, and security meetings on incitement are scheduled for Sunday. The unrest is an early test of the coalition's stability and of public order in Israel's commercial centre.",
-    "whatsapp": "31 police injured as pro-Netanyahu protest turns violent in Tel Aviv.\nIt is the third Saturday of escalating protests against Israel's new Eisenkot government."
+    "x": "Israeli police say 100 people were arrested after Saturday's Tel Aviv riot, with 31 officers hurt. PM Gadi Eisenkot vows firm action against violence. Separately, Bank of Israel governor Amir Yaron resigns. #Israel #TelAviv",
+    "telegram": "🚨 Israeli police: 100 arrested after Tel Aviv riot, 31 officers injured\nPM Eisenkot vows firm action against violence and incitement\nSeparately, Bank of Israel governor Amir Yaron resigns",
+    "facebook": "Israeli police say 100 people were arrested after riots followed Saturday's anti-government protest in Tel Aviv, with 123 people treated, including 37 officers. Prime Minister Gadi Eisenkot told his cabinet the government will act firmly against violence. In a separate development, Bank of Israel governor Amir Yaron announced his resignation.",
+    "instagram": "100 arrested after Tel Aviv riot.\n31 police officers injured and a police horse wounded.\nPM Gadi Eisenkot vows firm action against violence.\nBank of Israel governor Amir Yaron resigns two years early.\nFull story: link in bio\n#Israel #TelAviv #Eisenkot #BankOfIsrael #WorldNews",
+    "linkedin": "Israel's new government faces pressure on two fronts. Police say 100 people were arrested after the third week of large anti-government protests in Tel Aviv, and Prime Minister Gadi Eisenkot has pledged firm action against violence. Separately, Bank of Israel governor Amir Yaron announced he is stepping down, staying until March 2027 if needed, and urged his successor to protect the central bank's independence and the government to remain fiscally responsible.",
+    "whatsapp": "Tel Aviv riot: 100 arrested, Eisenkot vows a firm hand. Bank of Israel governor Amir Yaron also resigned on the same day."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Meta description was empty; it must be 140 to 155 characters and include the main keyword. Added one (149 characters).; Why it matters called the clashes 'an escalation in a weekly pattern'. That is editorial judgement and it conflicts with the sources: police reported 43 officers injured on 19 December and 31 on 26 December. Rewritten neutrally, with the figures for all three Saturdays.; 'The unrest is testing a new coalition' is unsourced interpretation. Rewritten as a factual description of the coalition.; What happened para 3 had a grammar error: 'Police said protesters lit bonfires... and attacked officers, and responded with mounted units' reads as if the protesters used water cannon. Fixed.; 'About 2,000 officers were deployed, double the previous week' was unattributed. It comes only from World Israel News [4]; attribution added.; The prosecutors' indictment sentence had no source attribution. Added 'The National reported'.; Magen David Adom's separate count of 37 officers treated, reported by Ynet and World Israel News, was omitted. It is listed as a conflict in the fact sheet, so it is now included and attributed alongside the police figure of 31.; Netanyahu's title is contested ('former prime minister' in The National, 'opposition leader' elsewhere). The body text now notes both, as the fact sheet advises.; Minor: 'took office' in key point 3 is acceptable. The headline states the police figure without attribution, but the key points and body attribute it, which is acceptable."
+    "score": 8,
+    "notes": "Dek states as fact that Yaron is leaving 'two years early'. This comes only from a Globes snippet, so it is now attributed to Globes.; Key point 1 says the protest was on 'Saturday night'. The fact sheet does not say what time the protest took place; changed to 'Saturday'.; Key point 3 calls the resignation 'unrelated'. The sources only show nothing connects the two stories, so it is now 'separate'.; What happened para 1: 'This replaces an earlier report...' is internal newsroom language; rephrased as an attributed earlier Ynet figure.; What happened para 2 had five sentences, over the 2-to-3-sentence limit; tightened to three.; What happened para 2: 'earlier reports put the closure at more than seven hours' was unattributed and came from our earlier version, not the fact sheet's sources; removed and AFP's seven hours kept.; Why it matters para 1: the confidence-vote claim was unattributed; now attributed to AFP.; Why it matters para 2: placing Yaron's 22 December warning on defence spending next to his resignation ('removes a governor who warned...') implies a link. The fact sheet explicitly forbids suggesting one, so the warning was removed and the paragraph states that no reason for the early exit has been reported.; What's next: 'Sunday's meeting' between Golan and Eisenkot is not dated in the fact sheet; 'Sunday's' removed. The unknown outcome of the National Security Council discussion was added.; Structural note, not fixed: the editor's note says the riots and the resignation are separate stories and may work better as a sidebar or separate piece. Consider splitting before publication."
   },
   "breaking": false,
   "status": "published"

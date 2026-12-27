@@ -1,5 +1,278 @@
 [
   {
+    "at": "2026-12-27T14:25:20.638Z",
+    "slug": "uae-airlines-cancel-beirut-flights-as-etihad-extends-saudi-suspension",
+    "queries": [
+      "Etihad Airways",
+      "Abu Dhabi airport",
+      "departures board"
+    ],
+    "found": {
+      "wikimedia": 7
+    },
+    "errors": [
+      "Etihad Airways: Openverse HTTP 429",
+      "Abu Dhabi airport: Openverse HTTP 429",
+      "departures board: Openverse HTTP 429"
+    ],
+    "previews_ok": 7,
+    "result": "chose wikimedia \"Departure board in gates A at Zurich International Airport.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T14:23:43.423Z",
+    "slug": "bangladesh-prosecutor-says-sheikh-hasina-will-be-arrested-if-she-returns",
+    "queries": [
+      "Bangladesh Supreme Court",
+      "Bangladesh flag",
+      "courtroom gavel"
+    ],
+    "found": {
+      "wikimedia": 4
+    },
+    "errors": [
+      "Bangladesh Supreme Court: Openverse HTTP 429",
+      "Bangladesh flag: Openverse HTTP 429",
+      "courtroom gavel: Openverse HTTP 429"
+    ],
+    "previews_ok": 4,
+    "result": "chose wikimedia \"Flag of Bangladesh.jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-27T14:21:34.896Z",
+    "slug": "dubai-rta-trials-ai-inspection-lane-that-could-halve-vehicle-test-times",
+    "queries": [
+      "vehicle testing centre",
+      "Dubai road",
+      "car garage",
+      "vehicle testing"
+    ],
+    "found": {
+      "wikimedia": 6
+    },
+    "errors": [
+      "vehicle testing centre: Openverse HTTP 429",
+      "Dubai road: Openverse HTTP 429",
+      "car garage: Openverse HTTP 429",
+      "vehicle testing: Openverse HTTP 429"
+    ],
+    "previews_ok": 6,
+    "result": "chose wikimedia \"Vehicle testing station, Marsh Barton, Exeter - geograph.org.uk - 3669526.jpg\" (CC BY-SA 2.0)"
+  },
+  {
+    "at": "2026-12-27T14:19:57.247Z",
+    "slug": "saudi-stc-to-buy-96-of-jordan-s-umniah-from-bahrain-s-beyon-for-575m",
+    "queries": [
+      "Umniah",
+      "Amman Jordan",
+      "fibre optic cable"
+    ],
+    "found": {
+      "wikimedia": 5
+    },
+    "errors": [
+      "Umniah: Openverse HTTP 429",
+      "Amman Jordan: Openverse HTTP 429",
+      "fibre optic cable: Openverse HTTP 429"
+    ],
+    "previews_ok": 5,
+    "result": "chose wikimedia \"Fibre-optic cable in a Telstra pit.jpg\" (CC BY-SA 2.5 au)"
+  },
+  {
+    "at": "2026-12-27T14:18:19.826Z",
+    "slug": "salman-khan-names-next-film-monster-as-dubai-awards-set-for-january",
+    "queries": [
+      "Salman Khan",
+      "Dubai skyline",
+      "award trophy"
+    ],
+    "found": {
+      "wikimedia": 9
+    },
+    "errors": [
+      "Salman Khan: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "award trophy: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Salman khan spotted.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T14:17:11.240Z",
+    "slug": "sheikh-zayed-grand-mosque-photo-award-returns-with-dh100-000-top-prize",
+    "queries": [
+      "Sheikh Zayed Grand Mosque",
+      "Abu Dhabi",
+      "camera"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "Sheikh Zayed Grand Mosque: Openverse HTTP 429",
+      "camera: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Qasr Al Watan, Abu Dhabi (P1100960).jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T14:15:25.606Z",
+    "slug": "salman-khan-names-next-film-monster-as-dubai-awards-set-for-january",
+    "queries": [],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T14:13:44.041Z",
+    "slug": "dubai-startups-offered-free-year-of-datadog-pro-under-chamber-deal",
+    "queries": [
+      "Dubai Chambers",
+      "Dubai skyline",
+      "server room"
+    ],
+    "found": {
+      "wikimedia": 2
+    },
+    "errors": [
+      "Dubai Chambers: Openverse HTTP 429",
+      "Dubai skyline: Openverse HTTP 429",
+      "server room: Openverse HTTP 429"
+    ],
+    "previews_ok": 2,
+    "result": "chose wikimedia \"Dubai Chambers from Creekside21.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T14:12:34.659Z",
+    "slug": "saudi-stc-to-buy-96-of-jordan-s-umniah-from-bahrain-s-beyon-for-575m",
+    "queries": [
+      "Saudi Telecom",
+      "Amman skyline",
+      "telecom tower"
+    ],
+    "found": {},
+    "errors": [
+      "Saudi Telecom: Openverse HTTP 429",
+      "Amman skyline: Openverse HTTP 429",
+      "telecom tower: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T14:10:48.988Z",
+    "slug": "dubai-rta-trials-ai-inspection-lane-that-could-halve-vehicle-test-times",
+    "queries": [
+      "Dubai RTA",
+      "Dubai traffic",
+      "car inspection"
+    ],
+    "found": {},
+    "errors": [
+      "Dubai RTA: Openverse HTTP 429",
+      "Dubai traffic: Openverse HTTP 429",
+      "car inspection: Openverse HTTP 429"
+    ],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
+    "at": "2026-12-27T14:10:20.100Z",
+    "slug": "dubai-to-cap-all-buses-at-80km-h-on-every-road-from-march-1-2027",
+    "queries": [
+      "RTA bus Dubai",
+      "Dubai highway",
+      "school bus"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [
+      "RTA bus Dubai: Openverse HTTP 429",
+      "Dubai highway: Openverse HTTP 429",
+      "school bus: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Highway in Dubai Jumeiran Village - panoramio.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-27T14:09:01.982Z",
+    "slug": "dubai-rental-law-amendments-make-dld-lease-registration-mandatory",
+    "queries": [
+      "Dubai Land Department",
+      "Dubai Marina",
+      "apartment building"
+    ],
+    "found": {
+      "wikimedia": 15
+    },
+    "errors": [
+      "Dubai Marina: Openverse HTTP 429",
+      "apartment building: Openverse HTTP 429"
+    ],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Dubai Marina 04.jpg\" (CC BY-SA 4.0)"
+  },
+  {
+    "at": "2026-12-27T14:08:17.155Z",
+    "slug": "bangladesh-prosecutor-says-sheikh-hasina-will-be-arrested-if-she-returns",
+    "queries": [
+      "Benapole border",
+      "Dhaka",
+      "border checkpoint"
+    ],
+    "found": {
+      "wikimedia": 8
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "Photo Editor chose none of 8: All photos show European or Australian border crossings with identifiable national flags and signage, so using any of them would mislead readers about the Benapole crossing between India and Bangladesh."
+  },
+  {
+    "at": "2026-12-27T14:05:04.473Z",
+    "slug": "uae-to-assess-prisoners-income-to-set-fees-for-paid-early-release",
+    "queries": [
+      "UAE courthouse",
+      "Abu Dhabi",
+      "prison bars"
+    ],
+    "found": {
+      "wikimedia": 8,
+      "openverse": 2
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose openverse \"Prison Bars\" (CC0)"
+  },
+  {
+    "at": "2026-12-27T14:03:00.003Z",
+    "slug": "israeli-strike-south-of-beirut-targets-senior-hezbollah-commander",
+    "queries": [
+      "Bekaa Valley",
+      "Beirut",
+      "fighter jet"
+    ],
+    "found": {
+      "wikimedia": 12
+    },
+    "errors": [],
+    "previews_ok": 8,
+    "result": "chose wikimedia \"Beirutcity.jpg\" (CC BY-SA 3.0)"
+  },
+  {
+    "at": "2026-12-27T14:02:41.293Z",
+    "slug": "uae-airlines-cancel-beirut-flights-as-etihad-extends-saudi-suspension",
+    "queries": [
+      "Beirut airport",
+      "Beirut",
+      "passenger aircraft"
+    ],
+    "found": {},
+    "errors": [],
+    "previews_ok": 0,
+    "result": "no candidates found in any library"
+  },
+  {
     "at": "2026-12-27T06:57:47.729Z",
     "slug": "uae-motorist-using-200-litres-a-month-spent-dh7-968-on-petrol-in-2026",
     "queries": [
@@ -2282,249 +2555,5 @@
     ],
     "previews_ok": 4,
     "result": "chose wikimedia \"United Airlines B777-200 N780UA.jpg\" (CC BY-SA 2.0)"
-  },
-  {
-    "at": "2026-12-18T06:06:00.846Z",
-    "slug": "dubai-s-new-year-2027-plans-cirque-du-soleil-katy-perry-and-fireworks",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-18T06:05:17.036Z",
-    "slug": "saudi-workforce-housing-startup-mnzil-raises-61-4m-in-series-b",
-    "queries": [
-      "Riyadh",
-      "Saudi Arabia",
-      "construction site"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [
-      "construction site: Openverse HTTP 429"
-    ],
-    "previews_ok": 6,
-    "result": "Photo Editor chose none of 6: None of the photos relate to worker housing or startups: two are maps, one shows a private pilgrim at a religious site, and the rest (air show, camel herder, oryx) would mislead or be irrelevant."
-  },
-  {
-    "at": "2026-12-18T06:04:58.953Z",
-    "slug": "vienna-philharmonic-lang-lang-and-dimash-lead-abu-dhabi-festival-2027",
-    "queries": [
-      "Emirates Palace",
-      "Abu Dhabi skyline",
-      "concert hall"
-    ],
-    "found": {
-      "wikimedia": 6
-    },
-    "errors": [],
-    "previews_ok": 6,
-    "result": "chose wikimedia \"Image-Disney Concert Hall by Carol Highsmith edit.jpg\" (Public domain)"
-  },
-  {
-    "at": "2026-12-18T06:03:19.839Z",
-    "slug": "uae-law-gives-difc-and-adgm-fintechs-a-route-to-settle-in-dirhams",
-    "queries": [
-      "DIFC",
-      "Dubai skyline",
-      "dirham banknotes"
-    ],
-    "found": {
-      "wikimedia": 13
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-18T06:02:54.502Z",
-    "slug": "zelensky-says-trump-is-taking-russia-s-side-as-eu-leaders-back-kyiv",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-18T06:02:43.941Z",
-    "slug": "coalmine-blast-in-eastern-india-kills-42-as-toxic-gases-slow-rescue",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-18T06:00:45.468Z",
-    "slug": "uae-could-go-six-months-without-a-weekday-public-holiday-in-2027",
-    "queries": [
-      "Dubai airport",
-      "Dubai skyline",
-      "calendar"
-    ],
-    "found": {
-      "wikimedia": 14
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai skyline 2015 (crop).jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-18T06:00:22.794Z",
-    "slug": "uae-weekend-weather-rain-falling-temperatures-and-rough-seas-forecast",
-    "queries": [
-      "Arabian Gulf",
-      "Dubai skyline",
-      "rain clouds"
-    ],
-    "found": {
-      "wikimedia": 13,
-      "openverse": 1
-    },
-    "errors": [],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Dubai Skyline on 10 January 2008.jpg\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-18T05:57:59.251Z",
-    "slug": "iran-hit-at-least-eight-tankers-in-a-day-two-near-fujairah-reuters",
-    "queries": [],
-    "found": {},
-    "errors": [],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T22:51:01.686Z",
-    "slug": "uae-condemns-renewed-iranian-drone-attack-on-kuwait",
-    "queries": [
-      "Kuwait Towers",
-      "Kuwait City skyline",
-      "military drone"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [
-      "Kuwait Towers: Openverse HTTP 429",
-      "Kuwait City skyline: Openverse HTTP 429",
-      "military drone: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Kuwait City Skyline 1.jpg\" (CC BY 4.0)"
-  },
-  {
-    "at": "2026-12-17T22:49:59.922Z",
-    "slug": "putin-says-sarmat-missile-regiment-on-combat-duty-vows-new-nuclear-arms",
-    "queries": [
-      "Sarmat missile",
-      "Red Square",
-      "missile launcher"
-    ],
-    "found": {},
-    "errors": [
-      "Sarmat missile: Openverse HTTP 429",
-      "Red Square: Openverse HTTP 429"
-    ],
-    "previews_ok": 0,
-    "result": "no candidates found in any library"
-  },
-  {
-    "at": "2026-12-17T22:48:24.655Z",
-    "slug": "israel-s-new-government-advances-3-028-settler-homes-in-west-bank",
-    "queries": [
-      "Israeli settlement",
-      "Samaria hills",
-      "housing construction"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [
-      "Israeli settlement: Openverse HTTP 429",
-      "Samaria hills: Openverse HTTP 429",
-      "housing construction: Openverse HTTP 429"
-    ],
-    "previews_ok": 7,
-    "result": "Photo Editor chose none of 7: The photos show housing construction in India and the UK, which would mislead readers in a story about Israeli settlements in the occupied West Bank, so no honest choice exists."
-  },
-  {
-    "at": "2026-12-17T22:46:47.988Z",
-    "slug": "fta-directive-sets-vat-treatment-for-registered-musataha-contracts",
-    "queries": [
-      "Federal Tax Authority",
-      "Abu Dhabi skyline",
-      "tax invoice",
-      "Federal Tax",
-      "Abu Dhabi"
-    ],
-    "found": {
-      "wikimedia": 15
-    },
-    "errors": [
-      "Federal Tax Authority: Openverse HTTP 429",
-      "tax invoice: Openverse HTTP 429",
-      "Federal Tax: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "Photo Editor chose none of 8: None of the photos relates to UAE VAT or musataha contracts: they show US and Israeli officials, US tax charts, a world map, a Russian tax office and an airport road, all unrelated or ruled out as diagrams and maps."
-  },
-  {
-    "at": "2026-12-17T22:45:10.836Z",
-    "slug": "saudi-startup-robotat-raises-sar-360-000-to-rent-robots-to-farms",
-    "queries": [
-      "Al-Kharj",
-      "Riyadh",
-      "agricultural robot"
-    ],
-    "found": {
-      "wikimedia": 8
-    },
-    "errors": [
-      "Al-Kharj: Openverse HTTP 429",
-      "Riyadh: Openverse HTTP 429",
-      "agricultural robot: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Riyadh Skyline.jpg\" (CC BY-SA 4.0)"
-  },
-  {
-    "at": "2026-12-17T22:42:02.600Z",
-    "slug": "art-dubai-2027-returns-to-april-with-new-booth-fee-model-for-galleries",
-    "queries": [
-      "Madinat Jumeirah",
-      "Dubai skyline",
-      "art gallery"
-    ],
-    "found": {
-      "wikimedia": 7
-    },
-    "errors": [
-      "Madinat Jumeirah: Openverse HTTP 429",
-      "art gallery: Openverse HTTP 429"
-    ],
-    "previews_ok": 7,
-    "result": "chose wikimedia \"Madinat Jumeirah-Dubai3303.JPG\" (CC BY-SA 3.0)"
-  },
-  {
-    "at": "2026-12-17T22:41:30.608Z",
-    "slug": "dubai-s-kite-beach-to-host-first-beach-world-series-in-january-2027",
-    "queries": [
-      "Kite Beach",
-      "Dubai skyline",
-      "beach volleyball"
-    ],
-    "found": {
-      "wikimedia": 10
-    },
-    "errors": [
-      "Kite Beach: Openverse HTTP 429",
-      "beach volleyball: Openverse HTTP 429"
-    ],
-    "previews_ok": 8,
-    "result": "chose wikimedia \"Kite Beach in Dubai.jpg\" (CC BY-SA 4.0)"
   }
 ]

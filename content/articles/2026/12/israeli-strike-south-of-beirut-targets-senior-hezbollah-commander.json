@@ -14,123 +14,141 @@
     "IL"
   ],
   "published_at": "2026-12-26T22:29:14.308Z",
-  "updated_at": "2026-12-27T06:35:48.906Z",
+  "updated_at": "2026-12-27T14:02:36.326Z",
   "updates": [
     {
       "at": "2026-12-27T06:35:48.906Z",
       "note": "Hezbollah has now confirmed the commander was killed, reports differ on his name, at least 53 Beirut flights were cancelled including UAE services, and the group says it will suspend its airport road sit-in."
+    },
+    {
+      "at": "2026-12-27T14:02:36.326Z",
+      "note": "Israel has named the commander as Hezbollah chief of staff Bilal Abu Issa, struck the Bekaa after an evacuation warning, President Aoun has condemned the attacks, and Beirut airport flights have resumed."
     }
   ],
   "sources": [
     {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/hezbollah-says-will-suspend-beirut-airport-road-blockade-on-sunday-3017878"
+      "name": "Khaleej Times (AFP)",
+      "url": "https://www.khaleejtimes.com/world/mena/israel-strikes-east-lebanon-aoun-condemns-agreement-violation"
     },
     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/travel/2026/12/27/beirut-airport-protests-at-least-53-flights-cancelled-amid-six-hour-shutdown/"
+      "name": "Arab News (Reuters & AFP)",
+      "url": "https://www.arabnews.com/middle-east/lebanons-president-aoun-condemns-israeli-strikes-that-targeted-hezbollah-3017897"
     },
     {
       "name": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
     },
     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+      "name": "Yahoo News (dpa)",
+      "url": "https://www.yahoo.com/news/world/articles/flights-resume-beirut-airport-hezbollah-091838294.html"
+    },
+    {
+      "name": "The Daily Star (AFP)",
+      "url": "https://www.thedailystar.net/news/world/news/hezbollah-supporters-suspend-airport-blockade-after-israel-kills-commander-4370851"
+    },
+    {
+      "name": "Asharq Al-Awsat",
+      "url": "https://english.aawsat.com/arab-world/5357266-hezbollah-suspends-beirut-airport-road-blockade-after-senior-commander-killed"
+    },
+    {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/beirut-flights-to-resume-as-hezbollah-airport-protest-ends-say-authorities/"
     },
     {
       "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-3017873"
-    },
-    {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
-    },
-    {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/26/israel-targets-hezbollah-military-commander-in-air-strike-south-of-beirut/"
-    },
-    {
-      "name": "Arab News (AFP)",
-      "url": "https://www.arabnews.com/middle-east/beirut-airport-suspends-sunday-morning-flights-as-hezbollah-supporters-blockade-roads-3017878"
+      "url": "https://www.arabnews.com/middle-east/hezbollah-says-will-suspend-beirut-airport-road-blockade-on-sunday-3017878"
     }
   ],
   "en": {
-    "headline": "Hezbollah confirms commander killed in Israeli strike near Beirut",
-    "dek": "Protests by supporters disrupted Beirut airport, where at least 53 flights were cancelled, and Hezbollah said it would suspend the sit-in so mourners could attend the commander's funeral.",
+    "headline": "Israel names slain Hezbollah chief of staff, strikes eastern Lebanon",
+    "dek": "Israel's military struck sites in the Bekaa after its first evacuation warning since September, and Lebanese President Joseph Aoun called the attacks a dangerous escalation breaking a US-backed agreement.",
     "key_points": [
-      "Hezbollah confirmed on Sunday that a senior military commander died in Saturday's Israeli strike south of Beirut, though reports differ on his name.",
-      "At least 53 flights were cancelled at Beirut's Rafic Hariri International Airport after protesters blocked access roads, The National reported.",
-      "Hezbollah said it would suspend its airport road sit-in from Sunday morning so supporters could attend the commander's funeral."
+      "Israel said the commander killed near Beirut late on Saturday was Bilal Abu Issa, whom it described as Hezbollah's chief of staff.",
+      "On Sunday Israel warned residents of Nabi Sheet to evacuate, then said it hit two Hezbollah military sites in the Bekaa.",
+      "President Joseph Aoun condemned the strikes as a violation of an agreement reached under US auspices, while Beirut airport flights resumed."
     ],
     "what_happened": [
-      "Hezbollah confirmed on Sunday 27 December that a senior military commander was killed in Saturday's Israeli strike south of Beirut, France 24 reported. France 24 named him as Mohammad Ali Sharaf, also known as \"Hajj Abu Issa\", while Al Jazeera named him as Bilal Abu Issa and described him as Hezbollah's \"chief of staff\". Al Jazeera quoted Israel's military as saying the attack was carried out \"to remove an immediate threat\", and France 24 said the strike, in the Mount Lebanon area, was the closest to Beirut since the US-brokered ceasefire that Israel and Lebanon agreed in June.",
-      "Hezbollah also said on Sunday it would pause the sit-in blocking roads to Beirut airport so mourners could attend the commander's funeral, according to an AFP report carried by Arab News. \"The committee will suspend its sit-in on the airport road starting Sunday morning,\" the group said in a statement. Al Jazeera described the blockade as Hezbollah's \"longest sit-in yet\".",
-      "Lebanon's civil aviation authorities ordered a suspension of flights on Sunday, The National reported, after protesters stopped crews and airport staff from getting to the airport, according to the National News Agency (NNA). Arab News said the suspension ran from 6am to noon Beirut time (08:00 to 14:00 GST), while The National said it would last \"until at least noon\". At least 53 flights were cancelled, 36 by Middle East Airlines (MEA) and 17 by other airlines, with many more delayed, according to the airport website at 8.18am UAE time, The National reported.",
-      "An AFP correspondent saw burning tyres near the airport entrance and trucks tipping rubble and dirt onto the road, and soldiers later laid barbed wire in front of the protesters, Arab News reported. Hezbollah MP Ali Ammar urged the authorities to quickly free people detained over an explosives case, warning the movement would otherwise go on \"escalating from one stage to the next\", while Lebanese Forces leader Samir Geagea called for the airport road to be cleared. In Khaldeh, south of Beirut, security forces intervened after \"heavy gunfire\" as supporters tried to block a road, NNA said."
+      "Israel's military confirmed on Sunday 27 December that it targeted Bilal Abu Issa in a strike near Beirut late on Saturday, saying he had \"assumed the position of Hezbollah's Chief of Staff approximately one year ago\", AFP reported via Khaleej Times. The military said he was the third Hezbollah military leader Israel has killed since war with the group broke out in October 2023, and AFP identifies him as Mohammad Ali Sharaf, also known as Bilal Abu Issa. AFP said it was the first strike near the capital since mid-June, and the Times of Israel, citing an unnamed official, said the US was informed beforehand.",
+      "Hezbollah, which called the killing \"a treacherous Israeli attack\", said Sharaf was appointed its military commander last year and was \"overseeing planning and efforts to rebuild\" its capabilities after the war, according to AFP. Israel said it hit him at a hideout in the Mount Lebanon area, France 24 reported, while Asharq Al-Awsat placed the strike in Dohat al-Hoss. Lebanon's health ministry said three people were killed on Beirut's southern outskirts, though it was unclear whether the commander was among them.",
+      "On Sunday, the Israeli army posted on X a satellite image marking a building in Nabi Sheet, eastern Lebanon, telling residents they were near Hezbollah facilities and should evacuate immediately, according to AFP and Reuters. It was Israel's first evacuation warning since September. Lebanon's National News Agency (NNA) said Israeli warplanes then struck the identified building, and Israel's military later said it hit two Hezbollah sites in the Bekaa, described as \"components within a military site\" and a \"weapons storage facility\", Arab News reported.",
+      "Israeli Prime Minister Gadi Eisenkot and Defence Minister Avigdor Liberman praised the military and the Shin Bet in a joint statement, which also cited the killing of Hamas West Bank operations chief Shakeb Owewi in a Gaza strike, AFP said. \"Israel will act with force and determination against every enemy who intends to harm Israeli citizens and Israel's security,\" they said. President Aoun's office said the strikes added to \"a series of Israeli violations of the framework agreement reached under US auspices\", and Reuters reported he called the Bekaa strike a \"dangerous escalation\"."
     ],
     "why_it_matters": [
-      "The strike and the airport protests come as Lebanon's government and Hezbollah are in a dispute over an explosives case. The protests were triggered by a 1 December decision to send the case of half a tonne of seized Hezbollah explosives to a special national security court, AFP reported. According to AFP, Hezbollah wants the detainees freed and a government decision made in March that banned its military and security activities reversed, and says the explosives were for its fight against Israel, whose forces occupy part of southern Lebanon. On Friday, Lebanese President Joseph Aoun urged the group to \"prioritize the power of reason over the logic of force\".",
-      "For travellers between the UAE and Lebanon, several flights were cancelled or delayed on Sunday, The National reported, citing the airport website. flydubai's FZ8240 from Beirut to Dubai and MEA's ME426 and ME427 between Beirut and Dubai were cancelled. Emirates' EK957 and EK958 were each delayed by more than two hours, flydubai's FZ157 and Air Arabia's G9385 from Sharjah were expected over seven and a half hours late, and Etihad's EY581 from Abu Dhabi was expected about 1 hour 48 minutes late. Qatar Airways, Lufthansa, Swiss, Turkish Airlines, EgyptAir, Aegean, AJet and Royal Jordanian also cancelled flights, and The National said delays could continue through the day, advising passengers to check with their airline."
+      "Lebanon's president has described the strikes as a dangerous escalation, and they come as Hezbollah keeps up weeks-long protests against the Lebanese authorities, according to Arab News. At the commander's funeral in Beirut's southern suburbs, Hezbollah executive council head Ali Damoush said the killing \"opens a new phase in Lebanon and the region\" with consequences for the whole region, and vowed to keep up action against \"the government's unjust decisions\", Arab News reported. Iran's foreign ministry called the killing a \"terrorist act\".",
+      "For travellers, including those flying between the Gulf and Lebanon, access to Beirut's airport was cut by an 18-hour road blockade by Hezbollah supporters. The organisers suspended it so supporters could attend the funeral at 14:30 Beirut time (16:30 GST), according to Asharq Al-Awsat. Airport authorities had announced a suspension of flights from 06:00 to 12:00 Beirut time on Sunday, and Middle East Airlines (MEA) cancelled more than 30 flights, AFP reported. Lebanon's civil aviation directorate later said regular flights had resumed, and NNA said the airport access road had reopened, according to dpa."
     ],
     "whats_next": [
-      "It is not yet confirmed whether flights resumed at noon Beirut time, whether the roads are fully clear, or when the funeral will be held and whether the sit-in will restart afterwards. President Aoun has said he is open to talks if they are held \"without preconditions\", while organisers have warned that \"any escalation will be met with a corresponding response.\" Readers should watch for Hezbollah's own account of the commander's name and role, any reaction from Israel, the Lebanese government or the US, and further schedule changes from Gulf airlines."
+      "Hezbollah has said its protests against the authorities will continue, but it has not said when the airport road blockade could return. It is not yet known whether anyone was hurt in the Bekaa strikes, whether Israel plans further warnings or strikes, or how the US, under whose auspices the agreement Aoun cited was reached, will respond. Travellers on Gulf carriers to Beirut should check with their airline, as the state of individual routes has not been confirmed."
     ],
-    "meta_description": "Hezbollah confirms a senior commander was killed in an Israeli strike near Beirut, as a road blockade forced at least 53 Beirut flight cancellations.",
+    "meta_description": "Israel names the Hezbollah commander killed near Beirut as chief of staff Bilal Abu Issa and strikes the Bekaa, as President Aoun condemns the escalation.",
     "keywords": [
       "Hezbollah commander killed",
-      "Israel strike Beirut",
-      "Beirut airport flights cancelled",
-      "flydubai Beirut flights",
-      "Emirates Beirut delay",
-      "Beirut airport road blockade",
+      "Bilal Abu Issa",
+      "Israel strike Lebanon",
+      "Bekaa strike",
+      "Beirut airport flights",
+      "Joseph Aoun",
       "Lebanon news"
     ]
   },
   "ar": {
-    "headline": "حزب الله يؤكد مقتل قائد عسكري في غارة إسرائيلية قرب بيروت",
-    "dek": "أدت احتجاجات أنصار الحزب إلى إلغاء 53 رحلة على الأقل في مطار بيروت، فيما أعلن الحزب تعليق الاعتصام ليتمكن المشيعون من حضور جنازة القائد.",
+    "headline": "إسرائيل تكشف هوية رئيس أركان حزب الله وتقصف شرق لبنان",
+    "dek": "قصف الجيش الإسرائيلي مواقع في البقاع بعد أول إنذار إخلاء منذ سبتمبر، فيما وصف الرئيس اللبناني جوزاف عون الهجمات بأنها تصعيد خطير يخرق اتفاقاً برعاية أمريكية.",
     "key_points": [
-      "أكد حزب الله يوم الأحد مقتل قائد عسكري كبير في غارة إسرائيلية جنوب بيروت يوم السبت، مع تباين التقارير حول اسمه.",
-      "ألغيت 53 رحلة على الأقل في مطار رفيق الحريري الدولي ببيروت بعد أن أغلق محتجون الطرق المؤدية إليه، بحسب ذا ناشيونال.",
-      "أعلن حزب الله تعليق اعتصامه على طريق المطار اعتباراً من صباح الأحد ليتمكن أنصاره من حضور جنازة القائد."
+      "أعلنت إسرائيل أن القيادي الذي قُتل قرب بيروت مساء السبت هو بلال أبو عيسى، ووصفته بأنه رئيس أركان حزب الله.",
+      "وجّهت إسرائيل يوم الأحد إنذاراً لسكان النبي شيت بالإخلاء، ثم أعلنت قصف موقعين عسكريين لحزب الله في البقاع.",
+      "دان الرئيس جوزاف عون الضربات باعتبارها خرقاً لاتفاق تم برعاية أمريكية، في حين استؤنفت الرحلات في مطار بيروت."
     ],
     "what_happened": [
-      "أكد حزب الله يوم الأحد 27 ديسمبر مقتل قائد عسكري كبير في الغارة الإسرائيلية التي استهدفت منطقة جنوب بيروت يوم السبت، وفق ما أفادت فرانس 24. وذكرت فرانس 24 أن اسمه محمد علي شرف المعروف بـ\"الحاج أبو عيسى\"، في حين سمّته الجزيرة بلال أبو عيسى ووصفته بأنه \"رئيس أركان\" حزب الله. ونقلت الجزيرة عن الجيش الإسرائيلي قوله إن الهجوم نُفذ \"لإزالة تهديد فوري\"، فيما أشارت فرانس 24 إلى أن الغارة، التي وقعت في منطقة جبل لبنان، هي الأقرب إلى بيروت منذ وقف إطلاق النار الذي توسطت فيه الولايات المتحدة واتفقت عليه إسرائيل ولبنان في يونيو.",
-      "وأعلن حزب الله أيضاً يوم الأحد أنه سيعلّق الاعتصام الذي يغلق الطرق المؤدية إلى مطار بيروت لإتاحة المجال للمشيعين لحضور جنازة القائد، بحسب تقرير لوكالة فرانس برس نشرته عرب نيوز. وقالت الجهة المنظمة في بيان: \"ستعلّق اللجنة اعتصامها على طريق المطار اعتباراً من صباح الأحد\". ووصفت الجزيرة هذا الإغلاق بأنه \"أطول اعتصام\" للحزب حتى الآن.",
-      "وأصدرت سلطات الطيران المدني اللبنانية قراراً بتعليق الرحلات يوم الأحد، وفق ذا ناشيونال، بعدما منع المحتجون أطقم الطيران وموظفي المطار من الوصول إليه، بحسب الوكالة الوطنية للإعلام. وذكرت عرب نيوز أن التعليق امتد من السادسة صباحاً حتى الظهر بتوقيت بيروت (من 08:00 إلى 14:00 بتوقيت الإمارات)، بينما قالت ذا ناشيونال إنه سيستمر \"حتى الظهر على الأقل\". وأفادت ذا ناشيونال، استناداً إلى موقع المطار عند الساعة 8:18 صباحاً بتوقيت الإمارات، بإلغاء 53 رحلة على الأقل، منها 36 لطيران الشرق الأوسط و17 لشركات أخرى، إضافة إلى تأخر رحلات كثيرة.",
-      "وشاهد مراسل لفرانس برس إطارات مشتعلة قرب مدخل المطار وشاحنات تفرغ الركام والأتربة على الطريق، قبل أن يمد الجنود أسلاكاً شائكة أمام المحتجين، بحسب عرب نيوز. ودعا النائب عن حزب الله علي عمار السلطات إلى الإفراج سريعاً عن الموقوفين في قضية المتفجرات، محذراً من أن التحرك سيواصل \"التصعيد من مرحلة إلى أخرى\"، فيما طالب رئيس حزب القوات اللبنانية سمير جعجع بفتح طريق المطار. وفي خلدة جنوب بيروت، تدخلت القوى الأمنية بعد \"إطلاق نار كثيف\" خلال محاولة أنصار الحزب إغلاق طريق، وفق الوكالة الوطنية للإعلام."
+      "أكد الجيش الإسرائيلي يوم الأحد 27 ديسمبر أنه استهدف بلال أبو عيسى في غارة قرب بيروت مساء السبت، قائلاً إنه \"تولى منصب رئيس أركان حزب الله قبل نحو عام\"، بحسب ما نقلته وكالة فرانس برس عبر صحيفة خليج تايمز. وأوضح الجيش أنه ثالث قائد عسكري في الحزب تقتله إسرائيل منذ اندلاع الحرب مع الحزب في أكتوبر 2023، فيما عرّفته فرانس برس بأنه محمد علي شرف المعروف ببلال أبو عيسى. وذكرت الوكالة أنها أول غارة قرب العاصمة منذ منتصف يونيو، بينما نقلت صحيفة تايمز أوف إسرائيل عن مسؤول لم تسمّه أن الولايات المتحدة أُبلغت مسبقاً.",
+      "ووصف حزب الله عملية الاغتيال بأنها \"اعتداء إسرائيلي غادر\"، مشيراً إلى أن شرف عُيّن قائداً عسكرياً للحزب العام الماضي وكان \"يشرف على التخطيط وجهود إعادة بناء\" قدراته بعد الحرب، وفق فرانس برس. وقالت إسرائيل إنها استهدفته في مخبأ بمنطقة جبل لبنان، بحسب قناة فرانس 24، في حين حددت صحيفة الشرق الأوسط موقع الغارة في دوحة الحص. وأعلنت وزارة الصحة اللبنانية مقتل ثلاثة أشخاص في الضاحية الجنوبية لبيروت، دون أن يتضح ما إذا كان القيادي من بينهم.",
+      "ويوم الأحد، نشر الجيش الإسرائيلي على منصة إكس صورة بالأقمار الاصطناعية تحدد مبنى في بلدة النبي شيت شرق لبنان، داعياً السكان إلى الإخلاء فوراً لقربهم من منشآت تابعة لحزب الله، بحسب فرانس برس ورويترز، وهو أول إنذار إخلاء إسرائيلي منذ سبتمبر. وأفادت الوكالة الوطنية للإعلام بأن طائرات حربية إسرائيلية قصفت المبنى المحدد، ثم أعلن الجيش الإسرائيلي ضرب موقعين للحزب في البقاع وصفهما بأنهما \"مكونات داخل موقع عسكري\" و\"منشأة لتخزين الأسلحة\"، وفق صحيفة عرب نيوز.",
+      "وأشاد رئيس الوزراء الإسرائيلي غادي آيزنكوت ووزير الدفاع أفيغدور ليبرمان بالجيش وجهاز الشاباك في بيان مشترك، أشار أيضاً إلى مقتل شاكب عويوي، مسؤول عمليات حماس في الضفة الغربية، في غارة على غزة، بحسب فرانس برس. وقالا: \"ستتحرك إسرائيل بقوة وعزم ضد كل عدو ينوي إيذاء المواطنين الإسرائيليين وأمن إسرائيل\". من جهتها، قالت الرئاسة اللبنانية إن الضربات تضاف إلى \"سلسلة من الخروقات الإسرائيلية للاتفاق الإطاري الذي تم التوصل إليه برعاية أمريكية\"، فيما نقلت رويترز عن الرئيس عون وصفه ضربة البقاع بأنها \"تصعيد خطير\"."
     ],
     "why_it_matters": [
-      "تأتي الغارة واحتجاجات المطار في ظل خلاف بين الحكومة اللبنانية وحزب الله بشأن قضية متفجرات. وأفادت فرانس برس بأن الاحتجاجات اندلعت إثر قرار صدر في 1 ديسمبر بإحالة قضية نصف طن من متفجرات مضبوطة تعود للحزب إلى محكمة خاصة بالأمن الوطني. وبحسب الوكالة، يطالب الحزب بالإفراج عن الموقوفين والتراجع عن قرار حكومي صدر في مارس يحظر نشاطاته العسكرية والأمنية، ويقول إن المتفجرات مخصصة لمواجهة إسرائيل التي تحتل قواته جزءاً من جنوب لبنان. ويوم الجمعة، دعا الرئيس اللبناني جوزاف عون الحزب إلى \"تغليب منطق العقل على منطق القوة\".",
-      "وبالنسبة للمسافرين بين الإمارات ولبنان، ألغيت أو تأخرت عدة رحلات يوم الأحد، بحسب ذا ناشيونال نقلاً عن موقع المطار. فقد ألغيت رحلة فلاي دبي FZ8240 من بيروت إلى دبي، ورحلتا طيران الشرق الأوسط ME426 وME427 بين بيروت ودبي. وتأخرت رحلتا طيران الإمارات EK957 وEK958 أكثر من ساعتين لكل منهما، وكان من المتوقع أن تتأخر رحلة فلاي دبي FZ157 ورحلة العربية للطيران G9385 القادمة من الشارقة أكثر من سبع ساعات ونصف، ورحلة الاتحاد للطيران EY581 القادمة من أبوظبي نحو ساعة و48 دقيقة. كما ألغت الخطوط الجوية القطرية ولوفتهانزا والسويسرية والخطوط التركية ومصر للطيران وإيجيان وAJet والملكية الأردنية رحلات، وأشارت ذا ناشيونال إلى احتمال استمرار التأخير طوال اليوم، ونصحت المسافرين بمراجعة شركات الطيران."
+      "وصف الرئيس اللبناني الضربات بأنها تصعيد خطير، وهي تأتي في وقت يواصل فيه حزب الله منذ أسابيع احتجاجات ضد السلطات اللبنانية، وفق عرب نيوز. وخلال تشييع القيادي في الضاحية الجنوبية لبيروت، قال رئيس المجلس التنفيذي في حزب الله علي دعموش إن الاغتيال \"يفتح مرحلة جديدة في لبنان والمنطقة\" ستكون لها تداعيات على المنطقة بأسرها، متعهداً بمواصلة التحرك ضد \"قرارات الحكومة الجائرة\"، بحسب الصحيفة. ووصفت وزارة الخارجية الإيرانية عملية الاغتيال بأنها \"عمل إرهابي\".",
+      "وعلى صعيد السفر، بما في ذلك الرحلات بين دول الخليج ولبنان، انقطع الوصول إلى مطار بيروت جراء قطع أنصار حزب الله الطريق لمدة 18 ساعة، قبل أن يعلّق المنظمون التحرك ليتمكن المناصرون من حضور التشييع عند الساعة 14:30 بتوقيت بيروت (16:30 بتوقيت الإمارات)، وفق صحيفة الشرق الأوسط. وكانت سلطات المطار قد أعلنت تعليق الرحلات من الساعة 06:00 حتى 12:00 بتوقيت بيروت يوم الأحد، وألغت شركة طيران الشرق الأوسط أكثر من 30 رحلة، بحسب فرانس برس. وأعلنت المديرية العامة للطيران المدني لاحقاً استئناف الرحلات المنتظمة، فيما أفادت الوكالة الوطنية للإعلام بإعادة فتح طريق المطار، وفق وكالة الأنباء الألمانية."
     ],
     "whats_next": [
-      "لم يتأكد بعد ما إذا كانت الرحلات قد استؤنفت عند الظهر بتوقيت بيروت، أو ما إذا كانت الطرق قد فُتحت بالكامل، كما لم يُعرف موعد الجنازة ولا ما إذا كان الاعتصام سيُستأنف بعدها. وأبدى الرئيس عون انفتاحه على الحوار إذا جرى \"من دون شروط مسبقة\"، في حين حذر المنظمون من أن \"أي تصعيد سيقابَل برد مماثل\". ويُنتظر صدور رواية حزب الله الرسمية بشأن اسم القائد ودوره، وأي رد فعل من إسرائيل أو الحكومة اللبنانية أو الولايات المتحدة، إضافة إلى أي تعديلات جديدة على جداول رحلات شركات الطيران الخليجية."
+      "أكد حزب الله أن احتجاجاته ضد السلطات ستتواصل، لكنه لم يحدد موعداً لاحتمال عودة قطع طريق المطار. ولم يُعرف بعد ما إذا كانت ضربات البقاع قد أوقعت إصابات، أو ما إذا كانت إسرائيل تعتزم توجيه إنذارات أو ضربات إضافية، ولا كيف سترد الولايات المتحدة التي جرى الاتفاق الذي أشار إليه عون برعايتها. ويُنصح المسافرون على متن شركات الطيران الخليجية إلى بيروت بمراجعة شركاتهم، إذ لم يتأكد بعد وضع كل خط على حدة."
     ],
-    "meta_description": "حزب الله يؤكد مقتل قائد عسكري كبير في غارة إسرائيلية قرب بيروت، فيما أدى إغلاق طريق المطار إلى إلغاء 53 رحلة على الأقل في مطار بيروت وتأخير رحلات دبي.",
+    "meta_description": "إسرائيل تعلن أن القيادي الذي اغتالته قرب بيروت هو رئيس أركان حزب الله بلال أبو عيسى، وتقصف البقاع شرق لبنان، والرئيس جوزاف عون يدين التصعيد الخطير.",
     "keywords": [
-      "مقتل قائد في حزب الله",
-      "غارة إسرائيلية قرب بيروت",
-      "إلغاء رحلات مطار بيروت",
-      "رحلات فلاي دبي بيروت",
-      "تأخير طيران الإمارات بيروت",
-      "إغلاق طريق مطار بيروت",
+      "اغتيال قائد حزب الله",
+      "بلال أبو عيسى",
+      "غارة إسرائيلية على لبنان",
+      "قصف البقاع",
+      "رحلات مطار بيروت",
+      "جوزاف عون",
       "أخبار لبنان اليوم"
     ]
   },
   "social": {
-    "x": "Hezbollah confirms a senior commander was killed in Israel's strike near Beirut. A supporters' road blockade forced at least 53 flight cancellations at Beirut airport before the group paused its sit-in. #Lebanon #Beirut",
-    "telegram": "🇱🇧 Hezbollah confirms senior commander killed in Israeli strike near Beirut\nRoad blockade forced at least 53 Beirut airport flight cancellations\nGroup suspends sit-in from Sunday for the funeral",
-    "facebook": "Hezbollah has confirmed that a senior military commander was killed in Saturday's Israeli strike south of Beirut, though reports differ on his name. Protests blocking the airport road led to at least 53 flight cancellations, including flydubai and MEA services to Dubai, before the group said it would suspend its sit-in.",
-    "instagram": "Hezbollah confirms commander killed near Beirut.\nIsraeli strike was the closest to Beirut since the June ceasefire, France 24 said.\nAt least 53 flights cancelled at Beirut airport amid road blockade.\nHezbollah pauses sit-in so mourners can attend the funeral.\nFull story: link in bio\n#Lebanon #Beirut #Hezbollah #BeirutAirport #MiddleEast",
-    "linkedin": "Hezbollah has confirmed a senior commander was killed in an Israeli strike near Beirut, adding pressure to the US-brokered June ceasefire. A supporters' road blockade forced at least 53 cancellations at Rafic Hariri International Airport, disrupting Emirates, flydubai, Etihad and Air Arabia services to the UAE. The group says it will suspend the sit-in for the funeral, but its demands over detainees and a government ban on its military activities remain unresolved.",
-    "whatsapp": "Hezbollah confirms commander killed in Israeli strike near Beirut; airport blockade paused.\nAt least 53 flights were cancelled, including services to Dubai, so UAE travellers should check with their airline."
+    "x": "Israel says the commander it killed near Beirut was Hezbollah chief of staff Bilal Abu Issa, then strikes the Bekaa after an evacuation warning. President Aoun calls it a dangerous escalation. #Lebanon #Hezbollah",
+    "telegram": "🔴 Israel names slain Hezbollah commander as chief of staff Bilal Abu Issa\nIsraeli jets strike Bekaa sites after first evacuation warning since September\nAoun condemns violation of US-backed agreement; Beirut flights resume",
+    "facebook": "Israel has named the commander killed near Beirut as Bilal Abu Issa, whom it calls Hezbollah's chief of staff, and struck two sites in eastern Lebanon on Sunday. Lebanese President Joseph Aoun called the attacks a dangerous escalation that breaks an agreement reached under US auspices. Flights at Beirut airport have resumed after an 18-hour road blockade.",
+    "instagram": "Israel names the Hezbollah commander it killed near Beirut.\nIsrael says Bilal Abu Issa was Hezbollah's chief of staff.\nJets struck two sites in the Bekaa after an evacuation warning.\nPresident Aoun calls it a dangerous escalation.\nFull story: link in bio\n#Lebanon #Hezbollah #Beirut #Israel #MiddleEast",
+    "linkedin": "Israel has confirmed it killed Bilal Abu Issa, described as Hezbollah's chief of staff, in the first strike near Beirut since mid-June, and followed it with strikes in the Bekaa. Lebanon's presidency said the attacks violate a framework agreement reached under US auspices. Beirut airport, closed for six hours on Sunday by a road blockade, has resumed regular flights, but Hezbollah says its protests against the government will continue. Businesses with exposure to Lebanon should watch for further disruption to travel and security.",
+    "whatsapp": "Israel names slain Hezbollah commander as chief of staff, strikes eastern Lebanon. Aoun calls it a dangerous escalation; Beirut flights have resumed."
   },
   "factcheck": {
-    "score": 8,
-    "notes": "Why it matters: 'during the busy holiday season' is not in the fact sheet and was wrongly attributed to The National. The fact sheet only says protests restarted after a two-day Christmas break. Removed.; Why it matters: 'puts new pressure on the June ceasefire' is unsourced analysis. Replaced with sourced context on the dispute over the explosives case.; Why it matters: 'weeks of protests' is an inference. The sources only say protests were triggered by the 1 December decision. Removed.; What happened para 3: the 6am-to-noon suspension times come from Arab News/AFP [1], not from NNA via The National. The sentence misattributed them. Fixed.; What happened para 3 and dek: 'Before the pause' and 'before Hezbollah said' assert a sequence the sources do not establish. The sit-in suspension also started Sunday morning. Removed.; What happened para 1: the Israeli military quote 'to remove an immediate threat' was unattributed. It comes from Al Jazeera's summary. Attribution added.; What happened para 1: 'air strike' is not in the sources, which say only 'strike'. Changed.; Dek: 'his funeral' has no antecedent within the dek. Changed to 'the commander's funeral'.; Why it matters: 'the government's March decision banning its military and security activities' closely tracks source wording at 10 consecutive words. Rephrased.; Official title: changed 'President Joseph Aoun' to 'Lebanese President Joseph Aoun' on first mention for international readers.; Sourcing caveat: the commander's confirmation, name and title, the ceasefire comparison and 'longest sit-in' rest on unread summaries [S] from France 24, Al Jazeera and Arab News. The death itself is corroborated by the fully read Arab News/AFP report [1]. The article correctly flags the conflicting names and titles."
+    "score": 9,
+    "notes": "Why it matters: 'The strikes mark a sharp escalation' was an unattributed editorial judgement. Aoun's 'dangerous escalation' wording is now attributed to him, and 'sharp' is removed.; Why it matters: 'the government is also in a standoff with Hezbollah supporters' characterised the situation beyond the fact sheet. Rewritten to the sourced fact that Hezbollah promised to keep up weeks-long protests against the authorities (Arab News).; What happened, paragraph 2: had four sentences, over the Voom limit of 2 to 3. Content redistributed so every paragraph has 2 or 3 sentences.; What happened, paragraph 1: 'settling earlier differences in reports over his name' came from an internal newsroom note, not a sourced fact. Removed; the AFP identification stands on its own.; Why it matters, paragraph 2: 'Flights were halted from 6am to noon' stated the suspension as fact. The fact sheet says airport authorities announced a suspension from 0400 to 1000 GMT. Reworded to the announcement and put in consistent Beirut local time (06:00 to 12:00).; Funeral time: added 16:30 GST alongside 14:30 Beirut time, as the fact sheet supports, for Gulf readers.; What happened, paragraph 4: added 'Israeli' to Prime Minister Gadi Eisenkot's title for clarity on first mention.; What's next: 'the US, as sponsor of the agreement' changed to 'under whose auspices' to match Aoun's wording, since the fact sheet only supports 'under US auspices'.; Note for the desk: the location differs by source (Mount Lebanon area per France 24 summary, Dohat al-Hoss per Asharq Al-Awsat, Beirut's southern outskirts per the health ministry). Each version is kept separately attributed. The France 24 material is from a summary only."
   },
-  "breaking": true,
-  "status": "published"
+  "breaking": false,
+  "status": "published",
+  "image": {
+    "file": "/images/2026/12/israeli-strike-south-of-beirut-targets-senior-hezbollah-commander.jpg",
+    "thumb": "/images/2026/12/israeli-strike-south-of-beirut-targets-senior-hezbollah-commander-thumb.jpg",
+    "kind": "file_photo",
+    "alt": "Aerial view of Beirut's coastline, dense city buildings and harbour on the Mediterranean Sea",
+    "alt_ar": "منظر جوي لساحل بيروت ومبانيها الكثيفة والمرفأ على البحر الأبيض المتوسط",
+    "caption": "File photo: An aerial view of Beirut, Lebanon.",
+    "caption_ar": "صورة أرشيفية: منظر جوي لمدينة بيروت، لبنان.",
+    "credit": "Yoniw / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+    "provider": "wikimedia"
+  }
 }

@@ -28,7 +28,7 @@
     "RU"
   ],
   "published_at": "2026-12-26T06:41:33.446Z",
-  "updated_at": "2026-12-26T22:32:02.668Z",
+  "updated_at": "2026-12-27T14:07:47.136Z",
   "updates": [
     {
       "at": "2026-12-26T13:53:26.323Z",
@@ -41,9 +41,37 @@
     {
       "at": "2026-12-26T22:32:02.668Z",
       "note": "Leads with Zelensky's claim that North Korean ballistic missiles hit a Kyiv power plant, his call for interceptors, Russia's account of the strike and new damage details from Kyiv authorities."
+    },
+    {
+      "at": "2026-12-27T14:07:47.136Z",
+      "note": "Updated with a new toll of at least 10 dead and 36 injured across Ukraine and Ukraine's reported strike on the Elektrodetal Iskander parts plant in Bryansk region."
     }
   ],
   "sources": [
+    {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+    },
+    {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+    },
+    {
+      "name": "Ukrinform",
+      "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html"
+    },
+    {
+      "name": "Ukrainska Pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069589/"
+    },
+    {
+      "name": "United24 Media",
+      "url": "https://united24media.com/war-in-ukraine/ukraine-strikes-the-factory-behind-russias-iskanders-with-its-own-fp-7-ballistic-missile-25588"
+    },
+    {
+      "name": "TLDR Daily News",
+      "url": "https://tldrdailynews.com/news/world/conflict/zelenskyy-warns-of-massive-russian-strike-before-new-year-ceasefire-ebxvcrspf"
+    },
     {
       "name": "Arab News (Reuters)",
       "url": "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865"
@@ -51,107 +79,83 @@
     {
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
-    },
-    {
-      "name": "Kyiv Independent",
-      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends"
-    },
-    {
-      "name": "Fox News",
-      "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
-    },
-    {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
-    },
-    {
-      "name": "AFP via Zeta",
-      "url": "https://zeta.com.pa/ingles/80231-ukraine-truce-starts-after-day-of-massive-russian-attacks.html"
-    },
-    {
-      "name": "Ukrinform",
-      "url": "https://ukrinform.net/rubric-ato/4199090-one-killed-14-injured-in-overnight-russian-attack-on-kyiv.html"
-    },
-    {
-      "name": "Ukrinform",
-      "url": "https://www.ukrinform.net/rubric-ato/4199058-power-restored-to-265000-homes-in-kyiv-following-russian-attack.html"
     }
   ],
   "en": {
-    "headline": "Zelensky says Russia hit Kyiv power plant with North Korean missiles",
-    "dek": "Ukraine's president called PAC-3 and PAC-2 interceptors an absolute priority and warned of a possible massive strike before New Year, as Ukrainian authorities reported one death in Kyiv.",
+    "headline": "Russian attacks kill 10 in Ukraine as Zelensky warns of massive strike",
+    "dek": "Ukraine says it hit a Russian plant making Iskander and Kinzhal missile parts in Bryansk region using only its own missiles, including the new FP-7 ballistic missile.",
     "key_points": [
-      "Volodymyr Zelensky said Russia used North Korean ballistic missiles against a Kyiv power plant, a claim not independently confirmed.",
-      "He warned of a possible massive Russian attack a few days before New Year and said Ukraine would alert its partners.",
-      "Ukrainian authorities said one person was killed and 13 wounded in Kyiv after the Christmas ceasefire ended."
+      "At least 10 people were killed and 36 injured in Russian attacks across Ukraine in the past day, local authorities said on 27 December.",
+      "Ukrainian President Volodymyr Zelensky said intelligence shows Russia may launch another massive attack a few days before the New Year ceasefire.",
+      "Ukraine said it struck the Elektrodetal plant in Russia's Bryansk region, which Kyiv says makes parts for Iskander and Kinzhal missiles."
     ],
     "what_happened": [
-      "Ukrainian President Volodymyr Zelensky said on Saturday 26 December that Russia had used ballistic missiles from North Korea against a power plant in Kyiv, according to Reuters copy published by Arab News. In his evening address and a post on X, he said Russia had no trouble obtaining ballistic missiles from its partners, while Ukraine \"still\" lacked enough anti-ballistic interceptors. Only Zelensky has made the North Korean claim; no independent confirmation or comment from Moscow or Pyongyang has been reported.",
-      "Zelensky said \"PAC-3 and PAC-2 interceptors are absolute priorities. Action is needed on this.\" He said defence intelligence officers had \"clear information\" that Russia was preparing new strikes before the agreed New Year ceasefires, adding: \"There could be a massive attack a few days before New Year's. And this calls for a response.\" He said Ukraine would inform all partners of the threat and called Russia's approach an \"utterly maniacal tactic of inflicting pain ahead of an agreed ceasefire\", Arab News reported.",
-      "Russia's Ministry of Defence said it struck a combined heat and power plant in Kyiv overnight and claimed the plant supplied the Ukrainian military, according to Al Jazeera; that claim has not been independently checked. The ministry also said \"overall, the ceasefire was observed\", while Ukraine's General Staff recorded 7,383 violations, and each side has accused the other of breaches.",
-      "The 48-hour, US-backed Christmas ceasefire ended late on Friday 25 December, France 24 reported, and a Kyiv Independent journalist heard the first explosions at 12:05am local time and a second round at 2:15am. Ukrainian authorities said one person was killed and 13 wounded in Kyiv, according to France 24 and the Kyiv Independent, while Mayor Vitali Klitschko said on Telegram that 14 were injured, seven of them critically. The Kyiv City Military Administration said a five-storey residential building in the Desnianskyi district was damaged and a missile hit a road on the eastern bank, damaging nearby multi-storey buildings and an educational institution; Klitschko said a strike on an infrastructure facility cut water to the eastern bank and parts of the western bank."
+      "At least 10 people were killed and 36 injured, two of them children, in Russian attacks across Ukraine in the past day, local authorities said on Sunday 27 December, according to the Kyiv Independent. The outlet reported that parts of six regions lost power. It said a 65-year-old man in Ivano-Frankivsk region died of injuries from a Russian attack that morning, and a building burned after an attack in Zaporizhzhia region.",
+      "The deaths came two days after the short Christmas ceasefire ended, according to The Boston Report, which cited the Kyiv Independent and the BBC. Citing Euronews, TLDR Daily News said the post-truce strikes involved 11 ballistic missiles and dozens of drones. In his evening address on Saturday 26 December, Ukrainian President Volodymyr Zelensky said intelligence showed Russia was preparing another \"massive attack\", possibly a few days before the New Year ceasefire.",
+      "Zelensky said on Telegram that Ukraine had struck the Elektrodetal plant, which he said \"produced critical components for the Iskander and Kinzhal missiles that Russia uses to terrorize our cities and villages\", Ukrinform reported. Ukrainska Pravda and United24 Media said the plant is in Karachev, Bryansk region, and was hit on the night of 26 to 27 December. Ukrinform said the plant also makes parts for Russian nuclear submarines, while Ukrainska Pravda said it is under US, Canadian, EU, Swiss and Ukrainian sanctions.",
+      "Zelensky said that \"for the first time\" Ukraine had hit a target on Russian territory using only its own missiles, naming the FP-5, Neptune, Sapsan and FP-7, according to Ukrinform. Ukrainska Pravda, citing open-source monitors, and United24 Media listed Neptune, FP-5 Flamingo and FP-7, without mentioning Sapsan. Fire Point, the Ukrainian company that makes the FP-5 and FP-7, said the strike targeted Russia's missile supply chain, and its co-founder posted launch footage promising \"more to come!\", the Kyiv Independent reported."
     ],
     "why_it_matters": [
-      "Zelensky said the strikes left at least 3,000 apartment buildings without heating, Fox News reported, and the Kyiv Independent reported him as saying Russia had targeted energy, water supply and transport infrastructure, particularly in Kyiv. His claim that North Korean missiles were used, together with his public appeal for interceptors, raises questions about foreign weapons supply to Russia and the state of Ukraine's air defences as a series of short truces approaches.",
-      "The full toll remains unclear. Headlines from AP referred to one death in Kyiv and two deaths in a separate report, ABC News said at least five people were killed and 20 injured across Ukraine, and UPI had earlier reported four deaths. Fox News reported Zelensky as saying Russian President Vladimir Putin has \"no intention of giving people in Ukraine a real respite\"."
+      "The toll is well above the Guardian's earlier report of at least one person killed in Kyiv on Boxing Day, 26 December, and parts of six regions are without power in winter. Accounts differ on the period covered: the Kyiv Independent says the 10 deaths occurred over the past day, while TLDR Daily News says they came since the ceasefire ended. It is not clear whether the earlier Kyiv death is included.",
+      "The Bryansk strike is the second known combat use of the FP-7, after Zelensky announced its first successful strike on a Russian military target on 22 December. Zelensky said Ukraine's goal for 2026 had been to put its own ballistic missiles into actual use, and that this had now been achieved. Ukrainska Pravda and United24 Media said Ukraine previously struck the same plant on 29 September 2025."
     ],
     "whats_next": [
-      "Two more 48-hour pauses, for New Year and Orthodox Christmas, are due to begin at 11.01pm Kyiv time (21:01 GMT) on 30 December and 5 January, according to Al Jazeera. It is not known whether they will go ahead, whether any partner will respond to Zelensky's request for PAC-3 and PAC-2 interceptors, or how the Kremlin, Pyongyang and Washington will react to the North Korean claim. It is also unclear when heating will return to the affected buildings."
+      "The New Year ceasefire is due to begin at 11.01pm Kyiv time on 30 December, but it is not known whether it will hold or whether Russia will carry out the attack Zelensky warned of beforehand. Russia had not commented on the Bryansk strike when reports were published, according to Pollar, which cited Deutsche Welle, and the damage has not been independently confirmed. Watch for any response from Russia's Defence Ministry or the Kremlin, a regional breakdown of the death toll, and whether Fire Point's promise of \"more to come\" is followed by new strikes."
     ],
-    "meta_description": "Zelensky says Russia fired North Korean missiles at a Kyiv power plant and warns of a possible massive strike before the New Year ceasefire begins.",
+    "meta_description": "Russian attacks killed at least 10 across Ukraine as Zelensky warned of a massive strike and Kyiv said it hit an Iskander parts plant in Bryansk.",
     "keywords": [
-      "North Korean missiles Ukraine",
-      "Kyiv power plant attack",
-      "Zelensky New Year warning",
       "Russia Ukraine war news",
-      "Ukraine ceasefire",
-      "Kyiv strikes today",
-      "PAC-3 interceptors Ukraine"
+      "Zelensky New Year warning",
+      "Ukraine attacks death toll",
+      "FP-7 missile Ukraine",
+      "Iskander plant Bryansk strike",
+      "Ukraine ceasefire New Year",
+      "Elektrodetal Karachev"
     ]
   },
   "ar": {
-    "headline": "زيلينسكي: روسيا قصفت محطة كهرباء في كييف بصواريخ كورية شمالية",
-    "dek": "وصف الرئيس الأوكراني صواريخ الاعتراض PAC-3 وPAC-2 بأنها أولوية مطلقة، وحذّر من هجوم واسع محتمل قبل رأس السنة، فيما أعلنت السلطات الأوكرانية مقتل شخص في كييف.",
+    "headline": "مقتل 10 بهجمات روسية في أوكرانيا وزيلينسكي يحذر من ضربة واسعة",
+    "dek": "أوكرانيا تعلن استهداف مصنع روسي في منطقة بريانسك ينتج مكونات صواريخ إسكندر وكينجال، مستخدمةً صواريخها المحلية فقط، ومنها الصاروخ الباليستي الجديد FP-7.",
     "key_points": [
-      "قال فولوديمير زيلينسكي إن روسيا استخدمت صواريخ باليستية كورية شمالية ضد محطة كهرباء في كييف، وهو ادعاء لم يتأكد بشكل مستقل.",
-      "حذّر زيلينسكي من هجوم روسي واسع محتمل قبل أيام من رأس السنة، مؤكداً أن أوكرانيا ستبلغ شركاءها بذلك.",
-      "أعلنت السلطات الأوكرانية مقتل شخص وإصابة 13 آخرين في كييف بعد انتهاء هدنة عيد الميلاد."
+      "لقي 10 أشخاص على الأقل حتفهم وأصيب 36 في هجمات روسية على أوكرانيا خلال اليوم الماضي، بحسب السلطات المحلية في 27 ديسمبر.",
+      "قال الرئيس الأوكراني فولوديمير زيلينسكي إن معلومات استخباراتية تشير إلى هجوم روسي واسع محتمل قبل أيام من هدنة رأس السنة.",
+      "أعلنت أوكرانيا ضرب مصنع إلكتروديتال في منطقة بريانسك الروسية، الذي تقول كييف إنه ينتج مكونات لصواريخ إسكندر وكينجال."
     ],
     "what_happened": [
-      "أعلن الرئيس الأوكراني فولوديمير زيلينسكي يوم السبت 26 ديسمبر أن روسيا استخدمت صواريخ باليستية مصدرها كوريا الشمالية في استهداف محطة كهرباء بكييف، وفقاً لتقرير لوكالة رويترز نشرته صحيفة عرب نيوز. وقال في خطابه المسائي وفي منشور على منصة إكس إن روسيا لا تواجه صعوبة في الحصول على صواريخ باليستية من شركائها، في حين لا تزال أوكرانيا تفتقر إلى عدد كافٍ من صواريخ الاعتراض المضادة للصواريخ الباليستية. ويقتصر هذا الادعاء على زيلينسكي وحده، ولم يُسجَّل أي تأكيد مستقل أو تعليق من موسكو أو بيونغ يانغ.",
-      "وقال زيلينسكي: \"صواريخ الاعتراض PAC-3 وPAC-2 أولويات مطلقة، ويجب التحرك في هذا الشأن\". وأضاف أن ضباط الاستخبارات الدفاعية يملكون \"معلومات واضحة\" عن استعداد روسيا لشن ضربات جديدة قبل هدنات رأس السنة المتفق عليها، قائلاً: \"قد يقع هجوم واسع قبل أيام من رأس السنة، وهذا يستدعي رداً\". وذكرت عرب نيوز أنه أكد أن بلاده ستُطلع جميع الشركاء على هذا التهديد، واصفاً النهج الروسي بأنه \"تكتيك جنوني تماماً لإلحاق الألم قبل هدنة متفق عليها\".",
-      "من جانبها، قالت وزارة الدفاع الروسية إنها قصفت ليلاً محطة للتوليد المشترك للحرارة والكهرباء في كييف، زاعمةً أن المحطة كانت تزوّد الجيش الأوكراني، بحسب قناة الجزيرة، ولم يجرِ التحقق من هذا الادعاء بشكل مستقل. كما أفادت الوزارة بأن \"الهدنة احتُرمت بشكل عام\"، في حين رصدت هيئة الأركان العامة الأوكرانية 7,383 خرقاً، ويتبادل الطرفان الاتهامات بانتهاكها.",
-      "وانتهت هدنة عيد الميلاد التي استمرت 48 ساعة بدعم أمريكي في وقت متأخر من يوم الجمعة 25 ديسمبر، بحسب فرانس 24، وسمع صحفي من كييف إندبندنت أولى الانفجارات عند الساعة 12:05 بعد منتصف الليل بالتوقيت المحلي، ثم موجة ثانية عند 2:15 فجراً. وأعلنت السلطات الأوكرانية مقتل شخص وإصابة 13 في كييف وفقاً لفرانس 24 وكييف إندبندنت، بينما قال رئيس البلدية فيتالي كليتشكو عبر تيليغرام إن عدد المصابين 14، بينهم سبعة في حالة حرجة. وأفادت الإدارة العسكرية لمدينة كييف بتضرر مبنى سكني من خمسة طوابق في حي ديسنيانسكي، وبسقوط صاروخ على طريق في الضفة الشرقية ما ألحق أضراراً بمبانٍ متعددة الطوابق ومؤسسة تعليمية قريبة، فيما قال كليتشكو إن ضربة على منشأة بنية تحتية قطعت المياه عن الضفة الشرقية وأجزاء من الضفة الغربية."
+      "أفادت السلطات المحلية يوم الأحد 27 ديسمبر بمقتل 10 أشخاص على الأقل وإصابة 36 آخرين، بينهم طفلان، جراء هجمات روسية طالت مناطق مختلفة من أوكرانيا خلال اليوم الماضي، وفقاً لصحيفة كييف إندبندنت. وذكرت الصحيفة أن الكهرباء انقطعت عن أجزاء من ست مناطق، وأن رجلاً يبلغ 65 عاماً توفي متأثراً بجروحه في هجوم روسي صباحاً بمنطقة إيفانو فرانكيفسك، فيما احترق مبنى إثر هجوم في منطقة زابوريجيا.",
+      "وجاءت هذه الوفيات بعد يومين من انتهاء هدنة عيد الميلاد القصيرة، بحسب موقع ذا بوسطن ريبورت نقلاً عن كييف إندبندنت وهيئة الإذاعة البريطانية (بي بي سي). ونقل موقع TLDR Daily News عن يورونيوز أن الضربات التي أعقبت الهدنة شملت 11 صاروخاً باليستياً وعشرات المسيّرات. وقال زيلينسكي في خطابه المسائي يوم السبت 26 ديسمبر إن المعلومات الاستخباراتية تُظهر أن روسيا تُعدّ لـ\"هجوم واسع\" آخر، ربما قبل أيام من هدنة رأس السنة.",
+      "وأعلن زيلينسكي عبر تلغرام أن أوكرانيا ضربت مصنع إلكتروديتال الذي قال إنه \"كان ينتج مكونات حيوية لصواريخ إسكندر وكينجال التي تستخدمها روسيا لترويع مدننا وقرانا\"، بحسب وكالة يوكرينفورم. وذكرت صحيفة أوكراينسكا برافدا وموقع يونايتد24 ميديا أن المصنع يقع في مدينة كاراتشيف بمنطقة بريانسك، وأنه استُهدف ليلة 26 إلى 27 ديسمبر. وأشارت يوكرينفورم إلى أن المصنع ينتج أيضاً قطعاً للغواصات النووية الروسية، فيما قالت أوكراينسكا برافدا إنه خاضع لعقوبات أمريكية وكندية وأوروبية وسويسرية وأوكرانية.",
+      "وقال زيلينسكي إن أوكرانيا ضربت \"للمرة الأولى\" هدفاً داخل الأراضي الروسية مستخدمةً صواريخها المحلية فقط، وذكر منها FP-5 ونبتون وسابسان وFP-7، وفقاً ليوكرينفورم. غير أن أوكراينسكا برافدا، نقلاً عن مراقبين يعتمدون المصادر المفتوحة، ويونايتد24 ميديا أوردتا نبتون وFP-5 فلامينغو وFP-7 دون ذكر سابسان. وقالت شركة فاير بوينت الأوكرانية المصنّعة لصاروخي FP-5 وFP-7 إن الضربة استهدفت سلسلة إمداد الصواريخ الروسية، ونشر أحد مؤسسيها مقطعاً لعملية الإطلاق متوعداً بـ\"المزيد قادم!\"، بحسب كييف إندبندنت."
     ],
     "why_it_matters": [
-      "قال زيلينسكي إن الضربات تركت ما لا يقل عن 3,000 مبنى سكني بلا تدفئة، بحسب فوكس نيوز، فيما نقلت كييف إندبندنت عنه قوله إن روسيا استهدفت منشآت الطاقة وإمدادات المياه والنقل، لا سيما في كييف. ويثير ادعاؤه استخدام صواريخ كورية شمالية، إلى جانب مناشدته العلنية الحصول على صواريخ اعتراض، تساؤلات حول إمدادات الأسلحة الأجنبية لروسيا ووضع الدفاعات الجوية الأوكرانية مع اقتراب سلسلة من الهدنات القصيرة.",
-      "ولا تزال الحصيلة الكاملة غير واضحة؛ إذ أشارت عناوين وكالة أسوشيتد برس إلى قتيل واحد في كييف وإلى قتيلين في تقرير منفصل، وذكرت شبكة إيه بي سي نيوز أن خمسة أشخاص على الأقل قُتلوا وأصيب 20 في أنحاء أوكرانيا، بينما كانت وكالة يو بي آي قد أفادت سابقاً بمقتل أربعة. ونقلت فوكس نيوز عن زيلينسكي قوله إن الرئيس الروسي فلاديمير بوتين \"لا ينوي منح الناس في أوكرانيا استراحة حقيقية\"."
+      "تتجاوز هذه الحصيلة بكثير ما أوردته صحيفة الغارديان سابقاً عن مقتل شخص واحد على الأقل في كييف يوم 26 ديسمبر، في وقت تعاني فيه أجزاء من ست مناطق انقطاع الكهرباء في فصل الشتاء. وتتباين الروايات حول الفترة المشمولة؛ إذ تقول كييف إندبندنت إن الوفيات العشر وقعت خلال اليوم الماضي، بينما يقول موقع TLDR Daily News إنها وقعت منذ انتهاء الهدنة، ولم يتضح ما إذا كانت حالة الوفاة السابقة في كييف مشمولة بها.",
+      "وتُعدّ ضربة بريانسك ثاني استخدام قتالي معروف لصاروخ FP-7، بعد أن أعلن زيلينسكي في 22 ديسمبر أول ضربة ناجحة له على هدف عسكري روسي. وقال زيلينسكي إن هدف أوكرانيا لعام 2026 كان إدخال صواريخها الباليستية المحلية في الاستخدام الفعلي، وإن هذا الهدف قد تحقق. وذكرت أوكراينسكا برافدا ويونايتد24 ميديا أن أوكرانيا سبق أن استهدفت المصنع نفسه في 29 سبتمبر 2025."
     ],
     "whats_next": [
-      "من المقرر أن تبدأ هدنتان إضافيتان مدة كل منهما 48 ساعة، بمناسبة رأس السنة وعيد الميلاد الأرثوذكسي، عند الساعة 11:01 مساءً بتوقيت كييف (21:01 بتوقيت غرينتش) في 30 ديسمبر و5 يناير، بحسب الجزيرة. ولا يُعرف بعد ما إذا كانتا ستُنفَّذان، أو ما إذا كان أي من الشركاء سيستجيب لطلب زيلينسكي صواريخ الاعتراض PAC-3 وPAC-2، ولا كيف سيكون رد الكرملين وبيونغ يانغ وواشنطن على ادعاء استخدام صواريخ كورية شمالية. كما لم يتضح موعد عودة التدفئة إلى المباني المتضررة."
+      "من المقرر أن تبدأ هدنة رأس السنة الساعة 11:01 مساءً بتوقيت كييف يوم 30 ديسمبر، لكن لا يُعرف ما إذا كانت ستصمد أو ما إذا كانت روسيا ستنفذ الهجوم الذي حذّر منه زيلينسكي قبلها. ولم تكن روسيا قد علّقت على ضربة بريانسك حتى وقت نشر التقارير، بحسب موقع بولار نقلاً عن دويتشه فيله، كما لم يُتحقق من الأضرار بشكل مستقل. وتتجه الأنظار إلى أي رد من وزارة الدفاع الروسية أو الكرملين، وإلى توزيع حصيلة الضحايا حسب المناطق، وإلى ما إذا كان وعد فاير بوينت بـ\"المزيد\" سيتبعه ضربات جديدة."
     ],
-    "meta_description": "زيلينسكي يتهم روسيا بقصف محطة كهرباء في كييف بصواريخ كورية شمالية، ويحذّر من هجوم روسي واسع محتمل قبل بدء هدنة رأس السنة، مع مقتل شخص في العاصمة الأوكرانية.",
+    "meta_description": "مقتل 10 أشخاص على الأقل بهجمات روسية في أوكرانيا، وزيلينسكي يحذر من هجوم واسع قبل هدنة رأس السنة، وكييف تعلن ضرب مصنع لمكونات صواريخ إسكندر في بريانسك.",
     "keywords": [
-      "صواريخ كورية شمالية أوكرانيا",
-      "قصف محطة كهرباء كييف",
-      "زيلينسكي هجوم رأس السنة",
       "أخبار الحرب الروسية الأوكرانية",
-      "هدنة أوكرانيا وروسيا",
-      "قصف كييف اليوم",
-      "صواريخ باتريوت PAC-3 أوكرانيا"
+      "زيلينسكي هجوم روسي واسع",
+      "هدنة رأس السنة أوكرانيا",
+      "صاروخ FP-7 الأوكراني",
+      "ضربة مصنع بريانسك",
+      "صواريخ إسكندر وكينجال",
+      "قتلى الهجمات الروسية على أوكرانيا"
     ]
   },
   "social": {
-    "x": "Zelensky says Russia used North Korean ballistic missiles on a Kyiv power plant. One killed, 13 wounded in Kyiv. He warns of a massive strike days before New Year and calls interceptors a priority. #Ukraine #Kyiv",
-    "telegram": "🇺🇦 Zelensky says Russia fired North Korean ballistic missiles at a Kyiv power plant.\nOne killed and 13 wounded in Kyiv after the Christmas truce ended.\nHe warns of a massive strike a few days before New Year.",
-    "facebook": "Ukraine's President Volodymyr Zelensky says Russia used North Korean ballistic missiles in an overnight attack on a Kyiv power plant, a claim not independently confirmed. Ukrainian authorities said one person was killed and 13 wounded in the capital, and Zelensky warned of a possible massive strike before New Year.",
-    "instagram": "Zelensky says North Korean missiles hit Kyiv.\nRussia struck a Kyiv power plant hours after the Christmas truce ended.\nOne killed and 13 wounded in Kyiv, Ukrainian authorities said.\nZelensky warns of a massive attack days before New Year.\nFull story: link in bio\n#Ukraine #Kyiv #Russia #NorthKorea #WorldNews",
-    "linkedin": "Ukraine's President Volodymyr Zelensky says Russia used North Korean ballistic missiles against a Kyiv power plant and called PAC-3 and PAC-2 interceptors an absolute priority. Russia's defence ministry said it struck a combined heat and power plant it claims supplied the military. The attack, which left thousands of apartment buildings without heating according to Zelensky, highlights the pressure on Ukraine's energy system and air defences. Two more 48-hour truces are scheduled from 30 December and 5 January.",
-    "whatsapp": "Zelensky says Russia hit a Kyiv power plant with North Korean missiles. He warns of a massive strike before the New Year truce."
+    "x": "Russian attacks killed at least 10 people and injured 36 across Ukraine, officials say. Zelensky warns of a possible massive strike before New Year, as Kyiv says it hit an Iskander parts plant in Bryansk. #Ukraine #Russia",
+    "telegram": "🇺🇦 Russian attacks kill at least 10 and injure 36 across Ukraine; six regions partly without power.\nZelensky warns of a possible massive strike before the New Year ceasefire.\nUkraine says its own missiles hit an Iskander parts plant in Bryansk.",
+    "facebook": "Russian attacks have killed at least 10 people and injured 36, including two children, across Ukraine, local authorities say. President Zelensky warned Russia may launch a massive strike before the New Year ceasefire, as Ukraine said it hit a Bryansk plant making Iskander missile parts with its own missiles.",
+    "instagram": "Deadly strikes in Ukraine after the Christmas truce.\nAt least 10 killed and 36 injured, officials say.\nZelensky warns of a massive attack before New Year.\nUkraine says it hit an Iskander parts plant in Russia.\nFull story: link in bio\n#Ukraine #Russia #Zelensky #WorldNews #VoomNews",
+    "linkedin": "Russian attacks killed at least 10 people across Ukraine and left six regions partly without power, local authorities said on 27 December. President Zelensky warned of a possible massive strike before the New Year ceasefire. Separately, Ukraine said it struck a sanctioned Bryansk plant that makes Iskander and Kinzhal missile parts using only domestically built missiles, including the FP-7. The strike signals Ukraine's push to field its own long-range capability and target Russia's missile supply chain.",
+    "whatsapp": "Russian attacks kill 10 across Ukraine as Zelensky warns of New Year strike.\nUkraine says its own missiles hit a Russian Iskander parts plant, raising stakes before the 30 December truce."
   },
   "factcheck": {
-    "score": 9,
-    "notes": "Dek: the death in Kyiv was stated as fact without attribution, and the dek said Zelensky 'warned of a massive strike' when he said one 'could be' coming. Attributed the death to Ukrainian authorities and added 'possible'.; What happened, para 1: 'supplied by North Korea' goes beyond Zelensky's words ('ballistic missiles from North Korea'). Changed to his wording.; What happened, para 4: attribution was wrong. The 12:05am and 2:15am explosion times come from the Kyiv Independent, but the sentence credited them to France 24 ('France 24 reported'). Split the sentence and attributed each source correctly.; What happened, para 4: 'Klitschko had earlier put the injured at 14' asserts a timing the fact sheet does not support. The sheet says only that the 14 (seven critical) figure came from Klitschko on Telegram and that both figures are still being reported. Reworded as a parallel, attributed figure.; What happened, para 4: the one killed and 13 wounded figure is now attributed to France 24 and the Kyiv Independent, which reported Ukrainian authorities.; Why it matters: 'in midwinter' is an editorial addition not in the fact sheet. Removed.; Why it matters: '3,000 apartment buildings in Kyiv' adds a location the source does not state (Fox News says only 'at least 3,000 apartment buildings'). Removed 'in Kyiv'.; Why it matters: 'puts the question ... back at the centre of the war' is unsourced analysis that implies earlier prominence. Replaced with a neutral line.; Why it matters: the infrastructure claim omitted 'particularly in Kyiv' from the source. Restored and attributed to the Kyiv Independent.; What's next: 'Authorities have not said when heating will return' asserts official silence that the fact sheet does not establish. Reworded as unknown.; Meta description: 'killing one' wrongly links the Kyiv death to the alleged North Korean missile strike on the power plant, which no source does. 'Massive strike' also dropped the 'possible'. Rewritten at 147 characters.; Keywords: 'Patriot interceptors Ukraine' names a system the source does not name and the article never mentions. Replaced with 'PAC-3 interceptors Ukraine'."
+    "score": 8,
+    "notes": "Paragraph 4 of 'What happened' had four sentences; the Voom limit is 2 to 3. It was split and trimmed, and the material moved to other sections.; Why it matters: 'which would reduce its reliance on foreign-supplied long-range weapons' is not in the fact sheet. Removed as unsourced analysis.; Why it matters: the earlier 'one death in Kyiv' figure was unattributed. It is now attributed to the Guardian's Boxing Day report.; Why it matters: 'add to pressure on civilians' is unsourced interpretation. Softened to a factual description of the power cuts.; 'Ukraine previously struck the same plant on 29 September 2025' was unattributed. It is now attributed to Ukrainska Pravda and United24 Media.; 'according to reports' is vague attribution for the claim that the deaths came two days after the ceasefire ended. It is now attributed to The Boston Report, which cited the Kyiv Independent and the BBC.; 'Russia had not commented' was unattributed. It is now attributed to Pollar, citing Deutsche Welle.; What's next: 'Fire Point's promise of more FP-7 launches' overstates the source, which only says 'more to come!'. Corrected.; Key point 2 lacked the official title on first mention of Zelensky. 'Ukrainian President' added.; Headline: 'warns of New Year strike' could be read as a strike on New Year's Day. Changed to 'massive strike', matching Zelensky's quoted words.; Key point 1 and the Ivano-Frankivsk sentence reproduced source wording almost verbatim. Rephrased to avoid copying runs of more than eight words.; Meta description said 'killed 10' and stated the plant strike as fact. Changed to 'at least 10' and 'Kyiv said it hit'; it is still within the 140 to 155 character limit."
   },
   "breaking": false,
   "status": "published"
