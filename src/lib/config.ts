@@ -4,7 +4,7 @@ import path from "node:path";
 const root = process.cwd();
 const readJson = <T>(p: string): T => JSON.parse(fs.readFileSync(path.join(root, p), "utf8")) as T;
 
-export interface Category { slug: string; en: string; ar: string; featured?: boolean; blurb?: string; blurbAr?: string; editorial?: string }
+export interface Category { slug: string; en: string; ar: string; featured?: boolean; color?: string; blurb?: string; blurbAr?: string; editorial?: string }
 export interface SiteConfig {
   name: string; shortName: string; nameAr: string; tagline: string; taglineAr: string;
   url: string; timezone: string; languages: string[];
@@ -15,6 +15,7 @@ export interface SiteConfig {
   analytics: { ga4Id: string; plausibleDomain: string };
   newsletter: { formAction: string; emailFieldName: string };
   categories: Category[];
+  repository?: string; // owner/name on GitHub, used by the admin panel
 }
 type Effort = "low" | "medium" | "high" | "xhigh" | "max";
 export type Agent = "wire" | "scout" | "research" | "writer" | "factcheck" | "translator" | "brief" | "photo" | "growth";
@@ -31,9 +32,14 @@ export interface NewsroomConfig {
 }
 export interface Feed { name: string; url: string; region: string; weight: number }
 
+export const CONTENT_DIR = path.join(root, process.env.CONTENT_DIR ?? "content");
 export const site = readJson<SiteConfig>("config/site.json");
+// Sections edited in the admin panel replace the ones in config/site.json.
+try {
+  const p = path.join(CONTENT_DIR, "admin", "sections.json");
+  if (fs.existsSync(p)) { const c = (JSON.parse(fs.readFileSync(p, "utf8")) as { categories?: Category[] }).categories; if (c?.length) site.categories = c; }
+} catch { /* keep the defaults */ }
 export const newsroom = readJson<NewsroomConfig>("config/newsroom.json");
 export const feeds = readJson<{ feeds: Feed[] }>(process.env.SOURCES_FILE ?? "config/sources.json").feeds;
-export const CONTENT_DIR = path.join(root, process.env.CONTENT_DIR ?? "content");
 export const OUT_DIR = path.join(root, process.env.OUT_DIR ?? "dist");
 export const PUBLIC_DIR = path.join(root, "public");

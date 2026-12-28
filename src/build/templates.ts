@@ -1,6 +1,8 @@
+import { activeSponsor, loadAds, loadMagazines } from "../lib/admin.js";
 import { site } from "../lib/config.js";
 import type { Article, Lang } from "../lib/types.js";
-import { esc, formatTime } from "../lib/util.js";
+import { dubaiParts, esc, formatTime } from "../lib/util.js";
+import { FLASH_SCRIPT } from "./extras.js";
 
 export const T = {
   en: { world: "World", uae: "UAE", glance: "at a glance", edition: "Edition", top: "Top story", soon: "New stories land here every six hours.", latest: "Latest", home: "Home", more: "More", v30: "Voom in 30 seconds", what: "What happened", why: "Why it matters", next: "What's next",
@@ -31,6 +33,9 @@ export const abs = (p: string) => site.url + p;
 const GEO_HEAD = `(function(){var d=document.documentElement,e;try{e=localStorage.getItem("voom-edition")||sessionStorage.getItem("voom-geo")}catch(x){}if(!e){try{e=Intl.DateTimeFormat().resolvedOptions().timeZone==="Asia/Dubai"?"uae":"world"}catch(x){e="world"}}d.dataset.edition=e==="uae"?"uae":"world"})();`;
 const GEO_BODY = `(function(){var d=document.documentElement,s=document.querySelector(".switch");function mark(){if(!s)return;s.hidden=false;s.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.ed===d.dataset.edition)})}if(s)s.addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;d.dataset.edition=b.dataset.ed;try{localStorage.setItem("voom-edition",b.dataset.ed)}catch(x){}mark()});mark();var chosen;try{chosen=localStorage.getItem("voom-edition")||sessionStorage.getItem("voom-geo")}catch(x){}if(!chosen&&window.fetch)fetch("/cdn-cgi/trace",{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){var m=/^loc=([A-Z]{2})$/m.exec(t);if(!m)return;var e=m[1]==="AE"?"uae":"world";try{sessionStorage.setItem("voom-geo",e)}catch(x){}d.dataset.edition=e;mark()}).catch(function(){})})();`;
 
+// Colours an editor chose for sections in the admin panel.
+const SECTION_COLOURS = (() => { const css = site.categories.filter((c) => /^[a-z0-9-]+$/.test(c.slug) && /^#[0-9a-fA-F]{6}$/.test(c.color ?? "")).map((c) => `.c-${c.slug}{--c:${c.color}}`).join(""); return css ? `<style>${css}</style>` : ""; })();
+
 interface Head { lang: Lang; title: string; description: string; path: string; altPath?: string; image?: string; type?: string; jsonld?: object[]; noindex?: boolean; body: string; active?: string; breaking?: Article[]; geo?: boolean }
 
 export function layout(h: Head): string {
@@ -55,7 +60,7 @@ ${h.noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" co
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@voomnews"><meta name="twitter:image" content="${img}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0e0f12">
 <link rel="alternate" type="application/rss+xml" title="${esc(site.name)}" href="${abs(prefix(h.lang) + "/rss.xml")}">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css">${SECTION_COLOURS}
 ${h.geo ? `<script>${GEO_HEAD}</script>` : ""}
 ${(h.jsonld ?? []).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 ${m.adsenseClientId ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${m.adsenseClientId}" crossorigin="anonymous"></script>` : ""}
@@ -79,6 +84,7 @@ ${h.body}
 </main>
 ${footer(h.lang)}
 ${h.geo ? `<script>${GEO_BODY}</script>` : ""}
+<script>${FLASH_SCRIPT}</script>
 </body></html>`;
 }
 
@@ -88,19 +94,22 @@ function footer(lang: Lang) {
   return `<footer><div class="wrap cols">
 <div><div class="logo" style="color:#fff">V<b>OO</b>M</div><p>${esc(lang === "ar" ? site.taglineAr : site.tagline)}</p><p>© ${new Date().getFullYear()} ${esc(site.publisher.legalName)}. ${esc(site.publisher.address)}${site.publisher.mediaLicence ? ` · ${esc(site.publisher.mediaLicence)}` : ""}</p></div>
 <div><h4>${lang === "ar" ? "الأقسام" : "Sections"}</h4>${site.categories.map((c) => `<a href="${prefix(lang)}/${c.slug}/">${c[lang]}</a>`).join("")}</div>
-<div><h4>Voom</h4><a href="/about/">About</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/advertise/">Advertise</a><a href="/submit/">Submit your news</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+<div><h4>Voom</h4><a href="/about/">About</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/advertise/">Advertise</a>${loadMagazines().publications.some((p) => p.title) ? '<a href="/magazines/">Magazines</a>' : ""}<a href="/submit/">Submit your news</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
 <div><h4>${lang === "ar" ? "تابعنا" : "Follow"}</h4>${socials}<a href="${prefix(lang)}/rss.xml">RSS</a></div>
 </div></footer>`;
 }
 
 export function adSlot(slot: "top" | "inArticle" | "sidebar", lang: Lang): string {
   const m = site.monetization;
+  // A sponsor booked in the admin panel for today takes the top slot, ahead of AdSense.
+  const fromAdmin = slot === "top" ? activeSponsor(loadAds(), dubaiParts().date) : undefined;
+  const booked = fromAdmin ?? (slot === "top" && !(m.adsenseClientId && m.adSlots[slot]) ? m.sponsorOfTheDay : null);
+  if (booked && /^https:\/\//.test(booked.url)) {
+    const sp = booked;
+    return `<div class="ad"><a class="house" href="${esc(sp.url)}" rel="sponsored noopener"><strong>${lang === "ar" ? "برعاية" : "Sponsored by"} ${esc(sp.name)}</strong> · ${esc(sp.text)}</a></div>`;
+  }
   if (m.adsenseClientId && m.adSlots[slot]) {
     return `<div class="ad"><ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="${m.adsenseClientId}" data-ad-slot="${m.adSlots[slot]}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>`;
-  }
-  if (m.sponsorOfTheDay && slot === "top") {
-    const sp = m.sponsorOfTheDay;
-    return `<div class="ad"><a class="house" href="${esc(sp.url)}" rel="sponsored noopener"><strong>${lang === "ar" ? "برعاية" : "Sponsored by"} ${esc(sp.name)}</strong> · ${esc(sp.text)}</a></div>`;
   }
   const t = T[lang];
   return `<div class="ad"><a class="house" href="/advertise/"><strong>${t.advertise}</strong> · ${t.advertiseText}</a></div>`;
@@ -116,7 +125,7 @@ export function newsletterBox(lang: Lang): string {
 export function credit(a: Article, lang: Lang): string {
   const i = a.image!;
   const lic = i.license_url ? `<a href="${esc(i.license_url)}" rel="nofollow noopener license">${esc(i.license)}</a>` : esc(i.license);
-  return `${lang === "ar" ? "الصورة" : "Photo"}: <a href="${esc(i.source_url)}" rel="nofollow noopener">${esc(i.credit)}</a>${i.provider === "wikimedia" || i.provider === "openverse" ? ` (${lic})` : ""}`;
+  return `${lang === "ar" ? "الصورة" : "Photo"}: ${i.source_url ? `<a href="${esc(i.source_url)}" rel="nofollow noopener">${esc(i.credit)}</a>` : esc(i.credit)}${(i.provider === "wikimedia" || i.provider === "openverse") && i.license ? ` (${lic})` : ""}`;
 }
 
 export function card(a: Article, lang: Lang): string {

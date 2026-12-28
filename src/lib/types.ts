@@ -65,6 +65,8 @@ export interface Article {
   factcheck: { score: number; notes: string };
   breaking: boolean;
   status: "published" | "held";
+  locked?: boolean; // edited by a human editor: the newsroom must not rewrite it
+  byline?: string;
 }
 
 export interface Brief {

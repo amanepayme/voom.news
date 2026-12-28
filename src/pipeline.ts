@@ -16,6 +16,7 @@ import { feeds, newsroom } from "./lib/config.js";
 import { pullWire } from "./lib/feeds.js";
 import { loadArticles, readState, saveArticle, saveBrief, writeState } from "./lib/store.js";
 import type { Article, WireItem } from "./lib/types.js";
+import { buildRecap } from "./agents/recap.js";
 import { BudgetError, editionBudget, spentThisRun } from "./lib/budget.js";
 import { dubaiParts, hash, log, mapLimit, slugify } from "./lib/util.js";
 
@@ -40,6 +41,9 @@ async function main() {
     writeState("runs", [{ ...report, spent_usd: 0 }, ...runs].slice(0, 120));
     return;
   }
+
+  // Year in review: compiled once while the section is live (at most two attempts).
+  await buildRecap().catch((e) => log("Recap failed:", (e as Error).message));
 
   // 1. Wire Desk: RSS + web search, in parallel.
   const all = loadArticles();
@@ -71,6 +75,8 @@ async function main() {
       if (!items.length) return;
       const existing = a.action === "update" ? all.find((x) => x.slug === a.update_slug) : undefined;
       if (a.action === "update" && !existing) a.action = "new";
+      // A story a human editor has edited is theirs: the newsroom leaves it alone.
+      if (existing?.locked) { log(`Skipped update of ${existing.slug}: locked by an editor`); return; }
 
       const facts = await buildFactSheet(items, a.angle, existing ? JSON.stringify(existing.en) : undefined);
       const draft = await writeArticle(facts, a.angle, a.category, existing?.en);

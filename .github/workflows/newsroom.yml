@@ -17,7 +17,9 @@ on:
         options: [update, morning]
   push:
     branches: [main]
-    paths: ["config/**", "src/**", "public/**", "content/**", "package*.json", ".github/workflows/newsroom.yml"]
+    # A push only starts the newsroom when its commit message asks for it: [edition:morning], [edition:update],
+    # [photos] or [recap]. Every other push is published by the "Publish site" workflow, which makes no AI calls.
+    paths: ["config/edition-trigger.txt"]
 
 permissions:
   contents: write
@@ -25,11 +27,12 @@ permissions:
   id-token: write
 
 concurrency:
-  group: newsroom
+  group: site
   cancel-in-progress: false
 
 jobs:
   edition:
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[edition:') || contains(github.event.head_commit.message, '[photos]') || contains(github.event.head_commit.message, '[recap]')
     runs-on: ubuntu-latest
     timeout-minutes: 60
     environment:
@@ -78,6 +81,16 @@ jobs:
           ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID || vars.ANTHROPIC_WORKSPACE_ID }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: npm run photos
+
+      - name: Compile the year-in-review highlights
+        # Runs when a push's commit message contains [recap].
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[recap]')
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID || vars.ANTHROPIC_WORKSPACE_ID }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: npm run recap
 
       - name: Save new content
         run: |

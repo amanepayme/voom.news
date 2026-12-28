@@ -13,7 +13,8 @@
     "preview": "tsx src/build/serve.ts",
     "typecheck": "tsc --noEmit",
     "growth": "tsx src/agents/growth.ts",
-    "photos": "tsx src/photos.ts"
+    "photos": "tsx src/photos.ts",
+    "recap": "tsx src/recap.ts"
   },
   "engines": {
     "node": ">=20"

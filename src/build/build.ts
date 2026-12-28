@@ -2,10 +2,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { CONTENT_DIR, OUT_DIR, PUBLIC_DIR, site } from "../lib/config.js";
+import { loadHome, loadRecap } from "../lib/admin.js";
 import { loadArticles, loadBriefs } from "../lib/store.js";
 import type { Article, Brief, Lang } from "../lib/types.js";
 import { esc, formatTime, log } from "../lib/util.js";
 import { ogImage } from "./og.js";
+import { adminData, enquiryForm, flashJson, magazinesBlock, magazinesPage, recapBlock, recapPage } from "./extras.js";
 import { staticPages } from "./pages.js";
 import { abs, adSlot, articleUrl, card, catName, credit, layout, newsletterBox, prefix, T, text } from "./templates.js";
 
@@ -84,9 +86,11 @@ function homePage(list: Article[], lang: Lang, brief?: Brief): string {
   const isUae = (a: Article) => a.category === "uae" || (a.countries.includes("AE") && !featuredCats.has(a.category) && a.category !== "world" && a.category !== "gcc");
   const isWorld = (a: Article) => a.category === "world" || (!featuredCats.has(a.category) && a.category !== "gcc" && !a.countries.some((c) => GCC.includes(c)));
   const used = new Set<Article>();
+  const pinned = loadHome().pinned_slug;
   const edition = (kind: "uae" | "world", label: string, match: (a: Article) => boolean) => {
     const items = pool.filter((a) => match(a) && !used.has(a));
-    const lead = items.find((a) => a.breaking && breaking.includes(a)) ?? items[0];
+    // An editor's pinned story leads its edition; otherwise fresh breaking news, otherwise the newest story.
+    const lead = items.find((a) => a.slug === pinned) ?? items.find((a) => a.breaking && breaking.includes(a)) ?? items[0];
     if (!lead) return "";
     const glance = items.filter((a) => a !== lead).slice(0, 4);
     [lead, ...glance].forEach((a) => used.add(a));
@@ -124,7 +128,7 @@ ${first ? `<a class="first" href="${articleUrl(first, lang)}">${img(first)}<h3>$
     return items.length ? `<section class="section"><h2>${c[lang]} <a href="${prefix(lang)}/${c.slug}/">${t.more} ›</a></h2><div class="grid">${items.map((a) => card(a, lang)).join("")}</div></section>` : "";
   }).join("");
   const briefBlock = brief ? `<section class="section brief"><h2>${esc(brief[lang]?.title ?? brief.en.title)} <a href="${prefix(lang)}/brief/${brief.date}/">${t.more} ›</a></h2><p>${esc(brief[lang]?.intro ?? brief.en.intro)}</p></section>` : "";
-  const body = `${hero}
+  const body = `${recapBlock(loadRecap(), list, lang)}${hero}
 <div class="spots">${spotlight}</div>
 ${adSlot("top", lang)}
 ${latest.length ? `<section class="section"><h2>${t.latest}</h2><div class="grid">${latest.map((a) => card(a, lang)).join("")}</div></section>` : ""}
@@ -136,7 +140,7 @@ ${briefBlock}${newsletterBox(lang)}${sections}`;
 function categoryPage(slug: string, list: Article[], lang: Lang): string {
   const name = catName(slug, lang);
   const items = list.filter((a) => a.category === slug && (lang === "en" || a.ar)).slice(0, 60);
-  const body = `<section class="section"><h1>${esc(name)}</h1>${adSlot("top", lang)}${items.length ? `<div class="grid">${items.map((a) => card(a, lang)).join("")}</div>` : `<p class="empty">${T[lang].empty}</p>`}</section>`;
+  const body = `<section class="section"><h1>${esc(name)}</h1>${adSlot("top", lang)}${slug === "business" ? magazinesBlock(lang) : ""}${items.length ? `<div class="grid">${items.map((a) => card(a, lang)).join("")}</div>` : `<p class="empty">${T[lang].empty}</p>`}</section>`;
   const desc = lang === "ar" ? `آخر أخبار ${name} من فووم نيوز.` : `The latest ${name} news for the UAE and Gulf from Voom News, updated every six hours.`;
   return layout({ lang, title: `${name} | ${lang === "ar" ? site.nameAr : site.name}`, description: desc, path: `${prefix(lang)}/${slug}/`, body, active: slug });
 }
@@ -180,9 +184,11 @@ function main() {
   fs.cpSync(PUBLIC_DIR, OUT_DIR, { recursive: true });
   const imagesDir = path.join(CONTENT_DIR, "images");
   if (fs.existsSync(imagesDir)) fs.cpSync(imagesDir, path.join(OUT_DIR, "images"), { recursive: true });
-  const list = loadArticles().filter((a) => a.status === "published");
+  const everything = loadArticles();
+  const list = everything.filter((a) => a.status === "published");
   const briefs = loadBriefs();
   const bySlug = new Map(list.map((a) => [a.slug, a]));
+  const recap = loadRecap();
 
   // Social cards.
   write("og/default.png", ogImage(site.tagline, "uae", site.name));
@@ -194,7 +200,9 @@ function main() {
 
   for (const lang of langs) {
     write(prefix(lang) + "/", homePage(list, lang, briefs[0]));
-    for (const c of site.categories) write(`${prefix(lang)}/${c.slug}/`, categoryPage(c.slug, list, lang));
+    // Every section in the menu, plus any section an editor removed that still has stories (so old links keep working).
+    for (const slug of new Set([...site.categories.map((c) => c.slug), ...list.map((a) => a.category)])) write(`${prefix(lang)}/${slug}/`, categoryPage(slug, list, lang));
+    write(`${prefix(lang)}/${recap.year}/`, recapPage(recap, list, lang));
     for (const a of list) {
       if (lang === "ar" && !a.ar) continue;
       const related = list.filter((r) => r.category === a.category && r !== a && (lang === "en" || r.ar)).slice(0, 4);
@@ -206,8 +214,13 @@ function main() {
     write(`${prefix(lang)}/rss.xml`, rss(list, lang));
   }
   for (const p of staticPages) {
-    write(`/${p.slug}/`, layout({ lang: "en", title: `${p.title} | ${site.name}`, description: p.description, path: `/${p.slug}/`, altPath: "", body: `<div class="page"><h1>${esc(p.title)}</h1>${p.html}</div>` }));
+    write(`/${p.slug}/`, layout({ lang: "en", title: `${p.title} | ${site.name}`, description: p.description, path: `/${p.slug}/`, altPath: "", body: `<div class="page"><h1>${esc(p.title)}</h1>${p.html}${p.slug === "advertise" || p.slug === "submit" ? enquiryForm() : ""}</div>` }));
   }
+  const mags = magazinesPage();
+  if (mags) write("/magazines/", mags);
+  write("flash.json", flashJson());
+  const stateDir = path.join(CONTENT_DIR, "state");
+  write("admin/data.json", adminData(everything, fs.existsSync(stateDir) ? fs.readdirSync(stateDir).filter((f) => f.startsWith("held-")) : []));
   write("404.html", layout({ lang: "en", title: `Page not found | ${site.name}`, description: "Page not found", path: "/404.html", altPath: "", noindex: true, body: `<div class="empty"><h1>Page not found</h1><p><a href="/">Go to the homepage</a></p></div>` }));
   sitemaps(list, briefs);
   write("manifest.webmanifest", JSON.stringify({ name: site.name, short_name: site.shortName, start_url: "/", display: "standalone", background_color: "#0e0f12", theme_color: "#0e0f12", icons: [{ src: "/favicon.svg", sizes: "any", type: "image/svg+xml" }] }));
