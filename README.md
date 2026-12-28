@@ -52,9 +52,9 @@ npm run growth                                                 # weekly growth &
 | `config/newsroom.json` | Model, effort per agent, stories per edition, fact-check threshold, `autoPublish` |
 | `config/sources.json` | RSS feeds. Check `content/state/feed-health.json` after the first runs and fix any that fail |
 
-## Running costs (estimate)
+## Running costs
 
-Claude API: roughly **$10 to $25 a day** at the default ~45 stories a day (5 to 6 model calls per story, plus web search at $10 per 1,000 searches). Lower `maxNew` in `config/newsroom.json` to spend less. GitHub Pages and Actions: free for a public repo.
+Claude API: paced to about **$50 a month**, with a hard stop at $90 by the newsroom's own count. See `docs/COSTS.md`. GitHub Actions and Pages are free for a public repository.
 
 ## Content and state
 
@@ -70,7 +70,3 @@ Fintech & Startups, Entertainment & Tourism, and Property are marked `"featured"
 ## Two front pages: UAE and World
 
 The home page carries a World block and a UAE block. A visitor in the UAE sees UAE first; everyone else (and search engines) sees World first, then UAE. The choice is made in this order: the visitor's own pick on the "Edition: UAE | World" switch, then their IP country if the site is behind Cloudflare, then their device time zone (Asia/Dubai). GitHub Pages cannot read a visitor's IP on its own: to get true IP detection, put the domain behind Cloudflare's free plan (the page then reads `/cdn-cgi/trace`); until then the time-zone check does the job. Every edition includes at least 4 UAE and 4 world stories (`uaeMinPerEdition`, `worldMinPerEdition` in `config/newsroom.json`).
-
-## Costs
-
-The newsroom paces itself to about $50 a month of Claude API use and stops at a hard cap. See `docs/COSTS.md`.
