@@ -177,6 +177,7 @@ Then write:
 
   const pick = await askJSON<Pick>({
     system: HOUSE_STYLE + "\n\nYou are the Photo Editor. You choose pictures that are accurate, respectful and never misleading. You find an honest picture for most stories, and reject a photo only for a real reason.",
+    agent: "photo",
     effort: newsroom.effort.translator,
     schema: obj({ choice: int("index of the chosen photo, or -1 for none"), is_generic_stock: bool(), alt: str(), alt_ar: str(), caption: str(), caption_ar: str(), reason: str("one sentence") }),
     prompt: content,
@@ -206,6 +207,7 @@ Then write:
 export async function photoQueries(article: ArticleText, avoid: string[] = []): Promise<string[]> {
   const r = await askJSON<{ queries: string[] }>({
     system: HOUSE_STYLE + "\n\nYou are the Photo Desk researcher. You suggest search terms for free photo libraries.",
+    agent: "photo",
     effort: newsroom.effort.translator,
     schema: obj({ queries: arr(str(), "3 search queries") }),
     prompt: `Headline: ${article.headline}\n${article.dek}\n

@@ -29,6 +29,7 @@ export async function planEdition(items: WireItem[], recent: Article[], maxNew: 
 
   const res = await askJSON<{ assignments: Assignment[] }>({
     system: HOUSE_STYLE + "\n\nYou are the Assignment Editor. You decide what Voom covers in this edition.",
+    agent: "scout",
     effort: newsroom.effort.scout,
     schema: obj({
       assignments: arr(obj({

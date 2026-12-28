@@ -17,9 +17,13 @@ export interface SiteConfig {
   categories: Category[];
 }
 type Effort = "low" | "medium" | "high" | "xhigh" | "max";
+export type Agent = "wire" | "scout" | "research" | "writer" | "factcheck" | "translator" | "brief" | "photo" | "growth";
 export interface Edition { lookbackHours: number; maxNew: number; maxUpdates: number; brief: boolean }
 export interface NewsroomConfig {
-  model: string;
+  model: string; // default model for every agent
+  models?: Partial<Record<Agent, string>>; // per-agent overrides
+  budget: { monthlyTargetUSD: number; monthlyHardCapUSD: number; maxDailyFactor: number; minEditionUSD: number; editionHoursDubai: number[] };
+  researchWebSearches: number; maxFetchTokens: number; photoBackfillPerEdition: number;
   effort: Record<"wire" | "scout" | "research" | "writer" | "factcheck" | "translator" | "brief", Effort>;
   editions: Record<"morning" | "update", Edition>;
   webSearchDiscovery: boolean; maxWebSearches: number; maxWebFetches: number;

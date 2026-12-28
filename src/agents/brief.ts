@@ -14,6 +14,7 @@ export async function writeBrief(date: string, articles: Article[]): Promise<Bri
   const list = articles.slice(0, 25).map((a) => `{${a.slug}} [${a.category}] ${a.en.headline}: ${a.en.dek}`).join("\n");
   const res = await askJSON<{ en: Brief["en"]; ar: Brief["ar"] }>({
     system: HOUSE_STYLE + "\n\nYou are the Brief Editor. You write the Voom Morning Brief readers get at 5 AM.",
+    agent: "brief",
     effort: newsroom.effort.brief,
     schema: obj({ en: BRIEF_SCHEMA, ar: BRIEF_SCHEMA }),
     prompt: `Date (Dubai): ${date}. Stories from the last 24 hours:\n${list}\n\nWrite the Morning Brief in English (en) and Modern Standard Arabic (ar). Use only these stories and the given slugs.`,

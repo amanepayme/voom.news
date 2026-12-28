@@ -16,18 +16,30 @@ import { feeds, newsroom } from "./lib/config.js";
 import { pullWire } from "./lib/feeds.js";
 import { loadArticles, readState, saveArticle, saveBrief, writeState } from "./lib/store.js";
 import type { Article, WireItem } from "./lib/types.js";
+import { BudgetError, editionBudget, spentThisRun } from "./lib/budget.js";
 import { dubaiParts, hash, log, mapLimit, slugify } from "./lib/util.js";
 
 const arg = process.argv.find((a) => a.startsWith("--edition="))?.split("=")[1];
 const editionName = (arg ?? (dubaiParts().hour >= 4 && dubaiParts().hour < 8 ? "morning" : "update")) as "morning" | "update";
 const edition = newsroom.editions[editionName];
 
-interface RunReport { started_at: string; edition: string; wire_items: number; published: string[]; updated: string[]; held: { story: string; reason: string }[]; errors: { story: string; error: string }[] }
+interface RunReport { started_at: string; edition: string; wire_items: number; published: string[]; updated: string[]; held: { story: string; reason: string }[]; errors: { story: string; error: string }[]; budget?: string; spent_usd?: number; skipped_for_budget?: string[] }
 
 async function main() {
   if (!process.env.ANTHROPIC_API_KEY) throw new Error("ANTHROPIC_API_KEY is not set");
   const report: RunReport = { started_at: new Date().toISOString(), edition: editionName, wire_items: 0, published: [], updated: [], held: [], errors: [] };
   log(`Edition: ${editionName}`, edition);
+
+  // Spending guard: this edition's allowance. With nothing left, publish nothing new and spend nothing.
+  const budget = editionBudget();
+  report.budget = budget.note;
+  report.skipped_for_budget = [];
+  if (budget.usd < newsroom.budget.minEditionUSD) {
+    log("No budget left for this edition. Skipping the newsroom; the site is rebuilt from existing content.");
+    const runs = readState<RunReport[]>("runs", []);
+    writeState("runs", [{ ...report, spent_usd: 0 }, ...runs].slice(0, 120));
+    return;
+  }
 
   // 1. Wire Desk: RSS + web search, in parallel.
   const all = loadArticles();
@@ -52,6 +64,8 @@ async function main() {
 
   // 3. Each story: research -> write -> fact-check -> translate. Several at a time.
   await mapLimit(plan, newsroom.concurrency, async (a: Assignment) => {
+    // Stories are planned most important first, so the ones cut for budget are the least important.
+    if (spentThisRun() >= budget.usd) { report.skipped_for_budget!.push(a.story_key); return; }
     try {
       const items = a.item_ids.map((id) => byId.get(id)).filter((x): x is WireItem => !!x);
       if (!items.length) return;
@@ -109,6 +123,7 @@ async function main() {
       }
       log(`${existing ? "Updated" : "Wrote"} ${article.slug} (score ${check.score}, ${article.status})`);
     } catch (e) {
+      if (e instanceof BudgetError) { report.skipped_for_budget!.push(a.story_key); return; }
       log(`Story ${a.story_key} failed:`, (e as Error).message);
       report.errors.push({ story: a.story_key, error: (e as Error).message });
     }
@@ -118,7 +133,7 @@ async function main() {
   if (edition.brief) {
     const today = dubaiParts().date;
     const last24 = loadArticles().filter((a) => a.status === "published" && Date.now() - Date.parse(a.updated_at) < 24 * 3600_000);
-    if (last24.length >= 3) {
+    if (last24.length >= 3 && spentThisRun() < budget.usd * 1.2) {
       try { saveBrief(await writeBrief(today, last24)); log(`Morning Brief ${today} written`); }
       catch (e) { report.errors.push({ story: "morning-brief", error: (e as Error).message }); }
     }
@@ -128,10 +143,13 @@ async function main() {
   const cutoff = Date.now() - 7 * 86400_000;
   flushPhotoLog();
   // Stories that ran without a picture get a second try with fresh search terms.
-  await backfillPhotos(8).catch((e) => log("Photo backfill failed:", e.message));
+  if (spentThisRun() < budget.usd) await backfillPhotos(newsroom.photoBackfillPerEdition).catch((e) => log("Photo backfill failed:", e.message));
   writeState("seen", Object.fromEntries(Object.entries(seen).filter(([, t]) => Date.parse(t) > cutoff)));
   const runs = readState<RunReport[]>("runs", []);
+  report.spent_usd = Math.round(spentThisRun() * 1000) / 1000;
+  if (report.skipped_for_budget!.length) log(`Skipped for budget: ${report.skipped_for_budget!.join(", ")}`);
   writeState("runs", [report, ...runs].slice(0, 120));
+  log(`Spent this edition: $${report.spent_usd} (allowance $${budget.usd.toFixed(2)})`);
   log(`Done: ${report.published.length} new, ${report.updated.length} updated, ${report.held.length} held, ${report.errors.length} errors`);
   if (plan.length > 0 && report.published.length + report.updated.length === 0 && report.errors.length === plan.length) process.exitCode = 1;
 }

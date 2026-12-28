@@ -1,6 +1,6 @@
 # The Voom agent team
 
-Every agent runs on Claude (`claude-opus-5-5`, set in `config/newsroom.json`), shares one house-style prompt (`src/agents/style.ts`), and has one job. They run inside GitHub Actions, so nothing needs a server.
+Every agent runs on Claude (Claude Haiku 5.5, with the fact-check on Claude Sonnet 5.6; set in `config/newsroom.json`, see `docs/COSTS.md`), shares one house-style prompt (`src/agents/style.ts`), and has one job. They run inside GitHub Actions, so nothing needs a server.
 
 | Agent | File | Runs | Job |
 |---|---|---|---|

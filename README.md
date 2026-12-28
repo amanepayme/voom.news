@@ -70,3 +70,7 @@ Fintech & Startups, Entertainment & Tourism, and Property are marked `"featured"
 ## Two front pages: UAE and World
 
 The home page carries a World block and a UAE block. A visitor in the UAE sees UAE first; everyone else (and search engines) sees World first, then UAE. The choice is made in this order: the visitor's own pick on the "Edition: UAE | World" switch, then their IP country if the site is behind Cloudflare, then their device time zone (Asia/Dubai). GitHub Pages cannot read a visitor's IP on its own: to get true IP detection, put the domain behind Cloudflare's free plan (the page then reads `/cdn-cgi/trace`); until then the time-zone check does the job. Every edition includes at least 4 UAE and 4 world stories (`uaeMinPerEdition`, `worldMinPerEdition` in `config/newsroom.json`).
+
+## Costs
+
+The newsroom paces itself to about $50 a month of Claude API use and stops at a hard cap. See `docs/COSTS.md`.

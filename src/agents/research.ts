@@ -10,8 +10,9 @@ import { HOUSE_STYLE } from "./style.js";
 export async function buildFactSheet(items: WireItem[], angle: string, previous?: string): Promise<string> {
   return ask({
     system: HOUSE_STYLE + "\n\nYou are the Researcher. You gather verified facts. You do not write the article.",
+    agent: "research",
     effort: newsroom.effort.research,
-    tools: [webFetch(newsroom.maxWebFetches), webSearch(3)],
+    tools: [webFetch(newsroom.maxWebFetches), webSearch(newsroom.researchWebSearches)],
     prompt: `Story angle: ${angle}
 ${previous ? `\nWe already published this story. Our current version:\n${previous}\nFind what is NEW since then.\n` : ""}
 Source reports:

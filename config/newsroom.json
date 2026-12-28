@@ -1,36 +1,54 @@
 {
-  "model": "claude-opus-5-5",
+  "model": "claude-haiku-5-5",
+  "models": {
+    "factcheck": "claude-sonnet-5-6"
+  },
   "effort": {
     "wire": "low",
     "scout": "medium",
     "research": "medium",
     "writer": "medium",
-    "factcheck": "high",
+    "factcheck": "medium",
     "translator": "low",
     "brief": "low"
+  },
+  "budget": {
+    "monthlyTargetUSD": 50,
+    "monthlyHardCapUSD": 90,
+    "maxDailyFactor": 1.5,
+    "minEditionUSD": 0.1,
+    "editionHoursDubai": [
+      4,
+      10,
+      16,
+      22
+    ]
   },
   "editions": {
     "morning": {
       "lookbackHours": 24,
-      "maxNew": 18,
-      "maxUpdates": 4,
+      "maxNew": 10,
+      "maxUpdates": 2,
       "brief": true
     },
     "update": {
       "lookbackHours": 7,
-      "maxNew": 10,
-      "maxUpdates": 6,
+      "maxNew": 7,
+      "maxUpdates": 2,
       "brief": false
     }
   },
-  "webSearchDiscovery": true,
-  "maxWebSearches": 6,
-  "maxWebFetches": 4,
+  "webSearchDiscovery": false,
+  "maxWebSearches": 3,
+  "researchWebSearches": 1,
+  "maxWebFetches": 3,
+  "maxFetchTokens": 6000,
+  "photoBackfillPerEdition": 4,
   "concurrency": 3,
   "autoPublish": true,
   "minFactcheckScore": 8,
   "audience": "Two audiences. (1) People in the UAE and the Gulf: residents, expatriate communities (South Asian, Arab, Filipino, Western), businesses and investors. (2) Readers anywhere in the world who want the day's major world news, and who follow the UAE and Gulf from abroad.",
-  "flagshipMinPerEdition": 2,
-  "worldMinPerEdition": 4,
-  "uaeMinPerEdition": 4
+  "flagshipMinPerEdition": 1,
+  "worldMinPerEdition": 2,
+  "uaeMinPerEdition": 2
 }

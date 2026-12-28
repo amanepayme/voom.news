@@ -12,6 +12,7 @@ export async function discoverWithSearch(lookbackHours: number, alreadyHave: str
   const now = new Date().toISOString();
   const text = await ask({
     system: HOUSE_STYLE + "\n\nYou are the Wire Desk. You find breaking and important news fast.",
+    agent: "wire",
     effort: newsroom.effort.wire,
     tools: [webSearch(newsroom.maxWebSearches)],
     prompt: `The time is ${now}. Search for the most important news from the last ${lookbackHours} hours. We publish two front pages, UAE and World, so cover both: the day's biggest WORLD news (at least two searches), and news for readers in the UAE and GCC:

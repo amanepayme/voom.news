@@ -20,6 +20,7 @@ async function main() {
 
   const md = await ask({
     system: HOUSE_STYLE + "\n\nYou are the Growth & Revenue Manager of Voom News. You turn data into a short, concrete weekly plan. Be honest about what the data does and does not show.",
+    agent: "growth",
     effort: "high",
     prompt: `Site: ${site.url}. Goal: become the most-read news site in the UAE and GCC, and grow revenue (AdSense, direct sponsorships, Morning Brief newsletter sponsorships, social packages, partner content).
 Monetization config: ${JSON.stringify(site.monetization)}; newsletter form set: ${!!site.newsletter.formAction}; analytics set: ${!!(site.analytics.ga4Id || site.analytics.plausibleDomain)}.

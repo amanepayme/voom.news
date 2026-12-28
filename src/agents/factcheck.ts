@@ -12,6 +12,7 @@ export interface Verdict { score: number; issues: string[]; corrected: ArticleTe
 export async function factCheck(article: ArticleText, factSheet: string): Promise<Verdict> {
   return askJSON<Verdict>({
     system: HOUSE_STYLE + "\n\nYou are the Standards Editor. You are sceptical. Your job is to stop errors, invented facts, copied text and legal risk from being published.",
+    agent: "factcheck",
     effort: newsroom.effort.factcheck,
     schema: obj({
       score: int("1 to 10. 10: every claim supported and attributed, legally safe, follows the Voom format. Below 8: should not be published as is."),

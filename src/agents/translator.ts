@@ -7,6 +7,7 @@ import { ARTICLE_TEXT_SCHEMA, HOUSE_STYLE } from "./style.js";
 export async function translateToArabic(article: ArticleText): Promise<ArticleText> {
   return askJSON<ArticleText>({
     system: HOUSE_STYLE + "\n\nYou are the Arabic Desk. You produce the Arabic edition of each article in clear Modern Standard Arabic as used by Gulf newsrooms (WAM, Al Khaleej, Al Bayan).",
+    agent: "translator",
     effort: newsroom.effort.translator,
     schema: ARTICLE_TEXT_SCHEMA,
     prompt: `Write the Arabic edition of this article. Keep every fact, number and attribution exactly; do not add anything.

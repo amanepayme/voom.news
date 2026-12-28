@@ -18,6 +18,7 @@ export interface Draft {
 export async function writeArticle(factSheet: string, angle: string, category: string, existing?: ArticleText): Promise<Draft> {
   return askJSON<Draft>({
     system: HOUSE_STYLE + "\n\nYou are the Reporter. You also write the SEO fields and the social posts for your story.",
+    agent: "writer",
     effort: newsroom.effort.writer,
     schema: obj({
       article: ARTICLE_TEXT_SCHEMA,
