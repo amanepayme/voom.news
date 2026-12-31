@@ -1,0 +1,69 @@
+{
+  "id": "b8c2076f7271",
+  "slug": "sponsored-from-chat-to-checkout-with-epay-me",
+  "story_key": "editor-sponsored-from-chat-to-checkout-with-epay-me",
+  "category": "fintech",
+  "countries": [
+    "AE"
+  ],
+  "published_at": "2026-12-31T15:34:52.572Z",
+  "updated_at": "2026-12-31T15:34:52.572Z",
+  "updates": [],
+  "sources": [
+    {
+      "name": "ePay.me",
+      "url": "https://epay.me"
+    }
+  ],
+  "en": {
+    "headline": "Sponsored: From chat to checkout with ePay.me",
+    "dek": "A merchant scenario shows how a payment link can move a customer conversation toward checkout.",
+    "key_points": [
+      "ePay.me offers payment links that can be sent by chat, email or SMS.",
+      "Its site lists cards, wallets and local payment methods among its payment options.",
+      "The scenario below is illustrative, not a customer testimonial."
+    ],
+    "what_happened": [
+      "Imagine a customer messaging a merchant about an item. Once they agree on the details, the merchant shares a payment link and the customer opens it to pay. This is an illustrative scenario, not an account of a specific merchant.",
+      "ePay.me offers payment links that can be sent by chat, email or SMS. The aim: take the next step toward payment from a conversation already in progress."
+    ],
+    "why_it_matters": [
+      "For merchants who talk with customers online, a payment link connects that conversation to a payment step. ePay.me lists cards, wallets and local payment methods among its options."
+    ],
+    "whats_next": [
+      "Explore payment links and talk to a payments expert at https://epay.me."
+    ],
+    "meta_description": "A merchant scenario shows how a payment link can move a customer conversation toward checkout.",
+    "keywords": []
+  },
+  "social": {
+    "x": "",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "whatsapp": ""
+  },
+  "factcheck": {
+    "score": 10,
+    "notes": "Written by an editor."
+  },
+  "breaking": false,
+  "status": "held",
+  "locked": true,
+  "photo_tries": 9,
+  "image": {
+    "alt": "Three ePay.me merchant characters look at a tablet beside the ePay.me logo.",
+    "alt_ar": "Three ePay.me merchant characters look at a tablet beside the ePay.me logo.",
+    "caption": "ePay.me's merchant characters",
+    "caption_ar": "ePay.me's merchant characters",
+    "credit": "ePay.me",
+    "license": "Supplied for ePay.me use",
+    "source_url": "",
+    "provider": "own",
+    "file": "/images/2026/12/sponsored-from-chat-to-checkout-with-epay-me-mybq63z1.jpg",
+    "thumb": "/images/2026/12/sponsored-from-chat-to-checkout-with-epay-me-mybq63z1-thumb.jpg",
+    "kind": "file_photo",
+    "license_url": ""
+  }
+}
