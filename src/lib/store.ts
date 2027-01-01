@@ -49,5 +49,8 @@ export function readState<T>(name: string, fallback: T): T {
 
 export function writeState(name: string, data: unknown) {
   fs.mkdirSync(stateDir, { recursive: true });
-  fs.writeFileSync(path.join(stateDir, `${name}.json`), JSON.stringify(data, null, 2) + "\n");
+  const dest = path.join(stateDir, `${name}.json`);
+  const tmp = dest + "." + process.pid + ".tmp";
+  fs.writeFileSync(tmp, JSON.stringify(data, null, 2) + "\n", { mode: 0o600 });
+  fs.renameSync(tmp, dest);
 }

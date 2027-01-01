@@ -14,7 +14,7 @@
   },
   "budget": {
     "monthlyTargetUSD": 50,
-    "monthlyHardCapUSD": 90,
+    "monthlyHardCapUSD": 50,
     "maxDailyFactor": 1.5,
     "minEditionUSD": 0.1,
     "editionHoursDubai": [

@@ -85,11 +85,11 @@ export function enquiryForm(): string {
 <label class="wide">Message<textarea name="message" rows="5" required></textarea></label><button>Send enquiry</button></form>`;
 }
 
-/** /admin/data.json: what the admin panel lists. Held stories are included so an editor can review them. */
-export function adminData(all: Article[], heldDrafts: string[]): string {
+/** This index is publicly accessible. Only published records belong here. */
+export function adminData(all: Article[]): string {
   return JSON.stringify({
     generated_at: new Date().toISOString(), repository: site.repository ?? "", branch: "main", site: site.url, categories: site.categories,
-    articles: all.map((a) => ({ slug: a.slug, path: `content/articles/${a.published_at.slice(0, 4)}/${a.published_at.slice(5, 7)}/${a.slug}.json`, headline: a.en.headline, category: a.category, status: a.status, breaking: a.breaking, locked: !!a.locked, image: !!a.image, published_at: a.published_at, updated_at: a.updated_at, score: a.factcheck?.score })),
-    held_drafts: heldDrafts,
+    articles: all.filter(a => a.status === "published").map((a) => ({ slug: a.slug, path: `content/articles/${a.published_at.slice(0, 4)}/${a.published_at.slice(5, 7)}/${a.slug}.json`, headline: a.en.headline, category: a.category, status: a.status, breaking: a.breaking, locked: !!a.locked, image: !!a.image, published_at: a.published_at, updated_at: a.updated_at, score: a.factcheck?.score })),
+    held_drafts: [],
   });
 }

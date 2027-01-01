@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: site
+  cancel-in-progress: false
+
 jobs:
   growth:
     runs-on: ubuntu-latest
@@ -22,10 +26,16 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm run growth
+        id: growth
+        continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID || vars.ANTHROPIC_WORKSPACE_ID }}
       - run: |
           git config user.name "voom-newsroom[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports && git commit -m "Growth report $(date -u +%F) [skip ci]" && git push || echo "nothing to commit"
+          git add reports
+          if [ -f content/state/spend.json ]; then git add content/state/spend.json; fi
+          if ! git diff --cached --quiet; then git commit -m "Growth report $(date -u +%F) [skip ci]" && git push; fi
+      - if: steps.growth.outcome == 'failure'
+        run: exit 1
