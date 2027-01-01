@@ -18,8 +18,8 @@ ${previous ? `\nWe already published this story. Our current version:\n${previou
 Source reports:
 ${items.map((i) => `- ${i.source} | ${i.published} | ${i.title}\n  ${i.link}\n  ${i.summary}`).join("\n")}
 
-1. Fetch the most authoritative 2 to 4 of these URLs and read them.
-2. If useful, run one search for the latest official statement or newer coverage.
+1. Fetch up to 3 of the most authoritative available URLs and read the actual article bodies. When just one primary announcement is available, use only its verified, clearly attributed claims; do not treat snippets or site shells as a full read.
+2. If useful, run one search for the latest official statement or newer coverage; reserve a fetch for the best result when a provided URL fails.
 3. Write a FACT SHEET in plain text:
    SOURCES: numbered list "n. Publication | URL" of every page you actually read.
    FACTS: bullet list. Each bullet is one fact, with [n] for its source. Include exact numbers, names, titles, dates, places and short quotes (with who said them).
