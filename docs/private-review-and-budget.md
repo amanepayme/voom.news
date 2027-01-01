@@ -12,3 +12,5 @@ English metadata/headlines, key points and section structure are checked determi
 The static build only emits published story metadata and referenced public images. Older held content committed to public Git history is not made private by these fixes; a separate owner-approved migration/retention decision would be needed. This change does not delete or rewrite historical records. Any generated preview output remains local.
 
 Offline checks: `npm run test:guards`, `npm run typecheck`, `npm run demo`. The guard tests mock the API and do not consume credits. Before merging and enabling the ordinary workflow, run a credentialed private preview and verify provider costs. The code changes do not themselves enable the disabled workflow, buy credits, change the provider's limits or reactivate social channels.
+
+Controlled restart: the estimated monthly target and cap are both USD 50. Automatic social delivery is disabled in the newsroom workflow. Neither this software cap nor the preview is a substitute for a dedicated provider-side limit. Do not activate the schedule before the private credentialed preview passes.
