@@ -112,7 +112,8 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Post to social channels
-        if: github.event_name != 'push'
+        # Deliberately disabled during the controlled restart; separate owner approval is required.
+        if: ${{ false }}
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
