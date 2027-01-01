@@ -43,14 +43,21 @@ export async function reviewStory(items: WireItem[], angle: string, category: st
     let arIssues = [...formatIssues(ar, "ar"), ...translationNumberIssues(check.corrected, ar)];
     if (arIssues.length) {
       const enFacts = numericFacts(check.corrected), arFacts = numericFacts(ar);
-      const repair = [...arIssues, "Missing numeric facts: " + [...enFacts].filter(n => !arFacts.has(n)).join(", "), "Unexpected numeric facts: " + [...arFacts].filter(n => !enFacts.has(n)).join(", ")];
+      const repair = [...arIssues, "Key point word counts: " + ar.key_points.map(words).join(", ") + "; each must be 20 words or fewer.", "Headline character count: " + chars(ar.headline) + "; target 40–60 while preserving geographic scope.", "Missing numeric facts: " + [...enFacts].filter(n => !arFacts.has(n)).join(", "), "Unexpected numeric facts: " + [...arFacts].filter(n => !enFacts.has(n)).join(", ")];
       ar = await translateToArabic(check.corrected, { previous: ar, issues: repair });
       arIssues = [...formatIssues(ar, "ar"), ...translationNumberIssues(check.corrected, ar)];
     }
     issues.push(...arIssues);
     // Check Arabic after translation, independently of the English review.
     if (!issues.length) {
-      const verdict = await verifyArabic(check.corrected, ar, facts);
+      let verdict = await verifyArabic(check.corrected, ar, facts);
+      if (validScore(verdict.score) && verdict.issues.length) {
+        // One bounded editorial correction, then a fresh independent review.
+        ar = await translateToArabic(check.corrected, { previous: ar, issues: verdict.issues });
+        const repairedIssues = [...formatIssues(ar, "ar"), ...translationNumberIssues(check.corrected, ar)];
+        if (repairedIssues.length) issues.push(...repairedIssues);
+        else verdict = await verifyArabic(check.corrected, ar, facts);
+      }
       arabicScore = verdict.score;
       if (!validScore(verdict.score) || verdict.score < newsroom.minFactcheckScore || verdict.issues.length) issues.push("Arabic standards review requires correction");
     }
