@@ -62,6 +62,8 @@ test("deterministic editorial checks catch short SEO description, missing keypoi
   assert.deepEqual(blockingReviewIssues({issues:[]}),['English source review unresolved']);
   assert.deepEqual(blockingReviewIssues({blocking_issues:[],issues:['Before publication: verify figures']}),['English source review unresolved']);
   assert.deepEqual(translationNumberIssues(en,{...en,headline:'Sample 21',what_happened:['21 reports']}),['Arabic numeric facts differ']);
+  assert.deepEqual(translationNumberIssues({...en,headline:'Sample 4,000',what_happened:['4,000.50 total']},{...en,headline:'Sample 4000',what_happened:['4000.50 total']}),[]);
+  assert.deepEqual(translationNumberIssues({...en,headline:'Sample 4.25'},{...en,headline:'Sample 425'}),['Arabic numeric facts differ']);
 `));
 test("held titles and paths never enter the public admin index", () => run(`
   import assert from 'node:assert/strict';
