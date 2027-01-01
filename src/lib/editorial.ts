@@ -15,7 +15,10 @@ export function formatIssues(text: ArticleText, lang: "en" | "ar"): string[] {
   if (lang === "en" && (chars(text.meta_description) < 140 || chars(text.meta_description) > 155)) errors.push("en meta description length");
   return errors;
 }
-const numericFacts = (t: ArticleText) => new Set([t.headline, t.dek, ...t.key_points, ...t.what_happened, ...t.why_it_matters, ...t.whats_next].join(" ").match(/\d+(?:[.,]\d+)*/g) ?? []);
+// Both editions use Western digits. Normalize only conventional thousands grouping,
+// not decimals, signs, values or arbitrary punctuation.
+const normalizeNumber = (n: string) => /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(n) ? n.replace(/,/g, "") : n;
+const numericFacts = (t: ArticleText) => new Set(([t.headline, t.dek, ...t.key_points, ...t.what_happened, ...t.why_it_matters, ...t.whats_next].join(" ").match(/\d+(?:[.,]\d+)*/g) ?? []).map(normalizeNumber));
 export function translationNumberIssues(en: ArticleText, ar: ArticleText): string[] {
   const a = numericFacts(en), b = numericFacts(ar);
   return [...a].some(n => !b.has(n)) || [...b].some(n => !a.has(n)) ? ["Arabic numeric facts differ"] : [];
