@@ -31,7 +31,7 @@ Check every sentence:
 2. Is every claim attributed? Are official titles right?
 3. Any defamation, unverified accusations, identification of minors or victims, or content that breaks UAE media law? Remove it.
 4. Does it follow the Voom format (3 key points, section lengths, headline under 75 characters, meta description 140 to 155 characters)?
-Return the corrected article (identical if nothing needed fixing), issues already fixed, all unresolved blocking_issues (including recommendations to verify before publication), and the score for the CORRECTED version. If a material claim still relies on an unread page, ambiguous figure or conflicting source, remove it or put it in blocking_issues; do not score the corrected version as ready if any such issue remains.`,
+Return the corrected article (identical if nothing needed fixing), issues already fixed, all unresolved blocking_issues (including recommendations to verify before publication), and the score for the CORRECTED version. A directly read and clearly attributed official announcement can establish what the issuing authority announced; independent corroboration is necessary for disputed facts or claims beyond that announcement, not merely for its existence. If a material claim still relies on an unread page, ambiguous figure or conflicting source, remove it or put it in blocking_issues; do not score the corrected version as ready if any such issue remains.`,
   });
 }
 
