@@ -49,6 +49,7 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm run typecheck
+      - run: npm run test:guards
 
       - name: Run the newsroom (wire, assign, research, write, fact-check, translate)
         id: newsroom

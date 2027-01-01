@@ -14,7 +14,9 @@
     "typecheck": "tsc --noEmit",
     "growth": "tsx src/agents/growth.ts",
     "photos": "tsx src/photos.ts",
-    "recap": "tsx src/recap.ts"
+    "recap": "tsx src/recap.ts",
+    "newsroom:preview": "tsx src/preview.ts",
+    "test:guards": "node --import tsx --test tests/guards.test.ts"
   },
   "engines": {
     "node": ">=20"

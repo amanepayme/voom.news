@@ -11,7 +11,7 @@ import { dubaiParts } from "../lib/util.js";
 import { HOUSE_STYLE } from "./style.js";
 
 async function main() {
-  const week = loadArticles().filter((a) => Date.now() - Date.parse(a.published_at) < 7 * 86400_000);
+  const week = loadArticles().filter((a) => a.status === "published" && Date.now() - Date.parse(a.published_at) < 7 * 86400_000);
   const byCat = Object.entries(week.reduce<Record<string, number>>((m, a) => ((m[a.category] = (m[a.category] ?? 0) + 1), m), {}));
   const runs = readState<{ edition: string; published: string[]; updated: string[]; held: unknown[]; errors: unknown[]; started_at: string }[]>("runs", []).slice(0, 28);
   const feedHealth = readState<{ name: string; ok: boolean; items: number; error?: string }[]>("feed-health", []);

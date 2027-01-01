@@ -33,3 +33,13 @@ Check every sentence:
 Return the corrected article (identical if nothing needed fixing), the issues you found, and the score for the CORRECTED version.`,
   });
 }
+
+/** Verify the actual translated draft, not just the English source article. */
+export async function verifyArabic(en: ArticleText, ar: ArticleText, factSheet: string): Promise<{ score: number; issues: string[] }> {
+  return askJSON({
+    system: HOUSE_STYLE + "\nYou are the independent bilingual Standards Editor.",
+    agent: "factcheck", effort: newsroom.effort.factcheck, maxTokens: 4000,
+    schema: obj({ score: int("1 to 10; below 8 if material errors remain"), issues: arr(str(), "Only actionable factual, translation, terminology or attribution errors; empty if none") }),
+    prompt: `Compare the actual Arabic draft to the English corrected article AND the source facts. Check figures, dates, proper names, official Arabic festival and institution names, certainty, legal sensitivity and attribution. Never invent a translation of an acronym; flag an official name that needs verification. Do not pad short material or claim you independently consulted pages. Report every material issue; if any remain, hold below 8.\nFACTS:\n${factSheet}\nENGLISH:\n${JSON.stringify(en)}\nARABIC:\n${JSON.stringify(ar)}`,
+  });
+}

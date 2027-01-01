@@ -213,11 +213,11 @@
     page(main, "Dashboard", "Site last rebuilt " + when(S.data.generated_at) + " (Dubai time). Lists on these pages refresh with each rebuild.",
       h("div", { class: "stats" },
         h("div", { class: "stat" }, h("b", {}, arts.filter((a) => a.status === "published").length), h("span", {}, "published stories")),
-        h("div", { class: "stat" }, h("b", {}, held.length + S.data.held_drafts.length), h("span", {}, "waiting for an editor")),
-        h("div", { class: "stat" }, h("b", {}, "$" + (m ? m.usd.toFixed(2) : "0.00")), h("span", {}, "AI spend this month (estimate)")),
+        h("div", { class: "stat" }, h("b", {}, runs[0] ? runs[0].held.length : 0), h("span", {}, "held in last edition")),
+        h("div", { class: "stat" }, h("b", {}, "$" + (m ? (m.usd + (m.reserved_usd || 0)).toFixed(2) : "0.00")), h("span", {}, "AI spend + reservations (estimate)")),
         h("div", { class: "stat" }, h("b", {}, runs[0] ? runs[0].published.length + runs[0].updated.length : 0), h("span", {}, "stories in the last edition"))),
       h("h2", {}, "Waiting for an editor"),
-      h("div", { class: "panel" }, held.length + S.data.held_drafts.length === 0 ? h("p", { class: "hint" }, "Nothing is waiting.") : h("table", {}, h("tbody", {},
+      h("div", { class: "panel" }, held.length + S.data.held_drafts.length === 0 ? h("p", { class: "hint" }, "Private drafts are not shown in this public site index. Use the private local newsroom preview.") : h("table", {}, h("tbody", {},
         held.map((a) => h("tr", {}, h("td", { class: "t" }, a.headline), h("td", {}, "New story, fact-check score " + (a.score ?? "?")), h("td", {}, h("button", { class: "btn small", onclick: () => go("stories", { path: a.path }) }, "Review")))),
         S.data.held_drafts.map((f) => h("tr", {}, h("td", { class: "t" }, f.replace(/^held-|\.json$/g, "").replace(/-/g, " ")), h("td", {}, "Held update to a published story"), h("td", {}, h("button", { class: "btn small", onclick: () => go("stories", { path: "content/state/" + f, heldDraft: true }) }, "Review"))))))),
       h("h2", {}, "Recent editions"),
@@ -292,6 +292,7 @@
 
     const doSave = async (btn, publishNow) => {
       const en = fromForm(form.en);
+      if (!publishNow && form.status === "held") return toast("Drafts cannot be saved to the public GitHub repository. Keep a private local draft until ready to publish.", "err");
       if (!en.headline || !en.dek || !en.what_happened.length) return toast("A story needs a headline, a summary line and at least one paragraph under \"What happened\".", "err");
       if (form.upload && !form.img.credit.trim()) return toast("Add a photo credit: who took the photo or who owns it.", "err");
       const arText = fromForm(form.ar), hasAr = !!arText.headline && arText.what_happened.length > 0;
@@ -331,7 +332,7 @@
     page(main, view.isNew ? "Write a new story" : "Edit story", view.heldDraft ? "This is a held update to a published story. Saving replaces the published version." : view.isNew ? "It goes live when you save it as Published." : "Changes replace what is on the site. The AI newsroom will not rewrite a story an editor has saved.",
       !view.isNew && a.factcheck && a.factcheck.notes && (a.status === "held" || view.heldDraft) ? h("div", { class: "note" }, h("b", {}, "Why it was held (score " + a.factcheck.score + "): "), a.factcheck.notes) : null,
       h("div", { class: "panel" }, h("div", { class: "grid4" },
-        field("Status", h("select", { onchange: (e) => (form.status = e.target.value) }, [["published", "Published"], ["held", "Held (not on the site)"]].map(([v, n]) => h("option", { value: v, selected: form.status === v }, n)))),
+        field("Status", h("select", { onchange: (e) => (form.status = e.target.value) }, [["published", "Published"], ["held", "Draft (not saved to GitHub)"]].map(([v, n]) => h("option", { value: v, selected: form.status === v }, n)))),
         field("Section", h("select", { onchange: (e) => (form.category = e.target.value) }, S.data.categories.concat(S.data.categories.some((c) => c.slug === a.category) ? [] : [{ slug: a.category, en: a.category }]).map((c) => h("option", { value: c.slug, selected: form.category === c.slug }, c.en)))),
         field("Countries", text(form, "countries"), "Two-letter codes, e.g. AE, SA"), field("Byline", text(form, "byline"), "Optional")),
         h("div", { class: "row" }, check(form, "breaking", "Mark as breaking news"), check(form, "pin", "Pin to the top of the front page"))),
@@ -482,9 +483,9 @@
   VIEWS.help = (main) => page(main, "Help", "How this panel works.",
     h("div", { class: "panel" },
       h("p", {}, h("b", {}, "Saving. "), "Every save is recorded in the site's GitHub repository under your name, and the site rebuilds itself. Changes are live in about 2 minutes. Nothing is lost: every earlier version can be restored from the repository's history."),
-      h("p", {}, h("b", {}, "Everything here is public. "), "The repository is public, including held stories. Do not store private information, contact details or unpublished confidential material in this panel."),
+      h("p", {}, h("b", {}, "Everything saved here is public. "), "The repository is public. Held drafts cannot be saved here. Keep unpublished material in the private local preview; older held records may remain in repository history."),
       h("p", {}, h("b", {}, "Editors. "), "Each editor needs their own GitHub account with write access to the repository and their own access token. Remove a person's access in the repository settings on GitHub."),
-      h("p", {}, h("b", {}, "The AI newsroom. "), "Stories an editor has saved are marked \"editor\" and are never rewritten by the AI. Held stories and held updates are listed on the Dashboard."),
+      h("p", {}, h("b", {}, "The AI newsroom. "), "Stories an editor has saved are marked \"editor\" and are never rewritten by the AI. Rejected drafts are not committed to the public repository. The private local preview retains review drafts on disk."),
       h("p", {}, h("b", {}, "Photos. "), "Only upload photos you own or have written permission to use, and always fill in the credit.")));
 
   // ---------- boot ----------

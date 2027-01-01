@@ -6,33 +6,32 @@
  */
 import { discoverWithSearch } from "./agents/wire.js";
 import { planEdition, type Assignment } from "./agents/scout.js";
-import { buildFactSheet } from "./agents/research.js";
-import { writeArticle } from "./agents/writer.js";
-import { factCheck } from "./agents/factcheck.js";
-import { translateToArabic } from "./agents/translator.js";
+import { reviewStory } from "./lib/editorial.js";
+import { savePrivateDraft } from "./lib/private-drafts.js";
 import { backfillPhotos, findPhoto, flushPhotoLog } from "./agents/photo.js";
 import { writeBrief } from "./agents/brief.js";
 import { feeds, newsroom } from "./lib/config.js";
 import { pullWire } from "./lib/feeds.js";
 import { loadArticles, readState, saveArticle, saveBrief, writeState } from "./lib/store.js";
 import type { Article, WireItem } from "./lib/types.js";
-import { buildRecap } from "./agents/recap.js";
-import { BudgetError, editionBudget, spentThisRun } from "./lib/budget.js";
+import { BudgetError, editionBudget, setRunLimit, spentThisRun, reservedThisRun } from "./lib/budget.js";
 import { dubaiParts, hash, log, mapLimit, slugify } from "./lib/util.js";
 
 const arg = process.argv.find((a) => a.startsWith("--edition="))?.split("=")[1];
 const editionName = (arg ?? (dubaiParts().hour >= 4 && dubaiParts().hour < 8 ? "morning" : "update")) as "morning" | "update";
 const edition = newsroom.editions[editionName];
 
-interface RunReport { started_at: string; edition: string; wire_items: number; published: string[]; updated: string[]; held: { story: string; reason: string }[]; errors: { story: string; error: string }[]; budget?: string; spent_usd?: number; skipped_for_budget?: string[] }
+interface RunReport { reserved_usd?: number; started_at: string; edition: string; wire_items: number; published: string[]; updated: string[]; held: { story: string; reason: string }[]; errors: { story: string; error: string }[]; budget?: string; spent_usd?: number; skipped_for_budget?: string[] }
 
 async function main() {
+  if (!newsroom.autoPublish) { log("Automatic publishing disabled; use the private newsroom preview instead."); return; }
   if (!process.env.ANTHROPIC_API_KEY) throw new Error("ANTHROPIC_API_KEY is not set");
   const report: RunReport = { started_at: new Date().toISOString(), edition: editionName, wire_items: 0, published: [], updated: [], held: [], errors: [] };
   log(`Edition: ${editionName}`, edition);
 
   // Spending guard: this edition's allowance. With nothing left, publish nothing new and spend nothing.
   const budget = editionBudget();
+  setRunLimit(budget.usd);
   report.budget = budget.note;
   report.skipped_for_budget = [];
   if (budget.usd < newsroom.budget.minEditionUSD) {
@@ -42,12 +41,11 @@ async function main() {
     return;
   }
 
-  // Year in review: compiled once while the section is live (at most two attempts).
-  await buildRecap().catch((e) => log("Recap failed:", (e as Error).message));
+  // Recap remains a separate explicitly triggered job, not an automatic edition expense.
 
   // 1. Wire Desk: RSS + web search, in parallel.
-  const all = loadArticles();
-  const recent = all.filter((a) => Date.now() - Date.parse(a.updated_at) < 48 * 3600_000);
+  const all = loadArticles().filter(a => a.status === "published");
+  const recent = all.filter((a) => a.status === "published" && Date.now() - Date.parse(a.updated_at) < 48 * 3600_000);
   const [wire, searched] = await Promise.all([
     pullWire(feeds, edition.lookbackHours),
     newsroom.webSearchDiscovery
@@ -64,12 +62,12 @@ async function main() {
 
   // 2. Assignment Editor.
   const plan = await planEdition(pool, recent, edition.maxNew, edition.maxUpdates);
-  log(`Plan: ${plan.length} stories`, plan.map((p) => `${p.action}:${p.story_key}`));
+  log(`Plan: ${plan.length} stories`);
 
   // 3. Each story: research -> write -> fact-check -> translate. Several at a time.
   await mapLimit(plan, newsroom.concurrency, async (a: Assignment) => {
     // Stories are planned most important first, so the ones cut for budget are the least important.
-    if (spentThisRun() >= budget.usd) { report.skipped_for_budget!.push(a.story_key); return; }
+    if (spentThisRun() + reservedThisRun() >= budget.usd) { report.skipped_for_budget!.push("budget"); return; }
     try {
       const items = a.item_ids.map((id) => byId.get(id)).filter((x): x is WireItem => !!x);
       if (!items.length) return;
@@ -78,19 +76,20 @@ async function main() {
       // A story a human editor has edited is theirs: the newsroom leaves it alone.
       if (existing?.locked) { log(`Skipped update of ${existing.slug}: locked by an editor`); return; }
 
-      const facts = await buildFactSheet(items, a.angle, existing ? JSON.stringify(existing.en) : undefined);
-      const draft = await writeArticle(facts, a.angle, a.category, existing?.en);
-      const check = await factCheck(draft.article, facts);
-      const passes = check.score >= newsroom.minFactcheckScore;
+      const reviewed = await reviewStory(items, a.angle, a.category, existing?.en);
+      const { draft, check, ar, passes } = reviewed;
       const now = new Date().toISOString();
-
+      // Nothing rejected or pending editor review belongs in the public Git repository,
+      // logs or queue. In a local run the full draft can be reviewed privately.
       if (!passes || !newsroom.autoPublish) {
-        report.held.push({ story: a.story_key, reason: passes ? "autoPublish is off" : `fact-check score ${check.score}: ${check.issues.join("; ")}` });
+        if (!process.env.GITHUB_ACTIONS) savePrivateDraft(reviewed);
+        report.held.push({ story: "private", reason: passes ? "editorial review required" : "quality threshold not met" });
+        for (const it of items) seen[it.id] = now;
+        return;
       }
-      const ar = passes ? await translateToArabic(check.corrected).catch((e) => { log(`Arabic failed for ${a.story_key}:`, e.message); return undefined; }) : undefined;
 
       // Photo Desk: a new story gets a photo; an update keeps the one it has.
-      const slug = existing?.slug ?? uniqueSlug(slugify(check.corrected.headline), all);
+      const slug = existing?.slug ?? uniqueSlug(slugify(check.corrected.headline), loadArticles());
       const image = existing?.image ?? (passes
         ? await findPhoto(slug, existing?.published_at ?? now, check.corrected, draft.image_queries).catch((e) => { log(`Photo failed for ${a.story_key}:`, e.message); return undefined; })
         : undefined);
@@ -98,12 +97,12 @@ async function main() {
       const article: Article = existing
         ? {
             ...existing,
-            en: check.corrected, ar: ar ?? existing.ar, image,
+            en: check.corrected, ar, image,
             sources: dedupeSources([...draft.sources, ...existing.sources]),
             social: draft.social, factcheck: { score: check.score, notes: check.issues.join("; ") },
             breaking: draft.breaking || a.breaking, updated_at: now,
             updates: [...existing.updates, { at: now, note: draft.update_note || "Updated with new information." }],
-            status: passes && newsroom.autoPublish ? "published" : existing.status,
+            status: "published",
           }
         : {
             id: hash(a.story_key + now),
@@ -113,15 +112,10 @@ async function main() {
             sources: dedupeSources(draft.sources), en: check.corrected, ar,
             social: draft.social, factcheck: { score: check.score, notes: check.issues.join("; ") },
             breaking: draft.breaking || a.breaking,
-            status: passes && newsroom.autoPublish ? "published" : "held",
+            status: "published",
           };
-      // A held update keeps the old published text live; store the draft separately for an editor.
-      if (existing && article.status === "published" && !(passes && newsroom.autoPublish)) {
-        writeState(`held-${article.slug}`, { ...article, status: "held" });
-      } else {
-        saveArticle(article);
-        all.unshift(article);
-      }
+      saveArticle(article);
+      all.unshift(article);
       for (const it of items) seen[it.id] = now;
       if (article.status === "published" && passes) {
         (existing ? report.updated : report.published).push(article.slug);
@@ -129,9 +123,9 @@ async function main() {
       }
       log(`${existing ? "Updated" : "Wrote"} ${article.slug} (score ${check.score}, ${article.status})`);
     } catch (e) {
-      if (e instanceof BudgetError) { report.skipped_for_budget!.push(a.story_key); return; }
-      log(`Story ${a.story_key} failed:`, (e as Error).message);
-      report.errors.push({ story: a.story_key, error: (e as Error).message });
+      if (e instanceof BudgetError) { report.skipped_for_budget!.push("budget"); return; }
+      log("Story failed", (e as Error).name);
+      report.errors.push({ story: "private", error: "story processing failed" });
     }
   });
 
@@ -139,9 +133,9 @@ async function main() {
   if (edition.brief) {
     const today = dubaiParts().date;
     const last24 = loadArticles().filter((a) => a.status === "published" && Date.now() - Date.parse(a.updated_at) < 24 * 3600_000);
-    if (last24.length >= 3 && spentThisRun() < budget.usd * 1.2) {
+    if (last24.length >= 3 && spentThisRun() + reservedThisRun() < budget.usd) {
       try { saveBrief(await writeBrief(today, last24)); log(`Morning Brief ${today} written`); }
-      catch (e) { report.errors.push({ story: "morning-brief", error: (e as Error).message }); }
+      catch (e) { report.errors.push({ story: "morning-brief", error: (e as Error).name }); }
     }
   }
 
@@ -149,10 +143,11 @@ async function main() {
   const cutoff = Date.now() - 7 * 86400_000;
   flushPhotoLog();
   // Stories that ran without a picture get a second try with fresh search terms.
-  if (spentThisRun() < budget.usd) await backfillPhotos(newsroom.photoBackfillPerEdition).catch((e) => log("Photo backfill failed:", e.message));
+  if (spentThisRun() + reservedThisRun() < budget.usd) await backfillPhotos(newsroom.photoBackfillPerEdition).catch((e) => log("Photo backfill failed:", e.message));
   writeState("seen", Object.fromEntries(Object.entries(seen).filter(([, t]) => Date.parse(t) > cutoff)));
   const runs = readState<RunReport[]>("runs", []);
   report.spent_usd = Math.round(spentThisRun() * 1000) / 1000;
+  report.reserved_usd = reservedThisRun();
   if (report.skipped_for_budget!.length) log(`Skipped for budget: ${report.skipped_for_budget!.join(", ")}`);
   writeState("runs", [report, ...runs].slice(0, 120));
   log(`Spent this edition: $${report.spent_usd} (allowance $${budget.usd.toFixed(2)})`);
@@ -178,9 +173,9 @@ function queueSocial(a: Article, isUpdate: boolean) {
 }
 
 main().catch((e) => {
-  console.error(e);
+  console.error("Newsroom failed:", (e as Error).name);
   // Keep a short, secret-free note of the failure with the content so it can be diagnosed later.
   const err = e as { message?: string; status?: number; name?: string };
-  try { writeState("last-error", { at: new Date().toISOString(), name: err.name, status: err.status, message: String(err.message ?? e).slice(0, 1500) }); } catch { /* ignore */ }
+  try { writeState("last-error", { at: new Date().toISOString(), name: err.name, status: err.status, message: "Newsroom failed; inspect private diagnostics" }); } catch { /* ignore */ }
   process.exit(1);
 });

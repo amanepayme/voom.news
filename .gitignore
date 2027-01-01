@@ -6,3 +6,5 @@ dist-demo/
 !.env.example
 *.log
 preview/
+
+preview-run-*/

@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { CONTENT_DIR, OUT_DIR, PUBLIC_DIR, site } from "../lib/config.js";
-import { loadHome, loadRecap } from "../lib/admin.js";
+import { loadHome, loadRecap, loadMagazines } from "../lib/admin.js";
 import { loadArticles, loadBriefs } from "../lib/store.js";
 import type { Article, Brief, Lang } from "../lib/types.js";
 import { esc, formatTime, log } from "../lib/util.js";
@@ -182,13 +182,21 @@ function main() {
   const t0 = Date.now();
   fs.rmSync(OUT_DIR, { recursive: true, force: true });
   fs.cpSync(PUBLIC_DIR, OUT_DIR, { recursive: true });
-  const imagesDir = path.join(CONTENT_DIR, "images");
-  if (fs.existsSync(imagesDir)) fs.cpSync(imagesDir, path.join(OUT_DIR, "images"), { recursive: true });
   const everything = loadArticles();
   const list = everything.filter((a) => a.status === "published");
   const briefs = loadBriefs();
   const bySlug = new Map(list.map((a) => [a.slug, a]));
   const recap = loadRecap();
+  // Copy only images referenced from published articles or public editor content.
+  // Never copy the entire content/images directory (it may contain draft artwork).
+  const referenced = [...list.flatMap(a => a.image ? [a.image.file, a.image.thumb] : []),
+    ...recap.items.map(i => i.image), ...loadMagazines().publications.map(p => p.cover)];
+  for (const ref of new Set(referenced)) {
+    if (!ref || !/^\/images\/[a-zA-Z0-9._/-]+$/.test(ref) || ref.split("/").some(p => p === ".." || p === ".")) continue;
+    const from = path.join(CONTENT_DIR, ref), to = path.join(OUT_DIR, ref);
+    if (!fs.existsSync(from) || !fs.lstatSync(from).isFile() || !fs.realpathSync(from).startsWith(fs.realpathSync(CONTENT_DIR) + path.sep)) continue;
+    fs.mkdirSync(path.dirname(to), { recursive: true }); fs.copyFileSync(from, to);
+  }
 
   // Social cards.
   write("og/default.png", ogImage(site.tagline, "uae", site.name));
@@ -219,8 +227,7 @@ function main() {
   const mags = magazinesPage();
   if (mags) write("/magazines/", mags);
   write("flash.json", flashJson());
-  const stateDir = path.join(CONTENT_DIR, "state");
-  write("admin/data.json", adminData(everything, fs.existsSync(stateDir) ? fs.readdirSync(stateDir).filter((f) => f.startsWith("held-")) : []));
+  write("admin/data.json", adminData(list));
   write("404.html", layout({ lang: "en", title: `Page not found | ${site.name}`, description: "Page not found", path: "/404.html", altPath: "", noindex: true, body: `<div class="empty"><h1>Page not found</h1><p><a href="/">Go to the homepage</a></p></div>` }));
   sitemaps(list, briefs);
   write("manifest.webmanifest", JSON.stringify({ name: site.name, short_name: site.shortName, start_url: "/", display: "standalone", background_color: "#0e0f12", theme_color: "#0e0f12", icons: [{ src: "/favicon.svg", sizes: "any", type: "image/svg+xml" }] }));
