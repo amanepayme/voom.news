@@ -4,7 +4,7 @@ import type { ArticleText } from "../lib/types.js";
 import { ARTICLE_TEXT_SCHEMA, HOUSE_STYLE } from "./style.js";
 
 /** Arabic Desk: a native-quality Modern Standard Arabic edition, adapted for Arabic search. */
-export async function translateToArabic(article: ArticleText): Promise<ArticleText> {
+export async function translateToArabic(article: ArticleText, repair?: {previous: ArticleText; issues: string[]}): Promise<ArticleText> {
   return askJSON<ArticleText>({
     system: HOUSE_STYLE + "\n\nYou are the Arabic Desk. You produce the Arabic edition of each article in clear Modern Standard Arabic as used by Gulf newsrooms (WAM, Al Khaleej, Al Bayan).",
     agent: "translator",
@@ -12,9 +12,10 @@ export async function translateToArabic(article: ArticleText): Promise<ArticleTe
     schema: ARTICLE_TEXT_SCHEMA,
     prompt: `Write the Arabic edition of this article. Keep every fact, number and attribution exactly; do not add anything.
 Use the official Arabic forms of titles and names (e.g. صاحب السمو الشيخ محمد بن راشد آل مكتوم). Use "درهم" for Dh. Use Western digits (0-9).
-Write natural Arabic news prose, not a word-for-word translation. Arabic headline under 70 characters.
+Write natural Arabic news prose, not a word-for-word translation. Arabic headline target 40–60 characters (strictly under 70). Keep every Western-digit numeric fact in the English text, including dates and counts; do not replace numerals with words or round them.
 meta_description and keywords must be what Arabic speakers in the Gulf would search.
 
-${JSON.stringify(article)}`,
+${JSON.stringify(article)}
+${repair ? "CORRECT THE PREVIOUS TRANSLATION BELOW. Address every listed issue, preserve all English facts, and do not invent details.\n"+JSON.stringify(repair) : ""}`,
   });
 }
