@@ -20,12 +20,16 @@ export function translationNumberIssues(en: ArticleText, ar: ArticleText): strin
   const a = numericFacts(en), b = numericFacts(ar);
   return [...a].some(n => !b.has(n)) || [...b].some(n => !a.has(n)) ? ["Arabic numeric facts differ"] : [];
 }
+export function blockingReviewIssues(verdict: { blocking_issues?: unknown; issues: string[] }): string[] {
+  if (!Array.isArray(verdict.blocking_issues) || verdict.blocking_issues.length || verdict.issues.some(x => /before publication|must (?:verify|confirm|check)|requires? (?:verification|confirmation)/i.test(x))) return ["English source review unresolved"];
+  return [];
+}
 const validScore = (score: number) => Number.isInteger(score) && score >= 1 && score <= 10;
 export async function reviewStory(items: WireItem[], angle: string, category: string, previous?: ArticleText) {
   const facts = await buildFactSheet(items, angle, previous ? JSON.stringify(previous) : undefined);
   const draft = await writeArticle(facts, angle, category, previous);
   const check = await factCheck(draft.article, facts);
-  const issues = [...formatIssues(check.corrected, "en")];
+  const issues = [...formatIssues(check.corrected, "en"), ...blockingReviewIssues(check)];
   if (!validScore(check.score) || check.score < newsroom.minFactcheckScore) issues.push("English standards score below threshold");
   // Never accept invented source links or a draft without sources.
   if (!draft.sources.length || draft.sources.some(s => !/^https:\/\//.test(s.url) || !facts.includes(s.url))) issues.push("Unverified source link");
@@ -33,7 +37,14 @@ export async function reviewStory(items: WireItem[], angle: string, category: st
   let arabicScore: number | undefined;
   if (!issues.length) {
     ar = await translateToArabic(check.corrected);
-    issues.push(...formatIssues(ar, "ar"), ...translationNumberIssues(check.corrected, ar));
+    let arIssues = [...formatIssues(ar, "ar"), ...translationNumberIssues(check.corrected, ar)];
+    if (arIssues.length) {
+      const enFacts = numericFacts(check.corrected), arFacts = numericFacts(ar);
+      const repair = [...arIssues, "Missing numeric facts: " + [...enFacts].filter(n => !arFacts.has(n)).join(", "), "Unexpected numeric facts: " + [...arFacts].filter(n => !enFacts.has(n)).join(", ")];
+      ar = await translateToArabic(check.corrected, { previous: ar, issues: repair });
+      arIssues = [...formatIssues(ar, "ar"), ...translationNumberIssues(check.corrected, ar)];
+    }
+    issues.push(...arIssues);
     // Check Arabic after translation, independently of the English review.
     if (!issues.length) {
       const verdict = await verifyArabic(check.corrected, ar, facts);
