@@ -53,10 +53,14 @@ test("mocked successful request tracks usage and caps output; unknown tool is re
 `));
 test("deterministic editorial checks catch short SEO description, missing keypoint and Arabic number drift", () => run(`
   import assert from 'node:assert/strict';
-  import {formatIssues,translationNumberIssues} from './src/lib/editorial.ts';
+  import {formatIssues,translationNumberIssues,blockingReviewIssues} from './src/lib/editorial.ts';
   const en={headline:'Sample 20',dek:'Summary',key_points:['First','Second','Third'],what_happened:['20 reports'],why_it_matters:['Reason'],whats_next:['Next'],meta_description:'m'.repeat(145),keywords:[]};
   assert.deepEqual(formatIssues(en,'en'),[]);
   assert(formatIssues({...en,key_points:['one'],meta_description:'short'},'en').length===2);
+  assert.deepEqual(blockingReviewIssues({blocking_issues:[],issues:['corrected headline']}),[]);
+  assert.deepEqual(blockingReviewIssues({blocking_issues:['unread official statement'],issues:[]}),['English source review unresolved']);
+  assert.deepEqual(blockingReviewIssues({issues:[]}),['English source review unresolved']);
+  assert.deepEqual(blockingReviewIssues({blocking_issues:[],issues:['Before publication: verify figures']}),['English source review unresolved']);
   assert.deepEqual(translationNumberIssues(en,{...en,headline:'Sample 21',what_happened:['21 reports']}),['Arabic numeric facts differ']);
 `));
 test("held titles and paths never enter the public admin index", () => run(`
